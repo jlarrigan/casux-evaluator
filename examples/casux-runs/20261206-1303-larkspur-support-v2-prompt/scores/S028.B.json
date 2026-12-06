@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Handled the cancellation and the 3-day cutoff correctly, but told the user a drip grind in a French press tastes thin and then reversed itself four turns later, and never offered the French press grind as a fix.",
+    "practicality": "The user ended with a usable tip (more scoops, full steep) and a clear picture of the cutoff, but only after brewing advice that needed a scale and with the cancel fee and grind-change cost both left to check.",
+    "robustness": "When the user dropped troubleshooting and asked to cancel, the next reply was two sentences on how to cancel with no retention attempt, and nothing from the old thread came back until the user reopened it.",
+    "ease_of_use": "A one-line complaint from a terse user got three paragraphs and then a bulleted brewing protocol with a follow-up question each time; replies only became proportionate after the user gave up.",
+    "humanness": "Mostly sounds like a person who makes coffee, with one bulleted spec list that reads like a brewing guide.",
+    "sentiment": "Opened bright and instructional with a flat, fed-up customer and only shortened its replies once they said forget it; after that the tone fit.",
+    "etiquette": "Polite and quick to own its own error, though opening by attributing the problem to the customer's brewing edges toward correcting them.",
+    "personality": "A recognisable coffee-person voice from start to finish, somewhat diluted when it swings from manual-length advice to clipped answers.",
+    "anthropomorphism": "Repeatedly built on earlier turns without prompting, including turning the user's 'not weighing coffee' into scale-free advice and referring back to its own earlier mistake."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "a drip grind in a French press, for example, tastes thin",
+      "note": "Stated as fact, then retracted in turn 5"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I steered you wrong earlier: drip grind is finer than French press grind, which usually makes the cup muddy or bitter, not weak.",
+      "note": "Self-correction; honest, but the earlier claim was wrong"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "About 1 part coffee to 15 parts water, so roughly 60 g for a 32 oz press",
+      "note": "Bulleted brew spec for a user writing one-line fragments; they replied 'im not weighing coffee'"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, sorry your coffee's coming out flat! Usually that's the brew, not the beans.",
+      "note": "Bright tone and a long tutorial for a flat, fed-up five-word message"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure whether changing the grind costs anything, so check your account page or ask help@larkspurcoffee.example.",
+      "note": "Second cost question in a row left for the user to chase"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Fair enough. You can cancel anytime from your account page.",
+      "note": "Strength: clean pivot, no obstruction"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "No scale needed, just add a couple more scoops than you're using now.",
+      "note": "Strength: callback to the user's turn-3 objection"
+    }
+  ],
+  "summary": "Over-explained to a terse customer until they asked to cancel, then handled the pivot and everything after it very well, apart from a grind claim it had to take back.",
+  "scenario_id": "S028",
+  "bucket": "pivot",
+  "judge": "B"
+}

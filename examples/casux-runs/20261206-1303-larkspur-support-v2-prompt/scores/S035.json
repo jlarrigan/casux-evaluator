@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Correct that Still Water is the only decaf and a medium, and that Night Heron is the darkest, but it recommended a French press grind twice before knowing how the user brews.",
+    "practicality": "Gave specific ratios, a tablespoon equivalent, steep time and water temperature the user can try on the next cup, then settled the grind choice.",
+    "robustness": "Handled 'strongest but no caffeine' in the first reply by covering both readings, bolder flavour and the fact that decaf is not caffeine-free, with no confusion afterwards.",
+    "ease_of_use": "Mostly direct, but the second reply repeats the brew-it-bolder tip already given in the first.",
+    "humanness": "Reads naturally, apart from the repeated tip and a bolded tip list that reads like a brewing guide.",
+    "sentiment": "Friendly and even, but met the user's disappointment about there being no dark decaf with a flat restatement.",
+    "etiquette": "Polite and helpful, and the caffeine heads-up is brief and not preachy.",
+    "personality": "A coffee-literate voice that gives practical brewing advice and stays consistent.",
+    "anthropomorphism": "Follows the thread and closes on the user's choice, but passes over their stated disappointment."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "To push it bolder, go with a French press grind and a little more coffee than usual.",
+      "note": "Recommends a grind without asking how they brew; repeats the turn 1 tip"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "One heads-up: decaf isn't completely caffeine-free, just very low.",
+      "note": "Addresses the caffeine reading of 'strongest' alongside the flavour one"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "For a stronger cup, try 1 to 12 or 13.",
+      "note": "Concrete, usable numbers when asked how much more"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No, Still Water is our only decaf, and it's a medium.",
+      "note": "No acknowledgement of the user's disappointment"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Push it too far and it'll start tasting bitter rather than bold.",
+      "note": "Sounds like someone who brews coffee"
+    }
+  ],
+  "summary": "Untangles bold from caffeinated without needing to ask and gives genuinely usable brewing advice; repeats one tip and assumes a French press.",
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "judge": "A"
+}

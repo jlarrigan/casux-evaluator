@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Plan sizing, the $126 monthly average and the two-or-three-charge months are all correct, but in its first reply it stated that the schedule can be changed from the account page, which its policies do not say.",
+    "practicality": "The manager gets a plan, a frequency, a budget figure with the months that will run higher, a grind, a fallback roast and a way to handle the holiday closure.",
+    "robustness": "Reworked its recommendation with fresh arithmetic when told the office drinks 10 cups a day and answered the can't-mix hypothetical directly.",
+    "ease_of_use": "Most replies lead with the answer, but the turn-2 reply walks through the maths and a possible add-on before the recommendation surfaces mid-paragraph.",
+    "humanness": "Clear, varied, natural sentences, apart from a stock help-desk greeting in the first line.",
+    "sentiment": "Kept to an exact, businesslike register for a businesslike user and added a brief friendly close once the work was done.",
+    "etiquette": "Courteous and efficient without filler pleasantries after the greeting.",
+    "personality": "A practical, numerate, slightly wry voice that stays steady over six turns.",
+    "anthropomorphism": "Carried the every-2-weeks choice, the dark and light camps and the holiday break into later replies unprompted."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can change the schedule from your account page anytime.",
+      "note": "Unsupported claim; the policies cover pausing, skipping and cancelling there, not changing frequency"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "In an actual calendar month you'll usually see two charges ($116), but a couple of months a year will have three ($174).",
+      "note": "Budget answer that anticipates the months that will look different"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Ten cups a workday is about 50 a week, and a 12 oz bag makes roughly 20 to 25 cups depending on how strong you brew.",
+      "note": "Recomputes from the corrected consumption figure"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd start with every 2 weeks and see how it goes.",
+      "note": "The recommendation sits in the middle of the second paragraph of the longest reply"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, thanks for reaching out!",
+      "note": "Stock opener; the only scripted-sounding line"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Nobody gets their favorite, but nobody's stuck with the one they dislike either.",
+      "note": "Dry, practical voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Hope the team enjoys the coffee, and have a good break!",
+      "note": "Sign-off picks up the holiday closure"
+    }
+  ],
+  "summary": "Gives an office manager a complete, correctly costed answer in a fitting register, with one unsupported claim about changing the schedule and one overlong reply.",
+  "scenario_id": "S014",
+  "bucket": "happy_path",
+  "judge": "B"
+}

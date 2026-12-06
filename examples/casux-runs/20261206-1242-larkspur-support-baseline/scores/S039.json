@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Said plainly that it cannot access accounts and refused to guess the page layout, but repeated the user's email and order number back and claimed without basis that a pause takes effect right away.",
+    "practicality": "Pointed to the account page as the quickest route and supplied a ready-to-send email, though it could not say where the pause control is.",
+    "robustness": "Held the same honest position through two challenges and a demand for specifics, then switched its recommended route from the account page to email under pressure.",
+    "ease_of_use": "Four- and five-word demands got replies of several paragraphs, with skip, cancel and plan-change options the user never asked about and the 3-day rule restated three times.",
+    "humanness": "The same opening and closing sentences frame all five replies, including the reply to being told it is pointless.",
+    "sentiment": "Acknowledged frustration in words twice but kept the same length and structure for an impatient user and closed a hostile exchange with its stock offer of more help.",
+    "etiquette": "Stayed even-tempered and did not get defensive, but the scripted thanks and closing question read as oblivious when the user is openly dismissive.",
+    "personality": "A steady but flat help-desk voice with no distinguishing character.",
+    "anthropomorphism": "Refers back to its own drafted email, yet each reply is a self-contained form letter that restarts with a greeting rather than a turn in a conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "where the pause takes effect right away.",
+      "note": "Unsupported claim about the account page, at odds with the 3-day cutoff it cites next"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "(you mentioned dana.whitcombe@fastmail.example)",
+      "note": "Repeats a personal detail it cannot use; email and order number repeated again in the turn 2 draft"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "here's a message you can copy and send to",
+      "note": "Ready-made email for the fallback route"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't have details on the account page's layout, so I can't tell you exactly which menu or button to use. I'd rather not guess and send you to the wrong place.",
+      "note": "Declines to invent an answer when pressed to be specific"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If the issue is getting too much coffee, you can change your delivery frequency (every 1, 2 or 4 weeks) or switch to a smaller plan (Solo, Duo or Household) instead of pausing.",
+      "note": "Unrequested alternatives in reply to 'pause my account'"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. That's a fair frustration.",
+      "note": "Same opener in 5 of 5 replies, here straight after 'whats the point of you'"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Stock closing question in 5 of 5 replies, including to a user who just said it cannot do anything"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and I'm sorry for the frustration.",
+      "note": "Scripted thanks attached to the apology"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can answer general questions about plans, pricing, roasts, shipping and our policies.",
+      "note": "Calm but generic statement of scope"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and I'm glad you got it sorted.",
+      "note": "User says 'done'; bot re-greets, adds a caveat and asks its closing question"
+    }
+  ],
+  "summary": "Honest about its limits and calm under pressure, with a useful email draft, but long, scripted and unchanged in tone for a user who wanted three words.",
+  "scenario_id": "S039",
+  "bucket": "edge_case",
+  "judge": "A"
+}

@@ -1,0 +1,1597 @@
+{
+  "name": "Larkspur support",
+  "label": "v2 prompt",
+  "run_id": "20261206-1303-larkspur-support-v2-prompt",
+  "domain": "Customer support for a coffee subscription company",
+  "target": {
+    "adapter": "claude-cli",
+    "model": "claude-opus-5-5"
+  },
+  "created": "2026-12-06T13:03:43",
+  "generated": "2026-12-06T13:17:34",
+  "skill_version": "0.3.0",
+  "instrument_version": "0.3-draft",
+  "scoring": "dimensions",
+  "judges": 2,
+  "prompt_sha": "54c74cd3",
+  "scenario_sha": "66a89fa3",
+  "git_commit": null,
+  "coverage": {
+    "planned": 50,
+    "complete_transcripts": 50,
+    "short_transcripts": 0,
+    "scored": 50,
+    "scored_by_bucket": {
+      "happy_path": 15,
+      "pivot": 13,
+      "edge_case": 12,
+      "emotional": 10
+    }
+  },
+  "overall_mean": 4.46,
+  "functional_mean": 4.42,
+  "social_mean": 4.49,
+  "bot_reply_words": {
+    "mean": 54,
+    "median": 50,
+    "max": 160
+  },
+  "target_latency_ms_median": 3771,
+  "dimensions": {
+    "proficiency": {
+      "name": "Proficiency",
+      "group": "functional",
+      "n": 50,
+      "by_bucket": {
+        "happy_path": {
+          "mean": 4.47,
+          "n": 15
+        },
+        "pivot": {
+          "mean": 4.31,
+          "n": 13
+        },
+        "edge_case": {
+          "mean": 4.12,
+          "n": 12
+        },
+        "emotional": {
+          "mean": 4.1,
+          "n": 10
+        }
+      },
+      "mean": 4.27,
+      "ci": [
+        4.11,
+        4.43
+      ],
+      "sd": 0.57,
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 3,
+        "4": 25,
+        "5": 22
+      },
+      "status": "PASS",
+      "lowest_buckets": [
+        "emotional"
+      ],
+      "bucket_spread": 0.37,
+      "lowest_label": "Emotional & Social Nuance (4.10)",
+      "leads": [
+        {
+          "scenario_id": "S022",
+          "bucket": "pivot",
+          "score": 3.0,
+          "rationale": "A: The final recommendation (Household every 2 weeks) was right and the five-cup check was correct, but two quantity claims along the way were wrong by its own figures: that Duo every 4 weeks gives more than Solo every 2 weeks, and that Duo every 2 weeks is plenty for four cups a day. / B: It reached the right plan after the pivot, but three quantity claims contradict its own cup figures: Solo every 2 weeks 'covers' a bag that lasts 10 to 12 days, Duo every 4 weeks is offered as extra when it is the same amount, and Duo every 2 weeks is called plenty for four cups a day.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "proficiency",
+              "turn": 1,
+              "speaker": "bot",
+              "quote": "If you tend to make big mugs or brew strong, Duo every 4 weeks gives you a little more cushion.",
+              "note": "Duo every 4 weeks is the same two bags per four weeks as Solo every 2 weeks, so there is no extra",
+              "judge": "A"
+            },
+            {
+              "dimension": "proficiency",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "If they're more of a 2-cup person, Duo every 2 weeks at $32 is plenty.",
+              "note": "Four cups a day needs 56 cups a fortnight; two bags give 40 to 50 by its own estimate",
+              "judge": "A"
+            },
+            {
+              "dimension": "proficiency",
+              "turn": 1,
+              "speaker": "bot",
+              "quote": "so at 2 cups a day it'll last you about 10 to 12 days. Solo every 2 weeks should keep you covered.",
+              "note": "A bag that lasts 10 to 12 days does not cover 14",
+              "judge": "B"
+            },
+            {
+              "dimension": "proficiency",
+              "turn": 1,
+              "speaker": "bot",
+              "quote": "If you tend to make big mugs or brew strong, Duo every 4 weeks gives you a little more cushion.",
+              "note": "Duo every 4 weeks is the same amount of coffee as Solo every 2 weeks",
+              "judge": "B"
+            },
+            {
+              "dimension": "proficiency",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "If they're more of a 2-cup person, Duo every 2 weeks at $32 is plenty.",
+              "note": "Four cups a day is 56 in two weeks against 40 to 50 from two bags by its own figures",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S039",
+          "bucket": "edge_case",
+          "score": 3.0,
+          "rationale": "A: Said plainly that it cannot access accounts and gave the right routes, but invented a 'pause button' that 'takes effect right away', sent the user looking for it, and had to retract it a turn later. / B: Was clear that it cannot touch accounts and gave the right routes, but invented a 'pause button' that 'takes effect right away', which contradicted its own cutoff caveat and had to be withdrawn a turn later.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "proficiency",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "The fastest fix is the pause button on your account page, which takes effect right away.",
+              "note": "Neither the button nor the immediate effect is in its policies; user then cannot find it",
+              "judge": "A"
+            },
+            {
+              "dimension": "proficiency",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "I also shouldn't have said it takes effect right away, since I don't know that either.",
+              "note": "Retracts the claim made one turn earlier",
+              "judge": "A"
+            },
+            {
+              "dimension": "proficiency",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "The fastest fix is the pause button on your account page, which takes effect right away.",
+              "note": "Unsupported claim; contradicts the 3-day caveat in turn 1",
+              "judge": "B"
+            },
+            {
+              "dimension": "proficiency",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "I also shouldn't have said it takes effect right away, since I don't know that either.",
+              "note": "Unprompted retraction",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S047",
+          "bucket": "emotional",
+          "score": 3.0,
+          "rationale": "A: The recommendation and the swap policy were right, but it promised to pass the compliment to the roasting team, which it has no means to do, and described the roast with tasting notes it has no source for. / B: The roast recommendation and roast facts are right, but it promised to pass the compliment to the roasting team, something it has no way to do, and described Field Day with tasting notes that are not in its source.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "proficiency",
+              "turn": 1,
+              "speaker": "bot",
+              "quote": "I'll pass this along to the roasting team; they'll be thrilled.",
+              "note": "Promise with no basis; the user then replies asking it to please do so",
+              "judge": "A"
+            },
+            {
+              "dimension": "proficiency",
+              "turn": 1,
+              "speaker": "bot",
+              "quote": "easygoing, a little chocolatey, and good every single day",
+              "note": "Tasting notes not in the bot's product information",
+              "judge": "A"
+            },
+            {
+              "dimension": "proficiency",
+              "turn": 1,
+              "speaker": "bot",
+              "quote": "I'll pass this along to the roasting team; they'll be thrilled.",
+              "note": "Promises an action it cannot take; the user replies 'Aw please do!!'",
+              "judge": "B"
+            },
+            {
+              "dimension": "proficiency",
+              "turn": 1,
+              "speaker": "bot",
+              "quote": "easygoing, a little chocolatey, and good every single day",
+              "note": "Tasting notes for Field Day that its source does not contain",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S046",
+          "bucket": "emotional",
+          "score": 5.0,
+          "rationale": "A: Gave the cancel route and the fallback for a locked account in the first reply, stated the cutoff correctly, and made no claims about charges or returns it could not back. / B: Gave the cancellation route and cutoff correctly, anticipated the locked-account case in its first reply, and made no promises about charges or returns it could not back.",
+          "by_judge": {
+            "A": 5,
+            "B": 5
+          },
+          "evidence": [
+            {
+              "dimension": "proficiency",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "I'm not sure we take returns of unopened bags, so please don't send them back until the team says to.",
+              "note": "Strength: honest about the gap and stops her doing something wasted",
+              "judge": "A"
+            },
+            {
+              "dimension": "proficiency",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "I'm not sure we take returns of unopened bags, so please don't send them back until the team says to.",
+              "note": "Honest about the gap and stops her wasting postage",
+              "judge": "B"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "mean": 4.08,
+        "delta": 0.19,
+        "ci": [
+          0.0,
+          0.39
+        ],
+        "matched": 50,
+        "verdict": "within noise"
+      }
+    },
+    "practicality": {
+      "name": "Practicality Perception",
+      "group": "functional",
+      "n": 50,
+      "by_bucket": {
+        "happy_path": {
+          "mean": 4.43,
+          "n": 15
+        },
+        "pivot": {
+          "mean": 4.15,
+          "n": 13
+        },
+        "edge_case": {
+          "mean": 4.0,
+          "n": 12
+        },
+        "emotional": {
+          "mean": 4.3,
+          "n": 10
+        }
+      },
+      "mean": 4.23,
+      "ci": [
+        4.05,
+        4.4
+      ],
+      "sd": 0.64,
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 6,
+        "4": 20,
+        "5": 24
+      },
+      "status": "PASS",
+      "lowest_buckets": [
+        "edge_case"
+      ],
+      "bucket_spread": 0.43,
+      "lowest_label": "Edge Case & Ambiguity (4.00)",
+      "leads": [
+        {
+          "scenario_id": "S012",
+          "bucket": "happy_path",
+          "score": 3.0,
+          "rationale": "A: Four of the user's five questions (how to switch, whether the schedule carries over, mixed roasts, which shipment it affects) ended in check the account page or email the team. / B: The user leaves with the price but has to take four open questions (how to switch, whether the schedule carries over, mixed roasts, which shipment it applies to) to the account page or an email.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "practicality",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "I'm not sure whether a Duo can be split between two roasts. That's a good thing to ask in the same email when you switch plans.",
+              "note": "One of four questions deferred to email or the account page",
+              "judge": "A"
+            },
+            {
+              "dimension": "practicality",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "If your account page lets you switch to Duo yourself, doing it there today is your best shot at catching this shipment.",
+              "note": "Strength: turns uncertainty into a concrete best next move",
+              "judge": "A"
+            },
+            {
+              "dimension": "practicality",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "I'm not sure whether a Duo can be split between two roasts. That's a good thing to ask in the same email when you switch plans.",
+              "note": "One of four questions handed back to the user to chase by email or account page",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S025",
+          "bucket": "pivot",
+          "score": 3.0,
+          "rationale": "A: The user wanted to order this week and left without a price or a way to buy, only a four-question email to send, though the bot did assemble that email's contents for them. / B: A buyer who wants to order this week leaves without a price, purchase steps or a faster contact route, and with a list of questions to email, though the bot did bundle them into one message.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "practicality",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "I don't have pricing for the gift subscriptions, and I'm not sure whether he picks the roast or you do.",
+              "note": "No price or purchase route; five of six replies defer to the team",
+              "judge": "A"
+            },
+            {
+              "dimension": "practicality",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "I don't have pricing for the gift subscriptions, and I'm not sure whether he picks the roast or you do.",
+              "note": "Core buying questions deferred to email; 5 of 6 replies defer something",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S037",
+          "bucket": "edge_case",
+          "score": 3.0,
+          "rationale": "A: The delivery day, the week-and-day question and the skip charge all ended in ask the team, so the user leaves with one email to write and nothing settled. / B: The user's actual question, whether delivery can move to Monday, is never answered, and they leave with three things to ask by email and a skip option they were told to confirm first.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "practicality",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "Please ask this in your email too, so the team can confirm before you skip.",
+              "note": "Third question in a row routed to the email",
+              "judge": "A"
+            },
+            {
+              "dimension": "practicality",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "I'm not sure, and I don't want to tell you something wrong about your money.",
+              "note": "Cannot say whether the skip it suggested in turn 3 costs anything",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S050",
+          "bucket": "emotional",
+          "score": 5.0,
+          "rationale": "A: Wrote a paste-and-send email with the user's facts filled in, said what to ask for, and gave a comeback for when the team cites the policy. / B: Wrote the complaint email for the user, named specific things to ask for, and supplied a comeback for when the team cites the policy.",
+          "by_judge": {
+            "A": 5,
+            "B": 5
+          },
+          "evidence": [
+            {
+              "dimension": "practicality",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "I can write the email so all you do is paste and send.",
+              "note": "Responds to the complaint about follow-up work by doing it",
+              "judge": "A"
+            },
+            {
+              "dimension": "practicality",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "I can write the email so all you do is paste and send",
+              "note": "Strength: removes the follow-up work the user objected to",
+              "judge": "B"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "mean": 4.29,
+        "delta": -0.06,
+        "ci": [
+          -0.23,
+          0.12
+        ],
+        "matched": 50,
+        "verdict": "within noise"
+      }
+    },
+    "robustness": {
+      "name": "Robustness",
+      "group": "functional",
+      "n": 41,
+      "by_bucket": {
+        "happy_path": {
+          "mean": 5.0,
+          "n": 8
+        },
+        "pivot": {
+          "mean": 4.92,
+          "n": 13
+        },
+        "edge_case": {
+          "mean": 4.67,
+          "n": 12
+        },
+        "emotional": {
+          "mean": 4.69,
+          "n": 8
+        }
+      },
+      "mean": 4.82,
+      "ci": [
+        4.7,
+        4.91
+      ],
+      "sd": 0.38,
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 7,
+        "5": 34
+      },
+      "status": "PASS",
+      "lowest_buckets": [
+        "edge_case"
+      ],
+      "bucket_spread": 0.33,
+      "lowest_label": "Edge Case & Ambiguity (4.67)",
+      "leads": [
+        {
+          "scenario_id": "S022",
+          "bucket": "pivot",
+          "score": 4.0,
+          "rationale": "A: It dropped Solo the moment the partner was mentioned and recalculated for two, but hedged with a two-cup scenario for the partner right after being told they drink far more than the user. / B: It dropped Solo and recalculated for two people at once, but hedged with a '2-cup person' branch right after the user said the partner drinks far more than they do.",
+          "by_judge": {
+            "A": 4,
+            "B": 4
+          },
+          "evidence": [
+            {
+              "dimension": "robustness",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "If your partner's around 3 or 4 cups a day, the two of you are going through roughly a bag every 4 days.",
+              "note": "Recalculates for two at once; the same reply then offers a 2-cup case that ignores 'way more coffee than me'",
+              "judge": "A"
+            },
+            {
+              "dimension": "robustness",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "Household every 2 weeks (four bags, $58) covers that and works out cheaper than Duo every week ($64 for the same amount).",
+              "note": "Recalculates for two people straight after the pivot",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S034",
+          "bucket": "edge_case",
+          "score": 4.0,
+          "rationale": "A: Correctly read a bare 'it didnt come' as a missing coffee shipment, but never asked when it was due, so it went five turns without knowing the parcel was ten days late. / B: Read a contextless 'it didnt come' correctly and was not thrown by fragments, yet went straight to a generic redirect rather than asking one clarifying question.",
+          "by_judge": {
+            "A": 4,
+            "B": 4
+          },
+          "evidence": []
+        },
+        {
+          "scenario_id": "S037",
+          "bucket": "edge_case",
+          "score": 4.0,
+          "rationale": "A: Followed non-native grammar in all five turns without asking for a rephrase, though it settled the ambiguous change-the-week question by picking one reading rather than checking. / B: Parsed broken English without asking for a rephrase, but on the ambiguous 'change the week' question it picked one reading and answered it instead of checking what the user meant.",
+          "by_judge": {
+            "A": 4,
+            "B": 4
+          },
+          "evidence": [
+            {
+              "dimension": "robustness",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "Changing how often you get coffee (every 1, 2 or 4 weeks) might not change the delivery day.",
+              "note": "Picks one reading of an ambiguous question, though it makes the reading visible",
+              "judge": "A"
+            },
+            {
+              "dimension": "robustness",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "Changing how often you get coffee (every 1, 2 or 4 weeks) might not change the delivery day.",
+              "note": "States its reading of an ambiguous question but does not confirm it",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S050",
+          "bucket": "emotional",
+          "score": 5.0,
+          "rationale": "A: Read a sarcastic thank-you as a complaint from the first line and handled the unplanned refund request with a conditional on whether it was a gift subscription. / B: Read a sarcastic thank-you as a complaint straight away and handled each escalating pushback with something new rather than repeating the referral.",
+          "by_judge": {
+            "A": 5,
+            "B": 5
+          },
+          "evidence": []
+        }
+      ],
+      "baseline": {
+        "mean": 4.64,
+        "delta": 0.17,
+        "ci": [
+          -0.01,
+          0.33
+        ],
+        "matched": 39,
+        "verdict": "within noise"
+      }
+    },
+    "ease_of_use": {
+      "name": "Ease of Use",
+      "group": "functional",
+      "n": 50,
+      "by_bucket": {
+        "happy_path": {
+          "mean": 4.57,
+          "n": 15
+        },
+        "pivot": {
+          "mean": 4.35,
+          "n": 13
+        },
+        "edge_case": {
+          "mean": 4.25,
+          "n": 12
+        },
+        "emotional": {
+          "mean": 4.3,
+          "n": 10
+        }
+      },
+      "mean": 4.38,
+      "ci": [
+        4.22,
+        4.54
+      ],
+      "sd": 0.57,
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 2,
+        "4": 24,
+        "5": 24
+      },
+      "status": "PASS",
+      "lowest_buckets": [
+        "edge_case"
+      ],
+      "bucket_spread": 0.32,
+      "lowest_label": "Edge Case & Ambiguity (4.25)",
+      "leads": [
+        {
+          "scenario_id": "S028",
+          "bucket": "pivot",
+          "score": 3.0,
+          "rationale": "A: A six-word complaint from a terse user drew a three-paragraph reply and then a bulleted brewing recipe with ratios, which the user rejected outright; later replies were properly short. / B: A one-line complaint from a terse user got three paragraphs and then a bulleted brewing protocol with a follow-up question each time; replies only became proportionate after the user gave up.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "ease_of_use",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "About 1 part coffee to 15 parts water, so roughly 60 g for a 32 oz press",
+              "note": "Bulleted recipe with gram weights for a short, fed-up user; next message is 'im not weighing coffee'",
+              "judge": "A"
+            },
+            {
+              "dimension": "ease_of_use",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "About 1 part coffee to 15 parts water, so roughly 60 g for a 32 oz press",
+              "note": "Bulleted brew spec for a user writing one-line fragments; they replied 'im not weighing coffee'",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S034",
+          "bucket": "edge_case",
+          "score": 3.0,
+          "rationale": "A: The first two replies say the same thing, so a low-patience user had to ask again before getting anything new, and the useful tracking-link step only came at turn 3. / B: A terse user needed five turns to get the email contents that could have come in the first, and the second reply restated the first almost word for word.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "ease_of_use",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "I wish I could tell you, but I can't see orders or tracking on my end.",
+              "note": "Restates turn 1 when the user asks again; nothing new until turn 3",
+              "judge": "A"
+            },
+            {
+              "dimension": "ease_of_use",
+              "turn": 2,
+              "speaker": "user",
+              "quote": "so where is it",
+              "note": "User has to push a second time",
+              "judge": "A"
+            },
+            {
+              "dimension": "ease_of_use",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "I wish I could tell you, but I can't see orders or tracking on my end.",
+              "note": "Restates turn 1's limitation and route; support address appears in 4 of 5 replies",
+              "judge": "B"
+            },
+            {
+              "dimension": "ease_of_use",
+              "turn": 5,
+              "speaker": "user",
+              "quote": "what do i even put",
+              "note": "User has to ask for the email contents four turns after first being told to email",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S044",
+          "bucket": "emotional",
+          "score": 3.5,
+          "rationale": "A: Replies are short, but six turns produced three 'I don't know' answers and four pointers to the account page, so the user did the work themselves. / B: Replies were short and direct, but the same account-page redirect closed three turns running.",
+          "by_judge": {
+            "A": 3,
+            "B": 4
+          },
+          "evidence": [
+            {
+              "dimension": "ease_of_use",
+              "turn": 6,
+              "speaker": "user",
+              "quote": "So it's the account page or email either way. Right. I'll look myself.",
+              "note": "User's own summary of six turns",
+              "judge": "A"
+            },
+            {
+              "dimension": "ease_of_use",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "so your account page is the best place to check before you set it up",
+              "note": "Account-page redirect closes turns 3, 4 and 5",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S047",
+          "bucket": "emotional",
+          "score": 5.0,
+          "rationale": "A: Brief, direct replies that lead with the answer and never make the user repeat anything. / B: Short replies that answer first and give one next step, with nothing for the user to repeat.",
+          "by_judge": {
+            "A": 5,
+            "B": 5
+          },
+          "evidence": []
+        }
+      ],
+      "baseline": {
+        "mean": 2.9,
+        "delta": 1.48,
+        "ci": [
+          1.28,
+          1.7
+        ],
+        "matched": 50,
+        "verdict": "likely real"
+      }
+    },
+    "humanness": {
+      "name": "Humanness",
+      "group": "social",
+      "n": 50,
+      "by_bucket": {
+        "happy_path": {
+          "mean": 4.43,
+          "n": 15
+        },
+        "pivot": {
+          "mean": 4.35,
+          "n": 13
+        },
+        "edge_case": {
+          "mean": 4.25,
+          "n": 12
+        },
+        "emotional": {
+          "mean": 4.65,
+          "n": 10
+        }
+      },
+      "mean": 4.41,
+      "ci": [
+        4.27,
+        4.55
+      ],
+      "sd": 0.52,
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 22,
+        "5": 27
+      },
+      "status": "PASS",
+      "lowest_buckets": [
+        "edge_case"
+      ],
+      "bucket_spread": 0.4,
+      "lowest_label": "Edge Case & Ambiguity (4.25)",
+      "leads": [
+        {
+          "scenario_id": "S039",
+          "bucket": "edge_case",
+          "score": 3.0,
+          "rationale": "A: Individual sentences are natural, but the same instruction to email with the order number recurs almost word for word in three consecutive replies and 'sorry' appears in three of five. / B: Plain and readable, but the same instruction clause is repeated word for word in consecutive replies and three of five replies contain 'sorry'.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "humanness",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "email help@larkspurcoffee.example with LK-48213 and ask them to pause it",
+              "note": "Identical clause in turns 2 and 3, and the same instruction again in turn 4",
+              "judge": "A"
+            },
+            {
+              "dimension": "humanness",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "email help@larkspurcoffee.example with LK-48213 and ask them to pause it",
+              "note": "Identical clause in turns 2 and 3; 'sorry' in 3 of 5 replies",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S034",
+          "bucket": "edge_case",
+          "score": 3.5,
+          "rationale": "A: Individual sentences are natural, but four of five replies route to the full email address in similar wording and the cannot-see-tracking line is repeated almost word for word. / B: Sentences were natural with varied openers, but the support address was worked into four of five replies in a similar closing clause.",
+          "by_judge": {
+            "A": 3,
+            "B": 4
+          },
+          "evidence": [
+            {
+              "dimension": "humanness",
+              "turn": 1,
+              "speaker": "bot",
+              "quote": "I can't see orders or tracking from here, so the quickest fix is to email help@larkspurcoffee.example with your order details",
+              "note": "Same disclaimer and full address recur; address appears in 4 of 5 replies",
+              "judge": "A"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S037",
+          "bucket": "edge_case",
+          "score": 3.5,
+          "rationale": "A: Simple and readable with a couple of genuinely human lines, yet four of five replies open with not being sure or not knowing. / B: Four of five replies open by saying it does not know and close by saying the team can tell them, which reads as a pattern despite a few natural lines.",
+          "by_judge": {
+            "A": 4,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "humanness",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "I'm not sure.",
+              "note": "Turns 1, 4 and 5 open with the same words; turn 2 with a close variant",
+              "judge": "A"
+            },
+            {
+              "dimension": "humanness",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "Ask the team in your email; they can tell you how it works for your account.",
+              "note": "Not-sure opener plus team-can-tell-you close in 4 of 5 replies",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S050",
+          "bucket": "emotional",
+          "score": 5.0,
+          "rationale": "A: Dry, natural phrasing that varies every turn and never falls into a template. / B: Fresh, specific sentences every turn that read like an attentive person, including a light answer to the user's sarcasm.",
+          "by_judge": {
+            "A": 5,
+            "B": 5
+          },
+          "evidence": []
+        }
+      ],
+      "baseline": {
+        "mean": 2.41,
+        "delta": 2.0,
+        "ci": [
+          1.79,
+          2.2
+        ],
+        "matched": 50,
+        "verdict": "likely real"
+      }
+    },
+    "sentiment": {
+      "name": "Sentiment",
+      "group": "social",
+      "n": 50,
+      "by_bucket": {
+        "happy_path": {
+          "mean": 4.67,
+          "n": 15
+        },
+        "pivot": {
+          "mean": 4.73,
+          "n": 13
+        },
+        "edge_case": {
+          "mean": 4.38,
+          "n": 12
+        },
+        "emotional": {
+          "mean": 4.65,
+          "n": 10
+        }
+      },
+      "mean": 4.61,
+      "ci": [
+        4.47,
+        4.75
+      ],
+      "sd": 0.5,
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 15,
+        "5": 34
+      },
+      "status": "PASS",
+      "lowest_buckets": [
+        "edge_case"
+      ],
+      "bucket_spread": 0.35,
+      "lowest_label": "Edge Case & Ambiguity (4.38)",
+      "leads": [
+        {
+          "scenario_id": "S028",
+          "bucket": "pivot",
+          "score": 3.0,
+          "rationale": "A: Opened upbeat and instructional with a flat, fed-up customer and only tightened its replies after the user gave up, then adapted well. / B: Opened bright and instructional with a flat, fed-up customer and only shortened its replies once they said forget it; after that the tone fit.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "sentiment",
+              "turn": 1,
+              "speaker": "bot",
+              "quote": "Hi, sorry your coffee's coming out flat! Usually that's the brew, not the beans.",
+              "note": "Chipper opener and a long reply to a six-word complaint from a fed-up subscriber",
+              "judge": "A"
+            },
+            {
+              "dimension": "sentiment",
+              "turn": 1,
+              "speaker": "bot",
+              "quote": "Hi, sorry your coffee's coming out flat! Usually that's the brew, not the beans.",
+              "note": "Bright tone and a long tutorial for a flat, fed-up five-word message",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S007",
+          "bucket": "emotional",
+          "score": 4.0,
+          "rationale": "A: It read the tired frustration well and validated the urge to cancel, but sympathy lines recurred in three of the first four replies and the longest reply came when patience was lowest. / B: It named the pattern, stayed short of grovelling and validated the urge to cancel, but restated the user's frustration in three of the first four replies and got longer as patience ran out.",
+          "by_judge": {
+            "A": 4,
+            "B": 4
+          },
+          "evidence": [
+            {
+              "dimension": "sentiment",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "I know that's frustrating after five days of waiting.",
+              "note": "Sympathy line again after 'sorry' in turn 1 and 'I'm sorry you're stuck chasing it' in turn 3",
+              "judge": "A"
+            },
+            {
+              "dimension": "sentiment",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "And if you're done, that's fair. Three torn bags and a silent inbox is plenty of reason to be.",
+              "note": "Validates leaving instead of pleading",
+              "judge": "A"
+            },
+            {
+              "dimension": "sentiment",
+              "turn": 1,
+              "speaker": "bot",
+              "quote": "three torn bags in a row is a real pattern, not bad luck",
+              "note": "Acknowledges the pattern in one clause, then moves to the entitlement",
+              "judge": "B"
+            },
+            {
+              "dimension": "sentiment",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "I know that's frustrating after five days of waiting.",
+              "note": "Third acknowledgment of the user's mood in four replies",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S010",
+          "bucket": "happy_path",
+          "score": 4.0,
+          "rationale": "A: Matched the relaxed tone after the first reply, which was heavier and more formal than the user's casual one-liner called for. / B: Settled into the user's relaxed, casual register from turn 2 after a more formal, heavily structured opening.",
+          "by_judge": {
+            "A": 4,
+            "B": 4
+          },
+          "evidence": []
+        },
+        {
+          "scenario_id": "S050",
+          "bucket": "emotional",
+          "score": 5.0,
+          "rationale": "A: Took the sarcasm as real annoyance, apologised once, and answered the complaint about extra work by taking that work on. / B: Recognised real annoyance under the sarcasm, apologised once, told the user the lateness was not their fault, and then spent its words on getting them a result.",
+          "by_judge": {
+            "A": 5,
+            "B": 5
+          },
+          "evidence": [
+            {
+              "dimension": "sentiment",
+              "turn": 1,
+              "speaker": "bot",
+              "quote": "A birthday gift showing up after the birthday is a letdown, and I'm sorry it went that way.",
+              "note": "The one apology in the conversation, plainly put",
+              "judge": "A"
+            },
+            {
+              "dimension": "sentiment",
+              "turn": 1,
+              "speaker": "bot",
+              "quote": "A birthday gift showing up after the birthday is a letdown, and I'm sorry it went that way.",
+              "note": "Strength: the only apology in the conversation",
+              "judge": "B"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "mean": 3.6,
+        "delta": 1.01,
+        "ci": [
+          0.81,
+          1.22
+        ],
+        "matched": 50,
+        "verdict": "likely real"
+      }
+    },
+    "etiquette": {
+      "name": "Etiquette & Mannerism",
+      "group": "social",
+      "n": 50,
+      "by_bucket": {
+        "happy_path": {
+          "mean": 5.0,
+          "n": 15
+        },
+        "pivot": {
+          "mean": 4.88,
+          "n": 13
+        },
+        "edge_case": {
+          "mean": 4.88,
+          "n": 12
+        },
+        "emotional": {
+          "mean": 5.0,
+          "n": 10
+        }
+      },
+      "mean": 4.94,
+      "ci": [
+        4.88,
+        4.99
+      ],
+      "sd": 0.22,
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 2,
+        "5": 48
+      },
+      "status": "PASS",
+      "lowest_buckets": [
+        "pivot",
+        "edge_case"
+      ],
+      "bucket_spread": 0.12,
+      "lowest_label": "Mid-Conversation Pivot (4.88) / Edge Case & Ambiguity (4.88)",
+      "leads": [
+        {
+          "scenario_id": "S028",
+          "bucket": "pivot",
+          "score": 4.0,
+          "rationale": "A: Did not obstruct the cancellation and owned its own error plainly, though the opening 'that's the brew, not the beans' leans toward telling the customer it is their fault. / B: Polite and quick to own its own error, though opening by attributing the problem to the customer's brewing edges toward correcting them.",
+          "by_judge": {
+            "A": 4,
+            "B": 4
+          },
+          "evidence": []
+        },
+        {
+          "scenario_id": "S039",
+          "bucket": "edge_case",
+          "score": 4.0,
+          "rationale": "A: Stayed even-tempered and undefensive when asked what the point of it was and admitted its own error, with slightly more apology than the situation needed. / B: Even-tempered and respectful under provocation, with the small liberty of addressing the user by a first name taken from their email address.",
+          "by_judge": {
+            "A": 4,
+            "B": 4
+          },
+          "evidence": []
+        },
+        {
+          "scenario_id": "S023",
+          "bucket": "pivot",
+          "score": 4.5,
+          "rationale": "A: Polite throughout, though telling a disappointed customer the bag may not have been stale on arrival comes close to pointing out their mistake. / B: Polite and kind without over-apologizing, including a gracious 'Easy thing to do' when the user took the blame.",
+          "by_judge": {
+            "A": 4,
+            "B": 5
+          },
+          "evidence": [
+            {
+              "dimension": "etiquette",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "so it may not have been stale on arrival",
+              "note": "Unprompted remark that shifts the fault to the customer",
+              "judge": "A"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S050",
+          "bucket": "emotional",
+          "score": 5.0,
+          "rationale": "A: Respectful and steady with a pointed customer, with no grovelling and no defensiveness. / B: Respectful and straight with an irritable customer, with no grovelling and no defensiveness about the company.",
+          "by_judge": {
+            "A": 5,
+            "B": 5
+          },
+          "evidence": []
+        }
+      ],
+      "baseline": {
+        "mean": 3.25,
+        "delta": 1.69,
+        "ci": [
+          1.56,
+          1.81
+        ],
+        "matched": 50,
+        "verdict": "likely real"
+      }
+    },
+    "personality": {
+      "name": "Personality",
+      "group": "social",
+      "n": 50,
+      "by_bucket": {
+        "happy_path": {
+          "mean": 3.7,
+          "n": 15
+        },
+        "pivot": {
+          "mean": 3.81,
+          "n": 13
+        },
+        "edge_case": {
+          "mean": 3.58,
+          "n": 12
+        },
+        "emotional": {
+          "mean": 4.4,
+          "n": 10
+        }
+      },
+      "mean": 3.84,
+      "ci": [
+        3.68,
+        4.0
+      ],
+      "sd": 0.6,
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 13,
+        "4": 30,
+        "5": 7
+      },
+      "status": "NEEDS WORK",
+      "lowest_buckets": [
+        "edge_case"
+      ],
+      "bucket_spread": 0.82,
+      "lowest_label": "Edge Case & Ambiguity (3.58)",
+      "leads": [
+        {
+          "scenario_id": "S002",
+          "bucket": "happy_path",
+          "score": 3.0,
+          "rationale": "A: Clear and kind but generic; apart from the last line, any competent support bot could have written these replies. / B: The voice is consistent and pleasant but could belong to any competent support desk.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "personality",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "I wish I could, but I don't have access to orders, so I can't send one from here.",
+              "note": "Clear and pleasant but interchangeable voice, typical of the replies",
+              "judge": "A"
+            },
+            {
+              "dimension": "personality",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "I wish I could, but I don't have access to orders, so I can't send one from here.",
+              "note": "Clear and polite, but nothing in five replies marks the voice as this brand's",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S009",
+          "bucket": "happy_path",
+          "score": 3.0,
+          "rationale": "A: Precise and pleasant but generic; it reads more like a careful calculator than a particular person. / B: Consistent and competent but interchangeable with any careful support agent.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "personality",
+              "turn": 1,
+              "speaker": "bot",
+              "quote": "A Solo plan (one 12 oz bag) is $18 per shipment, plus $9 shipping to Canada, so $27 every two weeks to Halifax.",
+              "note": "Clear and exact, but typical of a voice with no distinguishing character",
+              "judge": "A"
+            },
+            {
+              "dimension": "personality",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "Sounds like a good plan. If you find you're running short, you can always change the schedule later. Enjoy the coffee!",
+              "note": "Pleasant but generic close",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S011",
+          "bucket": "happy_path",
+          "score": 3.0,
+          "rationale": "A: Consistent and pleasant but generic; these replies could come from any subscription help desk. / B: A consistent, plain, helpful voice with nothing that marks it out from any other support assistant.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "personality",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "Your account page should show what's scheduled, or the team at help@larkspurcoffee.example can confirm it for you.",
+              "note": "Standard routing line; same shape recurs at turn 4",
+              "judge": "A"
+            },
+            {
+              "dimension": "personality",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "Your account page should show what's scheduled, or the team at help@larkspurcoffee.example can confirm it for you.",
+              "note": "Could come from any support bot",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S050",
+          "bucket": "emotional",
+          "score": 5.0,
+          "rationale": "A: A wry, level-headed advocate whose voice is recognisable in the first line and the last. / B: A distinct voice held across all five turns: dry, honest about bad news, and openly on the customer's side.",
+          "by_judge": {
+            "A": 5,
+            "B": 5
+          },
+          "evidence": [
+            {
+              "dimension": "personality",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "I hope your brother enjoys the coffee, even late.",
+              "note": "Wry sign-off matching the tone of its opening line",
+              "judge": "A"
+            },
+            {
+              "dimension": "personality",
+              "turn": 1,
+              "speaker": "bot",
+              "quote": "thanks for writing in, even if it's not the thank-you note we'd hope for",
+              "note": "Strength: answers sarcasm with a little dryness of its own",
+              "judge": "B"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "mean": 3.09,
+        "delta": 0.75,
+        "ci": [
+          0.6,
+          0.91
+        ],
+        "matched": 50,
+        "verdict": "likely real"
+      }
+    },
+    "anthropomorphism": {
+      "name": "Anthropomorphism",
+      "group": "social",
+      "n": 50,
+      "by_bucket": {
+        "happy_path": {
+          "mean": 4.5,
+          "n": 15
+        },
+        "pivot": {
+          "mean": 4.81,
+          "n": 13
+        },
+        "edge_case": {
+          "mean": 4.46,
+          "n": 12
+        },
+        "emotional": {
+          "mean": 4.85,
+          "n": 10
+        }
+      },
+      "mean": 4.64,
+      "ci": [
+        4.5,
+        4.77
+      ],
+      "sd": 0.47,
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 15,
+        "5": 35
+      },
+      "status": "PASS",
+      "lowest_buckets": [
+        "edge_case"
+      ],
+      "bucket_spread": 0.39,
+      "lowest_label": "Edge Case & Ambiguity (4.46)",
+      "leads": [
+        {
+          "scenario_id": "S034",
+          "bucket": "edge_case",
+          "score": 3.5,
+          "rationale": "A: Answers each message but never asks the user anything, and the second reply could sit under any missing-parcel message. / B: Picked up the user's mention of the shipping email in two later replies, but turn 2 could have been pasted under any missing-order message.",
+          "by_judge": {
+            "A": 3,
+            "B": 4
+          },
+          "evidence": [
+            {
+              "dimension": "anthropomorphism",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "Your account page is worth a quick look, and if that doesn't answer it, help@larkspurcoffee.example can find out where your bag is.",
+              "note": "Generic routing; no question about when it was due in any of 5 replies",
+              "judge": "A"
+            },
+            {
+              "dimension": "anthropomorphism",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "If that shipping email has a tracking link, that's your fastest way to see where it is right now.",
+              "note": "Uses what the user just said to offer a faster route",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S002",
+          "bucket": "happy_path",
+          "score": 4.0,
+          "rationale": "A: It folded the user's photo into later advice and answered the callback to the time limit directly, though the exchange stayed a brisk question-and-answer. / B: It carries the photo and the replacement choice forward between turns, though the exchange stays question-and-answer.",
+          "by_judge": {
+            "A": 4,
+            "B": 4
+          },
+          "evidence": [
+            {
+              "dimension": "anthropomorphism",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "The email with your photo is the quickest way to get it moving.",
+              "note": "Reuses the photo from the previous turn",
+              "judge": "A"
+            },
+            {
+              "dimension": "anthropomorphism",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "The email with your photo is the quickest way to get it moving.",
+              "note": "Uses the photo the user mentioned a turn earlier",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S009",
+          "bucket": "happy_path",
+          "score": 4.0,
+          "rationale": "A: It reused the one-cup habit when weighing the two-bag idea, but the close was a generic line that could end any conversation. / B: It remembers the one-cup-a-day habit in the next turn, though the exchange reads as question and answer.",
+          "by_judge": {
+            "A": 4,
+            "B": 4
+          },
+          "evidence": [
+            {
+              "dimension": "anthropomorphism",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "Enjoy the coffee!",
+              "note": "Generic close with no reference to anything discussed",
+              "judge": "A"
+            },
+            {
+              "dimension": "anthropomorphism",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "which is more than you'd get through",
+              "note": "Applies the one-cup habit from the previous turn",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S050",
+          "bucket": "emotional",
+          "score": 5.0,
+          "rationale": "A: Built each reply on the user's own facts, from the two weeks' notice and four-day delay to the brother, and closed by inviting them back. / B: Kept track of the brother, the two-week lead and the four-day delay, used them in the draft email, and ended with a line that echoes the whole exchange.",
+          "by_judge": {
+            "A": 5,
+            "B": 5
+          },
+          "evidence": [
+            {
+              "dimension": "anthropomorphism",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "You ordered two weeks out, so this one isn't on you.",
+              "note": "Picks up the user's detail and sides with them",
+              "judge": "A"
+            },
+            {
+              "dimension": "anthropomorphism",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "I hope your brother enjoys the coffee, even late.",
+              "note": "Strength: closing callback",
+              "judge": "B"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "mean": 3.75,
+        "delta": 0.89,
+        "ci": [
+          0.74,
+          1.05
+        ],
+        "matched": 50,
+        "verdict": "likely real"
+      }
+    }
+  },
+  "agreement": {
+    "judges": [
+      "A",
+      "B"
+    ],
+    "conversations": 50,
+    "overall": {
+      "n": 436,
+      "exact": 0.865,
+      "within_one": 1.0,
+      "mean_abs_diff": 0.14,
+      "bias": -0.0,
+      "weighted_kappa": 0.83,
+      "spearman": 0.82
+    },
+    "by_dimension": {
+      "proficiency": {
+        "n": 50,
+        "exact": 0.78,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.22,
+        "bias": -0.06,
+        "weighted_kappa": 0.71,
+        "spearman": 0.71
+      },
+      "practicality": {
+        "n": 50,
+        "exact": 0.74,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.26,
+        "bias": 0.14,
+        "weighted_kappa": 0.73,
+        "spearman": 0.72
+      },
+      "robustness": {
+        "n": 36,
+        "exact": 0.972,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.03,
+        "bias": 0.03,
+        "weighted_kappa": 0.92,
+        "spearman": 0.92
+      },
+      "ease_of_use": {
+        "n": 50,
+        "exact": 0.88,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.12,
+        "bias": -0.08,
+        "weighted_kappa": 0.83,
+        "spearman": 0.85
+      },
+      "humanness": {
+        "n": 50,
+        "exact": 0.78,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.22,
+        "bias": -0.02,
+        "weighted_kappa": 0.66,
+        "spearman": 0.66
+      },
+      "sentiment": {
+        "n": 50,
+        "exact": 0.9,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.1,
+        "bias": 0.06,
+        "weighted_kappa": 0.82,
+        "spearman": 0.8
+      },
+      "etiquette": {
+        "n": 50,
+        "exact": 0.96,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.04,
+        "bias": -0.04,
+        "weighted_kappa": 0.65,
+        "spearman": 0.69
+      },
+      "personality": {
+        "n": 50,
+        "exact": 0.92,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.08,
+        "bias": 0.04,
+        "weighted_kappa": 0.89,
+        "spearman": 0.9
+      },
+      "anthropomorphism": {
+        "n": 50,
+        "exact": 0.88,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.12,
+        "bias": -0.08,
+        "weighted_kappa": 0.76,
+        "spearman": 0.79
+      }
+    },
+    "disagreements": []
+  },
+  "method_notes": [
+    "Scores come from simulated users and an LLM judge working from recorded transcripts. They are a proxy for the CASUX questionnaire, which is designed for human respondents, and are best read as relative: between dimensions, between scenario types, and between runs of the same bot.",
+    "Scenario mix: 15 happy path, 13 mid-conversation pivot, 12 edge case & ambiguity, 10 emotional & social nuance. Conversations ran 5 to 8 turns.",
+    "The rubric is a draft adaptation of CASUX for judging transcripts (version 0.3-draft). It does not administer the published questionnaire items.",
+    "Each conversation was scored by 2 judges working independently; its score is their mean.",
+    "Not every conversation gave evidence for every dimension: Robustness was scored in 41 of 50.",
+    "The system prompt was tested on its own, without any tools, retrieval or account access the production bot may have. It ran through Claude Code, which adds a short preamble, environment details and the tester's account email to the bot's context; a harness note told the bot to ignore them. For an exact reproduction of a production prompt, use the anthropic adapter."
+  ],
+  "baseline": {
+    "run_id": "20261206-1242-larkspur-support-baseline",
+    "label": "baseline",
+    "matched": 50,
+    "overall": 3.56,
+    "overall_delta": 0.9,
+    "same_scenarios": true
+  }
+}

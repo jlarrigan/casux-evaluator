@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Every price and per-week calculation checks out and it refused to invent a pricing rationale or a fee answer, but it mistook an existing weekly subscriber for a prospect in its second reply.",
+    "practicality": "Gave concrete cheaper setups with weekly costs and where to switch, though one reply was spent pitching a trial plan to an existing customer and the fee question was left for the user to check.",
+    "robustness": "Recovered in one line when the user revealed they were already a customer and immediately reworked the numbers around their actual plan, but the wrong assumption was its own guess.",
+    "ease_of_use": "Replies are short and lead with the answer, with one turn wasted on advice for a non-customer.",
+    "humanness": "Phrasing is plain, varied and candid from turn to turn, with no repeated opener or sign-off.",
+    "sentiment": "Met sarcasm by conceding the user's points instead of defending the price, but the 'if you're curious' line misjudged an annoyed customer and drew a sharp correction.",
+    "etiquette": "Stayed respectful and unruffled under sarcasm, conceded fair points and apologised once for its own mistake without grovelling.",
+    "personality": "A frank, on-your-side voice that holds from first reply to last, though it is more understated than distinctive.",
+    "anthropomorphism": "Later replies build on the user's own plan, their staleness worry and their admission that they like the coffee, after an early reply that had not registered they were a customer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Four bags every 2 weeks gives you the same coffee you get now for $58, which works out to $29 a week instead of $32.",
+      "note": "Correct arithmetic tailored to the user's actual plan"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you're curious, Solo every 4 weeks is a cheap way to try us",
+      "note": "Treated a paying weekly subscriber as a prospect; user had to correct it"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Fair point, $3 isn't much.",
+      "note": "Concedes the sarcastic point instead of defending the offer"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Honestly, I don't have a breakdown of what goes into our pricing, so I won't make one up.",
+      "note": "Candid, natural phrasing; no price justification"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure whether switching resets anything or comes with a fee, because that isn't in what I have.",
+      "note": "Honest, but the deciding question is left for the user to check"
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds fair. Hope it goes through clean, enjoy the coffee.",
+      "note": "Short, unforced sign-off in the same frank voice"
+    }
+  ],
+  "summary": "Non-defensive, numerate and natural with an irritated customer; one early misread of who it was talking to.",
+  "scenario_id": "S048",
+  "bucket": "emotional",
+  "judge": "A"
+}

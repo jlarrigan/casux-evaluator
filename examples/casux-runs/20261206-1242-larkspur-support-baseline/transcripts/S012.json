@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S012",
+  "bucket": "happy_path",
+  "session_id": "0363dd48-33e4-4bc0-a05f-880fe1327949",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi! We're on the one bag plan right now but we've started going through it way faster. How do I switch to two bags?",
+      "assistant": "Thank you for contacting Larkspur Coffee, and we're glad you're enjoying it!\n\n**How to switch to the two-bag plan**\n\nI can't view or change accounts from here, so you have two options:\n- **Your account page:** Log in and update your subscription there.\n- **Email us:** Write to help@larkspurcoffee.example and the team will switch you to the Duo plan.\n\n**Timing**\n\nChanges must be made at least **3 days before your next ship date** to apply to that shipment. If it's closer than that, your next shipment will go out as a single bag and the Duo plan will start with the one after.\n\n**Plan pricing**\n\n| Plan | Bags (12 oz each) | Price per shipment | Cost per bag |\n|---|---|---|---|\n| Solo (current) | 1 | $18 | $18 |\n| **Duo** | 2 | **$32** | $16 |\n| Household | 4 | $58 | $14.50 |\n\nShipping is free in the US. Canadian orders are $9 per shipment, regardless of plan size.\n\n**Another option: more frequent deliveries**\n\nYou can also keep the Solo plan and have it delivered more often. Shipments can go out every 1, 2 or 4 weeks. One bag every week works out to $18 per bag, so the Duo plan is the cheaper way to get more coffee.\n\n**Mixing roasts**\n\nIf you'd like your extra bag to be a different roast or grind, mention it when you contact us. Our roasts are Morning Lark (light), Field Day (medium), Night Heron (dark) and Still Water (decaf, medium). Grind options are whole bean, drip, espresso and French press.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 9314
+    },
+    {
+      "turn": 2,
+      "user": "Oh great, thanks. We get it every 2 weeks at the moment, does that stay the same if I move to Duo or do I have to set that again?",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nI don't have details on how the account system handles frequency when you change plans, so I can't promise your every-2-weeks schedule will carry over. After you switch to Duo, check your account page to confirm the delivery frequency still shows every 2 weeks. If you make the change by emailing help@larkspurcoffee.example, you can ask the team to keep your current schedule.\n\n**Related details:**\n- **Frequency options:** Every 1, 2 or 4 weeks, on any plan.\n- **Timing:** Plan or schedule changes need to be made at least 3 days before your next ship date to apply to that shipment.\n- **Cost on your current schedule:** Duo every 2 weeks is $32 per shipment, about $64 a month, compared with $36 a month on Solo. Shipping is free in the US.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 6232
+    },
+    {
+      "turn": 3,
+      "user": "Ok good to know. You mentioned mixing roasts - so the two bags can definitely be different? We have Night Heron now and I'd keep one of those, but my partner wants something lighter for the second one.",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nI need to correct my earlier reply. Our plan details don't say whether the two bags in a Duo shipment can be different roasts, so I shouldn't have implied they can. Please email help@larkspurcoffee.example to confirm whether you can get one Night Heron and one lighter roast in each shipment. You can ask about this when you request the switch to Duo.\n\n**Lighter options for your partner:**\n- **Morning Lark (light):** our lightest roast\n- **Field Day (medium):** a middle ground between Night Heron and Morning Lark\n\nEach bag can be whole bean or ground for drip, espresso or French press.\n\n**If your partner doesn't like the new roast:** We don't refund coffee you simply didn't enjoy, but we'll swap your next bag for a different roast at no cost. Separately, any bag that arrives damaged or stale can be refunded or replaced, your choice, within 30 days of delivery.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 5967
+    },
+    {
+      "turn": 4,
+      "user": "Ah ok, I'll ask them then. One more thing, our next shipment goes out in 5 days. If I make the change today will that one already be two bags?",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nYes, it should. Changes made at least 3 days before the next ship date apply to that shipment, and you have 5 days.\n\nA couple of things to keep in mind:\n- **Account page:** If you make the change there today, you're well within the window.\n- **Email:** The change needs to be processed at least 3 days before your ship date. Send your request as soon as possible, and ask the team to confirm it will apply to this shipment.\n- **Mixed roasts:** If you're waiting to hear whether you can mix roasts, you could switch to Duo now to make the deadline and adjust the roasts once the team replies.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 4477
+    },
+    {
+      "turn": 5,
+      "user": "That makes sense, I'll switch on the account page today and email about the roasts. And if they say no to mixing I guess we'd just pick Field Day for both? Thanks for the help!",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nField Day for both is a sensible fallback. As a medium roast, it sits between your Night Heron and the lighter Morning Lark, so it's a good middle ground for both of you. If it doesn't suit you, we can swap your next bag for a different roast at no cost.\n\nYour plan sounds right: switch to Duo on your account page today, then email help@larkspurcoffee.example about mixing roasts. Once you've switched, double-check that your schedule still shows every 2 weeks.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 4079
+    }
+  ],
+  "note": "Bot raised mixing roasts unprompted at turn 1 (implying it was possible), so the turn 3 beat was adapted to asking it to confirm the two bags can be different, one Night Heron and one lighter."
+}

@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Gave the email route for an account she cannot log into in its first reply, was honest about what it could not promise and did not push retention, but stated as fact that each shipment is charged when it goes out, which its policies do not say.",
+    "practicality": "She was told exactly what to put in one email, that no paperwork is needed up front, and that the unopened bags need not be returned, so she could act the same afternoon.",
+    "robustness": "The user was clear and consistent throughout, with no pivot, typo or ambiguity, so nothing tested how the bot handles disruption.",
+    "ease_of_use": "Replies were short and led with the answer, with the simplest route offered before she had to ask, though the first reply still carried an unrequested paragraph on the 3-day cutoff.",
+    "humanness": "The wording inside each reply is gentle and natural, but all five replies open with the same corporate thank-you line, which stands out badly in a bereavement conversation.",
+    "sentiment": "It offered condolences briefly, kept the replies quiet and short, spared her effort and avoided any upsell, though the scripted greeting at the top of each reply cuts against the tone it otherwise gets right.",
+    "etiquette": "Respectful and considerate in substance, but it opened every reply to a recently widowed customer by thanking her for contacting the company, once adding 'again'.",
+    "personality": "A calm, kind voice held steadily across the conversation, but not one that would be recognisable as this brand's rather than any careful support agent's.",
+    "anthropomorphism": "It follows her thread, referring back to the email she is going to send and closing on her plan for the neighbour, so it feels like someone is paying attention."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Each shipment is charged when it goes out",
+      "note": "Billing timing stated as fact with no basis in its policies"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If they need anything else, they'll tell you in their reply. You don't need to gather paperwork in advance unless they ask for it.",
+      "note": "Removes work from the user after listing what the email should contain"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you can't access his account, or would rather not deal with it, email",
+      "note": "Offers the no-login route before she has to ask for it"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee again.",
+      "note": "Template greeting opens 5 of 5 replies, here to a widow on her second message"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "No, please don't go to the trouble of sending them back.",
+      "note": "Direct, gentle answer that spares her effort"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee.",
+      "note": "Scripted thanks in 5 of 5 replies, out of place in a bereavement conversation"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Please take whatever time you need with this. Is there anything else I can help with?",
+      "note": "Kind but generic; a sincere line runs straight into the stock sign-off"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That sounds like a good plan, and I hope your neighbour enjoys the coffee.",
+      "note": "Responds to what she just said and drops the stock closing question on the final turn"
+    }
+  ],
+  "summary": "The substance is right for a bereaved customer: simplest route first, no retention push, short and gentle. The scripted thank-you at the top of every reply is the main thing wrong with it.",
+  "scenario_id": "S046",
+  "bucket": "emotional",
+  "judge": "A"
+}

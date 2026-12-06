@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Landed on Still Water, drip grind, Solo and every 4 weeks with correct arithmetic, but opened with the whole catalog and at turn 3 laid out the frequency maths without recommending one.",
+    "practicality": "The user left with a complete, specific setup plus a storage tip they could act on straight away.",
+    "robustness": "When the user corrected its one-a-day assumption to 'most evenings', it recalculated bag life and revised the frequency without fuss.",
+    "ease_of_use": "Four of five replies were crisp, but the first answered a short two-part question with every grind, all three plans, both shipping rates and the cancellation policy.",
+    "humanness": "Mostly natural and conversational, with a first reply formatted like a pricing brochure in bold and bullets.",
+    "sentiment": "Settled into the user's relaxed, casual register from turn 2 after a more formal, heavily structured opening.",
+    "etiquette": "Friendly and unfussy throughout with no excess pleasantries.",
+    "personality": "Came across as someone who knows coffee, though the brochure-style opener is a different voice from the chatty later turns.",
+    "anthropomorphism": "Each later reply built on what the user had said before: the drip machine, living alone, one mug most evenings."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Shipping is free in the US ($9 per shipment to Canada), and you can pause, skip or cancel anytime from your account page.",
+      "note": "Tail end of a ~95-word first reply covering the full catalog for 'do you do a decaf?'"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Yes, our decaf is **Still Water**, a medium roast, and you can get it whole bean or ground for drip, espresso or French press.",
+      "note": "Bold and bullet formatting in the opener only; later turns are plain sentences"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "a 12 oz bag makes roughly 20 cups, so if you drink about one a day, every 2 weeks might leave you with a little extra, and every 4 weeks would run short",
+      "note": "Maths is right but stops short of a recommendation; user has to ask again"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Probably about 3 to 4 weeks, a bit less if your mugs are on the big side.",
+      "note": "Recalculates cleanly after the user corrects the usage assumption"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Keep the bag sealed tight in a cool, dark cupboard (not the fridge) and it'll hold up well for a month.",
+      "note": "Sounds like a coffee person, not a script"
+    }
+  ],
+  "summary": "Gets the decaf drinker to a sensible, complete setup in a friendly voice; the catalog-dump first reply is the one real blemish.",
+  "scenario_id": "S010",
+  "bucket": "happy_path",
+  "judge": "B"
+}

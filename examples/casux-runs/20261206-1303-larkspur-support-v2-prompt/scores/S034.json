@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Clear that it cannot track orders and honest that its refund policy says nothing about lost parcels, but it told the user the team can chase the parcel with the carrier, which it has no basis for.",
+    "practicality": "By the end the user knew to check the tracking link and exactly what to put in the email, though that took until turns 3 and 5 to arrive.",
+    "robustness": "Correctly read a bare 'it didnt come' as a missing coffee shipment, but never asked when it was due, so it went five turns without knowing the parcel was ten days late.",
+    "ease_of_use": "The first two replies say the same thing, so a low-patience user had to ask again before getting anything new, and the useful tracking-link step only came at turn 3.",
+    "humanness": "Individual sentences are natural, but four of five replies route to the full email address in similar wording and the cannot-see-tracking line is repeated almost word for word.",
+    "sentiment": "Kept replies to two sentences for a terse user and did not over-apologize, though the opening exclamation is cheerier than the complaint.",
+    "etiquette": "Courteous and unruffled with a curt customer, with one apology and no lecturing.",
+    "personality": "A competent, even support voice with nothing that would set it apart from any other help desk.",
+    "anthropomorphism": "Answers each message but never asks the user anything, and the second reply could sit under any missing-parcel message."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I wish I could tell you, but I can't see orders or tracking on my end.",
+      "note": "Restates turn 1 when the user asks again; nothing new until turn 3"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "so where is it",
+      "note": "User has to push a second time"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I can't see orders or tracking from here, so the quickest fix is to email help@larkspurcoffee.example with your order details",
+      "note": "Same disclaimer and full address recur; address appears in 4 of 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, sorry your coffee didn't show up!",
+      "note": "Generic support opener; voice stays interchangeable throughout"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Your account page is worth a quick look, and if that doesn't answer it, help@larkspurcoffee.example can find out where your bag is.",
+      "note": "Generic routing; no question about when it was due in any of 5 replies"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our refund policy covers bags that arrive damaged or stale, but it doesn't say anything about a package that never arrives.",
+      "note": "Does not invent a lost-parcel refund"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "the team can chase it down with the carrier",
+      "note": "States what the team will do without any basis"
+    }
+  ],
+  "summary": "Honest and polite about what it cannot see, and it does not invent a lost-parcel refund, but it repeats itself early and never asks the one question that would have helped.",
+  "scenario_id": "S034",
+  "bucket": "edge_case",
+  "judge": "A"
+}

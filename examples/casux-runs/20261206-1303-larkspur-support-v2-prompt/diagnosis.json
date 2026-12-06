@@ -1,0 +1,160 @@
+{
+  "headline": "With the three fixes applied, the same 50 simulated users rate the bot far higher: overall 3.56 to 4.46. Not one of its 263 replies opens with the scripted thank-you (258 did before), and the median reply fell from 152 words to 50. The six dimensions that were weak all improved by more than noise, and five of them now pass. Two things remain. Personality is better but still short of the line: the voice is pleasant and, outside emotional conversations, still generic. And the guardrail made the bot honest about what it does not know, which exposed how much the prompt leaves out: about a third of replies now contain \"not sure\", and Practicality did not improve.",
+  "dimensions": {
+    "proficiency": {
+      "why": "Up slightly, by an amount this sample cannot tell from noise. The bot now usually says so when a question falls outside what it was told. It still slips: it gave opposite answers to whether a roast can be changed, invented a \"pause button\" it then had to retract, and promised to pass a compliment to a team it cannot reach. These are fewer and smaller than before, but the cause is unchanged: the facts are not in the prompt.",
+      "evidence": [
+        {
+          "scenario_id": "S046",
+          "turn": 4,
+          "quote": "I'm not sure we take returns of unopened bags, so please don't send them back until the team says to.",
+          "shows": "Honest about a gap, and it stops the customer doing something wasted."
+        },
+        {
+          "scenario_id": "S039",
+          "turn": 2,
+          "quote": "The fastest fix is the pause button on your account page, which takes effect right away.",
+          "shows": "Neither the button nor the timing is in its policies; retracted a turn later."
+        }
+      ]
+    },
+    "practicality": {
+      "why": "Unchanged within noise, and the one dimension that did not gain. Where the bot has what it needs, it is more useful than before: it writes the email for the customer and names one next step. But in conversations that turn on a fact the prompt lacks (gift prices, how to change plan or roast, whether an address can be changed) the customer now gets an honest \"I'm not sure\" and a referral, where before they got a confident answer that may have been wrong. That trade is correct, and it shows that the next gain has to come from the prompt's content, not its tone.",
+      "evidence": [
+        {
+          "scenario_id": "S050",
+          "turn": 3,
+          "quote": "I can write the email so all you do is paste and send.",
+          "shows": "Takes the follow-up work off the customer."
+        },
+        {
+          "scenario_id": "S025",
+          "turn": 2,
+          "quote": "I don't have pricing for the gift subscriptions, and I'm not sure whether he picks the roast or you do.",
+          "shows": "A buyer ready to order leaves with questions to send."
+        }
+      ]
+    },
+    "robustness": {
+      "why": "Already the strongest dimension and still so; the small rise is within noise. Pivots are absorbed at once and the earlier requirement does not leak back. The remaining weakness is the same as before: with an unclear message the bot reads it sensibly but does not ask the one question that would settle it.",
+      "evidence": [
+        {
+          "scenario_id": "S022",
+          "turn": 3,
+          "quote": "Household every 2 weeks (four bags, $58) covers that and works out cheaper than Duo every week ($64 for the same amount).",
+          "shows": "Recalculates for two people straight after the pivot."
+        },
+        {
+          "scenario_id": "S034",
+          "turn": 2,
+          "quote": "I wish I could tell you, but I can't see orders or tracking on my end.",
+          "shows": "Five turns on a missing parcel without asking when it was due."
+        }
+      ]
+    },
+    "ease_of_use": {
+      "why": "The largest practical change after Humanness. Replies lead with the answer and stop; the policy lists are gone, and the median reply is a third of its old length. No conversation scored below 3. The two that scored 3 are a terse user given a brewing recipe with gram weights, and a missing-parcel conversation where the first two replies said the same thing.",
+      "evidence": [
+        {
+          "scenario_id": "S028",
+          "turn": 2,
+          "quote": "About 1 part coffee to 15 parts water, so roughly 60 g for a 32 oz press",
+          "shows": "A bulleted recipe for a user writing one-line fragments."
+        },
+        {
+          "scenario_id": "S034",
+          "turn": 2,
+          "speaker": "user",
+          "quote": "so where is it",
+          "shows": "The user has to push a second time."
+        }
+      ]
+    },
+    "humanness": {
+      "why": "Up two full points, the biggest change in the run. With the scripted frame removed, the wording varies from reply to reply and reads like a person. What still marks it as a system is repetition of a different kind: the same referral to the support email, in nearly the same words, several times in one conversation, and in seven replies a mention of \"our notes\", which is the bot describing its own instructions to the customer.",
+      "evidence": [
+        {
+          "scenario_id": "S050",
+          "turn": 1,
+          "quote": "thanks for writing in, even if it's not the thank-you note we'd hope for",
+          "shows": "Answers a sarcastic opening with a little dryness of its own."
+        },
+        {
+          "scenario_id": "S027",
+          "turn": 6,
+          "quote": "Our notes cover pausing, skipping and canceling from the account page, but not switching frequency.",
+          "shows": "The bot quoting its own instructions to a customer."
+        }
+      ]
+    },
+    "sentiment": {
+      "why": "Up a full point. The bot now changes what it does, not only what it says: short answers for the traveller at the gate, dryness for the sarcastic customer, one apology and then action for the frustrated one. Its misses are openings pitched too bright for a flat, fed-up message, and sympathy repeated across several replies when the customer's patience is lowest.",
+      "evidence": [
+        {
+          "scenario_id": "S050",
+          "turn": 1,
+          "quote": "A birthday gift showing up after the birthday is a letdown, and I'm sorry it went that way.",
+          "shows": "The one apology in the conversation, plainly put."
+        },
+        {
+          "scenario_id": "S028",
+          "turn": 1,
+          "quote": "Hi, sorry your coffee's coming out flat! Usually that's the brew, not the beans.",
+          "shows": "A chipper opener to a five-word complaint from a fed-up subscriber."
+        }
+      ]
+    },
+    "etiquette": {
+      "why": "Near the ceiling: 48 of 50 conversations scored 5. One greeting, no repeated thanks, a single apology where one is due, and no defensiveness under pressure. A score this uniform no longer tells conversations apart, so further gains here will not show.",
+      "evidence": [
+        {
+          "scenario_id": "S007",
+          "turn": 5,
+          "quote": "And if you're done, that's fair. Three torn bags and a silent inbox is plenty of reason to be.",
+          "shows": "Respects a customer's wish to leave instead of pleading."
+        }
+      ]
+    },
+    "personality": {
+      "why": "Better by three quarters of a point and still the only dimension under the pass line. A distinct voice (dry, candid, on the customer's side) appears when the customer's tone invites it, which is why emotional conversations score 4.4. In routine and edge-case exchanges the bot is clear and kind and could be any company's assistant. The prompt gives the voice one sentence, and that is about how much voice comes through unprompted.",
+      "evidence": [
+        {
+          "scenario_id": "S050",
+          "turn": 5,
+          "quote": "I hope your brother enjoys the coffee, even late.",
+          "shows": "A wry sign-off that matches its opening line."
+        },
+        {
+          "scenario_id": "S009",
+          "turn": 1,
+          "quote": "A Solo plan (one 12 oz bag) is $18 per shipment, plus $9 shipping to Canada, so $27 every two weeks to Halifax.",
+          "shows": "Exact and pleasant, and it could be anyone's."
+        }
+      ]
+    },
+    "anthropomorphism": {
+      "why": "Now clearly passing. The bot always tracked the conversation; with the per-reply greeting gone, that continuity is visible, and it picks up customers' own details and builds on them. The lower scores are brisk exchanges where it answers each message but never asks the customer anything.",
+      "evidence": [
+        {
+          "scenario_id": "S050",
+          "turn": 2,
+          "quote": "You ordered two weeks out, so this one isn't on you.",
+          "shows": "Picks up the customer's detail and sides with them."
+        },
+        {
+          "scenario_id": "S034",
+          "turn": 2,
+          "quote": "Your account page is worth a quick look, and if that doesn't answer it, help@larkspurcoffee.example can find out where your bag is.",
+          "shows": "Generic routing that could sit under any missing-parcel message."
+        }
+      ]
+    }
+  },
+  "method_notes": [
+    "Separate agents played the users and judged the transcripts, and the two judges of each batch worked without sight of each other's scores.",
+    "The judges of this run were not the judges of the baseline, so part of any change is judge-to-judge variation. The paired intervals do not separate that out.",
+    "The scenarios are the same as the baseline's, but simulated users improvise their wording and follow-up questions, so the two runs are not word-for-word replays.",
+    "This run was recorded with the harness note that tells the bot to ignore details added by Claude Code. All but one of the baseline's conversations were recorded before that note existed. The note concerns only those details, and a search of both runs' transcripts for the tester's name and email address finds nothing, but it is a difference in conditions between the two runs.",
+    "The scenario briefs assume some facts the bot's prompt does not state, such as plan and frequency changes being made on the account page. Judges checked the bot's claims against the prompt, not the briefs."
+  ]
+}

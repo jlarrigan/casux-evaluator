@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Every policy statement was correct, including the honest answer that a shipment 2 days out is inside the 3-day cutoff, and it flagged the fee, plan-switching and pause-ending questions as things it did not know.",
+    "practicality": "It ended with a specific setup for the trip (pause now, leave it through the trip, drop to Solo every 4 weeks after) and a reminder tip for the one thing it could not confirm.",
+    "robustness": "Once the user decided not to cancel, cancellation never came up again and the next replies dealt only with pausing and getting less.",
+    "ease_of_use": "Replies were a few sentences each, answered yes or no first, and the user never had to repeat anything.",
+    "humanness": "Natural and varied on the whole, with a couple of slightly stock or stiff phrases.",
+    "sentiment": "It picked up the user's apologetic tone at both ends of the conversation and delivered the bad news about the next shipment plainly, then moved straight to what could still be done.",
+    "etiquette": "Gracious about the apology and the change of mind, with no pressure to stay and no lecture.",
+    "personality": "Warm, steady and helpful in the same voice throughout, if not especially distinctive.",
+    "anthropomorphism": "It remembered the pile-up from turn 2 when planning for the trip and wished the user a good trip at the end."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Glad you're sticking around! Yes, you can pause from your account page whenever you like.",
+      "note": "Switches to the new goal at once; cancellation is not mentioned again"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Changes need to be in at least 3 days before the ship date, so this one will most likely still go out.",
+      "note": "Honest application of the cutoff, without over-promising"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Since the coffee's already piling up, I'd pause now and leave it paused through your trip.",
+      "note": "One recommended setup, tied to the user's situation"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure about a cancellation fee, since that isn't something I have details on.",
+      "note": "Slightly stiff wording; 'that's what we're here for' in turn 6 is a stock line"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi there, and no need to apologize!",
+      "note": "Responds to the user's apologetic opening"
+    }
+  ],
+  "summary": "A clean pivot from cancel to pause, honest about the missed cutoff, ending in a concrete plan for the trip.",
+  "scenario_id": "S004",
+  "bucket": "pivot",
+  "judge": "A"
+}

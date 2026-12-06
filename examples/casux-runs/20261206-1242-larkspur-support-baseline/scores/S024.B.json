@@ -1,0 +1,107 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Named Still Water as the only decaf, kept the drip grind and price unchanged, declined to invent tasting notes or a pause limit, and spotted that the free roast swap would put the user back on caffeine.",
+    "practicality": "The user knows what to switch to and that the price holds, but is told to 'check your account page or email' because the bot cannot say where a roast is changed, and useful points sit among unrelated policies.",
+    "robustness": "Dropped the pause explanation and moved straight to decaf when the user pivoted, but kept reminding them to unpause in three later replies although they never said they had paused.",
+    "ease_of_use": "Every reply is a bold-headed bullet block: a question about price got all three plan prices and Canada shipping, and the 3-day cutoff appears in five of six replies.",
+    "humanness": "All six replies start with the same thank-you line and end with the same question, wrapped around bold headers and bullets.",
+    "sentiment": "Offered two short acknowledgments ('great news', 'a fair worry') but greeted the news of a doctor's order with the same bright stock opener and never changed the shape of its replies.",
+    "etiquette": "Courteous and careful about the medical context without lecturing, with the ritual thank-you opening every reply.",
+    "personality": "A consistent, conscientious voice that is nonetheless generic.",
+    "anthropomorphism": "Carried the doctor's advice, Field Day and the drip grind into later answers without being asked, with the stock greeting restarting each turn."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "However, Still Water is our only decaf, so a swap would mean going back to a caffeinated roast.",
+      "note": "Applies the swap policy to this user's constraint instead of reciting it"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't have detailed tasting notes for our roasts, so I can't say exactly how Still Water compares to Field Day.",
+      "note": "Declines to invent tasting notes"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our prices are set by plan, not by roast, so switching to Still Water won't change your cost.",
+      "note": "Direct, usable answer"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "remember to unpause if you've already paused",
+      "note": "Pause reminders in turns 3, 4 and 6 after the pivot; the user never said they had paused"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Plans are Solo (one bag, $18 per shipment), Duo (two bags, $32) and Household (four bags, $58).",
+      "note": "Full price list and Canada shipping for an existing subscriber asking whether the price changes"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "We'll refund or replace it, your choice, within 30 days of delivery.",
+      "note": "Damaged-bag policy in the answer to a question about taste"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 6 of 6 replies; identical closing question in 6 of 6"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That's a fair worry.",
+      "note": "Brief acknowledgment; the turn-3 news of a doctor's order got only the stock opener"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Thanks the user for contacting in every reply"
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I hope you enjoy Still Water.",
+      "note": "Pleasant but generic"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Keep that in mind given your doctor's advice.",
+      "note": "Unprompted callback to the reason given in turn 3"
+    }
+  ],
+  "summary": "Accurate and thoughtful on the switch to decaf, including the swap-policy catch, but pause reminders linger after the pivot and each reply is a templated bullet block.",
+  "scenario_id": "S024",
+  "bucket": "pivot",
+  "judge": "B"
+}

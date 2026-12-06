@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Recalculated correctly for five cups a day and gave a clear, reasoned answer on starting size, with some loose arithmetic along the way (monthly costs taken as two shipments, a table row offering Duo weekly as more coffee than Household fortnightly when they are the same).",
+    "practicality": "The user finishes with one plan, frequency and price and a clear instruction to start on it now, plus what to do if bags build up.",
+    "robustness": "Dropped the Solo advice as soon as the partner was mentioned, asked the one question it needed (how much the partner drinks) and answered the later 'start on Solo?' question against the new situation.",
+    "ease_of_use": "A yes-or-no question about Solo got a table and four policy bullets, and the pivot got another table before the bot asked its question; the last three replies are tight.",
+    "humanness": "Every reply opens with the same thanks and ends with the same closer, which in one turn is stuck straight onto the bot's own question to the user.",
+    "sentiment": "It picked up the upbeat mood and the move-in news with a light touch and tightened its replies as the user's got shorter.",
+    "etiquette": "Friendly and polite, with the thank-you and closing question repeated in all six messages.",
+    "personality": "Cheerful and practical in a consistent way, but not a voice you could pick out from other support bots.",
+    "anthropomorphism": "It carries forward the user's stated preference for freshness and the upcoming move and uses both in later advice, though it greets the user afresh each turn."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "One bag covers about 25 cups. Your solo week uses around 14, leaving roughly 11 cups for the two of you in week two.",
+      "note": "Works the start-on-Solo question through with the user's own numbers"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "$58 per shipment, or about $116 a month, with free US shipping.",
+      "note": "Treats a month as two shipments; fortnightly billing averages about $126 a month"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Roughly how many cups a day does your partner drink?",
+      "note": "One well-aimed clarifying question after the pivot; Solo is not mentioned again until the user raises it"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "You're all set: Household, every 2 weeks, $58 per shipment with free US shipping.",
+      "note": "Ends on one concrete setup and price"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Shipping is free in the US. Canada is $9 per shipment, and we can't ship elsewhere.",
+      "note": "One of four 'good to know' bullets after a table, in answer to 'is Solo right for me'"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can help narrow it down. Is there anything else I can help you with?",
+      "note": "Scripted closer collides with the bot's own question; same opener and closer in 6 of 6 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Congrats on the move-in.",
+      "note": "Notices the personal news and responds briefly"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Enjoy the coffee, and good luck with the move-in! Is there anything else I can help you with?",
+      "note": "Warm close, but the scripted thanks and this question frame all six replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Field Day (medium) is a safe first pick.",
+      "note": "Sensible and upbeat, but generic"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "you want to stay on a 2-week schedule for freshness",
+      "note": "Carries the user's turn 2 preference into the recalculation without being asked"
+    }
+  ],
+  "summary": "Handles the one-to-two-person pivot well and lands on a clear recommendation, with slightly loose arithmetic and the same scripted opener and closer on every reply.",
+  "scenario_id": "S022",
+  "bucket": "pivot",
+  "judge": "B"
+}

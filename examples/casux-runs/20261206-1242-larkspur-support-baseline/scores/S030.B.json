@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Prices, roasts and the swap policy were right and it admitted having no tasting notes or acidity data, but it described Still Water's taste anyway and said roast changes are made on the account page, which its policies do not state.",
+    "practicality": "The user left with a clear recommendation, a way to try it and a half-caf idea, though each of these had to be dug out of a block of unrelated policy.",
+    "robustness": "When the user dropped strength for stomach comfort, the recommendation moved from Night Heron to Still Water at once and the old goal never returned, down to flagging the French press they had mentioned.",
+    "ease_of_use": "Every reply attached plan, refund and cancellation policy to a one-line casual question, with the roast-swap rule restated in all five replies and the damaged-bag rule in four.",
+    "humanness": "All five replies share the same opener, the same closer and the same bold-header-plus-bullets layout, which reads as a template rather than a person.",
+    "sentiment": "It acknowledged the stomach trouble in one sentence, then kept answering a breezy, joking user in the same long formal structure throughout.",
+    "etiquette": "Polite and never preachy about the health issue, but with the same thanks and the same sign-off question in every message.",
+    "personality": "The voice is steady but is that of a generic support script, with nothing that would pick it out from another company's bot.",
+    "anthropomorphism": "It remembered the user's French press and chosen roast, yet much of each reply is a policy recap that could sit under any message."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Still Water is a medium roast, so it's smooth and not overly bright.",
+      "note": "Describes taste after saying at turn 2 it has no tasting notes"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't give medical advice, and I don't have acidity measurements for our roasts, but here's what's generally true:",
+      "note": "Honest about limits before recommending"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "But since dark coffee has been bothering you, caffeine or something else may be the issue for you.",
+      "note": "Uses the user's own report to drop the earlier dark-roast recommendation"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you ever want more, Duo is two bags for $32 and Household is four bags for $58.",
+      "note": "User asked the price of one bag; reply adds four policy bullets including larger plans"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Refunded or replaced, your choice, within 30 days of delivery",
+      "note": "Damaged-bag policy restated in 4 of 5 replies; nobody asked about it"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies, with an identical closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm sorry coffee has been bothering your stomach.",
+      "note": "One line of acknowledgment, then the longest reply of the conversation"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same sign-off in 5 of 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We'll refund or replace them, your choice, within 30 days of delivery.",
+      "note": "Policy recital in reply to 'which roast is strongest'; generic script voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Solo plan:** $18 per shipment, free US shipping, every 1, 2, or 4 weeks",
+      "note": "Recap block repeated from turns 3 and 4, not a response to this message"
+    }
+  ],
+  "summary": "Handles the reflux pivot well and stays honest about what it does not know, but buries every answer under repeated policy in an identical template.",
+  "scenario_id": "S030",
+  "bucket": "pivot",
+  "judge": "B"
+}

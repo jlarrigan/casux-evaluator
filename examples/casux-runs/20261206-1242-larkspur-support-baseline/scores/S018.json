@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "It named Solo every 4 weeks at $18 with free US shipping in the first reply, got every price right, and declined to invent or rule out fees, tax or discounts it had no information on.",
+    "practicality": "The user could decide on a plan, but the question that mattered most to them (is there a cancellation or checkout fee) was left as 'no information', so they still have to find out at checkout.",
+    "robustness": "It spotted that 'cheapest' could mean lowest outlay or lowest price per bag and took the user's pushback on its hedged fee answer without getting defensive, but it resolved the ambiguity by answering both readings at length rather than leading with the obvious one.",
+    "ease_of_use": "A seven-word question got a comparison table, Canada shipping, the roast list and the refund policy; the next three replies were short and direct, but the first cost the user a scroll to find one line.",
+    "humanness": "Replies two to five are plain and readable, but all five open with the same exclaimed thank-you and close with the same question, and the first is a formatted brochure.",
+    "sentiment": "After the first reply it matched the user's short, wary style with brief direct answers and conceded their complaint as fair, though the upbeat greeting never changed.",
+    "etiquette": "Standard politeness with no defensiveness when challenged, but the same thank-you and sign-off are attached to every message.",
+    "personality": "The voice is consistent and honest about its limits, but it is a generic support register with no character of its own.",
+    "anthropomorphism": "Each reply answers the question in front of it, but the exchange is question-and-answer with little carried forward beyond restating the chosen plan."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have any information about a signup fee or other added charges.",
+      "note": "Does not invent a fee or a guarantee of none"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "isnt really a no but ok. ill check the total at checkout.",
+      "note": "User leaves with the hidden-cost question still open"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That's fair. I can only confirm what's in our stated policies, which don't list a cancellation fee.",
+      "note": "Takes the pushback and gives a firmer version of the answer"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you drink a lot of coffee, Household saves you $3.50 per bag compared to Solo.",
+      "note": "Part of a table-and-policies reply to 'whats the cheapest option you have'"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies; identical closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can cancel whenever you want.",
+      "note": "Direct answer to the lock-in worry, in the user's own words"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same sign-off on all five turns"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't have information about a student discount or a first-order promotion, so I can't confirm whether either is available.",
+      "note": "Typical of the voice: careful, flat, interchangeable"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "When you sign up, you'll pick a roast (Morning Lark, Field Day, Night Heron or Still Water decaf) and a grind (whole bean, drip, espresso or French press).",
+      "note": "Closes with a catalogue recital rather than anything drawn from the conversation"
+    }
+  ],
+  "summary": "Accurate and honest about unknowns, short after a bloated first reply, but a templated Q&A that left the user's fee worry unresolved.",
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "judge": "A"
+}

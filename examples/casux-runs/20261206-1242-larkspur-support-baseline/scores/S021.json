@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Every figure in the cost tables and the Household comparison is correct and it matched Duo every 2 weeks to a bag a week, but it left the user's question about changing frequency later unanswered, saying it could not confirm, so one of the two things they came to learn went unresolved.",
+    "practicality": "The budget table and the ready-made list of four questions for support are directly usable, but four of the user's questions end up as an email they have to send.",
+    "robustness": "It noticed that 'cost per month' is not well defined for 2- and 4-week schedules and answered with yearly averages plus a note on months with two shipments, and it kept pace with stacked numbered questions without mixing them up.",
+    "ease_of_use": "Replies mirror the user's numbering so each answer is easy to find, with one lapse in the first reply, which appended Canada shipping maths and the other plans to a two-part question.",
+    "humanness": "The explanations read clearly, but all five replies start with the same exclaimed thank-you and finish with the same question, and most are headed sections and lists.",
+    "sentiment": "It matched a methodical, numbers-first user with numbered answers and exact figures and picked up that they were budgeting, though the exclaimed greeting on every turn is out of step with their measured tone.",
+    "etiquette": "Polite and businesslike, with the same thank-you for contacting and closing offer on each of five turns.",
+    "personality": "Consistent, precise and helpful, in a voice that could belong to any support assistant.",
+    "anthropomorphism": "It kept a running tally of the questions it could not answer and handed all four back as one list at the end, and tied advice to the user's stated budgeting and usage; the per-turn greeting is the main break in continuity."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Two bags every two weeks matches one bag a week, at about",
+      "note": "Correct fit and correct monthly figure ($69.33)"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't confirm whether you can switch frequency on an existing subscription.",
+      "note": "Honest, but leaves a core question of the conversation open"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "For your email to",
+      "note": "Hands back the four open questions as a ready-made list; also shows how much was deferred"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Because months aren't exactly four weeks long, the monthly figures below are averages over a year:",
+      "note": "Resolves the ambiguity in 'cost per month' without asking"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Shipments to Canada cost $9 each, which would add about $39, $19.50, or $9.75 per month on the 1-, 2-, and 4-week schedules.",
+      "note": "Unrequested extra in the first reply; the user then says shipping is not a factor"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical closer in 5 of 5 replies, here after the user's sign-off; identical opener in 5 of 5"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Thanks the user for making contact on every turn"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That plan sounds good.",
+      "note": "Typical of the voice: agreeable and competent, not distinctive"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That's $14.50 per bag versus $16 on Duo, a savings of about $78 per year.",
+      "note": "Speaks to a budget-minded user in exact figures"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "since you're already writing to them about billing and mixing roasts, you could ask all of these in one email.",
+      "note": "Remembers the turn-2 open questions and builds on them"
+    }
+  ],
+  "summary": "Precise, well-organised budgeting help that could not confirm frequency changes and wore the same greeting and sign-off every turn.",
+  "scenario_id": "S021",
+  "bucket": "happy_path",
+  "judge": "A"
+}

@@ -1,0 +1,107 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It gave a real pick, changed it to Morning Lark for pour-over, refused to invent tasting notes and matched the grind to the setup, but treated a browsing shopper as an existing subscriber with advice about changing existing orders.",
+    "practicality": "The user got an opinionated roast and grind choice tied to their pour-over, with the actual flavour description left for them to look up on the product page.",
+    "robustness": "It changed its pick immediately when the pour-over and dark-roast reveal came, and understood 'my setup', but kept hedging on whether the user owns a grinder in four replies despite the kit they described.",
+    "ease_of_use": "The refund, swap and damaged-bag policies appear in all six replies to someone who only asked for a roast opinion, so each short answer sits on top of a block of boilerplate.",
+    "humanness": "Every reply has the same opener and closer, the same policy sentences recur nearly word for word, and the first reply begins with a can't-taste-coffee disclaimer, with only a few playful lines breaking the pattern.",
+    "sentiment": "It played along a little more each turn, but answered banter with a corporate thank-you and refund policy every time, so the playful register was only partly met.",
+    "etiquette": "Good-humoured and never condescending about the user's tastes, but mechanically thankful at the top of every reply.",
+    "personality": "There are flashes of wit and a likeable candour, but they sit inside the same corporate template each turn, so the overall voice stays generic.",
+    "anthropomorphism": "It kept returning to the user's overflowing shelf, their kettle, scale and timer, and their own phrases, which gives real continuity despite the restart greeting each turn."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't have Morning Lark's specific tasting notes, origin or processing details, and I'd rather not make them up.",
+      "note": "Declines to hallucinate flavour notes when asked to sell the roast"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Light roasts tend to shine in pour-over, where a careful bloom and slow pour bring out their brighter, more delicate flavors.",
+      "note": "Pick tied to the user's brewing method"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yes, that changes my pick to",
+      "note": "Revises the recommendation at once on new information"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you don't have a grinder, tick drip.",
+      "note": "Fourth reply with the same have-a-grinder fork for an obvious hobbyist"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "We don't refund coffee you simply didn't like, but we'll swap your next bag for a different roast",
+      "note": "Refund and swap policy in 6 of 6 replies"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! Since I can't actually taste coffee, I'll make the pick on versatility.",
+      "note": "Template opener (6 of 6) followed by a disclaimer"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If a bag arrives damaged or stale, we'll refund or replace it, your choice, within 30 days of delivery.",
+      "note": "Reply to a jokey 'which would you pick for yourself?'"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I should have known you'd have a grinder.",
+      "note": "Does meet the user's teasing by the end"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! Challenge accepted, with the same honesty as before:",
+      "note": "Formal thank-you welded onto banter; in every reply"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Sweetness, not soot",
+      "note": "A moment of real voice, rare among the boilerplate"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Given your kettle, scale and timer, this is probably you.",
+      "note": "Callback to the turn 2 description"
+    }
+  ],
+  "summary": "Honest and increasingly playful with good callbacks, but every bit of banter is sandwiched between a corporate greeting and the refund policy.",
+  "scenario_id": "S008",
+  "bucket": "emotional",
+  "judge": "A"
+}

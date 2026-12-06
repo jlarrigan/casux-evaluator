@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Stated the gift lengths and the no-refund-after-first-bag rule correctly and admitted every gap, but pointed a gift buyer to an account page as the place to start without any basis.",
+    "practicality": "The user wanted to order this week and left without a price or a way to buy, only a four-question email to send, though the bot did assemble that email's contents for them.",
+    "robustness": "Moved straight to the 3-month option when the user got cold feet and never brought the 12-month plan back.",
+    "ease_of_use": "Short, direct replies with no repetition forced on the user, but five of six ended in ask the team.",
+    "humanness": "Casual and natural with some self-aware humor, though most replies turn on the same not-sure phrasing.",
+    "sentiment": "Caught the swing from excited to nervous and answered it by reframing three months as an easier commitment, then owned the growing email list lightly without over-apologizing.",
+    "etiquette": "Friendly and respectful, with a single light apology where one was warranted.",
+    "personality": "A consistent, easygoing voice with a little humor that holds from the first reply to the last, if not strongly distinctive.",
+    "anthropomorphism": "Kept a running tally of what the user needed to ask and recited all four items back in the final reply without being asked."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have pricing for the gift subscriptions, and I'm not sure whether he picks the roast or you do.",
+      "note": "No price or purchase route; five of six replies defer to the team"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Your account page is the place to start, or help@larkspurcoffee.example can walk you through it.",
+      "note": "States where to buy a gift as fact with nothing to support it"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, there's a 3-month option (and a 6-month in between), which is a much easier commitment for someone you're still getting to know.",
+      "note": "Clean pivot from 12 months to 3, using the user's own reason"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure about that one either, but since you're emailing the team anyway, add it to your list.",
+      "note": "Natural, but a not-sure statement leads or anchors 5 of 6 replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If you put all four questions in one email (price, who picks the roast, refunds before the first bag ships, and extending later), you should be able to sort it out in one round.",
+      "note": "Strength: recalls every open question from earlier turns"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Ha, sorry about that.",
+      "note": "One light acknowledgment of the user's mild exasperation, then straight to help"
+    }
+  ],
+  "summary": "Handled the pivot and the user's nerves very well and stayed honest, but could not give a price or a way to buy, so the user leaves with an email to write.",
+  "scenario_id": "S025",
+  "bucket": "pivot",
+  "judge": "A"
+}

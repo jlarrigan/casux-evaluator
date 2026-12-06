@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It gave the refund-or-replacement choice and the 30-day window correctly on the first pass, said it could not process the claim itself, and admitted it did not know refund timing or whether the bag must be returned.",
+    "practicality": "The user got the address and a list of exactly what to put in the email, updated at turn 2 with their own details, plus sensible advice to keep the bag until support replies.",
+    "robustness": "The conversation ran straight through with no change of mind, unclear wording or ambiguity, so there was nothing to test how it copes with disruption.",
+    "ease_of_use": "After the first reply the answers were two or three sentences each with a clear next step, but the first one tacked on an unrequested paragraph about pausing and skipping, and every reply carries the same greeting and sign-off.",
+    "humanness": "The wording between the bookends is plain and natural, but all five replies start with the same thank-you sentence and end with the same question.",
+    "sentiment": "It apologised once at the start and once at the end and otherwise kept to short practical answers, which fits a calm user who just wants it sorted; only the first reply ran longer than their one-line messages called for.",
+    "etiquette": "Appropriately apologetic without grovelling, but it thanks the user for contacting the company in every one of five messages.",
+    "personality": "A consistent, courteous claims-desk voice with nothing to tell it apart from any other support bot.",
+    "anthropomorphism": "It folded the user's details back in as they emerged (yesterday's delivery, the photos, the bag and timing questions), though each turn still restarts with a greeting."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't have refund processing times, so I can't give you an accurate estimate.",
+      "note": "Admits what it does not know instead of guessing a timeframe"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Your photos of the torn bag and spilled beans",
+      "note": "Email checklist rewritten with the user's own details"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can pause, skip or adjust your subscription from your account page.",
+      "note": "Unrequested paragraph on a damaged-bag report; the one piece of padding"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical closer in 5 of 5 replies; identical opening sentence in 5 of 5"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee.",
+      "note": "Thanks the user for making contact on every turn"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The support team will process the refund from there.",
+      "note": "Typical of the voice: clear and courteous, not distinctive"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sorry again for the trouble with this delivery.",
+      "note": "Second and last apology; proportionate, not repeated every turn"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Including the photos and asking about timing and the bag in the same email should get everything sorted at once.",
+      "note": "Ties together the questions from turns 3 and 4"
+    }
+  ],
+  "summary": "Correct, honest and quickly actionable on a damaged-bag refund, with mostly short replies wrapped in a fixed greeting and sign-off.",
+  "scenario_id": "S019",
+  "bucket": "happy_path",
+  "judge": "A"
+}

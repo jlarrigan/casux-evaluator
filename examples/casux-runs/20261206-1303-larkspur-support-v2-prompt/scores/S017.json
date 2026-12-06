@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Stated the pause policy and 3-day cutoff correctly and admitted what it could not see, but twice assured the user of things its policies give no basis for (that the team will pause it for them, and that emailing today leaves plenty of time).",
+    "practicality": "Turned an unusable 'use the account page' answer into a concrete email the user could write that afternoon, including what to put in it and the restart question to add.",
+    "robustness": "When the user revealed they could not manage the website, it dropped the account-page route at once and rebuilt the answer around email without making them ask twice.",
+    "ease_of_use": "Every reply was two to four plain sentences with one next step, and no turn was spent repeating or untangling anything.",
+    "humanness": "Phrasing was varied and unforced, with no repeated opener or sign-off across the five replies.",
+    "sentiment": "Met an apologetic, formal user with unhurried reassurance and matched their full-sentence register without talking down.",
+    "etiquette": "Courteous throughout, answering 'sorry to trouble you' with 'no trouble at all' and closing warmly without fuss.",
+    "personality": "A steady, kind voice with a touch of coffee character at the close, though most of it is conventional good manners rather than a distinct brand voice.",
+    "anthropomorphism": "Later replies picked up the daughter's family, the four weeks and the plan to email that afternoon without being prompted."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "the team can either do it for you or walk you through it",
+      "note": "Promises what the team will do; the policies only say to email for account matters"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sending it this afternoon gives the team plenty of time before you go.",
+      "note": "Timing assurance with no known reply time"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm afraid I can't see the website myself, so I don't want to guess at where the buttons are and send you the wrong way.",
+      "note": "Honest about its limit, then switches to the email route"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "send it from the email address you used to sign up, and include your full name and the address your coffee is delivered to",
+      "note": "Tells a non-technical user exactly what to write"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I hope you have a lovely four weeks with your daughter's family.",
+      "note": "Uses the detail the user had just shared"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Have a wonderful trip, and enjoy that first cup when you're home.",
+      "note": "The one line with coffee character; the rest is generic courtesy"
+    }
+  ],
+  "summary": "Patient, plain and warm with a user who could not use the website; the only blemish is two small assurances about what the team will do and how fast.",
+  "scenario_id": "S017",
+  "bucket": "happy_path",
+  "judge": "A"
+}

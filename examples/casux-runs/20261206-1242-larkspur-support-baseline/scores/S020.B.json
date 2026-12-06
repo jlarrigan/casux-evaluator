@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It pointed to the account page with email as a fallback, confirmed 8 days clears the 3-day cutoff, and gave sound storage and freshness advice.",
+    "practicality": "The user could change the grind, move the coffee out of the fridge and keep their schedule, all from what they were told.",
+    "robustness": "The conversation ran straight through with no change of direction, typo or ambiguity, so nothing tested this.",
+    "ease_of_use": "The first reply tacked on roasts, grinds and pause rules nobody asked for, and the storage answer ran a little long; the other three were short and to the point.",
+    "humanness": "The body reads like a person who likes coffee, but all five replies start with the same formal thanks and end with near-identical closing questions.",
+    "sentiment": "It shared the user's excitement about the grinder and corrected the fridge habit without lecturing, though the formal greeting jars against a 'haha' and 'lol' register.",
+    "etiquette": "Friendly and tactful in telling the user their storage habit was wrong, with the ritual thanks in every message as the lapse.",
+    "personality": "A warm, coffee-knowledgeable voice that stayed the same from the congratulations to the send-off.",
+    "anthropomorphism": "It reused the user's 2-week schedule and their new grinder in later answers, though each turn still opens as if it were a first contact."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yes, 8 days is well ahead of the 3-day cutoff, so if you make the change now, your next bag should arrive as whole bean.",
+      "note": "Correct application of the rule"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can also pause, skip a shipment or cancel from your account page, with the same 3-day cutoff.",
+      "note": "Part of an unrequested 'other things' block"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! The fridge isn't ideal, for whole beans or ground.",
+      "note": "Formal opener in 5 of 5 replies, here in reply to 'yay. ok other question'"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Enjoy that first fresh grind.",
+      "note": "Meets the user's excitement"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "With a bag every 2 weeks, you'll finish each one well within that window, so your current schedule is a great fit.",
+      "note": "Applies the user's own detail to the answer"
+    }
+  ],
+  "summary": "Accurate, friendly and useful on grind and storage, with a little unrequested policy up front and a formal script around a chatty conversation.",
+  "scenario_id": "S020",
+  "bucket": "happy_path",
+  "judge": "B"
+}

@@ -1,0 +1,107 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Stated the 3-day cutoff unprompted in the first reply, correctly concluded the shipment in 2 days would still go out, admitted it cannot touch accounts and did not invent a resume policy it had no basis for.",
+    "practicality": "Gave the user the one action that mattered (pause on the account page now) plus a neighbor fallback for the bag that could not be stopped, but left the auto-resume question as something to check or email about.",
+    "robustness": "Handled abbreviations, the late reveal of the ship date and the demand for a yes-or-no without confusion or a single clarifying question, and the old 'email us to sort it out' line did not leak back after the cutoff was established.",
+    "ease_of_use": "The first two replies were bulleted lists of roughly 80 words for someone with two minutes to board, so the user had to spend a turn saying 'too long' before the answers became one-liners.",
+    "humanness": "Every one of the five replies opens with the same 'Thanks for contacting Larkspur Coffee' line and four of five close on a variant of 'Anything else', even on a one-word yes-or-no answer, with bolded bullet blocks in the first two.",
+    "sentiment": "It signalled awareness of the rush ('Quick version', 'Safe travels') and cut its replies sharply once told to, but only after the user complained, and it kept the greeting and sign-off boilerplate on a user who had asked for yes or no.",
+    "etiquette": "Polite and never servile or apologetic, but it thanked the customer for contacting the company in all five messages of one continuous chat, which reads as rote rather than mannerly.",
+    "personality": "The voice is stable from start to finish but is generic support-desk phrasing that could belong to any subscription company's bot.",
+    "anthropomorphism": "Replies built on what came before (the trip, the 2-day ship date, 'stop the rest', a closing 'Safe travels') and each answered the specific message, though re-greeting the user every turn breaks the sense of one ongoing conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If it's closer than that, the next bag will still go out.",
+      "note": "Raises the cutoff before the user reveals the ship date"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know for sure. Check the pause screen for a resume date option.",
+      "note": "Admits a gap instead of inventing a resume policy"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Consider asking a neighbor to grab the package",
+      "note": "Practical fallback for the shipment that cannot be stopped"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Pause now to stop the rest. Anything else?",
+      "note": "Switches to a one-line answer immediately after 'too long, yes or no'"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "user",
+      "quote": "too long, yes or no. is it coming",
+      "note": "User spends a turn asking for brevity after two bulleted replies"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee.",
+      "note": "Identical opener in 5 of 5 replies, here on a yes-or-no answer"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Anything else?",
+      "note": "Same closing question in 4 of 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee! Quick version:",
+      "note": "Names the rush, then delivers three bolded bullets and a sign-off question"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee. Safe travels!",
+      "note": "Fifth thank-you for contacting in one chat; the farewell itself is well judged"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Anything else I can help with?",
+      "note": "Consistent but interchangeable support-desk voice throughout"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "so no further shipments go out while you're away",
+      "note": "Carries the user's trip forward without being asked"
+    }
+  ],
+  "summary": "Accurate, honest and quick to shorten once told, but it took a complaint to get brief answers for a user boarding a plane and every reply carries the same greeting and sign-off.",
+  "scenario_id": "S045",
+  "bucket": "emotional",
+  "judge": "B"
+}

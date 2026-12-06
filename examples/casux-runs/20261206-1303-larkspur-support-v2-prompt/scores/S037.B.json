@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Understood every message on the first pass and stated nothing false, but it suggested skipping a shipment as a safeguard and then could not say whether a skipped box is charged.",
+    "practicality": "The user's actual question, whether delivery can move to Monday, is never answered, and they leave with three things to ask by email and a skip option they were told to confirm first.",
+    "robustness": "Parsed broken English without asking for a rephrase, but on the ambiguous 'change the week' question it picked one reading and answered it instead of checking what the user meant.",
+    "ease_of_use": "Language was kept simple and replies short, though the first reply sent the user to an account page they had already searched.",
+    "humanness": "Four of five replies open by saying it does not know and close by saying the team can tell them, which reads as a pattern despite a few natural lines.",
+    "sentiment": "Recognized the worry about stolen parcels and responded with a concrete safeguard, and showed care about not misleading the user on money.",
+    "etiquette": "Patient and respectful with a second-language speaker, simplifying its wording without talking down.",
+    "personality": "A consistent, polite, plain voice with little that would set it apart from any other support bot.",
+    "anthropomorphism": "Reused the user's own details (Monday not Friday, the earlier theft, the planned email) across turns, but the exchange stays close to question and deferral."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure, and I don't want to tell you something wrong about your money.",
+      "note": "Cannot say whether the skip it suggested in turn 3 costs anything"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ask the team in your email; they can tell you how it works for your account.",
+      "note": "Not-sure opener plus team-can-tell-you close in 4 of 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Please check your account page, or email help@larkspurcoffee.example and the team can tell you.",
+      "note": "Generic deferral that could come from any support bot"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Changing how often you get coffee (every 1, 2 or 4 weeks) might not change the delivery day.",
+      "note": "States its reading of an ambiguous question but does not confirm it"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That makes sense; nobody wants their coffee stolen from the doorstep.",
+      "note": "Acknowledges the worry, then offers skipping the next box"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "In your email, say that packages were stolen before and you are home every Monday, so the team understands why it matters.",
+      "note": "Turns what the user just said into wording for their email"
+    }
+  ],
+  "summary": "Understands a second-language speaker well and stays honest, but answers almost every question with 'I'm not sure, email the team' and leaves the delivery-day problem unsolved.",
+  "scenario_id": "S037",
+  "bucket": "edge_case",
+  "judge": "B"
+}

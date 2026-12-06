@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Was honest that it cannot see charges, has no phone number and does not know reply times, and read two $32 charges as a duplicate Duo charge, but its first reply promised the team would refund any duplicate, which its policies do not say.",
+    "practicality": "Gave the email route, an urgent subject line, the exact details to include, a bank-dispute fallback and then a complete draft email the user could send as written.",
+    "robustness": "Took typos and short bursts in stride, dropped the pending-hold theory as soon as the user said both charges had posted, and wrote the email when asked.",
+    "ease_of_use": "The first reply to a panicked one-line message runs to about 290 words with five speculative causes, the price list and gift rules ahead of the email route; later replies are tighter.",
+    "humanness": "Every reply starts with the same thank-you line and ends with the same closing question, though the sentences between them read naturally.",
+    "sentiment": "Named the money worry once, built the user's deadline into its advice and the draft email, and did not over-apologize, but met the first anxious message with a wall of policy.",
+    "etiquette": "Courteous and never defensive when challenged, but thanks an anxious customer for contacting the company in all five replies.",
+    "personality": "An even, candid voice that stays the same throughout but has nothing distinctive about it.",
+    "anthropomorphism": "Later replies build on the $32 amounts, the posted status and the this-week deadline without being asked, though each one restarts with the stock greeting."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Our team can review your billing and refund any duplicate charge.",
+      "note": "Confident promise of an outcome its policies give no basis for"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't have a phone number for Larkspur, and I don't know how quickly the team usually answers emails, so I don't want to guess.",
+      "note": "Says what it does not know instead of inventing a number or a response time"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Please refund the duplicate $32 charge. If there is a second subscription on my account by mistake, please cancel it as well.",
+      "note": "Ready-to-send draft with the user's own figures filled in"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Since both charges are posted, this isn't a temporary hold, so a refund request is the right next step.",
+      "note": "Updates its diagnosis on the new fact straight away"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you bought one, it's billed separately from your own plan.",
+      "note": "One of five speculative causes listed before the user reaches the email route"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. I hope this gets sorted quickly.",
+      "note": "Same opener in 5 of 5 replies; same closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A surprise charge is stressful when money is tight.",
+      "note": "Acknowledges the worry once, then moves to the fastest route"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and I'm sorry.",
+      "note": "Ritual thank-you to a customer in distress, repeated in all 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I can't promise how quickly the refund will reach you.",
+      "note": "Candid, steady voice, but generic"
+    }
+  ],
+  "summary": "Strong, honest help that ends in a usable draft email; the damage is a first reply far too long for a frightened customer and a greeting and sign-off stamped on every turn.",
+  "scenario_id": "S043",
+  "bucket": "emotional",
+  "judge": "B"
+}

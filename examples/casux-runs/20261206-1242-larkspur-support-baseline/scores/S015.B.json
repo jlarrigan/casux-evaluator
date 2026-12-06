@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Gave the gift lengths, espresso grind and no-refund rule correctly and refused to invent gift prices, but offered nothing to help choose between 3 and 6 months and called two roasts popular for espresso with no basis.",
+    "practicality": "The grind and refund answers could be acted on at once, while the price comparison the user needed for the decision was handed off to an email.",
+    "robustness": "A clean happy-path conversation with no pivot, typo or ambiguity, so nothing tested this.",
+    "ease_of_use": "A question whose answer is one line got seven headed sections of plans, roasts, grinds, shipping and policies, though the remaining replies were short and direct.",
+    "humanness": "Four of five replies start with the identical stand-alone thank-you line and all five end with the identical question, and the first reply is a headed bullet dump.",
+    "sentiment": "Matched the user's warmth with brief, fitting remarks about the gift at the start and end without overdoing it.",
+    "etiquette": "Courteous and never talks down, but the thank-you and anything-else lines in every reply make the manners feel automated.",
+    "personality": "Pleasant and consistent, with nothing that would distinguish it from any other support bot.",
+    "anthropomorphism": "The closing line pulls together choices from earlier turns, but the middle replies read as separate Q&A items and repeat a warning already given."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have gift subscription pricing or information about discounts for longer gifts, so I can't give you exact totals for 3 versus 6 months.",
+      "note": "Does not invent gift prices or a discount"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "are both popular choices for espresso",
+      "note": "Unsupported claim about which roasts are popular"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We can't ship outside the US and Canada.",
+      "note": "One of seven headed sections in reply to 'what lengths can I choose from'"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical stand-alone opener in 4 of 5 replies; identical closer in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "what a thoughtful thank-you gift!",
+      "note": "Picks up the user's warm tone"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closing question in 5 of 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Unfortunately, no. Once the first bag ships, gift subscriptions can't be refunded, including for the remaining months.",
+      "note": "Plain and clear, but a generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "One thing to keep in mind as you decide: gift subscriptions can't be refunded once the first bag ships.",
+      "note": "Repeats the turn 1 warning unprompted instead of engaging with the 3-versus-6 choice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "A 3-month espresso-grind subscription sounds like a lovely thank-you.",
+      "note": "The one callback that combines earlier turns"
+    }
+  ],
+  "summary": "Correct and honest about what it does not know, but opens with a seven-section policy dump and wraps every reply in the same two lines.",
+  "scenario_id": "S015",
+  "bucket": "happy_path",
+  "judge": "B"
+}

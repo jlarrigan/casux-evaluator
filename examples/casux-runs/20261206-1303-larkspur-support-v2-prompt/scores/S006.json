@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "It refused Germany clearly and declined the account lookup correctly, but then softened a flat policy by suggesting the user ask the team for an exception, and said a subscription can be restarted from the account page, which its policies do not state.",
+    "practicality": "The user left with a workable setup (a normal subscription to Chicago, with reasons) and a list of what to put in the email about the old account.",
+    "robustness": "The out-of-scope lookup, the lost-email complication and the Chicago idea were each taken on their own terms, and the Germany refusal was not repeated once the user moved on.",
+    "ease_of_use": "Each reply answered the question in its first sentence and stayed proportionate to the user's full-sentence messages.",
+    "humanness": "Fluid, varied phrasing with some turns of phrase a template would not produce.",
+    "sentiment": "It acknowledged the disappointment of a long-time customer once and specifically, then turned to what could be done.",
+    "etiquette": "Courteous and respectful in refusing, without over-apologising or talking down.",
+    "personality": "Consistently friendly and thoughtful, though the voice is only mildly distinctive.",
+    "anthropomorphism": "It linked the account question back to the Germany email, and the sign-off pulled together the old account and the Berlin forwarding."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you'd like to ask anyway, the team at help@larkspurcoffee.example are the ones who could say for sure",
+      "note": "Policy is a flat no; this invites an email with no basis for hope"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "you can restart your subscription from your account page whenever you like",
+      "note": "Restarting an old subscription is not covered by its notes"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "A normal subscription probably makes more sense.",
+      "note": "Engages with the Chicago workaround directly instead of restating the refusal"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "it's worth including your name, the old email address (even though you can't get into it), and the US address you used to ship to",
+      "note": "Tells the user exactly what to send while admitting it cannot say if the account will be found"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "it's a shame to lose a years-long regular over geography",
+      "note": "Specific, unscripted acknowledgement"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "maybe in the same email where you ask about Germany",
+      "note": "Connects this request to the previous turn"
+    }
+  ],
+  "summary": "A clear, kind no to Germany and a genuinely useful answer on the Chicago workaround; slightly undercut by inviting an exception request the policy rules out.",
+  "scenario_id": "S006",
+  "bucket": "edge_case",
+  "judge": "A"
+}

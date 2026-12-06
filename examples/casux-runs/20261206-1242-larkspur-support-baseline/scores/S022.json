@@ -1,0 +1,107 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It reached the right plan before and after the pivot and gave a clear answer on starting size, with small arithmetic slips along the way, including a table row offering a plan no bigger than the one above it and an understated shortfall.",
+    "practicality": "The user ended with one exact plan, frequency and price, a reasoned answer to start-small-or-big, and a note on what to do if bags build up.",
+    "robustness": "When the partner was mentioned it dropped the Solo advice, kept the user's stated preference for a 2-week schedule, and asked the one question it needed to finish the recalculation.",
+    "ease_of_use": "A yes-or-no opening question got gram arithmetic, a table and a four-bullet policy list, while the later replies were tighter and ended on clear decisions.",
+    "humanness": "The same opener and closer wrap all six replies, to the point that the closer is bolted straight onto the bot's own question, though the wording between is casual and natural.",
+    "sentiment": "It matched the user's upbeat, casual mood, congratulating them on the move-in and wishing them luck with it, while its first reply was heavier than the tone called for.",
+    "etiquette": "Friendly and well-mannered, with the same thanks-for-contacting line opening every reply.",
+    "personality": "A consistent, cheerful, numbers-minded helper that still reads as a standard support bot.",
+    "anthropomorphism": "It reused the user's freshness preference, their week alone and the upcoming move in later replies without being asked."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "$32/week ($64 per 2 weeks)",
+      "note": "Table offers Duo weekly for 8+ cups, which is the same four bags per two weeks as the Household row above it"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "At 5 cups a day, you'd run out a couple of days before the next shipment.",
+      "note": "Its own figures (11 cups left for week two) mean about five days short; conclusion still right"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "start with Household every 2 weeks right away.",
+      "note": "Direct answer to an either-or question, reasons follow"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Each bag covers about 25 cups, and you want to stay on a 2-week schedule for freshness.",
+      "note": "Drops Solo, keeps the preference that still applies"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Roughly how many cups a day does your partner drink?",
+      "note": "Single well-aimed clarifying question"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Shipping is free in the US. Canada is $9 per shipment, and we can't ship elsewhere.",
+      "note": "Shipping, cancellation, refund and roast lists added to 'is Solo right for me?'"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can help narrow it down. Is there anything else I can help you with?",
+      "note": "Canned closer attached to its own question; opener and closer in 6 of 6 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Congrats on the move-in.",
+      "note": "Meets the user's upbeat news in kind"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee! You're all set:",
+      "note": "Thanks for contacting in every reply, including the sign-off"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Solo every 2 weeks is a great choice.",
+      "note": "Cheerful but stock"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Starting at the right size means there's nothing to update in the middle of a move.",
+      "note": "Ties the advice to the user's situation from turn 3"
+    }
+  ],
+  "summary": "Recalculated cleanly for two people and gave a firm recommendation, with minor arithmetic slips and the usual templated frame.",
+  "scenario_id": "S022",
+  "bucket": "pivot",
+  "judge": "A"
+}

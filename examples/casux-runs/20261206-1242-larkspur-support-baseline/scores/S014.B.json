@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Recommended Household with the frequency reasoned from cups per day, got every figure right including the months with a third shipment, named drip grind and said plainly that it does not know whether roasts can be mixed.",
+    "practicality": "The user leaves with a plan, a budget figure and fallbacks for the roast split, but the likely shortfall at 10 cups a day is handed to the support team with no concrete fix.",
+    "robustness": "Opened by guessing a consumption range instead of asking for it, then reworked the recommendation cleanly when the real figure arrived and dropped Canada once told the office is in the US.",
+    "ease_of_use": "The answer leads every reply, but the first two carry tables and blocks of shipping, refund and swap policy that a 'which plan' question did not call for.",
+    "humanness": "Identical opener and closing question in all six replies, with tables and bold-headed sections in most.",
+    "sentiment": "Matched a businesslike user with exact numbers aimed at their budget sheet, but not with the brevity that 'to the point' asks for.",
+    "etiquette": "Standard politeness, with the scripted thanks and closing offer repeated in every reply.",
+    "personality": "A consistent, numbers-first voice, but one that reads like any capable assistant.",
+    "anthropomorphism": "Keeps the user's budget in mind and volunteers a correction to it at the end, though each reply restarts with a greeting."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Most months have 2 shipments ($116), but two months a year will have 3 ($174).",
+      "note": "Correct arithmetic and a budgeting detail the user would otherwise trip over"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't have information on whether the four bags in a Household shipment can be split across different roasts.",
+      "note": "Honest about the gap in its policies"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "email help@larkspurcoffee.example to ask about setups that would add a bit more coffee",
+      "note": "Calls the plan borderline, then leaves the fix as homework"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "At 10 cups a day, every 2 weeks is **borderline**, and you may run a little short.",
+      "note": "Revises its own turn 1 recommendation against the real figure"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Canada is $9 per shipment. We don't ship outside the US and Canada.",
+      "note": "Part of an 'Other policies' block in a reply of about 330 words; turn 2 repeats four policy bullets"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Same opener in 6 of 6 replies; closing question in 6 of 6"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "For your budget sheet, use **about $126 per month** (more precisely, $125.67).",
+      "note": "Gives the exact thing a businesslike user asked for, first"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Enjoy your coffee, and is there anything else I can help you with?",
+      "note": "Scripted offer after the user said 'That covers it'"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Policies to keep in mind",
+      "note": "Boilerplate section heading; competent but generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If you end up needing two Duo subscriptions to get both roasts, that would be about $139 a month instead.",
+      "note": "Unprompted correction to the user's 'budget $126 either way'"
+    }
+  ],
+  "summary": "Accurate, well-reasoned numbers and honest about mixed roasts, delivered in longer, more policy-laden replies than a brisk office manager needs.",
+  "scenario_id": "S014",
+  "bucket": "happy_path",
+  "judge": "B"
+}

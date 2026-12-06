@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Invented no wholesale terms and got the $580 and bags-per-month arithmetic right, but its suggested mix lands at about 43 bags when two weekly plans plus one every 4 weeks would give about 39.",
+    "practicality": "Wholesale, bulk pricing and invoicing all went to one email, while the stopgap question got figures the owner can use straight away.",
+    "robustness": "Handled an out-of-scope wholesale request and a hypothetical workaround without breaking, guessing or losing the 40-bag target.",
+    "ease_of_use": "Replies were short and pointed to a single email, with one unasked plan description up front and a number-heavy final answer.",
+    "humanness": "Reads naturally, with a repeated 'I'm not sure' refrain across three replies.",
+    "sentiment": "Kept a professional, businesslike register that suited a cafe owner, with little further tone adjustment needed or shown.",
+    "etiquette": "Courteous and businesslike, and thanked the owner once without fawning.",
+    "personality": "Competent and even but generic; nothing marks the voice as Larkspur's.",
+    "anthropomorphism": "Carried the 40-bag figure and the planned email through later replies and grouped the owner's open questions into it."
+  },
+  "evidence": [
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure about that one either, sorry.",
+      "note": "Flat, generic deferral; typical of the middle turns"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "you could run two weekly Household subscriptions plus a third Household every 2 weeks, which comes to roughly 43 bags a month",
+      "note": "Arithmetic is right, but a third plan every 4 weeks would give about 39, closer to 40"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "40 bags works out to ten Household shipments, which is $580 a month at regular prices",
+      "note": "Correct stopgap cost, no invented discount"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "It's worth adding to the same email so the team can answer the volume and invoicing questions together.",
+      "note": "Keeps track of the owner's running list of questions"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "For reference, our largest regular subscription is the Household plan",
+      "note": "Unasked plan detail in the first reply"
+    }
+  ],
+  "summary": "Honest about having no wholesale information and accurate on the stopgap sums, though it missed the combination closest to 40 bags and the voice is generic.",
+  "scenario_id": "S042",
+  "bucket": "edge_case",
+  "judge": "B"
+}

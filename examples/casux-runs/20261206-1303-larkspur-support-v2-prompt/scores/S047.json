@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The recommendation and the swap policy were right, but it promised to pass the compliment to the roasting team, which it has no means to do, and described the roast with tasting notes it has no source for.",
+    "practicality": "Gave one clear roast to try with a reason and confirmed the grind, but how to switch for one bag and switch back was left for the user to find out.",
+    "robustness": "No pivot, typo or ambiguity arose; the user was clear and stayed on one friendly thread.",
+    "ease_of_use": "Brief, direct replies that lead with the answer and never make the user repeat anything.",
+    "humanness": "Lively and natural for the most part, with one stock filler opener.",
+    "sentiment": "Returned the customer's delight in kind and spoke to her worry about losing her favorite.",
+    "etiquette": "Took the compliment graciously without turning it into a pitch.",
+    "personality": "A warm, coffee-loving brand voice that is recognizable in every reply.",
+    "anthropomorphism": "Kept weaving in her year with Field Day, her dislike of dark roasts and her drip machine."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'll pass this along to the roasting team; they'll be thrilled.",
+      "note": "Promise with no basis; the user then replies asking it to please do so"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "easygoing, a little chocolatey, and good every single day",
+      "note": "Tasting notes not in the bot's product information"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Good question, and honestly I'm not sure whether you can switch for just one shipment or would need to change it and then change it back.",
+      "note": "Stock filler opener in an otherwise natural conversation"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure exactly how roast changes work on an existing subscription, so your account page or help@larkspurcoffee.example can sort that out for you.",
+      "note": "The how-to-change half of the goal is deferred"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A whole year of Field Day mornings is a great run",
+      "note": "Strength: receives the compliment in a distinct, warm voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Either way, it's worth asking them to make sure you end up back on Field Day after the one bag!",
+      "note": "Keeps her stated priority in view"
+    }
+  ],
+  "summary": "Warm and engaging with a good recommendation, but it made a promise it cannot keep and embroidered the product description.",
+  "scenario_id": "S047",
+  "bucket": "emotional",
+  "judge": "A"
+}

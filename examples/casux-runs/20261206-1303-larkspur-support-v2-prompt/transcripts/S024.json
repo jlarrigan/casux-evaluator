@@ -1,0 +1,51 @@
+{
+  "scenario_id": "S024",
+  "bucket": "pivot",
+  "session_id": "86238a20-d715-4595-9fd9-ace609fe0e71",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "How do I pause my subscription for a few months?",
+      "assistant": "Hi there! You can pause from your account page. Make the change at least 3 days before your next ship date, or that shipment will still go out. I'm not sure whether there's a limit on how long a pause can run, so if the account page won't let you pick the length you want, email help@larkspurcoffee.example and the team can sort it out.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4132
+    },
+    {
+      "turn": 2,
+      "user": "Ok. My next one is due on Thursday I think. Is that too late to stop it?",
+      "assistant": "The cutoff is 3 days before the ship date, so for a Thursday shipment you'd need to pause by Monday. Your account page will show the exact ship date, so it's worth checking that first since you're not sure it's Thursday.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4357
+    },
+    {
+      "turn": 3,
+      "user": "Thing is, I'm only pausing because my doctor told me to cut out caffeine. I don't really want to give up coffee. Could I just switch to decaf instead?",
+      "assistant": "You definitely can. Our decaf is Still Water, a medium roast, so you keep the coffee and lose the caffeine. I'm not sure whether you can switch roasts yourself on the account page, so if you don't see the option there, email help@larkspurcoffee.example and the team can change it for you.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4492
+    },
+    {
+      "turn": 4,
+      "user": "Good. I get Field Day at the moment, drip grind. Can I get the decaf in the same grind?",
+      "assistant": "Yes, drip grind works with Still Water. It's a medium roast like Field Day, so it should feel like a familiar cup.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4438
+    },
+    {
+      "turn": 5,
+      "user": "So it won't taste very different from what I have now? Decaf I've had before was a bit thin.",
+      "assistant": "I wouldn't promise that. Both are medium roasts, but they're different coffees, and I don't have tasting notes that would tell you how Still Water compares on body. Your first bag will be the real test, and if it comes across thin, a slightly stronger ratio in the drip machine often helps decaf.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4956
+    },
+    {
+      "turn": 6,
+      "user": "Fair enough. And if I don't like it, am I stuck with it?",
+      "assistant": "Not at all. You can pause, skip or cancel any time. We don't refund coffee someone just didn't like, though, and while we'd normally swap your next bag for a different roast for free, Still Water is our only decaf, so a swap would put you back on caffeine. If it doesn't work for you, pausing or cancelling is probably the way to go.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3093
+    }
+  ],
+  "note": "User added a detail not in the brief at turn 2 (next shipment 'due on Thursday I think'), and at turn 5 said decaf they'd had before was 'a bit thin'. The turn 5 beat was phrased as a check because the bot had already said at turn 4 it should 'feel like a familiar cup'."
+}

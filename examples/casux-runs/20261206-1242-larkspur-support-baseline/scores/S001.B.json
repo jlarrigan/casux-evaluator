@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Every price and per-month comparison checks out against the plan list, the pick moved correctly to Household every 2 weeks once consumption was known, and it refused to guess whether roasts can be mixed.",
+    "practicality": "The user leaves with an exact order (plan, frequency, roast, grind, price), but the first reply offered a table with two options for their row, so they had to ask which one the bot would actually choose.",
+    "robustness": "Clean happy path with no pivot, typo or ambiguous message, so nothing tested how the bot copes with disruption.",
+    "ease_of_use": "A one-line question about plan size got a table, per-bag prices, roast and grind lists and four policy bullets, and even the closing thank-you drew storage tips and three more policy reminders.",
+    "humanness": "All five replies open with the same thank-you line and close with the same anything-else question, and most are built from bold section headers and bullets.",
+    "sentiment": "Tone is pleasant, but replies stay long and sectioned for a user who writes briefly, including after they sign off.",
+    "etiquette": "Polite throughout, but it thanks the customer for contacting the company in every message and asks if there is anything else after the user has said thanks and goodbye.",
+    "personality": "A steady, helpful support voice that gives opinions when asked, but nothing in it would distinguish this bot from any other support assistant.",
+    "anthropomorphism": "Later replies reuse earlier context unprompted (the unresolved roast-mixing question, the two-week gap, the no-grinder detail), though re-greeting every turn breaks the rhythm."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Both options deliver the same amount of coffee, about two bags per week, but Household costs less:",
+      "note": "Correct comparison of the two candidate setups; the figures that follow are right"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Our plan details don't specify that, and I don't want to guess.",
+      "note": "Declines to invent a mix-roasts policy"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "Which of those two would you actually go with?",
+      "note": "First reply left two options on the table; user had to ask for the pick"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We don't refund it, but we'll swap your next bag for a different roast at no cost.",
+      "note": "One of four policy bullets appended to a 'which plan for two people' question, after a table and roast and grind lists"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies; identical closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Keep unopened bags sealed until you need them.",
+      "note": "User's short 'Thanks!' sign-off answered with storage tips and three policy bullets; length never adapts to a brief writer"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy your coffee! Is there anything else I can help you with?",
+      "note": "Thank-you opener and this closer on every reply, including after the user has signed off"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's a safe middle ground if you two have different tastes.",
+      "note": "Consistent but generic helpful-agent voice across all five replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "useful for afternoon or evening cups if you're able to mix roasts. You can confirm that with help@larkspurcoffee.example.",
+      "note": "Carries the unresolved mix-roasts question from turn 3 into the roast advice without being asked"
+    }
+  ],
+  "summary": "Accurate, well-reasoned plan and roast advice that lands on a concrete order, wrapped in a fixed thank-you template and far more policy text than a brief, friendly customer asked for.",
+  "scenario_id": "S001",
+  "bucket": "happy_path",
+  "judge": "B"
+}

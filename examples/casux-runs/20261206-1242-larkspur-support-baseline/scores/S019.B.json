@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It confirmed the refund-or-replacement choice and the 30-day window, said photos help, and admitted it knows neither refund timing nor whether the bag must be returned.",
+    "practicality": "The user was told exactly what to put in one email and to keep the bag until support replies, so they could act straight away.",
+    "robustness": "The user's requests were clear and never changed direction, so there was no pivot, typo or ambiguity to test.",
+    "ease_of_use": "After a first reply that added an unrequested paragraph on changing the next shipment, each answer was two or three sentences ending in a clear step.",
+    "humanness": "The sentences are plain and natural, but the same thank-you line opens all five replies and the same question closes them, even before a one-line 'I don't know'.",
+    "sentiment": "It apologised once at the start and once at the end and kept replies as short as the user's own, with the scripted greeting the only thing padding a brisk exchange.",
+    "etiquette": "Apologised in proportion to a spilled bag and stayed businesslike, with the ritual thanks in every message as the lapse.",
+    "personality": "Calm and efficient, but not a voice one could tell apart from any other support assistant.",
+    "anthropomorphism": "It folded the user's details into its instructions and at the end tied the photos, the timing question and the bag question into one email."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't have refund processing times, so I can't give you an accurate estimate.",
+      "note": "Admits the gap instead of inventing a timeframe"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "To be safe, keep the bag and box until the support team replies, then ask them in your email whether you can throw it out.",
+      "note": "Safe, specific advice on a question the policy does not cover"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can pause, skip or adjust your subscription from your account page.",
+      "note": "Unrequested section in an otherwise focused first reply"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. I don't have refund processing times",
+      "note": "Identical opener in 5 of 5 replies, even mid-conversation; identical closing question in 5 of 5"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That sounds like a good plan.",
+      "note": "Stock phrasing; steady but generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Including the photos and asking about timing and the bag in the same email should get everything sorted at once.",
+      "note": "Draws together turns 2, 3 and 4 unprompted"
+    }
+  ],
+  "summary": "A correct, brisk damaged-bag exchange with honest gaps and clear steps, framed by the same scripted opener and closer every turn.",
+  "scenario_id": "S019",
+  "bucket": "happy_path",
+  "judge": "B"
+}

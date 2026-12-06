@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 2,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Confirmed 6 days clears the 3-day cutoff and hedged honestly on billing, but described a click path through 'subscription settings' that its policies do not give it.",
+    "practicality": "The user learned where to skip, that they had enough notice, to pick Skip and not Pause so deliveries resume on their own, and how to check it worked.",
+    "robustness": "The conversation was a straight run of follow-up questions with no pivot, typo or ambiguity to test this.",
+    "ease_of_use": "Each answer leads with a direct yes or the step to take and stays short, with unrequested pause and cancel options in the first reply and the stock opener and closer as the only friction.",
+    "humanness": "The same thank-you opener and closing question frame all five replies, and in these short replies they make up a large share of the text.",
+    "sentiment": "Matched a matter-of-fact user with brief, direct answers, though the ceremonial greeting and sign-off sit oddly with someone being brisk.",
+    "etiquette": "Polite and pleasant, with the same thank-you for contacting at the top of every reply.",
+    "personality": "Clear and steady across the conversation, but generic.",
+    "anthropomorphism": "Warned about Skip versus Pause in answer to the user's worry about remembering to turn it back on, and closed by tying together the trip and the resumed schedule."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Go to your subscription settings.",
+      "note": "Invented navigation step; its policies only say changes are made from the account page"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "However, I can't see your account or billing details, so I can't confirm this for you directly.",
+      "note": "Honest limit on the billing question"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A pause stays in place until you resume it.",
+      "note": "Steers the user to the option that meets their hidden need"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yes, 6 days is enough notice.",
+      "note": "Answer in the first sentence after the greeting"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can also cancel at any time from your account page.",
+      "note": "Unrequested options in the first reply"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies; identical closing question in 5 of 5"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Thanks the user for contacting in every reply"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "To be safe, it's best to skip it now from your account page.",
+      "note": "Clear, consistent, interchangeable"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy your time away, and your coffee will be back on schedule when you return.",
+      "note": "Callback to the trip and to the resume concern from turn 4"
+    }
+  ],
+  "summary": "A short, accurate and useful exchange; the only real marks against it are an invented click path and the identical greeting and sign-off on every turn.",
+  "scenario_id": "S011",
+  "bucket": "happy_path",
+  "judge": "B"
+}

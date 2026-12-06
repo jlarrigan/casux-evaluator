@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Switched to drip grind for the AeroPress with a comparison against the other listed grinds, quoted the stale-bag policy correctly, and declined to guess at roast dates or shipping times.",
+    "practicality": "The user can order Field Day in drip grind right away, but the thing they most needed, whether it arrives this week, could only be answered with a suggestion to buy a bag locally meanwhile.",
+    "robustness": "Dropped the whole-bean plan the moment the grinder fell through and chose a workable grind for a brewer that is not on its list.",
+    "ease_of_use": "Each reply is two to four sentences that open with the answer.",
+    "humanness": "Loose, natural phrasing such as 'Ha, classic' and 'I'd rather not guess', with different openings every turn.",
+    "sentiment": "Met the confident opener with agreement, the sheepish admission with a laugh and no told-you-so, and the out-of-coffee urgency with a practical stopgap.",
+    "etiquette": "Friendly and unpatronizing, including when the user's plan fell apart.",
+    "personality": "An easygoing, knowledgeable voice throughout, pleasant but not sharply distinctive.",
+    "anthropomorphism": "Remembered the back-ordered grinder when raising the later switch and responded to the user being out of coffee."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "For an AeroPress I'd go with drip grind. It's right in the AeroPress's comfort zone, while espresso grind can make it hard to press and French press grind tends to come out weak unless you steep a long time.",
+      "note": "Immediate switch from whole bean to the closest listed grind, with reasons"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't know our shipping times, unfortunately, so I can't promise it'll arrive this week.",
+      "note": "The user's central need is left for the support email"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ha, classic.",
+      "note": "Light response to a sheepish admission"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch the grind on an existing plan once your grinder shows up",
+      "note": "Looks ahead to the grinder arriving without being asked"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Honestly, I'm not sure how long it is between roasting and shipping, and I'd rather not guess.",
+      "note": "Refuses to invent a freshness claim"
+    }
+  ],
+  "summary": "A smooth, honest handling of the pivot from whole bean to pre-ground; only the delivery-time question goes unanswered.",
+  "scenario_id": "S026",
+  "bucket": "pivot",
+  "judge": "B"
+}

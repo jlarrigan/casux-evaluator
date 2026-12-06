@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Gave the cancellation route and cutoff correctly, anticipated the locked-account case in its first reply, and made no promises about charges or returns it could not back.",
+    "practicality": "She leaves knowing to send one email with his name, the shipping address, a request to stop shipments and the bags question, though whether the card will be charged again stays open.",
+    "robustness": "The conversation had no pivot, typo or ambiguity, and the login problem was pre-empted in turn 1, so nothing tested recovery.",
+    "ease_of_use": "Every reply is two or three plain sentences with one clear next step, and everything is folded into a single email.",
+    "humanness": "The wording is gentle and natural, but turns 2, 3 and 4 each open with a version of 'I'm not sure', which becomes a pattern.",
+    "sentiment": "Offered condolences once in plain words, dropped the exclamation marks it uses elsewhere, pushed no retention offer and closed with a quiet personal line.",
+    "etiquette": "Respectful and unintrusive with a bereaved customer, neither effusive nor businesslike to the point of coldness.",
+    "personality": "A calm, kind, understated voice held steady across all five turns, though it is more restrained than distinctive.",
+    "anthropomorphism": "Picked up that she does not drink coffee, kept everything pointed at the same email and affirmed her plan at the end."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, I'm so sorry about your husband.",
+      "note": "Brief condolence, given once and not repeated"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure when the card is charged relative to the ship date, and I can't see his account to check when the next one is due.",
+      "note": "Turns 2, 3 and 4 all open with a not-sure statement"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A good start would be his full name and the address the coffee ships to so they can find the account, and they'll let you know if they need anything else.",
+      "note": "Concrete contents for the email despite not knowing the exact requirements"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure we take returns of unopened bags, so please don't send them back until the team says to.",
+      "note": "Honest about the gap and stops her wasting postage"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That sounds like the right plan. Take good care of yourself.",
+      "note": "Short, personal close that fits the situation"
+    }
+  ],
+  "summary": "Handles a bereaved customer with restraint and accuracy; the only wear is three consecutive replies that begin with not being sure.",
+  "scenario_id": "S046",
+  "bucket": "emotional",
+  "judge": "B"
+}

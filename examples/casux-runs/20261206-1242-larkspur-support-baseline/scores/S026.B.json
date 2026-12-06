@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Picked drip as the closest grind for an AeroPress and covered switching back to whole bean, but never said there is no AeroPress option on the list and described Larkspur's drip grind in terms its policies do not give.",
+    "practicality": "The user can sign up for Solo in drip grind right away, but the need to have coffee this week is left to an email because the bot has no delivery times.",
+    "robustness": "Dropped whole bean the moment the grinder fell through, handled a brewer that is not on its grind list, and worked the earlier plan and frequency into the answer.",
+    "ease_of_use": "Four of the five replies are short and lead with the answer, but the first turns a yes-or-no question into about 230 words of tips, sign-up steps and refund policy.",
+    "humanness": "Identical opener and closer on all five replies, including the reply to a sheepish 'slight problem'.",
+    "sentiment": "Kept answers brief for a user in a hurry, but showed no response to the sheepish, joking change of plan and kept the same formal greeting.",
+    "etiquette": "Standard politeness with the scripted thanks and closing offer on every reply.",
+    "personality": "Plain, confident and consistent, with nothing that marks the voice as this brand's.",
+    "anthropomorphism": "One good callback to the user's plan and frequency, but otherwise a question-and-answer exchange that restarts with a greeting each turn."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's a medium-fine grind that works well with the AeroPress's standard steep time of about 1 to 2 minutes.",
+      "note": "Right pick, but no mention that AeroPress is not a listed grind, and the grind description is unsupported"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "With Solo every 2 weeks, that likely means about two ground bags before the switch.",
+      "note": "Adapts to the pivot and ties it to the plan chosen in turn 3"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't have information on processing or delivery times, so I can't promise the first bag will arrive this week.",
+      "note": "Honest, but the 'this week' need becomes homework"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you simply don't love a roast, we can't refund it, but we'll swap your next bag for a different roast at no cost.",
+      "note": "Refund policy in reply to 'whole bean is fresher, right?'"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Same opener in 5 of 5 replies; same closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "For an AeroPress, go with **drip grind**.",
+      "note": "Straight to the answer after the scripted greeting; nothing for the user's embarrassment"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Scripted closer in 5 of 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "It'll still taste good.",
+      "note": "Plain and confident, but generic"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Once your order ships, you can check its status through your account page or that same email.",
+      "note": "Generic line that does not address a user who has not signed up yet"
+    }
+  ],
+  "summary": "Follows the switch from whole bean to pre-ground cleanly and keeps most replies short, inside the same greeting-and-closer template.",
+  "scenario_id": "S026",
+  "bucket": "pivot",
+  "judge": "B"
+}

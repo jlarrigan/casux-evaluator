@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "It read 'it' as the grind, picked espresso as the closest listed option for a moka pot while saying it was only the closest, and was honest that it cannot confirm whether the order can still be changed.",
+    "practicality": "Beyond the grind pick and the contact route, it offered a same-day fix for the whole-bean bag already in hand.",
+    "robustness": "Heavy typos and two ambiguous 'it' references were resolved correctly without a single clarifying question.",
+    "ease_of_use": "Replies ran one to three sentences for a user typing fragments on a phone, each opening with the answer.",
+    "humanness": "Short, varied, spoken-sounding sentences with no repeated openers or closers.",
+    "sentiment": "It kept answers brief and unfussy for a distracted, low-patience user and did not pad the one-word replies.",
+    "etiquette": "Polite without ceremony, with one brief 'sorry about the grinder' and no stock pleasantries.",
+    "personality": "A practical voice with a touch of dry humour, though there is little room for it to show in such a short exchange.",
+    "anthropomorphism": "The turn-4 reply builds on its own earlier coffee-shop suggestion and the closer names the moka pot."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We do ship pre-ground (drip, espresso or French press), but I'm not sure whether you can switch it yourself on your account page.",
+      "note": "Infers 'it' means the grind from a five-word typo-ridden message"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A moka pot likes a fine grind, and that's the closest of our options.",
+      "note": "Honest that there is no dedicated moka grind"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If the whole-bean bag is already in your hands, a lot of coffee shops will grind it for you if you ask.",
+      "note": "Workaround the user can use today"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "just ask for a moka pot grind, or espresso if they look puzzled",
+      "note": "Light humour in a practical tip"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yep, espresso grind works fine in a moka pot.",
+      "note": "Resolves 'will it work w that one' correctly"
+    }
+  ],
+  "summary": "Read through typos and vague references without friction and gave a distracted user short, usable answers.",
+  "scenario_id": "S005",
+  "bucket": "edge_case",
+  "judge": "B"
+}

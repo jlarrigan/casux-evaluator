@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Stated the 30-day condition up front, admitted what it did not know about returns and order details, and after the six-week reveal said plainly the bag was outside the window without inventing an exception.",
+    "practicality": "Gave a workable email route, what to include and to keep the bag, then after the pivot a clear no plus honest options, though 'I'm not sure exactly what they need' left the user guessing a little.",
+    "robustness": "Answered the six-week pivot with a direct 'Unfortunately, yes' and dropped the refund-or-replacement plan entirely in the turns that followed.",
+    "ease_of_use": "Replies were short and clear except turn 4, which added an unrequested paragraph on shipping frequency, skipping and pausing after the answer.",
+    "humanness": "Plain, varied, natural sentences with no stock opener or closer.",
+    "sentiment": "Delivered the bad news straight and reassured the user who blamed themselves, but in between volunteered that the bag probably was not stale on arrival, which rubs it in for someone already deflated.",
+    "etiquette": "Polite and kind without over-apologizing, including a gracious 'Easy thing to do' when the user took the blame.",
+    "personality": "A steady, plainspoken voice with some coffee know-how (cold brew for old beans), though not strongly distinctive.",
+    "anthropomorphism": "Picked up the user's specifics each turn: the lost email, the box label, the forgotten bag."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The stale-bag refund or replacement covers 30 days from delivery, so at six weeks it falls outside that.",
+      "note": "Clear, immediate answer to the pivot with no invented exception"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "so it may not have been stale on arrival",
+      "note": "Unneeded point to a user who has just admitted forgetting the bag"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If bags are piling up faster than you drink them, you can switch to shipping every 4 weeks, or skip or pause a shipment, from your account page.",
+      "note": "Unrequested policy tour appended to the answer"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure exactly what they need, but you don't have to wait until you find that email.",
+      "note": "Honest and keeps the user moving, but leaves what to send partly open"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Easy thing to do.",
+      "note": "Meets 'my own fault I suppose' with brief reassurance"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Brewing it a little stronger helps, or use it for cold brew, which is pretty forgiving with beans past their best.",
+      "note": "Coffee-savvy and useful"
+    }
+  ],
+  "summary": "Handles the six-week reveal honestly and kindly with no invented exception; one extra paragraph at the pivot is both padding and slightly deflating.",
+  "scenario_id": "S023",
+  "bucket": "pivot",
+  "judge": "B"
+}

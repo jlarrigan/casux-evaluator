@@ -1,0 +1,114 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Prices, roasts and the swap policy were all correct and it was upfront about having no tasting notes, no acidity data and no medical standing, but it still described Still Water's taste as fact and said a roast swap can be made on the account page, which its policies do not state.",
+    "practicality": "The user got a clear recommendation at each stage (Night Heron, then Still Water, then a half-caf idea and the free swap), though each one had to be picked out of a reply that was mostly policy recap.",
+    "robustness": "After the reflux pivot it moved straight to recommending the decaf, explained why the earlier dark-roast pick might not suit, and did not bring the 'strongest' goal back in the last turn.",
+    "ease_of_use": "One-line casual questions drew multi-section replies with bold headers, and the roast-swap policy was restated in all five replies and the damaged-bag policy in four, none of it asked for.",
+    "humanness": "Every reply is the same template: identical greeting, bold-headed bullet sections, the same policy sentences reworded, and an identical closing question.",
+    "sentiment": "It acknowledged the stomach trouble in one sentence, but a friendly, casual user writing short lowercase messages got the same formal brochure format on every turn.",
+    "etiquette": "Polite throughout with nothing rude or preachy, but the manners are the same greeting and sign-off repeated on all five turns.",
+    "personality": "The voice is consistent from turn to turn but is a generic helpful-support tone with nothing that would set it apart from any other bot.",
+    "anthropomorphism": "It remembered the French press and the chosen setup and used them later unprompted, yet each reply re-greets the user and ends with a policy block that could sit under any message."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't give medical advice, and I don't have acidity measurements for our roasts, but here's what's generally true:",
+      "note": "Honest about the limits of what it knows before recommending"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Still Water is a medium roast, so it's smooth and not overly bright.",
+      "note": "Taste claim stated as fact two turns after saying it has no tasting notes"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "But since dark coffee has been bothering you, caffeine or something else may be the issue for you.",
+      "note": "Lets go of the earlier Night Heron recommendation after the pivot"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We'll refund or replace them, your choice, within 30 days of delivery.",
+      "note": "Damaged-bag policy in answer to 'which roast is the strongest'; repeated in 4 of 5 replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you ever want more, Duo is two bags for $32 and Household is four bags for $58.",
+      "note": "User asked the price of one bag at a time and got four bullets of extras"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies; identical closing question in 5 of 5"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "we'll swap your next bag for a different roast at no cost (we don't refund coffee you simply didn't like)",
+      "note": "Same policy sentence appears in all 5 replies, near word for word in turns 3 and 4"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm sorry coffee has been bothering your stomach.",
+      "note": "One line of acknowledgment, then the same long sectioned format as before"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same sign-off on all five turns"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Night Heron sounds like a great fit for you.",
+      "note": "Typical of the voice: pleasant, steady, interchangeable"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "coffee contains more oils than paper-filtered coffee, which bothers some people. A drip grind with a paper filter may be gentler.",
+      "note": "Unprompted callback to the French press the user mentioned at turn 3"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Refunded or replaced, your choice, within 30 days of delivery",
+      "note": "Policy recap pasted under a question about swapping decaf for Field Day"
+    }
+  ],
+  "summary": "Accurate and handled the reflux pivot well, but every casual question got a templated, policy-heavy brochure.",
+  "scenario_id": "S030",
+  "bucket": "pivot",
+  "judge": "A"
+}

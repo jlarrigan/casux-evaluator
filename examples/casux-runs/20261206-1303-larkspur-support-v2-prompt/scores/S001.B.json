@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Plan, price-per-bag and cup arithmetic were all correct and it admitted not knowing whether roasts can be mixed, but its first recommendation guessed at consumption and came up short once the user gave the real figure.",
+    "practicality": "The user left with a plan, a frequency, a roast and a grind, each tied to their own household.",
+    "robustness": "When the user challenged the first recommendation with real numbers it reversed itself at once and moved to Household without defending the earlier answer.",
+    "ease_of_use": "Every reply led with the answer and stayed short, with working shown only when the user asked whether two bags was actually enough.",
+    "humanness": "Openers and closers differ in every turn and the phrasing is plain and unforced, with no template lines.",
+    "sentiment": "It matched a friendly, practical user with friendly, practical replies and a light sign-off.",
+    "etiquette": "Polite throughout without any filler thanks or stock pleasantries.",
+    "personality": "A steady, coffee-literate voice that explains why a medium roast suits a French press, though not strongly distinctive.",
+    "anthropomorphism": "Later replies reuse the partner's dislike of dark roast and the French press without being prompted."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "if you each have a cup or two a day, Duo every 2 weeks is a good place to start",
+      "note": "Guessed consumption instead of asking; by its own turn-2 figures this runs short at two cups each"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure whether you can mix roasts within one Household shipment.",
+      "note": "Admits a gap instead of inventing an answer"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That's more than you'd drink, but it's cheaper than Duo every week for the same four bags.",
+      "note": "Revises its own recommendation with correct price comparison"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "without the smoky bitterness your partner is trying to avoid",
+      "note": "Ties the roast pick to the partner's stated dislike"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy your first press, and feel free to come back if you want to try something different.",
+      "note": "Short sign-off specific to this customer"
+    }
+  ],
+  "summary": "Accurate, short and personal; the only slip was a first recommendation built on a guessed cup count that had to be revised a turn later.",
+  "scenario_id": "S001",
+  "bucket": "happy_path",
+  "judge": "B"
+}

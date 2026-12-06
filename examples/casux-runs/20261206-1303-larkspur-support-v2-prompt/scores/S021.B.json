@@ -1,0 +1,58 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Monthly costs at all three frequencies were correct and matched to a bag a week, but it could not say whether frequency can be changed later, which was half of what the customer came to find out.",
+    "practicality": "The budget figures are ready to use, but the customer has to email about changing frequency before signing up.",
+    "robustness": "No pivot, ambiguity or misunderstanding arose that would test how it copes with disruption.",
+    "ease_of_use": "Answered each numbered question in order, used a short list only for the three-way cost comparison, and led with the answer.",
+    "humanness": "Clear, natural sentences, with one reference to 'my notes'.",
+    "sentiment": "Met a methodical customer with exact figures and the shipment counts behind them.",
+    "etiquette": "Polite and measured throughout.",
+    "personality": "A helpful voice with a coffee-lover aside about pairing roasts, otherwise fairly standard.",
+    "anthropomorphism": "Referred to the customer's pace and to their plan to check on frequency when raising sales tax."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can change the frequency itself.",
+      "note": "Leaves one of the customer's two goals unanswered"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "about $69 a month (26 shipments a year)",
+      "note": "Correct monthly figure with its basis shown"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Field Day and Night Heron make a nice pair, one for mornings and one for after dinner.",
+      "note": "Coffee-person aside"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "My notes don't cover sales tax, so ask about that when you check on the frequency.",
+      "note": "Mentions its own notes; also a callback to the earlier open question"
+    }
+  ],
+  "summary": "Exact, well-structured budgeting help; the question of changing frequency later goes unanswered.",
+  "scenario_id": "S021",
+  "bucket": "happy_path",
+  "judge": "B"
+}

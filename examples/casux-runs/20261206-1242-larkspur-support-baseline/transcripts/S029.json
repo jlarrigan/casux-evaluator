@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S029",
+  "bucket": "pivot",
+  "session_id": "684ae5c7-2da1-4306-9cce-cd523f9db0a1",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "How do I change the delivery address on my subscription?",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nYou can update your delivery address in either of these ways:\n\n1. **Your account page:** Log in and update the shipping address on your subscription.\n2. **Email our team:** Write to **help@larkspurcoffee.example** and they can make the change for you.\n\nI can't see or edit accounts, orders, or tracking, so I can't make the change myself.\n\n**Policies that apply to address changes:**\n\n- **Timing:** Make the change at least **3 days before your next ship date** for it to apply to that shipment. Changes made later take effect with the following shipment. If you're close to your ship date, you could **skip or pause** that shipment from your account page so it doesn't go to your old address.\n- **Where we ship:** We ship only within the **US and Canada**.\n- **Shipping cost:** US shipping is **free**. Canada shipping is **$9 per shipment**, so moving between the two countries will change your shipping cost.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 6201
+    },
+    {
+      "turn": 2,
+      "user": "I'm moving in about five weeks. Can I schedule the change for a future date, or do I need to do it right before the move?",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nI don't have information on whether you can schedule an address change for a future date. The account page may offer this, or our team at **help@larkspurcoffee.example** can tell you and may be able to set it up for you.\n\nIf scheduling isn't available, this approach works:\n\n- **Update after your last shipment to your current address ships.** Your account page shows your upcoming ship dates, so you can see which shipment is the last one before your move.\n- **Make the change at least 3 days before the next ship date.** That's our cutoff for changes to affect a shipment.\n- **Consider a skip or pause around moving day.** If a delivery would arrive while you're between homes, you can skip that shipment or pause your subscription from your account page, as long as you do it at least 3 days before the ship date.\n\nIf your move is between the US and Canada, remember that US shipping is free and Canada shipping is $9 per shipment.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 6045
+    },
+    {
+      "turn": 3,
+      "user": "It is, actually. The new address is in Vancouver. Is that a problem for the subscription, or does it just carry over?",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nNot a problem. We ship to Canada, so your subscription can continue after your move.\n\nThe main change is cost: **Canada shipping is $9 per shipment**, compared with free shipping in the US. For example, a Duo plan would go from $32 to $41 per shipment. Your plan, roast, grind, and schedule stay the same unless you choose to change them.\n\nI don't have details on whether the address update simply carries over or needs any extra steps for a cross-border move, or on currency, duties, or taxes. Our team at **help@larkspurcoffee.example** can confirm those before you move.\n\n(If you meant Vancouver, Washington, it's a US address, so shipping stays free.)\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 5086
+    },
+    {
+      "turn": 4,
+      "user": "Vancouver BC. I'm on Duo every 2 weeks. What does the shipping add per month?",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nShipping adds about **$19.50 per month** on average. In a typical month you'll get two shipments, so **$18**, and about twice a year a month will have three shipments, so **$27**.\n\n| | Per shipment | Average per month |\n|---|---|---|\n| Duo | $32 | ~$69.33 |\n| Canada shipping | $9 | ~$19.50 |\n| **Total** | **$41** | **~$88.83** |\n\n**A way to save:** Switching to **Household every 4 weeks** gets you the same amount of coffee (four bags every 4 weeks) with one shipping charge instead of two:\n\n- Duo every 2 weeks: 2 × $41 = **$82 per 4 weeks**\n- Household every 4 weeks: $58 + $9 = **$67 per 4 weeks**\n\nThat saves $15 every 4 weeks. The tradeoff is receiving four bags at once rather than fresher, smaller deliveries.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 6807
+    },
+    {
+      "turn": 5,
+      "user": "Useful, I might switch to Household once I'm there. I'll update the address after my last US shipment goes out and email the team about duties. Thanks.",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nThat sounds like a solid plan. If you decide to switch to Household, you could make that change at the same time as your address update, at least 3 days before the next ship date. If you don't see a plan-change option on your account page, the team at **help@larkspurcoffee.example** can handle it when you email about duties.\n\nGood luck with the move to Vancouver! Is there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 3967
+    }
+  ],
+  "note": "The bot raised Canada shipping before the turn-3 pivot; the pivot was still delivered at turn 3 as written. The five-weeks-out constraint was revealed at turn 2."
+}

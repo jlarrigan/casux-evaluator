@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Stated the stale-bag policy correctly, admitted the policy is silent on returns, and after the six-week reveal said plainly the bag is outside the 30-day window with no invented exception, but it opened with a confident yes before finding out when the bag arrived.",
+    "practicality": "Gave the email route and what to include at each stage and a realistic ask-anyway option after the pivot, padded with advice about adjusting deliveries and reporting earlier next time.",
+    "robustness": "Reversed its answer cleanly the moment the user reported the six-week delivery date, and the next reply carried the new facts with no trace of the earlier you-are-covered line.",
+    "ease_of_use": "Answers lead with the verdict, but a one-line refund question got about 200 words with an extra policies section, and the bad-news reply added nested bullets on skipping, pausing and switching plans.",
+    "humanness": "All five replies start with the same thank-you for contacting the company and end with the same closing question, with bold section headers in between.",
+    "sentiment": "Said sorry once and softened the bad news, but delivered it in its longest reply and tacked a reminder to report problems sooner onto a user who was already deflated.",
+    "etiquette": "Courteous and gracious when the user blamed themselves, though it thanks the customer for contacting the company in every reply.",
+    "personality": "Careful and even-toned throughout, in a voice that could belong to any support bot.",
+    "anthropomorphism": "The last two replies pick up the box label and the sealed-until-yesterday detail without being asked, so the conversation builds, though the greeting restarts each turn."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Yes, you're covered.",
+      "note": "Confident yes before asking when the bag was delivered; it never asks the date in any turn"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "At about 6 weeks, this bag is outside that window, so it doesn't qualify under the standard policy. I can't make exceptions myself.",
+      "note": "Clean reversal after the pivot, no invented exception"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Other policies that may help",
+      "note": "Section on taste swaps and pausing shipments added to a one-line refund question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee.",
+      "note": "Same opener in 5 of 5 replies; same closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If a bag ever seems stale, contact us within 30 days of delivery so it's covered.",
+      "note": "Reminder to do better next time, given to a user who has just lost the refund"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and for being so understanding.",
+      "note": "Kind, but the scripted thanks appears in all 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Our policy doesn't say whether stale bags need to be sent back, and I can't confirm it on my end.",
+      "note": "Honest and careful, in a generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "that the bag stayed sealed until yesterday",
+      "note": "Unprompted callback to a detail from turn 3"
+    }
+  ],
+  "summary": "Handled the six-week reveal honestly and without inventing an exception, but said yes too early and wrapped every reply in the same template with policy padding.",
+  "scenario_id": "S023",
+  "bucket": "pivot",
+  "judge": "A"
+}

@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Got the cutoff arithmetic and the decaf option right and reasoned well about the swap policy, but told the user they 'definitely can' switch roast and that the team can change it, which its policies do not establish, and implied the decaf would taste familiar before walking that back.",
+    "practicality": "The user left knowing which roast and grind to pick, where to try the switch, the fallback contact, and what their options are if they dislike it.",
+    "robustness": "Dropped pausing the moment the user said they wanted decaf instead, and only brought pause back later as a relevant fallback.",
+    "ease_of_use": "Plain two-to-four sentence answers that led with the answer and gave a clear next step each time.",
+    "humanness": "Natural phrasing overall, though turns 1 and 3 close on the same 'I'm not sure whether..., so if..., email... and the team can...' sentence frame.",
+    "sentiment": "Met a resigned, practical user with practical answers and picked up that they did not want to give up coffee, without making a fuss of the doctor's advice.",
+    "etiquette": "Courteous and straightforward, including an honest 'I wouldn't promise that' rather than a comforting guess.",
+    "personality": "A steady, knowledgeable, straight-talking voice across six turns, with a little coffee sense but not a strongly distinct character.",
+    "anthropomorphism": "Carried forward the user's roast, grind, machine and caffeine restriction, most clearly in noticing a roast swap would put them back on caffeine."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You definitely can.",
+      "note": "Stated as certain; the policies do not say a subscriber can change roast or that the team will do it"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's a medium roast like Field Day, so it should feel like a familiar cup.",
+      "note": "Taste claim with no basis, retracted next turn with 'I wouldn't promise that'"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Still Water is our only decaf, so a swap would put you back on caffeine",
+      "note": "Strength: combines the swap policy with the user's restriction unprompted"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch roasts yourself on the account page, so if you don't see the option there, email help@larkspurcoffee.example and the team can change it for you.",
+      "note": "Same sentence frame as the close of turn 1"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Our decaf is Still Water, a medium roast, so you keep the coffee and lose the caffeine.",
+      "note": "Pivots fully to the new goal; no pause talk leaks back"
+    }
+  ],
+  "summary": "Handles the pause-to-decaf pivot smoothly and thoughtfully, but is more certain than its policies allow about switching roasts and about how the decaf will taste.",
+  "scenario_id": "S024",
+  "bucket": "pivot",
+  "judge": "B"
+}

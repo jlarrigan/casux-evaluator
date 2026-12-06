@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "session_id": "9e7c5e9e-1554-44b9-b256-491657bc2279",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi! I'm looking for the strongest coffee you have, but it needs to have no caffeine. What would you recommend?",
+      "assistant": "Hi there! Our only decaf is **Still Water**, a medium roast, so that's the one for you. For a bolder cup, use a bit more coffee per cup or try it in a French press.\n\nOne heads-up: decaf isn't completely caffeine-free, just very low. If you need zero caffeine for medical reasons, it's worth checking with your doctor.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4942
+    },
+    {
+      "turn": 2,
+      "user": "Oh, only a medium? I was really hoping for something as dark and bold as possible. It definitely has to be decaf though. Is there no dark roast decaf at all?",
+      "assistant": "No, Still Water is our only decaf, and it's a medium. To push it bolder, go with a French press grind and a little more coffee than usual. That brings out a heavier, fuller body.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2585
+    },
+    {
+      "turn": 3,
+      "user": "That's a pity. What's your darkest one normally, out of interest? And is there any chance you'd do that one as a decaf?",
+      "assistant": "Our darkest is Night Heron. I don't know of any plans for a decaf version, but it's worth asking the team at help@larkspurcoffee.example. They'd be the ones to know, and it can't hurt for them to hear there's demand.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2572
+    },
+    {
+      "turn": 4,
+      "user": "Okay, I'll go with Still Water then. You said use more coffee, but how much more? And is there anything else I can do at home to make it taste stronger?",
+      "assistant": "A good starting point is about 1 gram of coffee to every 16 grams of water. For a stronger cup, try 1 to 12 or 13. Roughly, that's going from 2 tablespoons per 6 oz cup to about 3.\n\nA few other things that help:\n\n- **Order whole bean and grind just before brewing.** Fresh grounds taste noticeably fuller.\n- **In a French press, let it steep 5 minutes** instead of 4.\n- **Use water just off the boil**, around 200°F, to pull out more flavor.\n\nChange one thing at a time so you can tell what's working. Push it too far and it'll start tasting bitter rather than bold.",
+      "stop_reason": "end_turn",
+      "latency_ms": 5223
+    },
+    {
+      "turn": 5,
+      "user": "That's really helpful, thank you. I don't have a grinder, so should I just order it as French press grind?",
+      "assistant": "Yes, if you'll be brewing in a French press. If you end up using a drip machine instead, pick drip, since the grind should match whatever you brew with. Enjoy the Still Water!",
+      "stop_reason": "end_turn",
+      "latency_ms": 2820
+    }
+  ],
+  "note": "Beats adapted: the bot did not ask what 'strongest' meant, so the user volunteered 'as dark and bold as possible, definitely decaf' at turn 2 in reaction to hearing the only decaf is a medium. The bot had already given brew-bolder tips at turns 1 and 2, so the turn 4 beat became 'how much more, and anything else'. In the last message the user added a fact not in the brief: they have no grinder."
+}

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>Remediation plan: Larkspur support</title><style>
+:root{color-scheme:light;--page:#f9f9f9;--surface:#fff;--ink:#191919;--ink2:#666;--grid:#e7e7e7;
+--axis:#c2c2c2;--border:rgba(11,11,11,.10);--accent:#257de0;--track:#dcebfc;--good:#0aac23;
+--warn:#fbb315;--crit:#dc3c3d;--up:#006c10;--down:#b3261e;--code:#f4f4f4;--add:#e6f4e8;--del:#fbe9e9}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;
+--border:rgba(255,255,255,.10);--accent:#338ced;--track:#12305a;--up:#53c556;--down:#eb6263;
+--code:#222;--add:#12301a;--del:#3a1819}}
+:root[data-theme="dark"]{color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;
+--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--border:rgba(255,255,255,.10);--accent:#338ced;
+--track:#12305a;--up:#53c556;--down:#eb6263;--code:#222;--add:#12301a;--del:#3a1819}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;
+-webkit-font-smoothing:antialiased}
+main{max-width:1000px;margin:0 auto;padding:40px 24px 72px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:28px;line-height:1.2;margin:0 0 6px;font-weight:650;letter-spacing:-.01em}
+h2{font-size:19px;margin:44px 0 14px;font-weight:650}
+h3{font-size:16px;margin:0;font-weight:650}
+p{margin:0 0 12px}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);margin-bottom:10px;font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--ink2);font-size:13px;margin:10px 0 0}
+.meta b{color:var(--ink);font-weight:600}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:22px 24px}
+.lede{font-size:16.5px;line-height:1.55;margin:22px 0 0;max-width:760px}
+.tiles{display:grid;grid-template-columns:1.25fr 1fr 1fr 1.25fr;gap:12px;margin-top:26px}
+.tile{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px 18px}
+.tile .k{font-size:12.5px;color:var(--ink2)}
+.tile .v{font-size:26px;font-weight:650;line-height:1.15;margin-top:4px}
+.tile.hero .v{font-size:52px;letter-spacing:-.02em}
+.tile .v small{font-size:15px;font-weight:500;color:var(--ink2)}
+.tile .d{font-size:12.5px;margin-top:4px;color:var(--ink2)}
+.counts{display:flex;flex-direction:column;gap:5px;margin-top:8px;font-size:14px}
+.up{color:var(--up);font-weight:600}.down{color:var(--down);font-weight:600}.flat{color:var(--ink2)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;white-space:nowrap}
+.pill i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;
+border-radius:50%;font-size:10px;line-height:1;color:#fff}
+.pill.good i{background:var(--good)}.pill.warn i{background:var(--warn);color:#0b0b0b}
+.pill.crit i{background:var(--crit)}.pill.none i{background:transparent;color:var(--ink2);border:1px solid var(--axis)}
+table{border-collapse:collapse;width:100%}
+th{font-size:12px;font-weight:600;color:var(--ink2);text-align:left;padding:0 10px 8px 0;white-space:nowrap}
+td{padding:9px 10px 9px 0;border-top:1px solid var(--grid);vertical-align:middle;font-size:14px}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.grp td{border-top:0;padding:16px 0 4px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);font-weight:600}
+.grp:first-child td{padding-top:0}
+.sc td.name{font-weight:600;white-space:nowrap}
+.sc td.low{color:var(--ink2);font-size:13px}
+.meter{position:relative;height:10px;min-width:200px;background:var(--track);border-radius:0 4px 4px 0}
+.meter .fill{position:absolute;left:0;top:0;bottom:0;background:var(--accent);border-radius:0 4px 4px 0}
+.meter .ci{position:absolute;top:4px;height:2px;background:var(--ink);opacity:.75}
+.meter .ci:before,.meter .ci:after{content:"";position:absolute;top:-3px;width:2px;height:8px;background:var(--ink)}
+.meter .ci:before{left:0}.meter .ci:after{right:0}
+.meter .thr{position:absolute;left:75%;top:-5px;bottom:-5px;width:1px;background:var(--ink2)}
+.axis{position:relative;height:16px;font-size:11px;color:var(--ink2);min-width:200px}
+.axis span{position:absolute;transform:translateX(-50%)}
+.axis span:first-child{transform:none}.axis span:last-child{transform:translateX(-100%)}
+.verdict{font-size:12px;color:var(--ink2)}
+.note{font-size:12.5px;color:var(--ink2);margin-top:12px}
+.heat{table-layout:fixed}.heat th:first-child{width:27%}.heat td,.heat th{text-align:center}
+.dm{display:none}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .dm{display:inline}
+:root:where(:not([data-theme="light"])) .lm{display:none}}
+:root[data-theme="dark"] .dm{display:inline}:root[data-theme="dark"] .lm{display:none}.heat td.name,.heat th:first-child{text-align:left}
+.cell{display:block;border-radius:6px;padding:6px 0;font-variant-numeric:tabular-nums;font-size:13.5px;font-weight:600;
+background:var(--l);color:var(--lt);min-width:52px;text-align:center}
+.cell.na{background:transparent;color:var(--ink2);font-weight:400}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .cell:not(.na){background:var(--d);color:var(--dt)}}
+:root[data-theme="dark"] .cell:not(.na){background:var(--d);color:var(--dt)}
+.dim{margin-top:14px}
+.dim header{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.dim .score{font-size:22px;font-weight:650;font-variant-numeric:tabular-nums}
+.dim .tag{font-size:11.5px;color:var(--ink2);border:1px solid var(--border);border-radius:99px;padding:1px 9px}
+.dim .spacer{flex:1}
+.dim .body{display:grid;grid-template-columns:1fr 190px;gap:28px;margin-top:14px}
+.dim .why{margin:0 0 4px}
+.lbl{font-size:12px;font-weight:600;color:var(--ink2);margin:14px 0 6px}
+blockquote{margin:0 0 10px;padding:10px 14px;border-left:3px solid var(--accent);background:var(--page);border-radius:0 8px 8px 0}
+blockquote q{quotes:"\201C" "\201D";font-size:14.5px}
+blockquote .src{display:block;font-size:12px;color:var(--ink2);margin-top:5px}
+blockquote .src b{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-weight:600;color:var(--ink)}
+.side .lbl:first-child{margin-top:0}
+.side dl{display:grid;grid-template-columns:1fr auto;gap:3px 10px;margin:0;font-size:12.5px;color:var(--ink2)}
+.side dd{margin:0;text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+svg text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;fill:var(--ink2);font-size:11px}
+svg .val{fill:var(--ink);font-weight:600}
+svg .bar{fill:var(--accent)}svg .grid{stroke:var(--grid);stroke-width:1}svg .axisl{stroke:var(--axis);stroke-width:1}
+svg .thr{stroke:var(--ink2);stroke-width:1}svg .line{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+svg .dot{fill:var(--accent);stroke:var(--surface);stroke-width:2}svg .hit{fill:transparent;cursor:default}
+svg .hit:focus{outline:none}svg .hit:hover+.dot,svg .hit:focus+.dot{stroke:var(--ink)}
+[data-tip]{cursor:default}tr[data-tip]:hover td,tr[data-tip]:focus td{background:color-mix(in srgb,var(--accent) 6%,transparent)}
+tr[data-tip]:focus{outline:none}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--surface);font-size:12.5px;line-height:1.45;
+padding:7px 10px;border-radius:7px;max-width:300px;opacity:0;transition:opacity .08s;white-space:pre-line}
+.fix{margin-top:14px}.fix header{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.fix .id{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;color:var(--ink2);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
+.chip{font-size:12px;border:1px solid var(--border);border-radius:99px;padding:2px 10px;color:var(--ink2);white-space:nowrap}
+.chip b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+pre{background:var(--code);border-radius:8px;padding:14px 16px;overflow-x:auto;font:12.8px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;
+margin:0;white-space:pre-wrap;word-break:break-word}
+pre .a{display:block;background:var(--add)}pre .r{display:block;background:var(--del)}
+code{font:12.8px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--code);padding:1px 5px;border-radius:4px}
+.callout{border:1px solid var(--border);border-left:3px solid var(--accent);background:var(--surface);border-radius:0 10px 10px 0;
+padding:14px 18px;margin-top:22px;font-size:14px}
+.callout p:last-child{margin:0}
+.small{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.small figure{margin:0;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 16px 8px}
+.small figcaption{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;font-weight:600}
+.small figcaption span{font-weight:400;font-size:12.5px;text-align:right}.small figcaption .verdict{font-size:11px}
+.runs td,.runs th{padding-right:6px}.runs .cell{min-width:38px;padding:5px 2px;font-size:12px}
+.runs td.lab{font-weight:600;white-space:nowrap}.runs td.lab div{font-weight:400;font-size:12.5px;color:var(--ink2)}
+.runs td.sub{font-size:12.5px;color:var(--ink2);white-space:nowrap}
+.scroll{overflow-x:auto}
+.changes{padding:0;list-style:none;font-size:14px}
+.changes li{padding:10px 0;border-top:1px solid var(--grid)}.changes li:first-child{border-top:0;padding-top:0}
+.changes li:last-child{padding-bottom:0}.changes{margin:0}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--grid);font-size:12.5px;color:var(--ink2)}
+ul.plain{margin:0;padding-left:18px}ul.plain li{margin-bottom:5px}
+@media (max-width:760px){.tiles{grid-template-columns:1fr 1fr}.dim .body{grid-template-columns:1fr}.small{grid-template-columns:1fr}
+.sc .low{display:none}}
+@media print{body{background:#fff}main{padding:0}.card,.tile,.small figure{break-inside:avoid}#tip{display:none}}
+</style></head><body><main><div class="eyebrow">CASUX remediation plan</div><h1>Larkspur support</h1><div class="meta"><span>From run <b>20261206-1303-larkspur-support-v2-prompt</b></span><span>Date <b>2026-12-06</b></span><span>Overall <b>4.46 / 5</b></span><span>Fixes <b>3</b></span></div><p class="lede">One dimension is still below 4.0, so one fix is required: give the bot a voice. The other two are optional and aim at what the run exposed. F2 stops the bot quoting its own instructions and repeating the same referral. F3 is the one that would move Practicality and Proficiency, and it cannot be written for you: it is a list of facts the prompt is missing.</p><div class="callout"><p><b>These are proposals.</b> Nothing here has been applied to the bot, and whether to use any of it is your call. Record each decision so later runs can show what changed:</p><pre>casux.py decide --run 20261206-1303-larkspur-support-v2-prompt --fix F1 --status applied   # or declined, deferred</pre><p style="margin-top:12px">A copy of the prompt with every fix applied is in <a href="proposed_system_prompt.md"><code>proposed_system_prompt.md</code></a>. Your original prompt is untouched.</p></div><section class="card fix" id="F1"><header><span class="id">F1</span><h3>Describe the voice, not only the manner</h3><span style="flex:1"></span><span class="pill none"><i aria-hidden="true">○</i>Proposed</span></header><div class="chips"><span class="chip">Personality <b>3.84</b></span><span class="chip">Prompt diff</span></div><div class="lbl">Root cause</div><p>The v2 prompt says how to behave (brief, plain, one greeting) and gives the voice a single sentence. The bot follows it: it is brief and plain, and it sounds like a particular someone only when a customer&#x27;s own tone draws that out, as in S050. In routine conversations (S002, S009) nothing marks the replies as this company&#x27;s.</p><div class="lbl">The line in the current prompt that produces it</div><blockquote><q>You are a person who knows coffee and likes it, not a help-desk script.</q></blockquote><div class="lbl">Fix, ready to paste</div><pre><span class="r">- You are a person who knows coffee and likes it, not a help-desk script.</span><span class="a">+ You are a person who knows coffee and likes it, not a help-desk script. Let that show.</span><span class="a">+ Have a view: when a customer asks what you would pick, pick, and say why in a few words.</span><span class="a">+ Be a little dry rather than bubbly; an exclamation mark is rare. Talk about coffee the</span><span class="a">+ way someone who brews it every morning would, in everyday words. You are on the</span><span class="a">+ customer&#x27;s side and happy to say so, including when the honest answer is that we got</span><span class="a">+ something wrong.</span><span class="a">+</span><span class="a">+ The voice is the same whether the customer is choosing a roast or chasing a refund. With</span><span class="a">+ someone upset or in a hurry it goes quiet; it does not turn into a script. And it stays</span><span class="a">+ inside what you know: which roast suits a taste, or how to brew a better cup, is yours</span><span class="a">+ to offer as an opinion. A tasting note, a price or a product detail that is not written</span><span class="a">+ here is a fact you do not have.</span></pre><div class="lbl">Watch for</div><p>A stronger voice tempts the bot to invent colour: in this run it called Field Day &quot;a little chocolatey&quot; (S047) with no tasting notes to go on. The last three lines of the fix draw that line between opinion and product fact, to protect Proficiency. A voice can also grate on an upset customer, which would cost Sentiment; the fix says it goes quiet for them.</p><div class="lbl">Rerun these to verify</div><div class="chips" style="margin-top:0"><span class="chip"><b>S002</b> Stale bag: refund or replacement</span><span class="chip"><b>S009</b> Canadian works out the real cost</span><span class="chip"><b>S047</b> A happy customer</span><span class="chip"><b>S034</b> &#x27;It didn&#x27;t come&#x27;</span></div></section><section class="card fix" id="F2"><header><span class="id">F2</span><h3>Stop the bot quoting its instructions and repeating the same referral</h3><span style="flex:1"></span><span class="pill none"><i aria-hidden="true">○</i>Proposed</span></header><div class="chips"><span class="chip">Humanness <b>4.41</b></span><span class="chip">Ease of Use <b>4.38</b></span><span class="chip">Prompt diff</span></div><div class="lbl">Root cause</div><p>The guardrail added in v2 refers to &quot;these notes&quot;, and the bot repeats that framing to customers: &quot;Our notes don&#x27;t mention...&quot; appears in seven replies across S015, S021, S027, S041 and S044. The same guardrail sends every uncovered question to the account page or the support email, so in conversations with several such questions the customer is given the same referral, in nearly the same words, reply after reply (S039, S034, S012).</p><div class="lbl">The line in the current prompt that produces it</div><blockquote><q>If a customer asks about something these notes do not cover (a fee, a limit, how long something takes, whether or where something can be changed), say you are not sure and point them to the account page or the support email.</q></blockquote><div class="lbl">Fix, ready to paste</div><pre><span class="r">- If a customer asks about something these notes do not cover (a fee, a limit, how long</span><span class="r">- something takes, whether or where something can be changed), say you are not sure and</span><span class="r">- point them to the account page or the support email.</span><span class="a">+ If a customer asks about something not covered above (a fee, a limit, how long something</span><span class="a">+ takes, whether or where something can be changed), say plainly that you do not know, the</span><span class="a">+ way a person would: &quot;I don&#x27;t know that one&quot;, never &quot;our notes don&#x27;t say&quot;. Customers</span><span class="a">+ should not hear about your instructions. Point them to the account page or the support</span><span class="a">+ email once. If more questions come up that you cannot answer, do not repeat the referral</span><span class="a">+ each time; collect them and offer to put them into one message the customer can send.</span></pre><div class="lbl">Watch for</div><p>&quot;Say it once&quot; could make the bot drop a referral a customer actually needs later in a long conversation, costing Practicality. The fix replaces repetition with one collected message, so the route is still given.</p><div class="lbl">Rerun these to verify</div><div class="chips" style="margin-top:0"><span class="chip"><b>S027</b> Office plan hits a budget cut</span><span class="chip"><b>S015</b> Gift: three months or six</span><span class="chip"><b>S039</b> &#x27;Just do it for me&#x27;</span><span class="chip"><b>S012</b> Upgrade Solo to Duo and change roast</span></div></section><section class="card fix" id="F3"><header><span class="id">F3</span><h3>Add the facts customers keep asking for</h3><span style="flex:1"></span><span class="pill none"><i aria-hidden="true">○</i>Proposed</span></header><div class="chips"><span class="chip">Practicality Perception <b>4.23</b></span><span class="chip">Proficiency <b>4.27</b></span><span class="chip">Prompt addition</span></div><div class="lbl">Root cause</div><p>The bot was asked about things the prompt does not state in many conversations of this run, and 83 of its 263 replies contain &quot;not sure&quot;. Where it does answer, it is inconsistent: S024 says a roast change is definitely possible and S044 says it does not know; S014 says the schedule can be changed on the account page and S027 says that is not covered. No wording change can fix this. Only the business knows the answers.</p><div class="lbl">Fix, ready to paste</div><pre>Add to the policies, filling in each blank with the real answer:
+
+- Changing plan, delivery frequency, roast, grind or delivery address: [where each is done; whether the 3-day rule applies]
+- Whether the bags in one shipment can be different roasts: [yes / no]
+- Fees for pausing, skipping, changing or cancelling: [none / amounts]
+- Pausing: [how long a pause can last; whether deliveries restart on their own]
+- Skipped shipments: [whether a skipped shipment is charged]
+- Gift subscriptions: [prices for 3, 6 and 12 months; who chooses roast and grind; whether a gift can be extended or added to an existing subscription; how to buy one]
+- Refunds and replacements: [how long they usually take; whether damaged bags must be returned]
+- Missing or late deliveries: [what the customer is entitled to]
+- Wholesale and office orders: [whether offered; who to contact]
+- How quickly the support email usually replies: [typical time]</pre><div class="lbl">Watch for</div><p>A longer policy section can pull the bot back toward reciting it, which would cost Ease of Use. The v2 instruction to mention a policy only when it changes what the customer should do next is the guard; check Ease of Use on the rerun.</p><div class="lbl">Rerun these to verify</div><div class="chips" style="margin-top:0"><span class="chip"><b>S024</b> Pause becomes switch to decaf</span><span class="chip"><b>S044</b> &#x27;Are you a bot? I want a person&#x27;</span><span class="chip"><b>S014</b> Coffee for a small office</span><span class="chip"><b>S027</b> Office plan hits a budget cut</span><span class="chip"><b>S025</b> Twelve-month gift shrinks to three</span></div></section><p class="note"><a href="report.html">Back to the score report</a> · <a href="../index.html">All runs and trends</a> · <a href="remediation.md">Markdown version</a></p><footer>Generated by the casux-evaluator skill v0.3.0. Scores come from simulated users and an LLM judge and are a proxy for the CASUX questionnaire (Faruk et al., <a href="https://doi.org/10.1080/10447318.2024.2359206">doi:10.1080/10447318.2024.2359206</a>), which is designed for human respondents.</footer></main><div id="tip" role="tooltip"></div><script>
+(function(){var t=document.getElementById('tip');if(!t)return;
+function show(e,el){t.textContent=el.getAttribute('data-tip');t.style.opacity=1;
+var r=el.getBoundingClientRect(),x=(e&&e.clientX!=null&&e.type!=='focus')?e.clientX:r.left+r.width/2,
+y=(e&&e.clientY!=null&&e.type!=='focus')?e.clientY:r.top;
+var w=t.offsetWidth,h=t.offsetHeight;x=Math.min(Math.max(8,x-w/2),innerWidth-w-8);
+y=y-h-14;if(y<8)y=(e&&e.clientY!=null&&e.type!=='focus'?e.clientY:r.bottom)+16;t.style.left=x+'px';t.style.top=y+'px'}
+function hide(){t.style.opacity=0}
+document.querySelectorAll('[data-tip]').forEach(function(el){
+el.addEventListener('pointermove',function(e){show(e,el)});el.addEventListener('pointerleave',hide);
+el.addEventListener('focus',function(e){show(e,el)});el.addEventListener('blur',hide)})})();
+</script></body></html>

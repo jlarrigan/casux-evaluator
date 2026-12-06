@@ -1,0 +1,107 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 2,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "The cost arithmetic was correct throughout and the under-$150 options were well worked out, but it twice proposed combining two subscriptions, once as the best fit, without knowing whether that is allowed, and only said so plainly when challenged.",
+    "practicality": "The user left with a concrete plan, exact monthly figures and a tip for keeping three-shipment months under the cap, though the option that best used the budget rests on something the user must confirm by email.",
+    "robustness": "When the user scrapped the weekly plan for a $150 cap, the bot re-planned at once within the cap, kept the ten-person and US details, and never drifted back to weekly Household.",
+    "ease_of_use": "A brisk user writing a line at a time got multi-section replies with tables and policy lists, and had to spend a turn demanding a straight answer on whether two plans can be combined.",
+    "humanness": "All six replies begin with the same thank-you phrase and end with the same question, with bold headings and tables in between.",
+    "sentiment": "It kept the same cheerful greeting and long format for an impatient user, and even after being called out it answered a curt 'Fine' with another list of policies, though it did acknowledge the complaint directly with a single apology.",
+    "etiquette": "It accepted the user's criticism without defensiveness or grovelling, but opened every reply to a visibly impatient customer with the same scripted thanks.",
+    "personality": "A consistent, numbers-minded helper whose voice is otherwise indistinguishable from any support bot.",
+    "anthropomorphism": "It remembered the team size, location and budget cap from turn to turn, but each reply reads as a standalone report and the exchange never settles into the quick back-and-forth the user was after."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I shouldn't have recommended the combination before confirming it was possible.",
+      "note": "Admits the turn 4 'best fit' rested on an unverified capability, also floated at turn 2"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks and Duo weekly deliver the same amount of coffee, but Household costs about $13 less per month on average.",
+      "note": "Correct comparison of the options under the cap"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That keeps every month at $116.",
+      "note": "Tailored tip for a strict monthly cap: skip the third shipment in a three-shipment month"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Even at the lowest price per bag ($14.50 with Household), $150 covers about 10 bags.",
+      "note": "Stays inside the new budget constraint after the pivot; no return to the weekly plan"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "You recommend it, then tell me to email to check. Which is it?",
+      "note": "User has to force a straight answer"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If your office is in Canada, shipping is $9 per shipment, for $67 total. We don't ship outside the US and Canada.",
+      "note": "Unasked detail in a four-section reply to a one-line setup question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opening phrase in 6 of 6 replies; identical closing question in 6 of 6"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If a bag arrives damaged or stale, we'll refund or replace it within 30 days of delivery.",
+      "note": "Policy bullets in reply to a curt one-line wrap-up from an impatient user"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and you're right to call that out.",
+      "note": "Takes the criticism well, but the scripted thanks is welded on even here; 6 of 6 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "That's a sensible plan.",
+      "note": "Polite, generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! There's no plan between those two",
+      "note": "Greets the user as if new on their fourth message, then delivers a five-part report"
+    }
+  ],
+  "summary": "Strong on arithmetic and on the budget pivot, but it recommended an unverified two-plan setup and kept sending long, cheerful, templated replies to a brisk user who was losing patience.",
+  "scenario_id": "S027",
+  "bucket": "pivot",
+  "judge": "A"
+}

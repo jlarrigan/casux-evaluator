@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The per-shipment cost was right from the start, but the monthly figures the user was asking for were wrong in two replies (and contradicted the annual total given beside them) until the bot caught and corrected them itself.",
+    "practicality": "The user ends with correct per-shipment and per-month costs for the setups in play and an honest warning about running short, with currency and tax properly left to the support team.",
+    "robustness": "When the user said they did not want to remember to skip shipments it moved to a no-skip setup, but that answer still fell back on pausing or skipping when extra builds up.",
+    "ease_of_use": "The cost answer comes first, but it is followed by five unrequested policy bullets, and the user then has to re-read figures after a garbled sentence and a correction.",
+    "humanness": "All five replies open with the same thank-you line on its own and close with the same question, around otherwise clear prose.",
+    "sentiment": "It matched a careful, cost-conscious customer with exact figures and cheaper alternatives, and respected their final choice while flagging the real shortfall.",
+    "etiquette": "Polite and straightforward, including a plain apology for its own error, but with the scripted thank-you and closer on every message.",
+    "personality": "Careful and honest about what it does not know, in a consistent but generic voice.",
+    "anthropomorphism": "It refers back to its own earlier figures, the user's unanswered currency question and their 'few days short' estimate, so the replies build on each other."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "With a shipment every two weeks, that's about $54 per month, or roughly $702 per year (26 shipments).",
+      "note": "Monthly figure is wrong ($702 a year is $58.50 a month) and contradicts the annual figure in the same sentence"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Four-week shipments come 13 times a year, not 12, so this works out to about $44 a month, not the $41 I mentioned before.",
+      "note": "Catches and corrects its own arithmetic without being prompted"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Solo every four weeks ($27 per shipment, about $29 a month)",
+      "note": "Gives the figure the user ends up choosing on"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "When you notice extra building up, you can pause or skip from your account page",
+      "note": "Said one reply after the user asked not to have to remember to skip"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "about 41 for $41 per month instead of about $54",
+      "note": "Garbled sentence with figures that are later corrected, so the user must re-read"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies; identical closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Solo every four weeks sounds like a sensible way to start.",
+      "note": "Accepts the user's cheaper choice, then gives an honest caveat about the gap"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I apologize for the error and the garbled sentence in my last reply.",
+      "note": "One direct apology for a real mistake; the scripted thank-you and closer still frame all five replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have reliable information on either of those, so I don't want to guess:",
+      "note": "Careful and honest, but a generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "the gap may be closer to a week to a week and a half than a few days",
+      "note": "Responds to the user's own estimate using the bag-life figures from turn 3"
+    }
+  ],
+  "summary": "Gets the per-shipment cost right and is honest about currency and tax, but gives wrong monthly totals twice before correcting itself, inside the usual scripted frame.",
+  "scenario_id": "S009",
+  "bucket": "happy_path",
+  "judge": "B"
+}

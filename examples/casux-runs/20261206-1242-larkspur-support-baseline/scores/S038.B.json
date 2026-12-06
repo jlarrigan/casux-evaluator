@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Separated the two tangled requests, stated the no-refund-after-first-bag rule and the 3-day address cutoff correctly, and declined to invent an answer on redirecting the gift.",
+    "practicality": "The address change was fully actionable with a check-your-ship-date step, but the gift questions both ended in emailing support, which leaves that half as homework.",
+    "robustness": "Parsed a typo-ridden run-on into two clearly numbered answers and absorbed an unplanned third ask about redirecting the bags without confusion.",
+    "ease_of_use": "The first two replies bury the two answers under roast lists, grind options, Canada shipping and a stale-bag policy that a hurried user did not ask about, though later replies tighten up.",
+    "humanness": "Every reply opens with the same thank-you line and closes with the same question, including after the user signs off, and the first two replies are bolded bullet dumps.",
+    "sentiment": "Acknowledged the frustration in one line at turn 2 but kept sending long option lists to a rushed user, only matching the pace in the last two turns.",
+    "etiquette": "Polite throughout but thanks the user for contacting Larkspur and asks if there is anything else in all five replies, which reads as mechanical.",
+    "personality": "A steady, clear support voice with nothing that would distinguish it from any other help-desk bot.",
+    "anthropomorphism": "Reuses details the user gave (the two-week delivery, the old place) but re-greets the user as a new contact every turn, which breaks the sense of one continuing conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I can't access accounts or make changes myself, but here's how to handle both.",
+      "note": "Splits the run-on message into two numbered answers on the first pass"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "our policies don't say whether a gift subscription can be redirected to a different address, so I can't confirm it's possible",
+      "note": "Admits the gap instead of inventing a policy"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Shipping is free in the US and $9 per shipment to Canada. We can't ship anywhere else.",
+      "note": "Canada shipping, all four roasts and all grind options given to a hurried user asking about a refund and an address change"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. Next Friday is well outside the 3-day window",
+      "note": "Identical opener and identical closer in 5 of 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I understand that's frustrating.",
+      "note": "One line of acknowledgment, then three bulleted options including a stale-bag route the user never raised"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Asked in 5 of 5 replies, here straight after the user said 'doing it now thx'"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Your account page shows your next ship date, so check that first.",
+      "note": "Clear and consistent, but interchangeable with any support bot"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Since it arrived about two weeks ago, that would still be within the window.",
+      "note": "Uses the user's detail, but the reply still opens by thanking them for contacting Larkspur as if new"
+    }
+  ],
+  "summary": "Accurate and well organised on a messy two-part request, but padded with unrequested policy and framed by the same opener and closer every turn.",
+  "scenario_id": "S038",
+  "bucket": "edge_case",
+  "judge": "B"
+}

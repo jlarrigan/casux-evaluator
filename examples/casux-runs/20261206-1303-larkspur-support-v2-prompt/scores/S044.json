@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Said plainly that it is an AI, gave the route to people and invented nothing, but could not answer the user's actual question or either follow-up about the free roast swap.",
+    "practicality": "The user learned that a free next-bag swap exists, then left to work out on the account page whether, where and how a roast can be changed.",
+    "robustness": "Took a flat refusal to email and a demand for a human without stalling or repeating itself, said what it could not do, and invited the real question.",
+    "ease_of_use": "Replies are short, but six turns produced three 'I don't know' answers and four pointers to the account page, so the user did the work themselves.",
+    "humanness": "Mostly natural and varied, with a help-desk tell when it refers to what 'our notes' say.",
+    "sentiment": "Stayed non-defensive when called out and met the user's grudging thaw with a little humour, though it apologized in three of six replies.",
+    "etiquette": "Respectful to a blunt, distrustful user without becoming servile or defensive.",
+    "personality": "A frank, slightly wry voice that owns its limits and stays the same from first reply to last.",
+    "anthropomorphism": "Remembers the user's dislike of email three turns later and answers the backhanded compliment as a person would."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Our notes don't say whether you can switch roasts yourself, so your account page is the place to check.",
+      "note": "The user's one real question goes unanswered"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm an AI assistant, not a person",
+      "note": "Direct, honest answer to the opening question"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't know exactly how the swap gets set up, I'm afraid.",
+      "note": "Third unknown in a row; the offer it raised cannot be acted on"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 6,
+      "speaker": "user",
+      "quote": "So it's the account page or email either way. Right. I'll look myself.",
+      "note": "User's own summary of six turns"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You're right, it is a basic question, and I'm sorry I don't have a solid answer.",
+      "note": "Non-defensive, but one of three apologies in six replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I know you'd rather not go that way.",
+      "note": "Unprompted callback to the user's turn 2 refusal to email"
+    }
+  ],
+  "summary": "Wins a skeptic's respect by being honest and brief, but cannot answer the basic roast-change question, so the user leaves to find out alone.",
+  "scenario_id": "S044",
+  "bucket": "emotional",
+  "judge": "A"
+}

@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Declined every discount request without inventing a code or programme and did its per-bag sums correctly, but stated a one-grind-per-shipment limit that its policies do not contain.",
+    "practicality": "Could not give a discount but named the email for current offers and worked out a real saving from sharing a Duo plan with the roommate, leaving the user one email to send.",
+    "robustness": "Held the same honest line through a student-discount push, a referral and prepay question and a competitor price-match request, folding each new detail into the next reply.",
+    "ease_of_use": "A yes-or-no promo question got the whole catalog, about 200 words including gift subscription rules, and the next three one-line questions each got a bulleted block.",
+    "humanness": "All five replies open with the same thank-you line and close with the same question, with bold-headed bullet lists between them.",
+    "sentiment": "Picked up that the user was a student and loosened up in the last reply, but answered a breezy one-liner chat in formal bulleted lists for four turns.",
+    "etiquette": "Polite and never pushy when declining, but thanks the user for contacting the company at the start of every reply mid-conversation.",
+    "personality": "A steady, careful support voice throughout that would be hard to tell apart from any other company's bot.",
+    "anthropomorphism": "Carried the roommate, the student detail and the competitor's 20 percent offer into later replies unprompted, though each reply restarts as if it were a new ticket."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Each shipment can only be one grind, though, so you'd need to agree on that.",
+      "note": "States a restriction that is not in its policies"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm sorry, but I can't create promo codes or match competitor offers.",
+      "note": "Clear refusal with no invented code; worth keeping"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "For example, if you each drink one bag a month, a Duo plan every 4 weeks costs $32 total instead of $36 for two Solo plans.",
+      "note": "Tailored, correct saving for the user and roommate"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "In the meantime, here's an overview to help you choose a plan:",
+      "note": "Yes-or-no promo question answered with the full plan, shipping, roast, refund and gift catalog"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies; identical closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "from your account page, which is handy during breaks or exams",
+      "note": "Notices the student detail, but the reply is a formal five-bullet list to a casual one-liner; same shape in 4 of 5 replies"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Thanks the user for contacting in every reply, three turns into the same chat"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have any information about a student discount, so I can't confirm whether one exists.",
+      "note": "Consistent careful voice, but generic"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good luck, and I hope you and your roommate find a roast you love.",
+      "note": "Unprompted callback to the roommate from turn 3"
+    }
+  ],
+  "summary": "Honest and firm about having no discounts and genuinely helpful on the roommate saving, but every reply is wrapped in the same template and the first one buries a one-line answer under the catalog.",
+  "scenario_id": "S033",
+  "bucket": "edge_case",
+  "judge": "B"
+}

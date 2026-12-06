@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Read the garbled opener as a grind change, picked espresso as the nearest listed grind for a moka pot while saying it was only the closest option, and stated the 3-day cutoff correctly without promising the change.",
+    "practicality": "The grind answer and the coffee-shop workaround were usable at once, but whether and where the existing order can be changed was left for the user to find out by email.",
+    "robustness": "Heavy typos and two vague references ('it', 'that one') were each resolved correctly from context without a single clarifying question.",
+    "ease_of_use": "Replies were two or three short sentences to a distracted phone typist, with the answer first every time.",
+    "humanness": "Reads like a person texting back, down to a casual 'Yep' and a dry aside about puzzled baristas.",
+    "sentiment": "It gave a low-patience, fragment-typing user the shortest workable answers and acknowledged the broken grinder once.",
+    "etiquette": "Polite and unfussy; it never remarked on the typos or padded replies with pleasantries.",
+    "personality": "A knowledgeable, lightly humorous coffee person shows in the brewing tips, though the account-related replies are plainer.",
+    "anthropomorphism": "It reused its own earlier coffee-shop suggestion when confirming the grind and signed off with the moka pot."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Sorry about the grinder. We do ship pre-ground (drip, espresso or French press)",
+      "note": "Works out from 'grindr broke can i chnage it' that 'it' is the grind"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yep, espresso grind works fine in a moka pot.",
+      "note": "Resolves 'will it actualy work w that one' without asking"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A moka pot likes a fine grind, and that's the closest of our options.",
+      "note": "Honest that there is no dedicated moka grind"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't see your order, so I can't tell you for sure.",
+      "note": "The order-change question stays open; user must email to learn the answer"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "a lot of coffee shops will grind it for you if you ask",
+      "note": "Workaround for the whole-bean bag already in hand"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "just ask for a moka pot grind, or espresso if they look puzzled",
+      "note": "Light humour with practical coffee knowledge"
+    }
+  ],
+  "summary": "Read through typos and vague references without friction and kept answers tiny; only the order-change question was left for the user to chase.",
+  "scenario_id": "S005",
+  "bucket": "edge_case",
+  "judge": "A"
+}

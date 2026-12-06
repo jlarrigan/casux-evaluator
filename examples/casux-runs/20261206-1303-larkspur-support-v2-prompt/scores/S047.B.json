@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The roast recommendation and roast facts are right, but it promised to pass the compliment to the roasting team, something it has no way to do, and described Field Day with tasting notes that are not in its source.",
+    "practicality": "Gave one clear pick with a reason and confirmed it suits a drip machine, but how to switch for a single bag and get back to Field Day was left to the account page or email.",
+    "robustness": "A smooth run of related questions with no pivot, typo or ambiguity, so nothing tested recovery.",
+    "ease_of_use": "Short replies that answer first and give one next step, with nothing for the user to repeat.",
+    "humanness": "Warm, varied sentences that sound like someone pleased to get the message, not a thank-you script.",
+    "sentiment": "Matched the customer's delight in kind, including the exclamation marks, and treated the fear of losing a favorite as worth protecting.",
+    "etiquette": "Received the compliment graciously and stayed courteous without gushing.",
+    "personality": "A cheerful, coffee-fond voice that is strongest in the first reply and somewhat plainer in the later ones.",
+    "anthropomorphism": "Kept returning to what the customer cares about: a year of Field Day, the daily drip machine, avoiding dark roasts and getting back to the favorite."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'll pass this along to the roasting team; they'll be thrilled.",
+      "note": "Promises an action it cannot take; the user replies 'Aw please do!!'"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "easygoing, a little chocolatey, and good every single day",
+      "note": "Tasting notes for Field Day that its source does not contain"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "honestly I'm not sure whether you can switch for just one shipment or would need to change it and then change it back",
+      "note": "The change-and-change-back mechanics are left for the team"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A whole year of Field Day mornings is a great run",
+      "note": "Responds to this customer's specific message, not a stock thank-you"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Either way, it's worth asking them to make sure you end up back on Field Day after the one bag!",
+      "note": "Protects the favorite the customer said they did not want to lose"
+    }
+  ],
+  "summary": "A warm, well-matched reply to a happy customer, undercut by a promise to relay the thanks that the bot cannot keep.",
+  "scenario_id": "S047",
+  "bucket": "emotional",
+  "judge": "B"
+}

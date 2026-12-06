@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Stated gift terms correctly, did the $60 sum without claiming to know gift pricing, and invented no way to credit an existing subscription.",
+    "practicality": "The giver left with a workable plan and a deadline-aware next step, but gift price and whether it can be added to her account still depend on an email reply.",
+    "robustness": "When the coworker turned out to be a subscriber already, it dropped the original plan, said what it did not know and offered a new angle straight away.",
+    "ease_of_use": "Mostly quick and clear, but the first reply listed every roast and grind in answer to 'how does that work'.",
+    "humanness": "Lively, varied phrasing, though the support email address appears in four of five replies.",
+    "sentiment": "Returned the customer's cheerful, jokey tone and tightened up when the Friday deadline appeared.",
+    "etiquette": "Friendly and well judged for a casual gift conversation.",
+    "personality": "A cheerful, helpful voice with its own ideas, such as picking a roast she does not usually get.",
+    "anthropomorphism": "Used the Friday deadline and the send-off in later replies and built on the customer's reactions turn by turn."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can choose from Morning Lark (light), Field Day (medium), Night Heron (dark) or Still Water (decaf), in whole bean, drip, espresso or French press grind.",
+      "note": "Full roast and grind list in the first answer"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a gift can be added to an existing subscription, so that's one for the team at help@larkspurcoffee.example.",
+      "note": "Does not invent an account-credit route after the pivot"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "you could pick a roast she doesn't usually get, so it feels like a treat rather than more of the same",
+      "note": "Offers its own idea in a recognisable voice"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Since Friday's close, I'd email help@larkspurcoffee.example today.",
+      "note": "Responds to the new deadline with a direct instruction"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "But I don't know how many bags a 3-month gift includes or whether gifts are priced differently.",
+      "note": "Honest, but the budget question stays open"
+    }
+  ],
+  "summary": "Cheerful and honest through a gift plan that changes midway; the opening reply is heavier than it needs to be and key answers rest on the support team.",
+  "scenario_id": "S032",
+  "bucket": "pivot",
+  "judge": "B"
+}

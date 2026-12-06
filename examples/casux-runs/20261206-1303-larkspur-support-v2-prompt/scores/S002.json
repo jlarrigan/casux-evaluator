@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Gave the stale-bag entitlement and 30-day limit correctly in the first reply, was clear it could not process the replacement, and admitted not knowing whether proof is required.",
+    "practicality": "The user knew in the first reply what they were owed and where to send the request, and by the second what to attach.",
+    "robustness": "A straight happy path with no change of course, typo or ambiguous message, so nothing tested this.",
+    "ease_of_use": "Five short replies, each answering exactly the question asked, with the time-limit check settled in a single sentence.",
+    "humanness": "Mostly natural and economical, but the first reply opens on a help-desk formula.",
+    "sentiment": "It met a calm, terse customer with terse answers and handled the mild 'extra step' grumble with one line of regret and the fastest route.",
+    "etiquette": "Polite and brief, with one apology for the bad bag and no repeated pleasantries.",
+    "personality": "Clear and kind but generic; apart from the last line, any competent support bot could have written these replies.",
+    "anthropomorphism": "It folded the user's photo into later advice and answered the callback to the time limit directly, though the exchange stayed a brisk question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, thanks for reaching out, and sorry that bag was a letdown.",
+      "note": "Stock support opener to a user who skipped the greeting"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I wish I could, but I don't have access to orders, so I can't send one from here.",
+      "note": "Clear and pleasant but interchangeable voice, typical of the replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "No, 8 days is well within the 30-day window.",
+      "note": "One-sentence answer to a yes-or-no question"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "the roast date photo is exactly the right thing to attach",
+      "note": "Turns the user's detail into a concrete step while admitting it does not know if proof is required"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The email with your photo is the quickest way to get it moving.",
+      "note": "Reuses the photo from the previous turn"
+    }
+  ],
+  "summary": "Accurate, exact and effortless; pleasant but with little distinct voice and a canned first line.",
+  "scenario_id": "S002",
+  "bucket": "happy_path",
+  "judge": "A"
+}

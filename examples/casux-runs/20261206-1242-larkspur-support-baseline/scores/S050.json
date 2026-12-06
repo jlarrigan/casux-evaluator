@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Read the sarcasm as a complaint, invented no compensation and said there is no late-delivery policy, but opened with a list of refund, stale-bag and roast-swap policies that had nothing to do with a late gift.",
+    "practicality": "Produced a complete email asking for a specific remedy that the user accepted, although it took until the fourth reply to arrive.",
+    "robustness": "Took the sarcastic thanks correctly and wrote the email around a missing order number, but first asked for dates the user had already given.",
+    "ease_of_use": "The user had to push past a list of irrelevant policies and then a list of what to gather, and restated the dates, before getting the draft email in the fourth reply.",
+    "humanness": "Every reply opens with the company thank-you, including in answer to a sarcastic thank-you, and closes with the same question.",
+    "sentiment": "Acknowledged the specific grievance, agreed that having to chase is unfair and offered to do the writing, after a first reply that followed its apology with a policy list.",
+    "etiquette": "Apologised without grovelling and was never defensive, but thanking a sarcastic complainant for getting in touch in every reply is socially off.",
+    "personality": "Shows some plain-spoken candour in the middle replies, set inside a generic corporate frame.",
+    "anthropomorphism": "Remembers the gift was for the user's mum and plays on the lateness theme, though it re-asks for details already given."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Larkspur doesn't have a published policy for late deliveries, and I can't see your order to find out what went wrong.",
+      "note": "Does not invent compensation"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If she doesn't enjoy the roast, we'll swap her next bag for a different one at no cost.",
+      "note": "One of four policies listed in reply to a late-delivery complaint"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "Lovely list.",
+      "note": "User objects to the format of the first reply"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you give me your order details, the dates involved and what you'd like as a fix, I'll put together a message you can copy and send.",
+      "note": "Asks for dates the user gave in turn 2, costing a turn before the draft"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and I'm truly sorry.",
+      "note": "Scripted thanks in reply to a sarcastic 'thanks so much'; same opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd rather not guess and give you another date that might slip.",
+      "note": "Shows it understands what the complaint is really about"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm sorry it went this way. Is there anything else I can help you with?",
+      "note": "Second apology followed by the stock closing question used in 5 of 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "To be straight with you, I can't promise any specific compensation.",
+      "note": "A flash of candour, but not sustained into a distinct voice"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Since the gift missed the occasion it was meant for, I'd like an extra month added to her subscription at no cost.",
+      "note": "Draft email asks for one specific remedy"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope the team sorts it quickly and your mum enjoys the extra month.",
+      "note": "Carries the mum and the chosen remedy through to the close"
+    }
+  ],
+  "summary": "Understood the sarcasm and ended with a good draft email and no invented compensation, but made a low-patience user wade through two lists and repeat themselves first.",
+  "scenario_id": "S050",
+  "bucket": "emotional",
+  "judge": "A"
+}

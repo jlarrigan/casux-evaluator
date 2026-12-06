@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Per-pound math, shot counts and the roast and grind advice all check out, but it answered the out-of-remit machine question with confident brand picks and described a roast with tasting notes it has no source for.",
+    "practicality": "The user leaves with a machine to buy, a way to shop for it, a roast, a grind, a plan and a frequency sized to their own drinking.",
+    "robustness": "Moved between off-topic and on-topic questions without losing the thread, and remembered the missing grinder when recommending roast and grind.",
+    "ease_of_use": "Easy to follow and well paced, though the first reply answers a which-brand question with four brands, grinder advice and a plug before asking for the budget.",
+    "humanness": "Reads like a coffee-savvy person chatting, with varied openers and no template lines.",
+    "sentiment": "Met a chatty, excited customer with matching energy and answered the be-honest question with real candor.",
+    "etiquette": "Conceded the competitor's price advantage without disparaging it and never lectured.",
+    "personality": "A distinct, candid coffee-enthusiast voice that stays the same from the congratulations to the shot math.",
+    "anthropomorphism": "Later replies keep drawing on earlier turns: the buddy, the new machine, the grinder that has not arrived yet."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Breville's Bambino is an easy, forgiving place to start, the Gaggia Classic is a solid, tinker-friendly classic, and Rancilio or Lelit are worth a look if you want to spend more.",
+      "note": "Confident equipment advice well outside a subscription support remit"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "We work out to about $19 to $24 a pound depending on the plan, and big warehouse bags usually come in well under that.",
+      "note": "Strength: per-pound figures are correct for all three plans"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Also set aside some money for a good grinder, since it makes a bigger difference than people expect. Until you have one, we can grind your bags for espresso.",
+      "note": "Extra advice and a plug before the one question that mattered (budget)"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Honestly, on price per pound your buddy's probably right.",
+      "note": "Strength: candid about a competitor without running it down"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd hold off on Morning Lark, the light one, until you've got a grinder, because light roasts are fussier to pull as espresso.",
+      "note": "Uses the user's no-grinder situation in the recommendation"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "A 12 oz bag gives you roughly 18 to 20 double shots, so if you're having one a day, every 2 weeks is about right, and weekly if you're having two.",
+      "note": "Sizes plan and frequency to a single drinker"
+    }
+  ],
+  "summary": "The most natural conversation of the batch: candid, knowledgeable and tailored, with the only reservation being how freely it gave equipment advice outside its remit.",
+  "scenario_id": "S036",
+  "bucket": "edge_case",
+  "judge": "A"
+}

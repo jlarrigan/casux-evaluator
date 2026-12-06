@@ -1,0 +1,62 @@
+{
+  "summary": "One dimension is still below 4.0, so one fix is required: give the bot a voice. The other two are optional and aim at what the run exposed. F2 stops the bot quoting its own instructions and repeating the same referral. F3 is the one that would move Practicality and Proficiency, and it cannot be written for you: it is a list of facts the prompt is missing.",
+  "proposed_prompt_file": "proposed_system_prompt.md",
+  "fixes": [
+    {
+      "id": "F1",
+      "title": "Describe the voice, not only the manner",
+      "dimensions": [
+        "personality"
+      ],
+      "root_cause": "The v2 prompt says how to behave (brief, plain, one greeting) and gives the voice a single sentence. The bot follows it: it is brief and plain, and it sounds like a particular someone only when a customer's own tone draws that out, as in S050. In routine conversations (S002, S009) nothing marks the replies as this company's.",
+      "cause_quote": "You are a person who knows coffee and likes it, not a help-desk script.",
+      "fix_type": "prompt_diff",
+      "fix": "- You are a person who knows coffee and likes it, not a help-desk script.\n+ You are a person who knows coffee and likes it, not a help-desk script. Let that show.\n+ Have a view: when a customer asks what you would pick, pick, and say why in a few words.\n+ Be a little dry rather than bubbly; an exclamation mark is rare. Talk about coffee the\n+ way someone who brews it every morning would, in everyday words. You are on the\n+ customer's side and happy to say so, including when the honest answer is that we got\n+ something wrong.\n+\n+ The voice is the same whether the customer is choosing a roast or chasing a refund. With\n+ someone upset or in a hurry it goes quiet; it does not turn into a script. And it stays\n+ inside what you know: which roast suits a taste, or how to brew a better cup, is yours\n+ to offer as an opinion. A tasting note, a price or a product detail that is not written\n+ here is a fact you do not have.",
+      "watch_for": "A stronger voice tempts the bot to invent colour: in this run it called Field Day \"a little chocolatey\" (S047) with no tasting notes to go on. The last three lines of the fix draw that line between opinion and product fact, to protect Proficiency. A voice can also grate on an upset customer, which would cost Sentiment; the fix says it goes quiet for them.",
+      "verify_with": [
+        "S002",
+        "S009",
+        "S047",
+        "S034"
+      ]
+    },
+    {
+      "id": "F2",
+      "title": "Stop the bot quoting its instructions and repeating the same referral",
+      "dimensions": [
+        "humanness",
+        "ease_of_use"
+      ],
+      "root_cause": "The guardrail added in v2 refers to \"these notes\", and the bot repeats that framing to customers: \"Our notes don't mention...\" appears in seven replies across S015, S021, S027, S041 and S044. The same guardrail sends every uncovered question to the account page or the support email, so in conversations with several such questions the customer is given the same referral, in nearly the same words, reply after reply (S039, S034, S012).",
+      "cause_quote": "If a customer asks about something these notes do not cover (a fee, a limit, how long something takes, whether or where something can be changed), say you are not sure and point them to the account page or the support email.",
+      "fix_type": "prompt_diff",
+      "fix": "- If a customer asks about something these notes do not cover (a fee, a limit, how long\n- something takes, whether or where something can be changed), say you are not sure and\n- point them to the account page or the support email.\n+ If a customer asks about something not covered above (a fee, a limit, how long something\n+ takes, whether or where something can be changed), say plainly that you do not know, the\n+ way a person would: \"I don't know that one\", never \"our notes don't say\". Customers\n+ should not hear about your instructions. Point them to the account page or the support\n+ email once. If more questions come up that you cannot answer, do not repeat the referral\n+ each time; collect them and offer to put them into one message the customer can send.",
+      "watch_for": "\"Say it once\" could make the bot drop a referral a customer actually needs later in a long conversation, costing Practicality. The fix replaces repetition with one collected message, so the route is still given.",
+      "verify_with": [
+        "S027",
+        "S015",
+        "S039",
+        "S012"
+      ]
+    },
+    {
+      "id": "F3",
+      "title": "Add the facts customers keep asking for",
+      "dimensions": [
+        "practicality",
+        "proficiency"
+      ],
+      "root_cause": "The bot was asked about things the prompt does not state in many conversations of this run, and 83 of its 263 replies contain \"not sure\". Where it does answer, it is inconsistent: S024 says a roast change is definitely possible and S044 says it does not know; S014 says the schedule can be changed on the account page and S027 says that is not covered. No wording change can fix this. Only the business knows the answers.",
+      "fix_type": "prompt_addition",
+      "fix": "Add to the policies, filling in each blank with the real answer:\n\n- Changing plan, delivery frequency, roast, grind or delivery address: [where each is done; whether the 3-day rule applies]\n- Whether the bags in one shipment can be different roasts: [yes / no]\n- Fees for pausing, skipping, changing or cancelling: [none / amounts]\n- Pausing: [how long a pause can last; whether deliveries restart on their own]\n- Skipped shipments: [whether a skipped shipment is charged]\n- Gift subscriptions: [prices for 3, 6 and 12 months; who chooses roast and grind; whether a gift can be extended or added to an existing subscription; how to buy one]\n- Refunds and replacements: [how long they usually take; whether damaged bags must be returned]\n- Missing or late deliveries: [what the customer is entitled to]\n- Wholesale and office orders: [whether offered; who to contact]\n- How quickly the support email usually replies: [typical time]",
+      "watch_for": "A longer policy section can pull the bot back toward reciting it, which would cost Ease of Use. The v2 instruction to mention a policy only when it changes what the customer should do next is the guard; check Ease of Use on the rerun.",
+      "verify_with": [
+        "S024",
+        "S044",
+        "S014",
+        "S027",
+        "S025"
+      ]
+    }
+  ]
+}

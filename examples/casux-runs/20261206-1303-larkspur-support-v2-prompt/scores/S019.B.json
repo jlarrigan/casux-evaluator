@@ -1,0 +1,58 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Stated the damaged-bag policy correctly (refund or replacement, customer's choice, within 30 days), gave the email route and admitted it did not know refund timing or whether the bag must be returned.",
+    "practicality": "The customer knows to send one email asking for a refund with photos attached and to keep the bag, but timing and return questions stay open.",
+    "robustness": "No pivot, ambiguity or misunderstanding arose that would test how it copes with disruption.",
+    "ease_of_use": "One- and two-sentence answers, each with a clear next step, all folded into a single email.",
+    "humanness": "Natural and brief, apart from an opening line that restates the customer's own complaint back to them.",
+    "sentiment": "Acknowledged the damage once and moved straight to the fix for a calm customer, with a slightly overdone flourish in the first reply.",
+    "etiquette": "Polite and brief, with two light apologies that did not turn into grovelling.",
+    "personality": "After the first reply the voice goes flat, a run of short 'not sure' answers with little character.",
+    "anthropomorphism": "Kept pointing back to the same email and affirmed the customer's stated choice of a refund."
+  },
+  "evidence": [
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know the timing, sorry. The team can tell you when they reply to your email.",
+      "note": "Flat deferral; turns 3 to 5 all read this way"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A torn bag means beans all over the box, which is no way to start the week.",
+      "note": "Restates what the customer just said as sympathy"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Since it was damaged, a refund is your call to make.",
+      "note": "Correct on the customer's choice of refund"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd hang onto it until the team replies, just in case, and you can ask them in the same email.",
+      "note": "Sensible advice where the policy is silent"
+    }
+  ],
+  "summary": "Correct, brief and honest on a damaged-bag refund; little warmth or character after the first reply.",
+  "scenario_id": "S019",
+  "bucket": "happy_path",
+  "judge": "B"
+}

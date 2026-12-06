@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Every figure checks out (monthly averages, per-bag price, the $174 months, the combined-plan total), and it was honest about discounts, combining plans and frequency changes.",
+    "practicality": "Gave the best-fitting plan under the cap, how to handle the months that exceed it, and a costed option to ask the team about.",
+    "robustness": "Re-planned around the $150 cap at once and described the trade-off against the original weekly plan without clinging to it.",
+    "ease_of_use": "Answers came first and were easy to act on, but the opening reply spent words on a pleasantry and a roast list for a brisk user who asked only how to sign up.",
+    "humanness": "Mostly natural and direct, with two references to its own notes that sound like someone reading from a script.",
+    "sentiment": "Started chattier than a brisk, low-patience user wanted, then tightened to short, numbers-first replies.",
+    "etiquette": "Courteous and businesslike, with no fuss when the user was curt.",
+    "personality": "A sharp, numerate voice that takes the customer's side on value, consistent after a breezier first reply.",
+    "anthropomorphism": "Related the new plan back to the coffee originally planned and to the email already on the user's list, though the notes references break the sense of a person."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks is your best fit: it averages about $126 a month for 8 to 9 bags.",
+      "note": "Strength: correct and leads with the answer after the pivot"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Either way it's about half the coffee you were planning, so roughly four cups per person a week.",
+      "note": "Connects the new budget to the earlier per-person estimate"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, and good call getting the office on proper coffee! Household weekly is four 12 oz bags every week at $58 per shipment, and you'll choose a roast (Morning Lark, Field Day, Night Heron or Still Water decaf) and a grind.",
+      "note": "Preamble and unasked detail before admitting it does not know the sign-up steps"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Our notes cover pausing, skipping and canceling from the account page, but not switching frequency.",
+      "note": "Refers to its notes in turns 4 and 6"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Household is the cheapest per bag of the standard plans at $14.50, so it's already your best value until you hear back.",
+      "note": "By mid-conversation replies are short and numbers-first, as this user wants"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If it can, Household every 2 weeks plus Solo every 4 weeks averages about $145 a month and adds one extra bag a month.",
+      "note": "Costs out the combination so the user knows what to ask for"
+    }
+  ],
+  "summary": "Excellent budget arithmetic and a clean pivot to the $150 cap; the first reply was chattier than this brisk user wanted and the bot twice referred to its notes.",
+  "scenario_id": "S027",
+  "bucket": "pivot",
+  "judge": "A"
+}

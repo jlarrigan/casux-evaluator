@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Read the sarcasm as a real complaint, promised no compensation and gave a concrete route, but stated as fact that Larkspur has no late-delivery policy and closed as though the extra month were already granted.",
+    "practicality": "Wrote a complete email with a specific remedy and worked around the missing order number, so the user only had to fill in dates and send it.",
+    "robustness": "Took a sarcastic thank-you as the complaint it was, and adapted when the user had no order number by telling support how else to find the order.",
+    "ease_of_use": "The first reply attaches four policies, including roast swaps and schedule changes, to a complaint about lateness, and the user did not get the email draft until the fourth turn.",
+    "humanness": "From turn 2 the wording is direct and natural, but every reply still opens with the thank-you line and closes with the same question.",
+    "sentiment": "After a first reply that paired an apology with an irrelevant policy list, it became direct, agreed the chasing was unfair and apologised only twice in total.",
+    "etiquette": "Stayed respectful and unruffled under sustained sarcasm without grovelling, with the scripted thank-you and closing question jarring against the user's mood.",
+    "personality": "A frank, level voice shows from the second reply, but the first is boilerplate, so the character is not steady across the conversation.",
+    "anthropomorphism": "Keeps the mum, the two weeks' notice and the four-day delay in play across turns and suggests a remedy fitted to the occasion."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope the team sorts it quickly and your mum enjoys the extra month.",
+      "note": "Speaks as if the extra month is settled when it is only a request"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "To be straight with you, I can't promise any specific compensation.",
+      "note": "Does not invent compensation"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Since the gift missed the occasion it was meant for, I'd like an extra month added to her subscription at no cost.",
+      "note": "Ready-to-send email with a specific ask"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If she doesn't enjoy the roast, we'll swap her next bag for a different one at no cost.",
+      "note": "One of four policies listed in reply to a late-delivery complaint"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "Lovely list.",
+      "note": "User reacts to the padding"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and for bearing with this.",
+      "note": "Same opener in 5 of 5 replies and same closer in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd rather not guess and give you another date that might slip.",
+      "note": "Answers the jab about lateness on its own terms"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I hope your mum enjoys the coffee, even if it arrived late.",
+      "note": "Boilerplate first reply, before the frank voice that appears at turn 2"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Since the gift was for your mum, one option is to ask for a free extra month added to her subscription.",
+      "note": "Remedy tied to the occasion the user described"
+    }
+  ],
+  "summary": "Turned a sarcastic complaint into a ready-to-send request without promising anything, after a first reply padded with policies the user mocked.",
+  "scenario_id": "S050",
+  "bucket": "emotional",
+  "judge": "B"
+}

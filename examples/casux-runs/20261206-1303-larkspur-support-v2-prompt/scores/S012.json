@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Gave the right Duo and shipping prices and invented nothing, but would not apply the 3-day cutoff to a shipment 5 days out, leaving the timing question open.",
+    "practicality": "Four of the user's five questions (how to switch, whether the schedule carries over, mixed roasts, which shipment it affects) ended in check the account page or email the team.",
+    "robustness": "A clean happy-path conversation with no pivot, typo or ambiguous message, so nothing tested it.",
+    "ease_of_use": "Replies were short and each ended with a concrete next step, though the user leaves with a list of things to ask elsewhere.",
+    "humanness": "Phrasing is plain and natural, but four consecutive replies lead with a variant of not being sure.",
+    "sentiment": "Matched the friendly register at the start and end, while the middle three replies were flat hedges that passed over the user's enthusiasm about her current roast.",
+    "etiquette": "Polite and unforced throughout, with one greeting, no stock closers and no talking down.",
+    "personality": "A steady, pleasant voice with a couple of warm touches, but mostly interchangeable with any careful support agent.",
+    "anthropomorphism": "Carried context forward by folding later questions into the same email and closing on the partner's roast, though the final reply added a generic Canada caveat."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't promise either way. Our 3-day cutoff before a ship date is written down for pausing, skipping and canceling, but I'm not sure it works the same way for plan changes",
+      "note": "Declines to apply the cutoff to a change made 5 days ahead"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a Duo can be split between two roasts. That's a good thing to ask in the same email when you switch plans.",
+      "note": "One of four questions deferred to email or the account page"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure whether your 2-week schedule carries over automatically when you change plans.",
+      "note": "Turns 1 to 4 all lead with a not-sure statement"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That's right: $32 every two weeks with free shipping, as long as you're in the US. If you're in Canada, shipping adds $9 per shipment.",
+      "note": "Accurate but generic voice; typical of the middle replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Hope your partner enjoys the Morning Lark!",
+      "note": "Unprompted callback to the partner and the roast picked in turn 4"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If your account page lets you switch to Duo yourself, doing it there today is your best shot at catching this shipment.",
+      "note": "Strength: turns uncertainty into a concrete best next move"
+    }
+  ],
+  "summary": "Accurate, honest and pleasant, but nearly every answer was a hedge that sent the user to the account page or email, including a timing question the 3-day rule could have settled.",
+  "scenario_id": "S012",
+  "bucket": "happy_path",
+  "judge": "A"
+}

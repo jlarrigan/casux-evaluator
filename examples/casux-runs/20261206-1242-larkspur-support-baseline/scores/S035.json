@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Honest that the only decaf is a medium roast and that stronger brewing will not make it a dark roast, and right about caffeine scaling, but it told the user to order espresso or French press grind before knowing they own a drip machine.",
+    "practicality": "Ended with one specific change the user can make with the coffee maker they already have, down to how many tablespoons to try.",
+    "robustness": "Separated strong flavour from caffeine in the first reply without a wasted turn, and when the user ruled out new equipment it dropped the French press advice and kept them on drip grind.",
+    "ease_of_use": "The first two replies bury a simple recommendation under plans, pricing, shipping and four policy bullets each, and the second repeats the brewing tips already given in the first.",
+    "humanness": "Every reply starts with the same thank-you line and ends with the same question, with bold-headed bullet sections in four of five.",
+    "sentiment": "Met the user's disappointment with a plain apology and honest expectation-setting, and answered the request for one thing with one thing, though the policy block right after the bad news blunts it.",
+    "etiquette": "Courteous and respectful of the health concern without lecturing, with scripted thanks on every reply.",
+    "personality": "Helpful and knowledgeable about brewing in a consistent but generic voice.",
+    "anthropomorphism": "Later replies build on the caffeine worry and the regular coffee maker without being asked, though turn 2 re-serves turn 1's tips as if they were new."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Both methods give a fuller, heavier cup than drip.",
+      "note": "Recommends ordering espresso or French press grind before asking how the user brews; reversed in turn 4"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "This won't recreate the roasty, smoky character of a true dark roast, but it can give you a noticeably richer and bolder cup.",
+      "note": "Honest about the limit of the workaround"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "This needs no new equipment, and since Still Water is decaf, the caffeine stays very low.",
+      "note": "Adapts to the no-new-equipment constraint and keeps the caffeine concern in view"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you normally use 1 tablespoon per cup, try 1½ to 2 tablespoons.",
+      "note": "One concrete change, as asked"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Helpful policies",
+      "note": "Recommendation question answered with about 280 words including pricing and four policy bullets; policy block again in turn 2"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies; identical closing question in 5 of 5"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy your coffee! Is there anything else I can help you with?",
+      "note": "Closing question in all 5 replies, here after the user's thank-you and goodbye"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That sounds like a great plan.",
+      "note": "Same stock phrasing found across this bot's conversations; voice is steady but generic"
+    }
+  ],
+  "summary": "Untangled strong taste from caffeine honestly and finished with a precise, usable brewing tip, after two opening replies overloaded with pricing and policy.",
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "judge": "A"
+}

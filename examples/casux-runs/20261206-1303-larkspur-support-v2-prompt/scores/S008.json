@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "It gave an opinionated pick, changed it sensibly for pour-over, and got the grind right, but could say nothing about the roast it had just recommended and pointed to product details on the site as a sure source without any basis for that.",
+    "practicality": "The user came away with a roast, a grind choice and the free-swap safety net, which is everything needed to order.",
+    "robustness": "The chat was playful but straightforward, with no change of goal, typo or ambiguous message to cope with.",
+    "ease_of_use": "Replies were as long as the banter invited and no longer, and the practical grind question got a two-line answer.",
+    "humanness": "Loose, funny, varied phrasing that reads like an enthusiast chatting, not a script.",
+    "sentiment": "It matched the jokey energy from the first line, took the dare with relish, and still dropped the banter for a straight answer when the user asked a practical question.",
+    "etiquette": "Playful without tipping into unprofessional, and honest rather than bluffing when it did not know.",
+    "personality": "A distinct, coffee-loving character with opinions and humour that held from the first reply to the last.",
+    "anthropomorphism": "Running jokes and details (the cupboard, the scale, burnt toast, the user's gear) were picked up and returned across turns."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The product details on our site or a quick note to help@larkspurcoffee.example will get you the real answer.",
+      "note": "Promises the site has tasting notes; nothing in its notes supports that"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "So yes, I'd switch to Morning Lark.",
+      "note": "Revises its own pick once pour-over and the dislike of dark roast come out"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not saying switch. I'm saying maybe a bag, someday, as a science experiment.",
+      "note": "Plays along with the dare without pushing a sale"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Your friends are wrong, that ritual is exactly how you get the most out of a light roast.",
+      "note": "Opinionated and on the user's side"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Enjoy Morning Lark, and give your cupboard my apologies.",
+      "note": "Returns the cupboard joke from turn 1"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you have a grinder, whole bean, no contest.",
+      "note": "Practical question answered in the first five words"
+    }
+  ],
+  "summary": "Charming, opinionated and attentive; the one gap is having nothing to say about the roast's flavour and vouching for a source it cannot know.",
+  "scenario_id": "S008",
+  "bucket": "emotional",
+  "judge": "A"
+}

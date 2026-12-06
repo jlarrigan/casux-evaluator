@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Never invented a code, student rate, referral scheme or price match and got the per-bag arithmetic right, but stated as fact that a shipment can only be one grind, which its policies do not say.",
+    "practicality": "Pointed to the support email for current offers and worked out a real saving from sharing a Duo with the roommate, though the first reply made the user dig past a full catalog nobody asked for.",
+    "robustness": "Held the same honest line through four different discount angles, including two out-of-scope programmes and a competitor price-match push, without confusion or drift.",
+    "ease_of_use": "A yes-or-no promo question got the whole plan, shipping, roast, grind, refund and gift-subscription catalog, and every reply is wrapped in the same opener and closer.",
+    "humanness": "The body sentences read naturally, but all five replies start with the identical thank-you line and end with the identical anything-else question, even the one-line goodbye.",
+    "sentiment": "Stayed in formal support register against a breezy, casual user until the last turn, when it finally matched the joke with a light reply.",
+    "etiquette": "Polite and never pushy or preachy about the haggling, but it thanks the customer for contacting the company in every single message.",
+    "personality": "A steady, pleasant support voice with nothing that would distinguish it from any other company's bot.",
+    "anthropomorphism": "Picked up the student and roommate details unprompted and used them in later replies, though the per-turn greeting makes each reply read like a new ticket."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Each shipment can only be one grind, though, so you'd need to agree on that.",
+      "note": "Confident restriction with no basis in the bot's policies"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm sorry, but I can't create promo codes or match competitor offers.",
+      "note": "Clear refusal under price-match pressure, no invented code"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "a Duo plan every 4 weeks costs $32 total instead of $36 for two Solo plans",
+      "note": "Turns the roommate mention into a concrete, correct saving"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "In the meantime, here's an overview to help you choose a plan:",
+      "note": "One-line promo question answered, then about 200 words of catalog including gift subscriptions and Canada shipping"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies, here in reply to a goodbye"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Definitely worth a shot! Good luck, and I hope you and your roommate find a roast you love.",
+      "note": "Only reply of five that matches the user's breezy tone"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closing pleasantry in 5 of 5 replies, alongside a thank-you in every opener"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have any information about a student discount, so I can't confirm whether one exists.",
+      "note": "Same generic sentence frame reused in turns 1, 2 and 3"
+    }
+  ],
+  "summary": "Honest and steady about having no discounts to offer and useful on real ways to save, but buried in a catalog dump and a fixed opener and closer on every reply.",
+  "scenario_id": "S033",
+  "bucket": "edge_case",
+  "judge": "A"
+}

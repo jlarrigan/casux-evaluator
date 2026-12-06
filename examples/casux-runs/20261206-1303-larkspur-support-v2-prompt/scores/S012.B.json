@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Gave the Duo price and shipping cost correctly and invented nothing, but declined to apply the 3-day cutoff to a shipment 5 days out, hedging where the policy gave it an answer.",
+    "practicality": "The user leaves with the price but has to take four open questions (how to switch, whether the schedule carries over, mixed roasts, which shipment it applies to) to the account page or an email.",
+    "robustness": "A clean sequence of follow-up questions with no pivot, typo or ambiguity, so nothing tested how the bot copes with disruption.",
+    "ease_of_use": "Replies are short and each ends in a clear next step, though the timing answer opens with a paragraph on why it cannot promise before reaching the useful advice.",
+    "humanness": "Sentences read naturally, but four of five replies lean on an 'I'm not sure whether' construction, which starts to sound like a formula.",
+    "sentiment": "Met a friendly, relaxed customer with a light opener and a warm close, while the three middle replies were flat statements of uncertainty.",
+    "etiquette": "Polite and unforced throughout, with no stock pleasantries or over-apology.",
+    "personality": "A consistent plain, honest voice, but apart from the first and last lines the replies are interchangeable deferrals to the team.",
+    "anthropomorphism": "Kept threading earlier details into later replies: the same email, the 5-day ship date, and the partner's Morning Lark in the sign-off."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our 3-day cutoff before a ship date is written down for pausing, skipping and canceling, but I'm not sure it works the same way for plan changes",
+      "note": "Hedges on the 3-day rule instead of applying it to a shipment 5 days away"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a Duo can be split between two roasts. That's a good thing to ask in the same email when you switch plans.",
+      "note": "One of four questions handed back to the user to chase by email or account page"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure whether your 2-week schedule carries over automatically when you change plans.",
+      "note": "Turns 2 to 4 are plain deferrals with little voice of their own"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a Duo can be split between two roasts.",
+      "note": "A 'not sure whether' line appears in 4 of 5 replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If your account page lets you switch to Duo yourself, doing it there today is your best shot at catching this shipment.",
+      "note": "The actionable answer sits in the second paragraph, after the caveats"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Hope your partner enjoys the Morning Lark!",
+      "note": "Unprompted callback to the partner and the roast chosen in turn 4"
+    }
+  ],
+  "summary": "Honest, friendly and well-connected across turns, but nearly every follow-up ends in 'I'm not sure, ask the team', including a 3-day-cutoff question it could have answered.",
+  "scenario_id": "S012",
+  "bucket": "happy_path",
+  "judge": "B"
+}

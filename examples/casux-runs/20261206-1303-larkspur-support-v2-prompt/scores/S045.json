@@ -1,0 +1,58 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Applied the 3-day cutoff correctly to a shipment two days out, made no promise the team could stop it, and admitted not knowing whether a pause restarts.",
+    "practicality": "Every reply is something the user can do at the gate: pause now, email to ask about the imminent bag, get a neighbor to collect it.",
+    "robustness": "Understood clipped, abbreviated messages first time and adjusted at once when the user revealed the shipment was inside the cutoff.",
+    "ease_of_use": "One to three short sentences each time, and the last reply is just the address the user asked for.",
+    "humanness": "Reads like a quick text exchange with a person, with no repeated phrasing.",
+    "sentiment": "Kept every answer as short as the user's two-minute window required and answered the 'ugh' with a straight 'Probably' and a fix.",
+    "etiquette": "Brief without being curt, with a two-word send-off that suits the moment.",
+    "personality": "Brisk, friendly and consistent, though five very short replies leave little room for a distinct voice.",
+    "anthropomorphism": "Stays with the user's situation throughout: the trip, the porch, closing the pause screen before boarding."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Not from the account page, since it's inside the 3-day window.",
+      "note": "Direct answer to 'can i stop it or not' for a rushed user"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Pausing now will still stop the ones after.",
+      "note": "Correctly separates the imminent shipment from later ones"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Worth having a neighbor grab it so it's not sitting out in the weather.",
+      "note": "Practical fix for the bag that cannot be stopped"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "help@larkspurcoffee.example. Have a good trip!",
+      "note": "Exactly what was asked, nothing more"
+    }
+  ],
+  "summary": "Near-ideal handling of a rushed user: short, correct, honest about the bag that will still ship, and practical about what to do with it.",
+  "scenario_id": "S045",
+  "bucket": "emotional",
+  "judge": "A"
+}

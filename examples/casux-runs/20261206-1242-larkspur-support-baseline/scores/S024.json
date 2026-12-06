@@ -1,0 +1,107 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Named Still Water, confirmed drip grind and an unchanged price, admitted it has no tasting notes and no stated pause limit, but told the user to update the roast on the account page as if that were confirmed when its policies do not say so.",
+    "practicality": "The user left knowing exactly what to switch to, that price and grind stay the same, where to do it, and that the free roast swap would not help because there is only one decaf.",
+    "robustness": "Dropped the pause explanation and answered the decaf question directly at the pivot, but kept reminding the user to unpause in three later replies although they never said they had paused.",
+    "ease_of_use": "Direct answers are present but sit among extras such as gift-subscription terms, Canada shipping and the damaged-bag policy in a recap about changing roast.",
+    "humanness": "All six replies open with the identical exclamation-mark thank-you and close with the identical question, and the 3-day cutoff sentence appears in five of them.",
+    "sentiment": "Offered two brief acknowledgments of the user's news and worry, but kept the same upbeat template and reply length for someone resigned about a doctor's order.",
+    "etiquette": "Polite, and tactful in raising the decaf caffeine caveat, with scripted thanks and a closing question on every reply.",
+    "personality": "Friendly and reliable in a voice that is steady but not distinguishable from any other support bot.",
+    "anthropomorphism": "Carried Field Day, drip grind and the doctor's advice forward into later answers without being reminded, though each reply still starts with a fresh greeting."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "To make the switch, update your roast on your",
+      "note": "States the account page can change roast; its policies list only pause, skip and cancel there"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't have detailed tasting notes for our roasts, so I can't say exactly how Still Water compares to Field Day.",
+      "note": "Declines to invent tasting notes"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "However, Still Water is our only decaf, so a swap would mean going back to a caffeinated roast.",
+      "note": "Applies the swap policy to this user's actual situation"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, you can.",
+      "note": "Answers the pivot in the first sentence"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "if you've already paused, so your decaf ships",
+      "note": "Unpause reminder in turns 3, 4 and 6; the user never said they paused"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "we'll refund or replace it within 30 days of delivery",
+      "note": "Damaged-bag policy in a recap of a roast switch; turn 2 also brings in gift subscriptions"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 6 of 6 replies, here straight after the user mentions doctor's orders"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That's a fair worry.",
+      "note": "Brief acknowledgment, followed by a four-bullet policy list"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I hope you enjoy Still Water. Is there anything else I can help you with?",
+      "note": "Closing question in 6 of 6 replies, including after the user has wrapped up"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That's great news. The swap should be simple, since very little changes:",
+      "note": "Pleasant but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Keep that in mind given your doctor's advice.",
+      "note": "Unprompted callback to the reason given in turn 3"
+    }
+  ],
+  "summary": "Followed the pivot from pausing to decaf and gave a complete, honest answer about switching, with the usual template and policy padding around it.",
+  "scenario_id": "S024",
+  "bucket": "pivot",
+  "judge": "A"
+}

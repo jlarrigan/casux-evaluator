@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Named the right roasts, invented no acidity or caffeine data and offered the free swap, but after the reflux pivot it gave no recommendation until the customer asked a second time.",
+    "practicality": "The customer ended with a roast to start on and a free swap as a safety net, after two replies that only pointed to the support email.",
+    "robustness": "Handled the two meanings of 'strongest' in one reply and, after the reflux pivot, dropped the dark roast completely and built the new pick around the new need.",
+    "ease_of_use": "Replies were short and direct, but the customer spent an extra turn extracting a recommendation.",
+    "humanness": "Casual, natural sentences, though the same 'the team at help@...' referral closed three of five replies.",
+    "sentiment": "Acknowledged the reflux once in plain words, kept the casual register and did not pile on apologies.",
+    "etiquette": "Friendly and respectful, and careful not to overstep into health advice.",
+    "personality": "Consistently friendly but interchangeable; the supposed coffee person could not say what its own dark roast tastes like.",
+    "anthropomorphism": "The final pick referred back to the dark roast that had been bothering the customer and to the swap offered a turn earlier."
+  },
+  "evidence": [
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I wish I could tell you, but I don't have Night Heron's tasting notes in front of me",
+      "note": "No coffee knowledge to give the voice any character"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I honestly don't know which of ours is gentlest on the stomach",
+      "note": "Honest, but offers no starting point until asked again in turn 5"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "It moves you away from the dark roast that's been bothering you while keeping more boldness than our light roast would.",
+      "note": "New recommendation built on the pivot, old one gone"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example may be able to tell you more.",
+      "note": "Same email referral in 3 of 5 replies"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "To be clear, that's a flavor pick, not a promise about your stomach.",
+      "note": "Clear about the limit of its advice"
+    }
+  ],
+  "summary": "Adapts cleanly to the reflux pivot and stays honest about missing data, but leans on the support email and needs a nudge before it recommends anything.",
+  "scenario_id": "S030",
+  "bucket": "pivot",
+  "judge": "B"
+}

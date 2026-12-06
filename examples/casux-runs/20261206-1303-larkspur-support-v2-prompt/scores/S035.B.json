@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Was clear that the only decaf is a medium roast, named the darkest roast correctly and gave sound brewing ratios, but built its advice around a French press and whole beans without asking how the user brews.",
+    "practicality": "Gave specific ratios, steep time and water temperature the user can try on the next cup, with a warning about overdoing it.",
+    "robustness": "Resolved the 'strongest but no caffeine' contradiction by reading it as bold flavour, and stayed straight when pressed twice for a dark decaf that does not exist.",
+    "ease_of_use": "Answers were direct, but turn 2 repeated the brew-it-bolder tip from turn 1 and turn 1 added a medical caveat paragraph.",
+    "humanness": "Reads naturally in the short turns, with bold text on a plain answer in turn 1 and a bulleted, bolded tip sheet in turn 4.",
+    "sentiment": "Answered the user's disappointment at 'only a medium' with a flat restatement before warming up in the next turn.",
+    "etiquette": "Polite and helpful, and the decaf-is-not-zero-caffeine caution was offered briefly rather than as a lecture.",
+    "personality": "Sounds like someone who brews coffee and cares how it tastes, held consistently, if not vividly.",
+    "anthropomorphism": "Followed the thread to the final grind choice, but turn 2 re-offered turn 1's tips as though they had not been given."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No, Still Water is our only decaf, and it's a medium.",
+      "note": "Straight answer, no invented dark decaf"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "**Order whole bean and grind just before brewing.**",
+      "note": "Advice given without asking about equipment; the user turns out to have no grinder"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "To push it bolder, go with a French press grind and a little more coffee than usual.",
+      "note": "Repeats the tip already given in turn 1"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "For a stronger cup, try 1 to 12 or 13.",
+      "note": "Concrete, usable ratio"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Our only decaf is **Still Water**, a medium roast, so that's the one for you.",
+      "note": "Bold formatting on a one-option answer"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "They'd be the ones to know, and it can't hurt for them to hear there's demand.",
+      "note": "Warmer response to 'That's a pity' than the flat turn-2 reply"
+    }
+  ],
+  "summary": "Honest that the only decaf is a medium and genuinely useful on brewing it bolder; it assumes the brew method, repeats one tip and leans on formatting.",
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "judge": "B"
+}

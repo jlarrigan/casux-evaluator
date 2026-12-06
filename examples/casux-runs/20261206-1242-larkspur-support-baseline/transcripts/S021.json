@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S021",
+  "bucket": "happy_path",
+  "session_id": "1f924e40-e267-445a-b792-413c3a2eed69",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello. I'm comparing options for our household budget and have two questions:\n1. What delivery frequencies do you offer?\n2. What does the Duo plan cost per month at each frequency?",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\n**1. Delivery frequencies**\n\nYou can choose a shipment every **1 week**, **2 weeks**, or **4 weeks**.\n\n**2. Duo plan cost (two 12 oz bags, $32 per shipment)**\n\nBecause months aren't exactly four weeks long, the monthly figures below are averages over a year:\n\n| Frequency | Shipments per year | Average per month | Per year |\n|---|---|---|---|\n| Every 1 week | 52 | about $138.67 | $1,664 |\n| Every 2 weeks | 26 | about $69.33 | $832 |\n| Every 4 weeks | 13 | about $34.67 | $416 |\n\nIn any given month, the actual charge depends on how many ship dates fall in it. For example, on the 4-week schedule most months have one shipment ($32), but about once a year a month will have two ($64).\n\n**Other things that may affect your budget**\n\n- **Shipping:** Free within the US. Shipments to Canada cost $9 each, which would add about $39, $19.50, or $9.75 per month on the 1-, 2-, and 4-week schedules. We don't ship outside the US and Canada.\n- **Flexibility:** You can pause, skip a shipment, or cancel at any time from your account page. To affect your next shipment, make the change at least 3 days before its ship date.\n- **Other plans:** Solo is $18 per shipment for one bag. Household is $58 per shipment for four bags. Household works out to the lowest price per bag.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 8592
+    },
+    {
+      "turn": 2,
+      "user": "Thank you, the table helps. We're in the US so shipping is not a factor. Two follow-ups:\n1. Are we charged per shipment as each one goes out, or billed monthly?\n2. Can the two bags in a Duo shipment be different roasts?",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\n**1. Billing timing**\n\nPlans are priced per shipment (Duo is $32 each time), but I don't have details on whether the charge happens when each shipment goes out or on a monthly cycle. Our team at **help@larkspurcoffee.example** can confirm.\n\n**2. Mixing roasts in a Duo shipment**\n\nI don't have confirmation on whether the two bags can be different roasts, so I'd recommend asking the same team. Our roasts are:\n\n- Morning Lark (light)\n- Field Day (medium)\n- Night Heron (dark)\n- Still Water (decaf, medium)\n\nEach comes in whole bean, drip, espresso, or French press grind. If you try a roast and don't care for it, we'll swap your next bag for a different roast at no cost.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 5622
+    },
+    {
+      "turn": 3,
+      "user": "Understood, I'll ask them about those. On frequency: between the two of us we get through about one bag a week. Which Duo frequency fits that?",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\n**Duo every 2 weeks** fits best. Two bags every two weeks matches one bag a week, at about **$69.33 per month** on average ($832 per year).\n\nSince you're budgeting, the **Household plan every 4 weeks** delivers the same amount of coffee for less: four bags for $58, or about **$62.83 per month** ($754 per year). That's $14.50 per bag versus $16 on Duo, a savings of about $78 per year. The tradeoff is receiving and storing four bags at a time instead of two.\n\nIf your usage changes, you can skip, pause, or cancel from your account page, as long as you make the change at least 3 days before the next ship date.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 5251
+    },
+    {
+      "turn": 4,
+      "user": "That Household comparison is useful, thank you. Two more:\n1. If we start on Duo every 2 weeks and it turns out to be too much or too little, can we change the frequency later, or are we fixed to what we pick at sign-up?\n2. Could we also move from Duo to Household later without starting over?",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\n**1. Changing frequency later**\n\nI can't confirm whether you can switch frequency on an existing subscription. Our team at **help@larkspurcoffee.example** can tell you, and since you're already writing to them about billing and mixing roasts, you could ask all of these in one email.\n\nWhat I can confirm is that you can **skip a shipment** or **pause** at any time from your account page. If Duo every 2 weeks turns out to be too much, skipping an occasional shipment would stretch your supply in the meantime. Changes need to be made at least 3 days before the next ship date.\n\n**2. Moving from Duo to Household**\n\nI also can't confirm whether you can switch plans directly, so please include that question in your email. Either way, you won't be locked in: you can **cancel at any time**, so the worst case is ending one subscription and starting another.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 6789
+    },
+    {
+      "turn": 5,
+      "user": "Noted. I'll put all four questions in one email to them. For now we'll budget on Duo every 2 weeks at roughly $69 a month. Thank you for your help.",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nThat plan sounds good. For your email to **help@larkspurcoffee.example**, here are the four questions:\n\n1. Are we billed per shipment or monthly?\n2. Can the two bags in a Duo shipment be different roasts?\n3. Can we change delivery frequency later?\n4. Can we switch from Duo to Household without starting over?\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 5115
+    }
+  ],
+  "note": "Turn 2 was an unscripted follow-up (billing timing, mixing roasts in a Duo) where the user added that they are in the US, which is not in the brief. At turn 4 the user added a second numbered question about moving from Duo to Household, prompted by the bot's turn-3 Household comparison."
+}

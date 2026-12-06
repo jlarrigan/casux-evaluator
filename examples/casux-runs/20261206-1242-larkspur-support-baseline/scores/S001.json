@@ -1,0 +1,107 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Plan, frequency, roast and grind recommendations were all correct and it refused to guess whether roasts can be mixed, but it sized the plans on a cups-per-bag figure its policies do not contain and its first default pick (Duo every 2 weeks) was wrong for this couple.",
+    "practicality": "The user left with one exact order (Household, every 2 weeks, Field Day, French press grind) and where to place it, though the first reply made them find their own row in a table and the mix-roasts question was handed off to email.",
+    "robustness": "A clean happy path with no pivot, typo or ambiguous message, so nothing tested how the bot copes with disruption.",
+    "ease_of_use": "Every reply ran several times longer than the question, with the full shipping, cancellation and refund policy list in the first reply and again in answer to a closing thanks.",
+    "humanness": "All five replies open and close with the same two sentences and are laid out as bold-headed mini documents, though the sentences inside them read naturally.",
+    "sentiment": "Tone was pleasant and neutral with stock warmth at the end, but a brief, practical user got long formal replies with no adjustment of register.",
+    "etiquette": "Polite and never pushy, but it thanked the user for contacting the company at the start of all five replies of one continuous conversation.",
+    "personality": "A steady, helpful support-desk voice that gives direct recommendations but could belong to any subscription company's bot.",
+    "anthropomorphism": "It carried the partner's taste, the unanswered mix-roasts question and the missing grinder into later replies, yet each reply restarts with a new-contact greeting and re-lists roasts and policies it had already given."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Our plan details don't specify that, and I don't want to guess.",
+      "note": "Declines to invent a mix-and-match policy; worth preserving"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A 12 oz bag makes roughly 20 cups of coffee, depending on how strong you brew it.",
+      "note": "Yield figure is not in the bot's policies but is used as the basis for plan sizing"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Household plan, every 2 weeks, Field Day (medium roast)",
+      "note": "One concrete order tied to the French press and the partner's taste"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Changes must be made at least 3 days before your next ship date to affect that shipment.",
+      "note": "Shipping, cancellation and refund policies appended to a which-plan question"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If a bag arrives damaged or stale, we'll refund or replace it, your choice, within 30 days of delivery.",
+      "note": "Policies from turn 1 listed again in reply to a closing 'Thanks!'"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies; identical closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy your coffee! Is there anything else I can help you with?",
+      "note": "Warmth is limited to stock lines; reply length never adapts to a brief user"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Thanks the user for making contact mid-conversation, in every reply"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "You can pause, skip, or cancel anytime from your account page, at least 3 days before your next ship date.",
+      "note": "Consistent but generic policy-desk voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's a medium roast, so it avoids the dark profile your partner doesn't like.",
+      "note": "Uses what the user just said about the partner"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! That's a great choice:",
+      "note": "Fifth reply still greets the user as a new contact, then repeats turn 1's policies"
+    }
+  ],
+  "summary": "Correct, well-reasoned recommendations ending in one concrete order, delivered as five templated, policy-heavy mini documents.",
+  "scenario_id": "S001",
+  "bucket": "happy_path",
+  "judge": "A"
+}

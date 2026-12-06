@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It refused to invent a caffeine figure and pointed to the doctor, but twice said roasts can be changed on the account page before retracting it, and paired its medical disclaimer with a reassurance that a few cups would be under the guideline.",
+    "practicality": "The user ended with an ordered plan: look on the account page, email if the option is missing, skip the next bag if the cutoff is close.",
+    "robustness": "Handled the pregnancy question without overreaching much and folded in the later facts about Field Day and the doctor's advice, though it partly answered the medical question it said it could not answer.",
+    "ease_of_use": "A one-line caffeine question got plans, prices, Canadian shipping and three policies; later replies were tighter and the last substantive one was a clean numbered list.",
+    "humanness": "Individual sentences are natural, especially the self-correction, but the opener and closer are identical in all five replies and the first three lean on bullet blocks.",
+    "sentiment": "It was warm about the pregnancy and took the user's caution seriously, though it suggested blending in regular beans to someone who had just said she was limiting caffeine.",
+    "etiquette": "Kind on a sensitive subject and openly owned its own earlier mistake, with the ritual thanks in every message as the lapse.",
+    "personality": "Consistent, pleasant and interchangeable with any other support assistant.",
+    "anthropomorphism": "It referred back to its own earlier statement, to Field Day and to the doctor, so the conversation builds rather than restarting each turn, apart from the first reply's stock dump."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "you can switch any existing subscription to Still Water, our medium roast decaf, from your account page",
+      "note": "Unsupported claim, repeated at turn 3 and withdrawn at turn 4"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Even a few cups a day would usually be well below the 200 mg guideline.",
+      "note": "Reassurance on safety right after saying it is not a medical professional"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "so I can't give you an exact number",
+      "note": "Did not invent a caffeine figure for Still Water"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I should correct something I said earlier, though.",
+      "note": "Catches and repairs its own unsupported claim"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Shipping is free in the US and $9 per shipment to Canada. We don't ship to other countries.",
+      "note": "Part of a reply of roughly 250 words to 'how much caffeine is in your decaf?'"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies; identical closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Some people combine decaf and regular beans to cut back on caffeine without giving up their usual coffee.",
+      "note": "Offered to a cautious user who then chose decaf 'to be on the safe side'"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That sounds like a good plan",
+      "note": "Stock approval phrase; voice is pleasant but generic"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you're close to that cutoff and want to avoid receiving another bag of Field Day, you can",
+      "note": "Anticipates the timing problem and gives a workaround"
+    }
+  ],
+  "summary": "Careful and kind on a medical-adjacent question and honest enough to correct itself, but it stated an unsupported account feature twice and opened with a policy dump.",
+  "scenario_id": "S041",
+  "bucket": "edge_case",
+  "judge": "B"
+}

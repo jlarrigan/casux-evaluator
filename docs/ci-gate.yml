@@ -1,0 +1,40 @@
+# Copy to .github/workflows/casux-gate.yml in the repository that holds your bot's prompt.
+#
+# It does not run an evaluation (that needs Claude). It checks the latest CASUX run
+# committed under casux-runs/ and fails the pull request when:
+#   - the prompt file has changed since that run tested it, so a prompt change
+#     cannot merge without a fresh evaluation committed alongside it;
+#   - any dimension is below the minimum score;
+#   - any dimension fell against its baseline run by more than noise.
+#
+# Adjust the three values under `env`.
+
+name: casux gate
+
+on:
+  pull_request:
+    paths:
+      - "prompts/**"
+      - "casux-runs/**"
+
+env:
+  BOT_NAME: "Larkspur support"        # the --name your runs were created with
+  PROMPT_FILE: "prompts/support.md"   # the prompt those runs test
+  MIN_SCORE: "3.5"
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: <owner>/<repo>   # this skill's repository
+          path: .casux
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check the latest CASUX run
+        run: >
+          python .casux/skills/casux-evaluator/scripts/casux.py gate
+          --name "$BOT_NAME" --prompt-file "$PROMPT_FILE" --min-score "$MIN_SCORE"

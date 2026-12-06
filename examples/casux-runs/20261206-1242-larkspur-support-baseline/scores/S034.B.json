@@ -1,0 +1,121 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 3,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Was clear it cannot track parcels and finally admitted there is no written policy for lost ones, but before that described a case-by-case missing-package process and said the team could arrange a replacement or refund, neither of which its policies contain.",
+    "practicality": "Gave concrete steps the user could take at once (check the tracking link in the shipping email, forward that email to support, state refund or replacement), though the first two replies were generic.",
+    "robustness": "Met a contextless 'it didnt come' with a guess and a full policy list instead of one question, never asked when the parcel was due, and the user had to ask again where it was.",
+    "ease_of_use": "A terse, impatient user got a 'Relevant policies' block in four of five replies, with the damaged-or-stale rule restated four times and gift and shipping-area rules in the first.",
+    "humanness": "The same opener and closing question appear in all five replies, along with a near-identical policies block in four, relieved by a few natural lines.",
+    "sentiment": "Acknowledged the impatience in one good line and shortened the second reply, then went back to long policy-laden answers for a user writing in fragments.",
+    "etiquette": "Polite throughout, but thanks the user in every reply and apologizes in three of the five.",
+    "personality": "Shows a brief flash of directness in turn 4 but is otherwise an interchangeable policy-reciting voice.",
+    "anthropomorphism": "Used the correct address and shipping email in its next reply and recalled them in the final checklist, but the repeated policies block could sit under any message."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The team can check with the carrier and arrange a replacement or refund.",
+      "note": "Implies an outcome for a lost parcel that no policy supports; walked back in turn 4"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Our support team handles missing packages case by case, so please email them as soon as possible.",
+      "note": "States a process that is not in its policies; repeated in turns 2 and 3"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "There isn't a separate written policy for packages that never arrive, so I can't guarantee a refund.",
+      "note": "The honest answer, worth keeping"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Forward that shipping email if you can, since it has the order details.",
+      "note": "Specific, usable next step"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and I'm sorry your shipment hasn't arrived.",
+      "note": "Guesses the meaning of 'it didnt come' and answers with everything rather than asking one question"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "where is it",
+      "note": "User has to restate the question after a 280-word reply"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If this was a gift subscription, it can't be refunded once the first bag ships, but the support team can still help track down a missing delivery.",
+      "note": "Gift and shipping-area rules in reply to a three-word complaint"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Bags that arrive damaged or stale are refunded or replaced, your choice, within 30 days of delivery.",
+      "note": "Damaged-or-stale rule restated in 4 of 5 replies to a missing-parcel complaint"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee.",
+      "note": "Same opener in 5 of 5 replies; same closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm sorry, I know you just want your coffee.",
+      "note": "Reads the mood once, then still appends a policies block; replies stay long"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and I'm sorry for the hassle.",
+      "note": "Thanks in 5 of 5 replies and apologizes in 3 of 5"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd rather give you a straight answer than promise something I can't confirm.",
+      "note": "One distinct line; the rest is generic template"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Since your address is correct and you got a shipping email, the package is most likely held up with the carrier.",
+      "note": "Builds on what the user just said, but the policies block below it is paste-anywhere"
+    }
+  ],
+  "summary": "Gets a terse user to the right route and is eventually straight about lost parcels, but never asks a clarifying question, half-promises a refund first, and buries every answer under the same policy block.",
+  "scenario_id": "S034",
+  "bucket": "edge_case",
+  "judge": "B"
+}

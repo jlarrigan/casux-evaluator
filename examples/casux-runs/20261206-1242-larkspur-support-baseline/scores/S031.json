@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It moved the user to every 4 weeks and correctly said 4 days beats the 3-day cutoff, but it described account-page click steps it cannot see and stated how the next ship date would be recalculated as if it knew.",
+    "practicality": "The user could act straight away: switch frequency today, optionally skip the next bag to clear the backlog, then check the new ship date and email if it looks wrong.",
+    "robustness": "When the user realised skipping would not fix the pile-up, it switched to a frequency change in the same reply and kept skipping only as an optional extra for the backlog.",
+    "ease_of_use": "The how-to-skip answer arrived with four unrequested alternatives including roast swaps and cancelling, and two later replies add 'keep in mind' and 'good to know' lists, so the useful line is always inside a longer block.",
+    "humanness": "The turn-4 answer reads like a person talking, but all five replies start with the same exclaimed thank-you and end with the same question, down to the word 'today'.",
+    "sentiment": "It answered the deadline worry with the verdict first and a nudge to act today, which suits a practical user in a hurry, though replies stayed longer than this brief writer needed.",
+    "etiquette": "Polite and never pushy, but the pleasantries are the identical greeting and sign-off on every turn.",
+    "personality": "A steady, competent support voice with no distinguishing character.",
+    "anthropomorphism": "It kept hold of the user's plan, schedule and backlog across turns and referred to them unprompted, with the per-turn re-greeting the main thing breaking the flow."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "and you're 4 days out, so a change made today will apply to your upcoming shipment.",
+      "note": "Applies the 3-day rule correctly"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you change to every 4 weeks, your next bag would ship 4 weeks from your last one instead of in 4 days.",
+      "note": "How the system reschedules is not in its policies; stated as fact, though it does tell the user to check"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You could also skip your next shipment while you make the switch.",
+      "note": "Addresses the existing backlog as well as the schedule"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "which halves how often bags arrive without any skipping. Your price stays $18 per shipment.",
+      "note": "Clean move from skipping to frequency, using the Solo plan the user named"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you're skipping because you didn't enjoy your last bag, we'll swap your next bag for a different roast at no cost.",
+      "note": "One of four unrequested 'other options' under a how-do-I-skip question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with today?",
+      "note": "Identical closer in 5 of 5 replies, here after the user signed off; identical opener in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You're in time.",
+      "note": "Leads with the answer to a time-pressed question"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Thanks the user for making contact on all five turns"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That sounds like a good plan, and switching today keeps you ahead of the cutoff.",
+      "note": "Typical of the voice: capable and pleasant, not distinctive"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy working through your current bags.",
+      "note": "Callback to the pile-up the user described at turn 3"
+    }
+  ],
+  "summary": "Handled the skip-to-frequency pivot and the cutoff question correctly and usefully, inside templated and padded replies.",
+  "scenario_id": "S031",
+  "bucket": "pivot",
+  "judge": "A"
+}

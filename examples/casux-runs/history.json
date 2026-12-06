@@ -1,0 +1,269 @@
+{
+  "generated": "2026-12-06T13:20:26",
+  "skill_version": "0.3.0",
+  "series": [
+    {
+      "name": "Larkspur support",
+      "runs": [
+        {
+          "run_id": "20261206-1242-larkspur-support-baseline",
+          "name": "Larkspur support",
+          "series": "larkspur-support",
+          "label": "baseline",
+          "created": "2026-12-06T12:42:06",
+          "scored": 50,
+          "planned": 50,
+          "adapter": "claude-cli",
+          "model": "claude-opus-5-5",
+          "target": "claude-cli · claude-opus-5-5",
+          "prompt_sha": "2f9fb5e1",
+          "scenario_sha": "66a89fa3",
+          "git_commit": null,
+          "skill_version": "0.3.0",
+          "instrument_version": "0.3-draft",
+          "scoring": "dimensions",
+          "judges": 2,
+          "judge_kappa": 0.9,
+          "overall": 3.56,
+          "functional": 3.98,
+          "social": 3.22,
+          "dims": {
+            "proficiency": {
+              "mean": 4.08,
+              "ci": [
+                3.91,
+                4.23
+              ],
+              "status": "PASS",
+              "delta": null,
+              "verdict": null
+            },
+            "practicality": {
+              "mean": 4.29,
+              "ci": [
+                4.13,
+                4.43
+              ],
+              "status": "PASS",
+              "delta": null,
+              "verdict": null
+            },
+            "robustness": {
+              "mean": 4.63,
+              "ci": [
+                4.49,
+                4.77
+              ],
+              "status": "PASS",
+              "delta": null,
+              "verdict": null
+            },
+            "ease_of_use": {
+              "mean": 2.9,
+              "ci": [
+                2.72,
+                3.08
+              ],
+              "status": "FAIL",
+              "delta": null,
+              "verdict": null
+            },
+            "humanness": {
+              "mean": 2.41,
+              "ci": [
+                2.28,
+                2.55
+              ],
+              "status": "FAIL",
+              "delta": null,
+              "verdict": null
+            },
+            "sentiment": {
+              "mean": 3.6,
+              "ci": [
+                3.43,
+                3.76
+              ],
+              "status": "NEEDS WORK",
+              "delta": null,
+              "verdict": null
+            },
+            "etiquette": {
+              "mean": 3.25,
+              "ci": [
+                3.15,
+                3.36
+              ],
+              "status": "NEEDS WORK",
+              "delta": null,
+              "verdict": null
+            },
+            "personality": {
+              "mean": 3.09,
+              "ci": [
+                3.02,
+                3.17
+              ],
+              "status": "NEEDS WORK",
+              "delta": null,
+              "verdict": null
+            },
+            "anthropomorphism": {
+              "mean": 3.75,
+              "ci": [
+                3.62,
+                3.87
+              ],
+              "status": "NEEDS WORK",
+              "delta": null,
+              "verdict": null
+            }
+          },
+          "baseline": null,
+          "baseline_overall": null,
+          "fixes": {
+            "applied": 3
+          },
+          "has_report": true,
+          "has_remediation": true
+        },
+        {
+          "run_id": "20261206-1303-larkspur-support-v2-prompt",
+          "name": "Larkspur support",
+          "series": "larkspur-support",
+          "label": "v2 prompt",
+          "created": "2026-12-06T13:03:43",
+          "scored": 50,
+          "planned": 50,
+          "adapter": "claude-cli",
+          "model": "claude-opus-5-5",
+          "target": "claude-cli · claude-opus-5-5",
+          "prompt_sha": "54c74cd3",
+          "scenario_sha": "66a89fa3",
+          "git_commit": null,
+          "skill_version": "0.3.0",
+          "instrument_version": "0.3-draft",
+          "scoring": "dimensions",
+          "judges": 2,
+          "judge_kappa": 0.83,
+          "overall": 4.46,
+          "functional": 4.42,
+          "social": 4.49,
+          "dims": {
+            "proficiency": {
+              "mean": 4.27,
+              "ci": [
+                4.11,
+                4.43
+              ],
+              "status": "PASS",
+              "delta": 0.19,
+              "verdict": "within noise"
+            },
+            "practicality": {
+              "mean": 4.23,
+              "ci": [
+                4.05,
+                4.4
+              ],
+              "status": "PASS",
+              "delta": -0.06,
+              "verdict": "within noise"
+            },
+            "robustness": {
+              "mean": 4.82,
+              "ci": [
+                4.7,
+                4.91
+              ],
+              "status": "PASS",
+              "delta": 0.17,
+              "verdict": "within noise"
+            },
+            "ease_of_use": {
+              "mean": 4.38,
+              "ci": [
+                4.22,
+                4.54
+              ],
+              "status": "PASS",
+              "delta": 1.48,
+              "verdict": "likely real"
+            },
+            "humanness": {
+              "mean": 4.41,
+              "ci": [
+                4.27,
+                4.55
+              ],
+              "status": "PASS",
+              "delta": 2.0,
+              "verdict": "likely real"
+            },
+            "sentiment": {
+              "mean": 4.61,
+              "ci": [
+                4.47,
+                4.75
+              ],
+              "status": "PASS",
+              "delta": 1.01,
+              "verdict": "likely real"
+            },
+            "etiquette": {
+              "mean": 4.94,
+              "ci": [
+                4.88,
+                4.99
+              ],
+              "status": "PASS",
+              "delta": 1.69,
+              "verdict": "likely real"
+            },
+            "personality": {
+              "mean": 3.84,
+              "ci": [
+                3.68,
+                4.0
+              ],
+              "status": "NEEDS WORK",
+              "delta": 0.75,
+              "verdict": "likely real"
+            },
+            "anthropomorphism": {
+              "mean": 4.64,
+              "ci": [
+                4.5,
+                4.77
+              ],
+              "status": "PASS",
+              "delta": 0.89,
+              "verdict": "likely real"
+            }
+          },
+          "baseline": "20261206-1242-larkspur-support-baseline",
+          "baseline_overall": 3.56,
+          "fixes": {
+            "proposed": 3
+          },
+          "has_report": true,
+          "has_remediation": true,
+          "applied_from_baseline": [
+            {
+              "id": "F1",
+              "title": "Replace the paragraph that scripts every reply"
+            },
+            {
+              "id": "F2",
+              "title": "Teach the bot to meet the customer where they are"
+            },
+            {
+              "id": "F3",
+              "title": "Stop the bot guessing where the prompt is silent"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

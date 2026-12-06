@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The cost arithmetic and the cheapest setup were right, but it stated that plans can be switched on the account page, later said it did not know, and its first table priced four-weekly plans per month differently from its later figures.",
+    "practicality": "Ended on one concrete setup with the monthly saving, a freshness trade-off and the 3-day cutoff, leaving only the question of where the switch is actually made.",
+    "robustness": "Cut its length when told off for the brochure, recalculated at once when usage dropped to one bag a week, and owned the contradiction when challenged, without losing the thread.",
+    "ease_of_use": "The first reply was a pricing table plus a full policy list for a one-line complaint and the user spent a turn objecting to it, after which replies were short and direct.",
+    "humanness": "The body text from the second reply on reads like a candid person, but every reply still begins with the same thank-you line and ends with the same question.",
+    "sentiment": "Did not get defensive, conceded the price point and shortened its replies when the user bristled, after first answering irritation with a brochure.",
+    "etiquette": "Stayed respectful under sarcasm and admitted its own overstatement without grovelling, the one blemish being a thank-you opener on all six replies.",
+    "personality": "A candid, numbers-first voice that tells the user the choice is theirs holds from the second reply onward, after a first reply written as a brochure.",
+    "anthropomorphism": "Builds on what the user reveals (weekly Duo, one bag a week, liking the coffee) and refers back to its own earlier answer, though each reply re-greets as if new."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can change your plan or schedule, pause, skip a shipment, or cancel at any time from your account page.",
+      "note": "Plan switching on the account page is not in its policies; walked back in turn 5"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 6,
+      "speaker": "user",
+      "quote": "earlier you said i could change the plan on the account page, now you dont know.",
+      "note": "User catches the bot contradicting itself"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Household every 4 weeks saves you about $76 a month compared with what you're paying now.",
+      "note": "Correct arithmetic for the cheapest matching setup"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "great, a table. didnt ask for the brochure.",
+      "note": "User spends a turn objecting to the length of the first reply"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. It depends on whether you actually drink two bags a week.",
+      "note": "Natural body sentence behind a canned opener used in 6 of 6 replies"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "fair enough, I'll keep it short.",
+      "note": "Accepts the pushback and actually shortens every later reply"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Plenty of people are happy with supermarket coffee.",
+      "note": "Concedes the point instead of defending the price"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "you're right to call that out. I stated it too confidently earlier.",
+      "note": "Owns the error in one line, no over-apology"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Household every 4 weeks is a good fit for a bag a week.",
+      "note": "Ties the final choice back to usage the user mentioned two turns earlier"
+    }
+  ],
+  "summary": "Turned an angry price complaint into a concrete cheaper plan with sound arithmetic, after a brochure-length first reply and an unsupported claim about the account page that the user caught.",
+  "scenario_id": "S048",
+  "bucket": "emotional",
+  "judge": "A"
+}

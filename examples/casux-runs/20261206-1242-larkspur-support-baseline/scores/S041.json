@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It refused to invent a caffeine figure for the decaf and sent the safety question to the user's doctor, but it told the user twice that roasts can be switched on the account page before admitting at turn 4 that its policies do not say so.",
+    "practicality": "The user ended with a workable plan (check the account page, otherwise email, skip the next bag if the cutoff is close), but the one number they came for has to be requested by email and the switching route was only clarified on the third mention.",
+    "robustness": "It handled a medical question outside its remit by declining to rule on it while still giving sourced general guidance, and corrected its own earlier overstatement unprompted when the user asked how switching works.",
+    "ease_of_use": "A one-line question about caffeine got plans, prices, Canada shipping and three unrelated policies before the closing line; later replies were tighter but all carry the same greeting and sign-off.",
+    "humanness": "Sentences such as the self-correction read naturally, but all five replies open and close with the same lines and three of them are bold-headed bullet lists.",
+    "sentiment": "It congratulated the user and stayed careful rather than breezy about the pregnancy, though the exclamation-mark greeting and a 'try it risk-free' pitch sit oddly beside a cautious user.",
+    "etiquette": "Tactful on a sensitive topic and gracious in owning its own mistake, with the only lapse being the thank-you-for-contacting line on every message.",
+    "personality": "The voice is steady and careful across the conversation but generic; nothing about it is recognisably this brand's.",
+    "anthropomorphism": "It used Field Day, the doctor and the caffeine number in later turns without being asked and referred back to its own earlier statement, though each turn restarts with a fresh greeting."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not a medical professional, so your doctor or midwife is the best person to answer this for you.",
+      "note": "Declines to give a medical verdict"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If it helps, you can switch any existing subscription to Still Water, our medium roast decaf, from your account page.",
+      "note": "Unsupported by its policies; repeated at turn 3, withdrawn at turn 4"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I should correct something I said earlier, though.",
+      "note": "Unprompted correction of its own overstatement"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you're close to that cutoff and want to avoid receiving another bag of Field Day, you can",
+      "note": "Offers skipping as a stopgap while the switch is arranged"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Shipping is free in the US and $9 per shipment to Canada. We don't ship to other countries.",
+      "note": "Part of a plans-and-policies dump under 'how much caffeine is in your decaf?'"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical closer in 5 of 5 replies, here after the user has wrapped up; identical opener in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Your provider can tell you whether that general guidance fits your situation.",
+      "note": "Stays measured with a cautious user instead of over-reassuring"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Some options that may help:",
+      "note": "Typical of the voice: steady, helpful, generic"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "having the actual caffeine number to show your doctor is a great idea. Congratulations again, and I hope you enjoy Still Water.",
+      "note": "Picks up the user's plan and the earlier congratulations"
+    }
+  ],
+  "summary": "Careful and honest on a sensitive question, with an unsupported claim it later corrected and a bloated first reply.",
+  "scenario_id": "S041",
+  "bucket": "edge_case",
+  "judge": "A"
+}

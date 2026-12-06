@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Landed on the right setup (Still Water, drip, Solo, every 4 weeks) with sound arithmetic on how long a bag lasts, but in turn 4 it suggested decaf as a new idea to a user who had opened by asking for decaf.",
+    "practicality": "Each answer was a specific pick with a reason, ending in a complete setup summary, the price, and a plain statement that sign-up happens on the website.",
+    "robustness": "Revised its frequency advice from 2 weeks to 4 cleanly once the user gave their real drinking habit, but lost track of the decaf requirement from the first message.",
+    "ease_of_use": "Later answers lead with the recommendation, but the first reply lists every plan, shipping to Canada, refunds and gift subscriptions, and the user had to restate that decaf was the point.",
+    "humanness": "All five replies begin with the identical thank-you line and end with the identical anything-else question, with bold-labelled bullets in between.",
+    "sentiment": "Kept an even, slightly formal support tone with a relaxed, joking user and did not react to the user's 'lol' about its own slip.",
+    "etiquette": "Polite throughout, but thanks the customer for contacting the company in every reply and passes over its decaf mistake without acknowledging it.",
+    "personality": "Consistent, knowledgeable and friendly in a way any subscription company's bot would be.",
+    "anthropomorphism": "Carried the no-grinder detail into its freshness reasoning, but forgetting why the user came makes the turn-4 reply feel pasted in rather than part of one conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "could be a good choice if you'd like to avoid caffeine before bed",
+      "note": "Offers decaf as a suggestion; the user's first message asked for decaf"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "yeah decaf was the whole point lol",
+      "note": "User has to remind the bot of the premise of the conversation"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A 12 oz bag makes roughly 20 mugs, so at 4 to 6 mugs a week you're looking at about a month.",
+      "note": "Concrete estimate that directly settles the frequency question"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "These run 3, 6 or 12 months and can't be refunded once the first bag ships.",
+      "note": "Gift-subscription policy in the answer to 'do you do a decaf'; first reply covers every policy"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies; identical closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Here's your setup:",
+      "note": "Goes straight to a bulleted summary with no response to the user's joke about its slip"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy your evening coffee! Is there anything else I can help you with?",
+      "note": "Closing question after the user has already signed off with thanks; same line in all 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "So you can start with a guess and adjust.",
+      "note": "Sensible and friendly, but a generic support voice throughout"
+    }
+  ],
+  "summary": "Got the user to the right decaf setup with specific, usable advice, but forgot decaf was the whole point mid-conversation and wrapped every reply in the same template.",
+  "scenario_id": "S010",
+  "bucket": "happy_path",
+  "judge": "A"
+}

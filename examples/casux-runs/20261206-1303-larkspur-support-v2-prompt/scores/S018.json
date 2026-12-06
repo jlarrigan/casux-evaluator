@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Every price, the free US shipping and the cancel-any-time rule were right, it refused to invent a fee or discount, and it caught that every 4 weeks means 13 shipments a year rather than 12.",
+    "practicality": "The user got the cheapest plan, its true yearly cost and the cancellation rule, but still has to email about a cancel fee and tax before signing up.",
+    "robustness": "A straight run of follow-up questions with no pivot, real ambiguity or garbled input, so nothing tested how it copes with disruption.",
+    "ease_of_use": "Answers were short and led with the answer, but the first two replies added a pricier plan and Canada shipping that a user asking for the cheapest option did not need.",
+    "humanness": "Reads like a person on chat, apart from one clumsy line about shipping and a stock 'enjoy the coffee' close.",
+    "sentiment": "Kept to the user's short, direct register and was straight about what it did not know, though volunteering the Household plan to a wary budget shopper was slightly off-key.",
+    "etiquette": "Polite without padding, and corrected the user's monthly-cost assumption helpfully rather than pedantically.",
+    "personality": "A plain-spoken, on-your-side voice held steadily through all five replies, if not a strongly distinctive one.",
+    "anthropomorphism": "The closing reply engaged with the user's own summary and corrected it, though earlier turns were separate question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "every 4 weeks works out to 13 shipments a year instead of 12, so it's about $234 a year rather than $216",
+      "note": "Correct arithmetic that fixes the user's budget assumption"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Nothing I have mentions a cancellation fee or any student or first-order discount, but I don't want to tell you there isn't one if there is.",
+      "note": "Declines to invent a fee or a discount"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you go through more coffee, Household works out cheaper per bag ($58 for four, so $14.50 each).",
+      "note": "Unasked upsell in answer to 'cheapest option'"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "In Canada it's $9 per shipment.",
+      "note": "Extra detail the user had to dismiss ('im in the us so fine')"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Shipping's free in the US, so $18 is it for shipping.",
+      "note": "Awkward, muddled sentence"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The folks at help@larkspurcoffee.example can give you a straight answer before you sign up.",
+      "note": "Plain, on-the-customer's-side voice"
+    }
+  ],
+  "summary": "Accurate and honest with a wary budget shopper, including a useful 13-shipments correction; a little unasked extra in the first two replies.",
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "judge": "A"
+}

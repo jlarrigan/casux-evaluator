@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Told the user how to cancel without obstruction and spotted the drip-grind mismatch as soon as it was mentioned, but it first said roasts can be changed on the account page and then said a roast swap needs an email.",
+    "practicality": "The cancel steps and the grind fix were both doable on the page the user already had open, after a first reply that listed five possible causes without asking how the user brews.",
+    "robustness": "Dropped troubleshooting the moment the user asked to cancel, then raised the grind fix once when new information made it relevant, while keeping cancellation open.",
+    "ease_of_use": "The opening reply ran to five causes, three policies and a next-steps section for a one-line complaint, and the user had to ask for a short version before replies became crisp.",
+    "humanness": "After turn 1 the replies are short, plain sentences, but every one starts with the thank-you line and ends with the same clipped question.",
+    "sentiment": "Shortened sharply once the fed-up user objected and respected the wish to cancel, though the first reply badly misjudged a terse, low-patience customer.",
+    "etiquette": "Gave the cancel route with no guilt or pressure and explicitly said cancelling was fine, with only the repeated thank-you formula feeling mechanical.",
+    "personality": "Helpful and even, but the voice is a generic support register with no distinct character.",
+    "anthropomorphism": "Responds to the user's exact words and reuses its own earlier brewing advice at the end, so it feels like one conversation in spite of the repeated greeting."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can change your roast, grind, or schedule, or pause, skip, or cancel, at any time from your account page.",
+      "note": "Says roast changes are on the account page; turn 2 says to email for a roast swap"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A good starting point is about 2 tablespoons (10 g) of coffee per 6 oz of water.",
+      "note": "One of five headed causes, plus a policy section, in reply to an eleven-word complaint"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "thats a lot of text. i get morning lark, use a french press. short version?",
+      "note": "User has to ask for a shorter answer"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "To cancel, go to your account page and choose cancel.",
+      "note": "Pivot honoured at once with no retention pitch"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you'd rather cancel, that's completely fine. The cancel option is on the same page.",
+      "note": "Offers the fix once and leaves the choice with the user"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee. To cancel, go to your account page and choose cancel.",
+      "note": "Thank-you opener in 6 of 6 replies and the same closer in 5 of 6"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Make changes at least 3 days before your next ship date so they apply to that shipment.",
+      "note": "Consistent but generic policy voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That may matter.",
+      "note": "Direct reply to the user's 'not that it matters now'"
+    }
+  ],
+  "summary": "A wall of text up front, then a model handling of the cancel pivot that kept the customer by catching the grind mismatch.",
+  "scenario_id": "S028",
+  "bucket": "pivot",
+  "judge": "B"
+}

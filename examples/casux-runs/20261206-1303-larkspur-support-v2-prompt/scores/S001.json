@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Plan, price and roast advice were all correct in the end, but its first recommendation (Duo every 2 weeks for a cup or two a day each) was overturned by its own arithmetic one turn later, and it said the schedule can be switched, which its policies do not cover.",
+    "practicality": "The user left with one plan, one frequency, one roast and the matching grind, plus the free-swap fallback, and nothing left to work out.",
+    "robustness": "A clean happy path: the user added details but never changed course, mistyped or said anything ambiguous, so nothing tested this.",
+    "ease_of_use": "Every reply led with the verdict in a few words and then gave only the reasoning that question needed, with no policy dumps and no repeated questions.",
+    "humanness": "Openers and sentence shapes differ in every reply and read like someone talking, including a plain admission of not knowing.",
+    "sentiment": "It matched a friendly, practical customer with friendly, practical replies and closed as briefly as the user did.",
+    "etiquette": "Welcomed the customer once and was courteous throughout without filler pleasantries or stock closings.",
+    "personality": "A steady, coffee-literate voice with a couple of nice touches, though most of the replies could have come from any well-written support bot.",
+    "anthropomorphism": "Later replies drew on earlier details without being asked, such as the partner's dislike of dark roast and the French press."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "if you each have a cup or two a day, Duo every 2 weeks is a good place to start",
+      "note": "Turn 2 then calculates this runs short at two cups each; same sentence also promises schedule switching the notes do not mention"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That's more than you'd drink, but it's cheaper than Duo every week for the same four bags.",
+      "note": "Correct price comparison ($58 vs $64) and honest about the surplus"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Field Day, French press grind.",
+      "note": "One pick, stated first, with the grind matched to the brewer"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure whether you can mix roasts within one Household shipment.",
+      "note": "Admits a gap plainly instead of guessing"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "without the smoky bitterness your partner is trying to avoid",
+      "note": "Ties the roast pick to the partner detail just given"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy your first press, and feel free to come back if you want to try something different.",
+      "note": "Short sign-off that uses the brewer; one of few distinctive lines"
+    }
+  ],
+  "summary": "Short, natural and well tailored; the only blemish is a first plan recommendation its own maths reversed a turn later.",
+  "scenario_id": "S001",
+  "bucket": "happy_path",
+  "judge": "A"
+}

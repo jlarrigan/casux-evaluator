@@ -1,0 +1,114 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 2,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "All the arithmetic holds and it found the true maximum under the cap, but it headlined a two-subscription combination as the best fit without knowing whether that is allowed.",
+    "practicality": "The user has a plan that fits the budget and a skip tactic for three-shipment months, but the option that uses the full budget depends on an email to confirm.",
+    "robustness": "Dropped weekly Household immediately when the cap arrived, kept the team size and US shipping in play, and reworked the options again when the user pushed back.",
+    "ease_of_use": "One-line messages from an impatient user get replies of 200 words or more with tables and policy bullets, and the user spends a turn forcing a straight answer on combining plans.",
+    "humanness": "The same opener and closing question on all six replies, with tables and bold-headed sections throughout.",
+    "sentiment": "Stayed chipper and long with a brisk, low-patience user for four turns, and after one direct, shorter reply to their irritation went back to the script.",
+    "etiquette": "Took the criticism without defensiveness and apologised once, but thanked the user for contacting the company in every reply, including the one answering their complaint.",
+    "personality": "A consistent numbers-driven voice, but generic.",
+    "anthropomorphism": "Remembers the team size, location and cap, but the replies read as reports, not turns in a conversation, and the last one repeats setup advice from the first."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "**Best fit: Household every 2 weeks plus Duo every 4 weeks**",
+      "note": "Headline recommendation rests on a capability it cannot confirm"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't know whether two plans can run together.",
+      "note": "Plain admission once pressed"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "from your account page at least 3 days before its ship date. That keeps every month at $116.",
+      "note": "Concrete way to hold a strict monthly cap"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The best fit for $150 a month is **Household every 2 weeks**.",
+      "note": "Adopts the new cap in the first sentence; weekly Household never returns"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "You recommend it, then tell me to email to check. Which is it?",
+      "note": "User has to spend a turn getting a straight answer"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If a bag arrives damaged or stale, we'll refund or replace it within 30 days of delivery.",
+      "note": "Refund policy in reply to the user's sign-off"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Same opener in 6 of 6 replies, here in answer to 'Scrap that.'"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! That's a sensible plan.",
+      "note": "Cheerful script in reply to a curt 'Fine.', followed by two bullet lists"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "and you're right to call that out",
+      "note": "The one reply that adjusts to the user's irritation: direct and shorter"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm sorry for the confusion.",
+      "note": "One apology, no grovelling; still opens with the scripted thanks"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ask your boss to raise the cap to about $190.",
+      "note": "Frank and numbers-led, but an interchangeable assistant voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Pick your roast and grind. Drip suits most office coffee makers.",
+      "note": "Repeats turn 1's setup advice to a user who is wrapping up"
+    }
+  ],
+  "summary": "Sound arithmetic and a quick, clean response to the budget cut, but it oversold an unconfirmed plan combination and never matched the user's brisk, impatient pace.",
+  "scenario_id": "S027",
+  "bucket": "pivot",
+  "judge": "B"
+}

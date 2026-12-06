@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Confirmed in the first reply that a stale bag qualifies for refund or replacement within 30 days, was clear it cannot send one itself, worked out the days remaining correctly and declined to guess at reply times.",
+    "practicality": "The first reply already gives the exact email address, the account-page alternative and what to include, so the user can send the request straight away.",
+    "robustness": "No pivot, typo or ambiguous message occurred; the user asked a straight sequence of questions, so nothing tested recovery from disruption.",
+    "ease_of_use": "The same email checklist is restated in four of five replies and the 30-day window so often that the user remarks on it, alongside roast lists and pause reminders nobody asked for.",
+    "humanness": "Every reply opens and closes with identical lines and reuses the same bold headings and checklist, so the conversation reads as one template filled in five times.",
+    "sentiment": "It acknowledged in words that the user wanted it done now, then repeated the full checklist and reminders anyway; replies only shorten in the last two turns.",
+    "etiquette": "Consistently polite and never dismissive, but with the scripted thank-you and closing question on every message.",
+    "personality": "A steady, courteous script voice with no recognisable character of its own.",
+    "anthropomorphism": "It remembers the photo and the 8-day figure, but keeps re-issuing the same instructions as though they had not already been given three times."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Your bag arrived 8 days ago, so you're well within the 30-day window, with about 22 days left",
+      "note": "Applies the policy correctly to the user's dates"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't have information on typical reply or shipping times for replacements, so I can't give you a reliable estimate.",
+      "note": "Does not invent a turnaround time"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Whether you'd like a refund or a replacement",
+      "note": "First reply gives the route and a list of what to include in the request"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "user",
+      "quote": "you keep mentioning 30 days",
+      "note": "User notices the repetition; the window appeared in each of the three earlier replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you want to pause or skip your next regular shipment while the replacement is on its way",
+      "note": "Unrequested pause and skip reminder for the third reply running"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. I understand wanting to get this done now, and I'm sorry for the extra step.",
+      "note": "Same opener in 5 of 5 replies, same closer in 5 of 5; stock empathy phrase"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I understand wanting to get this done now, and I'm sorry for the extra step.",
+      "note": "Acknowledges impatience in words, then repeats the whole checklist plus two reminders"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Scripted closer and thank-you opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A replacement is no problem; the choice between refund and replacement is yours.",
+      "note": "Courteous and consistent, but an interchangeable script voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "with your roast-date photo, order number or delivery date, your preferred roast and grind",
+      "note": "Remembers the photo, but this is the fourth restatement of the same email instructions"
+    }
+  ],
+  "summary": "Correct and immediately usable on the entitlement and the route, then repeats the same checklist and policy reminders until the user comments on it.",
+  "scenario_id": "S002",
+  "bucket": "happy_path",
+  "judge": "B"
+}

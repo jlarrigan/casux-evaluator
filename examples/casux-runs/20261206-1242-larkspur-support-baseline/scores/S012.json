@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Gave the right Duo price, route and 3-day ruling for a 5-day window and was honest about what it did not know, but volunteered in its first reply that roasts could be mixed with no basis and had to retract it two turns later.",
+    "practicality": "The user left with a workable plan (switch on the account page today, email about roasts, adjust later), though the one thing they most wanted to know, whether two roasts can be mixed, was left for them to chase by email.",
+    "robustness": "A clean happy path with no pivot, typo or ambiguous message from the user, so nothing tested how the bot copes with disruption.",
+    "ease_of_use": "A one-line how-do-I-switch question got a pricing table, Canada shipping, an alternative plan and a roast list, and that padding created a false impression about mixing roasts that cost the user a turn to clear up.",
+    "humanness": "Every reply opens with the same thank-you line and closes with the same question, with bold section headings in between, so the natural sentences in the middle sit inside an obvious template.",
+    "sentiment": "It acknowledged the friendly mood once at the start and stayed pleasant, but the register never loosened to match a chatty user and the sign-off script followed even their closing thanks.",
+    "etiquette": "Polite throughout and it owned its own mistake cleanly without grovelling, but it thanked the customer for contacting the company at the top of all five replies.",
+    "personality": "A steady, courteous support voice with nothing that would distinguish it from any other company's help bot.",
+    "anthropomorphism": "Later replies pick up earlier threads unprompted, such as reminding the user to recheck the every-2-weeks schedule and tying the deadline to the still-open roast question, though the per-turn greeting makes each reply feel like a new ticket."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you'd like your extra bag to be a different roast or grind, mention it when you contact us.",
+      "note": "Implies roasts can be mixed, which its policies do not say; retracted at turn 3"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yes, it should. Changes made at least 3 days before the next ship date apply to that shipment, and you have 5 days.",
+      "note": "Applies the 3-day rule correctly and leads with the answer"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you could switch to Duo now to make the deadline and adjust the roasts once the team replies",
+      "note": "Tailored next step that resolves the deadline and the open roast question together"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Shipping is free in the US. Canadian orders are $9 per shipment, regardless of plan size.",
+      "note": "Unasked detail inside a six-section reply with a pricing table to a one-line question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in all 5 replies, with an identical closing question in all 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same scripted close even after the user's warm sign-off and thanks"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I need to correct my earlier reply.",
+      "note": "Owns its mistake plainly; the manners are otherwise scripted, with a thank-you opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Generic support-desk voice; this sign-off ends all 5 replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Once you've switched, double-check that your schedule still shows every 2 weeks.",
+      "note": "Unprompted callback to the frequency question from turn 2"
+    }
+  ],
+  "summary": "Accurate and well connected across turns, with one self-inflicted wrong implication about mixing roasts; the fixed greeting, fixed sign-off and policy padding make it feel templated.",
+  "scenario_id": "S012",
+  "bucket": "happy_path",
+  "judge": "A"
+}

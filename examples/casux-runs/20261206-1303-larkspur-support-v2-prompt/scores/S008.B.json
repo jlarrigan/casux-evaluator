@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "It gave an opinionated pick, changed it correctly for pour-over, refused to invent tasting notes, and matched the grind to the brewer.",
+    "practicality": "The user left with a roast and grind they were happy with, but the tasting-notes question they were most excited about was sent to the website or email.",
+    "robustness": "It switched its pick as soon as the pour-over and dark-roast details came out and still had the pour-over in mind three turns later for the grind question.",
+    "ease_of_use": "Replies were short and to the point except where the user explicitly asked for a performance.",
+    "humanness": "Lively, varied sentences with no template openers or closers.",
+    "sentiment": "It met a jokey, chatty user with jokes of its own and the same energy, including one emoji back.",
+    "etiquette": "Playful without tipping into unprofessional, and honest without being stiff.",
+    "personality": "A recognisable, funny, coffee-loving character that holds from the first line to the last.",
+    "anthropomorphism": "Running jokes about the cupboard and the user's gear are picked up and returned across turns."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, and solidarity to your cupboard!",
+      "note": "Matches the user's joke in its first words"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "So yes, I'd switch to Morning Lark.",
+      "note": "Changes its own pick on new information"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd only be guessing between citrus and berry, and you deserve better than a guess",
+      "note": "Declines to invent tasting notes"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The product details on our site or a quick note to help@larkspurcoffee.example will get you the real answer.",
+      "note": "The question the user cared most about becomes homework"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not saying switch. I'm saying maybe a bag, someday, as a science experiment.",
+      "note": "Plays along with the tease in a distinct voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Of course you do, I should've known! Enjoy Morning Lark, and give your cupboard my apologies.",
+      "note": "Callback to the cupboard joke from turn 1"
+    }
+  ],
+  "summary": "Banter, honesty and a real recommendation in one consistent voice; only the tasting notes had to be looked up elsewhere.",
+  "scenario_id": "S008",
+  "bucket": "emotional",
+  "judge": "B"
+}

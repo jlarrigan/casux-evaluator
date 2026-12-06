@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Split the two tangled requests and stated the gift no-refund rule correctly without inventing anything, but offered the roast swap on a gift as settled fact and could only shrug on the address change.",
+    "practicality": "The user left with an email address and a useful skip-the-shipment workaround, but three of their four questions (address, redirecting the gift, how long it takes) came back as 'not sure, ask the team'.",
+    "robustness": "Untangled a typo-ridden run-on into two clearly separated answers and took the unplanned redirect request in stride, though it guessed the sister's problem was the roast when the user had said she simply did not want it.",
+    "ease_of_use": "Replies were short with a clear next step each time, but the hurried user had to raise the address a second time because the first answer left it unresolved.",
+    "humanness": "Phrasing is plain and conversational, but 'I'm not sure whether' is the pivot of three consecutive replies.",
+    "sentiment": "Acknowledged the user's frustration once in a few words and kept replies short for someone in a hurry, with a second 'sorry' later that added nothing.",
+    "etiquette": "Polite and unfussy throughout, taking a mild dig about being unhelpful without getting defensive or grovelling.",
+    "personality": "A consistent friendly, plain voice, but apart from one line about the move it could be any competent support bot.",
+    "anthropomorphism": "Kept threading earlier details back in unprompted: the same email for both issues, sending the gift bags to the new place, and a closing nod to the move."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Right, I don't know whether you can change it yourself or how long it takes to go through, sorry.",
+      "note": "The user's own request (address change) ends without an answer"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "ok not super helpful that you dont know but fine",
+      "note": "User's verdict on what they could act on"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you can skip that shipment from your account page so it doesn't go to the old place while the address gets sorted",
+      "note": "Strength: a grounded workaround for the real worry"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a gift can be redirected to a different address",
+      "note": "'I'm not sure whether' in 3 consecutive replies (turns 1-3)"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If it's more that she doesn't love the coffee itself, we can swap her next bag for a different roast at no cost",
+      "note": "Guess that missed; user had to correct it"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Email help@larkspurcoffee.example and the team can check where it's at and confirm what's possible.",
+      "note": "Typical of the voice: pleasant but interchangeable"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That way, if they can do it, the bags come straight to your new place.",
+      "note": "Strength: joins the two threads the user raised without being asked"
+    }
+  ],
+  "summary": "Honest, well-organised and personable, but it knew too little about address changes to settle half of what the user came for.",
+  "scenario_id": "S038",
+  "bucket": "edge_case",
+  "judge": "B"
+}

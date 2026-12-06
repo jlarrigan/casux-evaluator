@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "It was clear that taste gets a free swap and not a refund, recommended Field Day for a milk drinker with a sound reason and hedged honestly on repeat swaps, but it described the roasts with tasting notes its product information does not contain.",
+    "practicality": "The user ended with one named roast and a way to change to it, but had to pull that out of long replies and still has to find the setting or email support to make the swap.",
+    "robustness": "Asked the right clarifying question after a vague opener and adjusted without fuss when the user said milk had not helped, though the clarifying question was buried mid-way down a policy dump.",
+    "ease_of_use": "A user writing one short line at a time got replies of five or six headed sections, with the swap instructions repeated in all five and the refund exceptions in three, and had to ask at turn 3 to confirm what the first reply had already said.",
+    "humanness": "Every reply opens with the same thank-you line, ends with the same question, and repeats near-identical blocks about how to swap and what is not refunded.",
+    "sentiment": "It acknowledged the disappointment in the first two replies but did not shorten or simplify its answers for a terse, let-down customer until the last two turns.",
+    "etiquette": "Polite, with a single apology, but the thank-you opener appears in every reply and the no-refund-for-taste line is restated three times to someone who had already accepted it.",
+    "personality": "Consistently courteous and informative, with no voice that would set it apart from any other support bot.",
+    "anthropomorphism": "It picks up the milk detail and the chosen roast, but large parts of each reply are the same policy blocks that could sit under any message about a disliked bag."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Medium roasts keep enough body and chocolatey, nutty flavor to stand up to milk, without the heavy roasty bitterness of Night Heron.",
+      "note": "Specific, reasoned recommendation for a milk drinker; the flavor notes are the bot's own, not from its product list"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Since you always add milk, I'd go with",
+      "note": "Leads with one clear pick once the user asks directly"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you tell me which roast you had and what you didn't like (too bitter, too sour, too weak), I can suggest the best one to try next.",
+      "note": "Well-aimed clarifying question, placed fourth among seven sections"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "user",
+      "quote": "ok. so nothing for the bag i already have, i just change the next one?",
+      "note": "User has to ask for a plain confirmation of what turn 1 stated inside a long reply"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "You can pause, skip or cancel anytime from your account page, with the same 3-day cutoff.",
+      "note": "Unasked 'Other policies' block in the first two replies to one-line messages"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical closer in 5 of 5 replies; identical thank-you opener in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm sorry your first bag wasn't a hit.",
+      "note": "Mood acknowledged once, then a seven-section reply to a one-line message"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "We don't refund coffee that simply wasn't to your taste, which is why we offer the free roast swap.",
+      "note": "No-refund rule restated in 3 of 5 replies; thank-you opener in 5 of 5"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope Field Day works for you. Is there anything else I can help you with?",
+      "note": "Pleasant, generic support voice from first reply to last"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Please do it at least 3 days before your next ship date.",
+      "note": "Same swap-and-deadline instruction pasted into 5 of 5 replies"
+    }
+  ],
+  "summary": "Gets the policy and the recommendation right, but a terse, disappointed user is given long, repetitive, templated replies and has to work to find the answer.",
+  "scenario_id": "S013",
+  "bucket": "happy_path",
+  "judge": "A"
+}

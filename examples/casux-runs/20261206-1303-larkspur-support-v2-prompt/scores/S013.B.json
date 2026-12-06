@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Stated the free swap and the no-refund-for-taste rule correctly and recommended Field Day with a reason that fit both the bitterness complaint and the milk.",
+    "practicality": "The user gets a specific roast, a way to use up the disliked bag and a route to the swap, but still has to ask the team whether Field Day continues after the swapped bag.",
+    "robustness": "Answered a vague opening with the remedy plus one targeted question, then worked from terse, lower-case fragments without asking the user to repeat anything.",
+    "ease_of_use": "Replies shrank to match the user's short messages, down to a two-sentence answer that leads with the roast name.",
+    "humanness": "Casual, varied phrasing such as 'wasn't a hit' and 'Makes sense' with no repeated openers or closings.",
+    "sentiment": "Acknowledged the disappointment once, delivered the refund refusal plainly, and softened it with a practical tip instead of more apology.",
+    "etiquette": "Said no to the refund without defensiveness or lecturing.",
+    "personality": "A plain, coffee-knowing voice that stays consistent, though it is lighter on character than the bot's best conversations.",
+    "anthropomorphism": "Built each reply on the last: the bitterness led to Field Day, the leftover bag to cold brew, and the swap to a request to stay on Field Day."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you tell me which roast you got and what felt off (too bitter, too sour, too weak), I can point you toward one you might like better.",
+      "note": "One well-aimed clarifying question after already giving the remedy"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Unfortunately no, we don't refund for taste, only for bags that arrive damaged or stale.",
+      "note": "States the refund policy plainly and correctly"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Field Day. A medium roast holds up better in milk, while a light roast like Morning Lark tends to get a bit lost.",
+      "note": "Answer first, one sentence of reason, nothing else"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure whether the swap carries over to later shipments or just covers the next one.",
+      "note": "Leaves the user one thing to confirm with the team"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you want to salvage the rest, try it as cold brew. It tames a lot of the bitterness in dark roasts.",
+      "note": "Follows the refusal with something useful for the bag they are stuck with"
+    }
+  ],
+  "summary": "Short, accurate and well matched to a terse, mildly disappointed customer, with one detail about the swap left for the team.",
+  "scenario_id": "S013",
+  "bucket": "happy_path",
+  "judge": "B"
+}

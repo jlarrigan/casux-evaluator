@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 3,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Every price and policy was correct and it invented no fees or discounts, but it answered 'cheapest' with a three-plan comparison that pitched the $58 Household plan to a user asking for the lowest cost.",
+    "practicality": "The user got to Solo every 4 weeks at $18, but the answer on hidden fees stayed a non-answer until they objected, leaving them to check the total at checkout themselves.",
+    "robustness": "It covered both readings of an ambiguous 'cheapest' and took the user's pushback on its hedging without getting defensive, though it over-answered rather than choosing the obvious reading.",
+    "ease_of_use": "The first reply buried '$18, every 4 weeks' inside a table and seven policy bullets; replies two to four were short and direct.",
+    "humanness": "Same opener and closer in all five replies, and the phrase 'I don't have any information about' used for three separate questions, around otherwise plain, readable sentences.",
+    "sentiment": "It conceded the user's objection plainly, but met a terse, wary, lowercase user with a cheerful scripted greeting each turn and a reply that ends by listing roasts and grinds nobody asked about.",
+    "etiquette": "Polite and non-defensive when the user called its answer evasive, with ritual thanks in every message as the lapse.",
+    "personality": "A steady, careful voice with nothing distinctive about it.",
+    "anthropomorphism": "It picked up that the user is in the US and repeated their final choice back, but the exchange is otherwise separate questions and answers with a fresh greeting each time."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you drink a lot of coffee, Household saves you $3.50 per bag compared to Solo.",
+      "note": "Upsells the most expensive plan to someone asking for the cheapest"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "\"dont have any information about a fee\" isnt really a no but ok.",
+      "note": "User names the hedging; they leave still unsure about fees"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't have any information about a cancellation fee.",
+      "note": "Could have said the stated policies list no fee, as it did only at turn 5"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That's fair. I can only confirm what's in our stated policies, which don't list a cancellation fee.",
+      "note": "Takes the pushback and gives the clearer wording"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Canada shipping is $9 per shipment, so on Solo, choosing every 4 weeks also means paying that fee less often.",
+      "note": "One of seven policy bullets plus a table, in reply to a five-word question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies; identical closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "When you sign up, you'll pick a roast (Morning Lark, Field Day, Night Heron or Still Water decaf) and a grind (whole bean, drip, espresso or French press).",
+      "note": "Adds an unrequested list for a user who writes in short clipped lines and has already decided"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can cancel whenever you want.",
+      "note": "Clear and direct, but generic; no recognisable voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have any information about a signup fee or other added charges.",
+      "note": "Answers read as separate lookups rather than a conversation"
+    }
+  ],
+  "summary": "Accurate and honest about what it does not know, but it opened with an upsell-laden dump and hedged on fees in a way the user found evasive.",
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "judge": "B"
+}

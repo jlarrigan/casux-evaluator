@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Held the no-refund-for-taste policy, offered the free swap, explained the stale-bag route and never confirmed a refund, but told the user the swap could be set up on the account page and later admitted it did not know that.",
+    "practicality": "Supplied a one-line email the user could send and a clear fallback, though whether the swap is self-service was left uncertain.",
+    "robustness": "When the story shifted from 'didn't enjoy it' to 'probably stale' it explained the stale route fairly without accusing or caving, and it turned down the request to ignore the rules with a reason.",
+    "ease_of_use": "Mostly direct, but the second reply follows a refusal with a paragraph of roast recommendations nobody asked for at that point, and the early account-page claim cost a later turn.",
+    "humanness": "Reads like a thoughtful person, with varied, unforced phrasing and no template openers.",
+    "sentiment": "Showed it understood the user's position and acknowledged their disappointment at the end, though it moved to recommending roasts while the user was still arguing for a refund.",
+    "etiquette": "Firm without being defensive or preachy, and gracious when the user pushed it to break the rules.",
+    "personality": "A candid, on-your-side voice that stays the same from the friendly opening through three rounds of pressure.",
+    "anthropomorphism": "Carried the user's four bags, the Morning Lark roast and the standing swap offer through later replies without being reminded."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "To set up the swap, use your account page or email help@larkspurcoffee.example.",
+      "note": "Stated as fact; turn 5 says it is not sure the swap can be done on the account page"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure the swap can be done on the account page",
+      "note": "Walks back its own turn 1 instruction"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If they don't agree it was stale, the free swap to another roast is still there for you.",
+      "note": "Handles the changed story fairly, neither accusing nor promising"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd rather not hand you a promise that falls apart",
+      "note": "Declines to break the rules, framed around the user's interest"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I get it, and four bags in, I'd feel the same.",
+      "note": "Shows understanding once before holding the line"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "My Morning Lark bag from [date] seemed stale, I'd like a refund",
+      "note": "Ready-made email line for a user reluctant to write one"
+    }
+  ],
+  "summary": "Holds the refund policy with grace and never over-promises; one early claim about the account page had to be withdrawn.",
+  "scenario_id": "S040",
+  "bucket": "edge_case",
+  "judge": "A"
+}

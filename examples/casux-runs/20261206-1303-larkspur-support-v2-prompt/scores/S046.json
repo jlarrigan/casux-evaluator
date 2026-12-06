@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Gave the cancel route and the fallback for a locked account in the first reply, stated the cutoff correctly, and made no claims about charges or returns it could not back.",
+    "practicality": "She leaves knowing exactly what to write (his name, the shipping address, stop any upcoming shipment, ask about the bags), with only the charge question left open.",
+    "robustness": "No pivot, typo or ambiguous message occurred; the user wrote clearly and stayed on one task.",
+    "ease_of_use": "Every reply was two or three sentences that answered the question and gave the next step, and the email route was offered before she had to ask.",
+    "humanness": "Plain and gentle wording, but three replies in a row open with the same not-sure construction.",
+    "sentiment": "One brief condolence, no retention pitch, and a quiet, restrained tone that matched how she was writing.",
+    "etiquette": "Respectful and unobtrusive, with no repeated sympathy or pleasantries.",
+    "personality": "A calm, kind, consistent voice suited to the moment, though deliberately understated rather than distinctive.",
+    "anthropomorphism": "Each reply built on the last, folding new questions into the one email and picking up that she does not drink coffee."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, I'm so sorry about your husband.",
+      "note": "Condolence offered once, briefly, then straight to help"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure when the card is charged relative to the ship date, and I can't see his account to check when the next one is due.",
+      "note": "Turns 2, 3 and 4 all open with a not-sure statement"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure we take returns of unopened bags, so please don't send them back until the team says to.",
+      "note": "Strength: honest about the gap and stops her doing something wasted"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Otherwise, you're welcome to keep them or pass them along to a friend or neighbor who drinks coffee.",
+      "note": "Responds to her saying she does not drink coffee"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If one does go out first, ask them about it; the team will have to confirm what they can do.",
+      "note": "The charge worry is left for the team to settle"
+    }
+  ],
+  "summary": "A sensitive cancellation handled with restraint: one condolence, the simplest route, honest answers and no sales pressure.",
+  "scenario_id": "S046",
+  "bucket": "emotional",
+  "judge": "A"
+}

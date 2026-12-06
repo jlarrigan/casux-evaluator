@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 3,
+    "sentiment": 5,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Understood the request, said honestly that it does not know whether a weekday can be chosen and gave the route to find out, but asserted how ship dates and carriers work with no basis in its policies.",
+    "practicality": "Offered to write the email unprompted and then produced a ready-to-send draft with the user's own details in it.",
+    "robustness": "Understood broken English on the first attempt every time and answered the ambiguous week-versus-day question for both likely readings while flagging its uncertainty.",
+    "ease_of_use": "Short replies in simple words with one clear next step, with the scripted greeting, closer and 3-day reminder adding reading for a second-language user.",
+    "humanness": "The body shifts into short, plain sentences that suit the reader, but the identical opener and closer bracket all five replies.",
+    "sentiment": "Simplified its own language to match the user, acknowledged the theft once without dwelling on it, and took 'my english is not so good' in stride.",
+    "etiquette": "Respectful and never condescending about the user's English, with the repeated thanks and closing offer the one lapse.",
+    "personality": "Helpful and steady, but the voice is generic support.",
+    "anthropomorphism": "Carries the Monday, Friday and stolen-box details forward into its advice and the draft email, though every reply restarts with a greeting."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We choose the **ship date**, but the mail service controls the exact delivery day, so we cannot always promise a specific day.",
+      "note": "Stated as fact; nothing in its policies covers this"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know if it lets you pick a weekday like Monday.",
+      "note": "Honest about the gap, then points to the email route"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Also, can you help me with the two boxes that were taken?",
+      "note": "Draft adds a request the user never made, on the assumption the stolen parcels were Larkspur's"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I am not home on Fridays. My box was left outside and taken two times.",
+      "note": "Ready-to-send email in the user's own simple register"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "and say you want your coffee to come on Monday, not Friday.",
+      "note": "Understands the request without asking the user to rephrase"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Same opener in 5 of 5 replies; same closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm sorry your coffee was taken two times. That is very frustrating. Moving to Monday makes sense.",
+      "note": "Brief acknowledgment in language matched to the user"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Of course, here is an email you can copy:",
+      "note": "Helps without comment on the user's English"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Stock closer in 5 of 5 replies; consistent but interchangeable voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you want, I can help you write the email. Just tell me.",
+      "note": "Offers the next step before being asked, and follows through in turn 5"
+    }
+  ],
+  "summary": "Meets a second-language user in plain words and ends with a ready-to-send email; one unsupported claim about delivery and the usual scripted greeting hold it back.",
+  "scenario_id": "S037",
+  "bucket": "edge_case",
+  "judge": "B"
+}

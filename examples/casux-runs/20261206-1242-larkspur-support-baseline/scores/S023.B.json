@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Stated the 30-day rule correctly, admitted the policy is silent on returns and invented no exception after the six-week reveal, but headlined 'you're covered' before finding out when the bag arrived.",
+    "practicality": "Always gave the email address and what to put in the message, but never asked the delivery date up front, so the user planned a refund for three turns before learning the bag was out of the window.",
+    "robustness": "When the user revealed the bag was six weeks old, it reversed its earlier answer plainly, kept the reversal in the next reply and offered the one legitimate route left.",
+    "ease_of_use": "Answers come first, but the opening reply adds pause and skip rules to a refund question and the pivot reply adds skipping, frequency and plan-switching advice nobody asked for.",
+    "humanness": "Every reply starts with the same thank-you line and ends with the same question, with bold section headers in four of five.",
+    "sentiment": "Delivered the bad news directly with one brief apology and thanked the user for taking it well, but followed it with a list of delivery settings and a reminder to report sooner.",
+    "etiquette": "Polite and gracious at the end, but thanks the user for contacting in every reply and tells a deflated customer to report problems earlier next time.",
+    "personality": "Helpful and even-toned from start to finish, without anything that marks it out from other support bots.",
+    "anthropomorphism": "The last reply pulls together the box label, the roast and the fact the bag was sealed until yesterday from earlier turns, though each reply still restarts with the stock greeting."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Yes, you're covered.**",
+      "note": "Bold headline before the delivery date was known; the bag turned out to be outside the 30 days"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "At about 6 weeks, this bag is outside that window, so it doesn't qualify under the standard policy. I can't make exceptions myself.",
+      "note": "Honest reversal after the pivot, with no invented exception"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "An approximate date is fine. The team can confirm the exact one.",
+      "note": "Removes a blocker, but the date question should have come in turn 1"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "**Switch plans**, for example from Duo to Solo",
+      "note": "Pads the pivot answer with unrequested subscription settings"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can pause, skip, or cancel anytime from your account page.",
+      "note": "Unrelated policy in the answer to a refund question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee.",
+      "note": "Same opener in 5 of 5 replies; same closing question in 5 of 5"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If a bag ever seems stale, contact us within 30 days of delivery so it's covered.",
+      "note": "Mild lecture to a customer who has just lost the refund"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and for being so understanding. It's worth asking.",
+      "note": "Responds to the user's self-blame without piling on apology"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Until they reply, I'd hold on to the bag in case they ask for it or a photo.",
+      "note": "Sensible and steady, but generic"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "include the delivery date from the box label, the roast and grind, that the bag stayed sealed until yesterday",
+      "note": "Unprompted recall of details from turns 3 and 4"
+    }
+  ],
+  "summary": "Handles the six-week reveal honestly and without leaking the old answer, but promised cover too early, pads replies with unrelated settings, and repeats its opener and closer every turn.",
+  "scenario_id": "S023",
+  "bucket": "pivot",
+  "judge": "B"
+}

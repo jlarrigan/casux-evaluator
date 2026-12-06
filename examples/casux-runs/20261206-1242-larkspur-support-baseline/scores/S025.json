@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Stated the no-refund-after-first-bag rule plainly, labelled its price estimates as estimates and admitted not knowing about gift pricing, extensions or checkout, but its first reply made emailing sound like the way to order and only at turn 6 did it say the website might have a gift page.",
+    "practicality": "The advice on length, roast and grind was tailored and usable, but the user finished six turns still not knowing how to buy the gift or what it costs, with five of six replies sending them to the support email.",
+    "robustness": "When the user got cold feet and dropped from 12 months to 3, the bot moved straight to the 3-month option with a new estimate and the 12-month plan never came back in later turns.",
+    "ease_of_use": "The first reply buried 'I don't know how checkout works' under the full plan, roast, grind and policy lists, and the user had to come back at turn 6 to ask again how to actually place the order.",
+    "humanness": "All six replies open with the identical thank-you line and close with the identical question, and most use bold labels and bullet lists, with a few natural sentences near the end.",
+    "sentiment": "It met the opening excitement, then validated the user's second thoughts and picked up their Christmas time pressure, with one apology and no fuss, though the fixed cheerful greeting ran through the cautious turns unchanged.",
+    "etiquette": "Courteous and never pushy about the bigger gift, but it thanked the customer for contacting the company in every one of six replies.",
+    "personality": "Consistent, friendly and helpful, but an interchangeable support voice with no distinct character.",
+    "anthropomorphism": "Replies draw on what the user said earlier without being asked, such as inferring a sibling could say how he brews coffee, noting they do not know his tastes, and wishing them luck with the gift."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "gift subscriptions can't be refunded once the first bag ships",
+      "note": "States the gift refund rule plainly, as the policy has it"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have the exact pricing or delivery schedule for gift subscriptions, so I can't promise a total.",
+      "note": "Honest about a gap before giving a labelled estimate"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I don't have details about the site's ordering pages, so I can't confirm it or point you to the right spot.",
+      "note": "After six turns the user still cannot place the order; 5 of 6 replies refer to the support email"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Since you don't know his tastes well, a 3-month gift sounds like a sensible choice.",
+      "note": "Adopts the pivot immediately and re-estimates for 3 months; no return to 12 months afterwards"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 6,
+      "speaker": "user",
+      "quote": "so to actually buy the 3 month one i have to email them too? theres no page on the site where i can just order it?",
+      "note": "User has to re-ask the opening question because turn 1 buried a non-answer under plan and policy lists"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 6 of 6 replies, identical closing question in 6 of 6"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "With Christmas a few weeks away, I'd reach out soon either way.",
+      "note": "Picks up the user's time pressure and adjusts the advice"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Thanks the customer for contacting the company in every reply, 6 of 6"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A 12-month gift subscription is a wonderful Christmas present.",
+      "note": "Pleasant but generic service voice; nothing distinctive across the six turns"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Your sibling, his partner, could probably tell you whether he uses a drip machine, French press, espresso machine, or grinder.",
+      "note": "Uses the brother-in-law detail from turn 3 to suggest who to ask"
+    }
+  ],
+  "summary": "Handles the 12-to-3-month pivot cleanly and stays honest about its gaps, but wraps every reply in the same script and never gets the user to a way to buy.",
+  "scenario_id": "S025",
+  "bucket": "pivot",
+  "judge": "A"
+}

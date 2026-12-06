@@ -1,0 +1,114 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Separated strength from caffeine, said honestly that the only decaf is a medium roast and gave sound brewing facts, but in three replies offered a free swap to a different roast when every other roast has caffeine and the user needs decaf.",
+    "practicality": "Ended on one concrete change with quantities for the user's own coffee maker, after first recommending espresso or French press grind without asking what they brew with.",
+    "robustness": "Resolved 'strongest but no caffeine' without needing to ask and adapted to the no-new-equipment constraint, but the swap offer in the last reply ignores the decaf-only requirement.",
+    "ease_of_use": "The first two replies each run past 220 words, attaching plans, shipping, refund and cancellation policies to a request for a recommendation.",
+    "humanness": "The same opener and closing question frame all five replies, with bold-headed policy blocks in the first two.",
+    "sentiment": "Polite and even with an earnest user, but passed over their stated disappointment and kept one register throughout.",
+    "etiquette": "Well-mannered, with a thank-you for contacting at the start of every reply.",
+    "personality": "Consistent and helpful in a way any support bot might be.",
+    "anthropomorphism": "Later replies pick up the coffee maker and the caffeine worry, but two turns carry a policies block that could follow any message and the closing swap offer forgets why the user came."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If it turns out not to be to your taste, we can swap your next bag for a different roast at no cost.",
+      "note": "Every other roast is caffeinated; user said it must be decaf. Offered in turns 1, 2 and 5"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Still Water is our only decaf roast, so it's the one to choose.",
+      "note": "Honest about the single decaf option from the first reply"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you normally use 1 tablespoon per cup, try 1½ to 2 tablespoons.",
+      "note": "One specific change, as asked"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Both methods give a fuller, heavier cup than drip.",
+      "note": "Recommends espresso or French press grind before knowing the user has a drip machine"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's designed for regular coffee makers, so it will brew properly without clogging or overflowing.",
+      "note": "Switches to drip grind once the equipment constraint appears"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Free in the US. $9 per shipment to Canada. We don't ship elsewhere.",
+      "note": "Plans, shipping and four policies appended to a roast recommendation"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "You can pause, skip or cancel anytime from your account page, at least 3 days before your next ship date.",
+      "note": "Second policies block in two turns, about 230 words to say there is no dark decaf"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies; identical closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, but only slightly.",
+      "note": "User's 'That's a shame' goes unacknowledged; tone does not move across the conversation"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Thanks the user for contacting in every reply"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That sounds like a great plan.",
+      "note": "Pleasant, generic"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "**Relevant policies if you'd like to try it**",
+      "note": "Paste-anywhere policy block, the second in two turns"
+    }
+  ],
+  "summary": "Untangles the contradiction and lands on a practical brewing tip, but pads the first two replies with the catalog and keeps offering a roast swap that this decaf-only user cannot use.",
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "judge": "B"
+}

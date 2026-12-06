@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Per-shipment, monthly and per-bag figures were all correct, including the months with three shipments, and it declined to guess the currency.",
+    "practicality": "The user got the true cost per shipment and per month and enough to choose one bag every four weeks.",
+    "robustness": "When the one-cup habit came out it reworked frequency and cost, and kept that habit in mind when the user floated two bags every four weeks.",
+    "ease_of_use": "Answers led with the conclusion, but the last two replies were dense with figures and the frequency reply laid out a trade-off without saying which to pick.",
+    "humanness": "Clear, natural sentences that read like a careful person explaining the numbers.",
+    "sentiment": "It matched an exact, polite register, but answered the user's surprise at the price with gram arithmetic before getting to the cheaper option.",
+    "etiquette": "Courteous and respectful of a money-conscious customer.",
+    "personality": "Consistent and competent but interchangeable with any careful support agent.",
+    "anthropomorphism": "It remembers the one-cup-a-day habit in the next turn, though the exchange reads as question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Averaged over the year it's about $58.50 a month.",
+      "note": "Correct monthly average from 26 shipments a year"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Every four weeks would run out a few days to a week early, unless you make your cups a little lighter.",
+      "note": "Sets out the trade-off without recommending a frequency"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's a cheaper way to get that amount than the Solo every two weeks ($41 instead of $54 per four weeks), but if you only need about one bag every three weeks, a Solo every four weeks at $27 is still the least you'd spend.",
+      "note": "The recommendation sits at the end of a long, figure-heavy reply"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a good plan. If you find you're running short, you can always change the schedule later. Enjoy the coffee!",
+      "note": "Pleasant but generic close"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "which is more than you'd get through",
+      "note": "Applies the one-cup habit from the previous turn"
+    }
+  ],
+  "summary": "Exact and trustworthy on the money, a little heavy on figures and light on character.",
+  "scenario_id": "S009",
+  "bucket": "happy_path",
+  "judge": "B"
+}

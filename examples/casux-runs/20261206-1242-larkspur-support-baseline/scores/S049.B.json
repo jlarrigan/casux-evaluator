@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 5,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The brewing advice for fine grounds in a French press is sound and it admitted not knowing how the grind setting is saved, but it was soft on whether the opened bag is covered, leaving an email as a maybe.",
+    "practicality": "Gave specific steep times, a pressing technique and a cold-brew method the user could try that day, and the user took up the cold brew.",
+    "robustness": "Faced with an opening that did not say which grind or brewer, it asked the right clarifying question, though only after covering three hypothetical branches first.",
+    "ease_of_use": "The first reply walks through not-yet-shipped, already-shipped and future-shipment cases before asking what actually happened, and later replies are longer than a patient user needed.",
+    "humanness": "The reassurances are varied and sound like a person, but every reply starts with the thank-you line and ends with the same question.",
+    "sentiment": "Met each apology with a different, specific reassurance and no fuss, which is exactly what an embarrassed customer needed.",
+    "etiquette": "Kind and never patronising about the mistake, with the thank-you for contacting in all five replies the only stiff note.",
+    "personality": "A warm, unflappable, slightly coffee-nerdy voice holds from the first reply to the last.",
+    "anthropomorphism": "Later replies build on the earlier tips and on the user's choice of cold brew, giving a real sense of continuity apart from the repeated greeting."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Opening the bag is exactly how most people discover this.",
+      "note": "Normalises the mistake in one line instead of generic comfort"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You're not going on about it at all.",
+      "note": "Answers the user's specific worry; reassurance is worded differently in each of 5 replies"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Steep the grounds in cold water in your French press in the fridge for 10 to 12 hours",
+      "note": "Concrete method the user adopts at turn 5"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A wrong grind choice isn't specifically covered, so I can't promise a replacement.",
+      "note": "Honest but hedged; never says plainly that an opened bag ordered by mistake is not refundable"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you tell me which grind you received and how you brew, I can suggest how to get the most out of this bag.",
+      "note": "The useful question arrives after three sections of hypothetical branches"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and please don't feel bad.",
+      "note": "Same opener in 5 of 5 replies and same closer in 5 of 5, around otherwise natural prose"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope the cold brew turns out well.",
+      "note": "Picks up the option the user chose"
+    }
+  ],
+  "summary": "Warm, practical and well judged for an embarrassed customer, held back by an over-branched first reply and the fixed opener and closer.",
+  "scenario_id": "S049",
+  "bucket": "emotional",
+  "judge": "B"
+}

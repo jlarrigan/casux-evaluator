@@ -1,0 +1,107 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The $27 per-shipment cost was right, but the monthly figures given to a cost-conscious user were wrong for three turns until the bot corrected them itself, and it did not offer Solo every 4 weeks until asked for the cheapest option.",
+    "practicality": "The user finished with correct per-shipment and monthly costs for each setup and made a decision, with currency and tax left for them to confirm by email.",
+    "robustness": "It handled an unanswerable currency question honestly and accepted the user's override gracefully, but after being told they did not want to remember to skip shipments it recommended a setup that still relies on occasional skipping.",
+    "ease_of_use": "The cost answer came first, but the first reply wedged roasts, grinds and refund policy into a price question, one later sentence was garbled, and the correction made the user re-read earlier numbers.",
+    "humanness": "The identical opener and closer bracket all five replies and three use bold-headed sections, though the prose itself is natural and candid.",
+    "sentiment": "It read the user's care about money, volunteering a cheaper equivalent and precise figures in the user's own measured register.",
+    "etiquette": "Polite, and it owned its arithmetic error with one plain apology, but the thank-you for contacting opens every reply.",
+    "personality": "A careful, numerate, honest voice that is consistent but not distinctive.",
+    "anthropomorphism": "Replies refer back to its own earlier figures, the unanswered currency question and the user's stated habits, and the last one gently corrects the user's 'few days' estimate."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "With a shipment every two weeks, that's about $54 per month, or roughly $702 per year (26 shipments).",
+      "note": "$702 a year is $58.50 a month; the two figures contradict each other"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Four-week shipments come 13 times a year, not 12, so this works out to about $44 a month, not the $41 I mentioned before.",
+      "note": "Self-corrects unprompted, three turns after the error"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "It's worth asking before you subscribe, since a currency conversion or extra fees could change your cost per shipment.",
+      "note": "Honest about what it does not know and says what to ask"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "When you notice extra building up, you can pause or skip from your account page, at least 3 days before the ship date.",
+      "note": "User had just said they would rather not have to remember to skip"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "about 41 for $41 per month instead of about $54",
+      "note": "Garbled sentence in the middle of a cost comparison"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Morning Lark (light), Field Day (medium), Night Heron (dark), and Still Water (decaf, medium).",
+      "note": "Roasts, grinds and refund policy inserted into a what-does-it-cost answer"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies; identical closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "That's worth considering if you have room to store a second bag.",
+      "note": "Volunteers a cheaper equivalent for a money-careful user"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I apologize for the error and the garbled sentence in my last reply.",
+      "note": "One proportionate apology; but thanks for contacting in every reply"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Solo every four weeks sounds like a sensible way to start.",
+      "note": "Even, sensible, generic"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "at one cup a day, the gap may be closer to a week to a week and a half than a few days",
+      "note": "Engages with the user's own estimate using their stated habit"
+    }
+  ],
+  "summary": "Honest and attentive to cost, but gave wrong monthly figures for three turns before correcting itself.",
+  "scenario_id": "S009",
+  "bucket": "happy_path",
+  "judge": "A"
+}

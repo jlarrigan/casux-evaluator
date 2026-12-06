@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Canada shipping and the budget arithmetic were right and it was honest that gift pricing is unknown, but it stated that gifts use the regular plans as fact and never considered Duo every 4 weeks, which fits $150 and matches the pace it had recommended.",
+    "practicality": "The user left with one orderable option under budget, but has to confirm the real price at checkout and the chosen cadence leaves a daily drinker stretching each bag.",
+    "robustness": "The Toronto pivot was absorbed in one short reply, with the $9 shipping carried into the later budget maths unprompted.",
+    "ease_of_use": "Mostly brisk, but the budget answer opens with a caveat and lists two over-budget options before reaching the one that fits.",
+    "humanness": "Natural, plain sentences with one tell: it compliments the gift in both the first and last reply.",
+    "sentiment": "It met a scattered, relieved user with reassurance first and answered the budget worry without judgement.",
+    "etiquette": "Warm and polite with no filler pleasantries.",
+    "personality": "A consistent, friendly voice that knows its coffee, but not one you would pick out of a lineup.",
+    "anthropomorphism": "It carries dad, the decaf, the drip machine and the birthday through to the final reply."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "We ship to Canada, so that works. The only difference is shipping, which is $9 per shipment instead of free.",
+      "note": "Pivot handled in two sentences, reassurance first"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "you pick from our regular plans: Solo (one 12 oz bag), Duo (two), or Household (four)",
+      "note": "Stated as fact; in turn 5 it admits it does not know how gifts are priced"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "So the 3-month gift with a bag every 4 weeks fits your budget comfortably, and the other two run a bit over.",
+      "note": "Never tries Duo every 4 weeks (about $123 on the same assumption), which fits and supplies twice the coffee"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure how gift subscriptions are priced, so check the final total at checkout or email help@larkspurcoffee.example.",
+      "note": "Honest, but leaves the user to verify the number the whole answer rests on"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If they're priced like regular shipments, Solo to Canada is $27 each ($18 plus $9 shipping), which works out roughly like this:",
+      "note": "Caveat, then a three-row list; the option that fits comes last"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds like a great gift.",
+      "note": "Repeats the turn-1 compliment about the gift"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I hope your dad enjoys the Still Water, and happy birthday to him!",
+      "note": "Callback to the roast and the occasion"
+    }
+  ],
+  "summary": "Handled the Canada pivot cleanly and landed a fitting option, but missed a better-fitting plan and asserted how gifts work before admitting it did not know their pricing.",
+  "scenario_id": "S003",
+  "bucket": "pivot",
+  "judge": "B"
+}

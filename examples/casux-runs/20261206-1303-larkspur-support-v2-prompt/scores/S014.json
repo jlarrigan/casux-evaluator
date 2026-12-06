@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Consumption and budget arithmetic were correct, including the months with three charges, but the first reply stated as fact that the schedule can be changed from the account page, which its policies do not say.",
+    "practicality": "The office manager leaves with a plan, a frequency tied to 10 cups a day, a monthly and yearly figure, the grind, a fallback roast and how to handle the holiday closure.",
+    "robustness": "The user supplied new facts in an orderly way with no pivot, typo or ambiguity to cope with.",
+    "ease_of_use": "Well organized with the answer up front, though the second reply walks through its arithmetic and an add-on tangent at more length than a to-the-point user needed.",
+    "humanness": "Fluent and varied, with reasoning explained the way a colleague would.",
+    "sentiment": "Matched a businesslike register by leading with numbers when asked for a budget figure and saving the one warm line for the end.",
+    "etiquette": "Professional and friendly without filler pleasantries after the greeting.",
+    "personality": "A practical, numerate voice with a dry touch, steady across six turns.",
+    "anthropomorphism": "Built each answer on what came before, from the split roast preferences to the every-2-weeks schedule when discussing the closure."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can change the schedule from your account page anytime.",
+      "note": "Stated as fact; the policies list only pause, skip and cancel there"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "In an actual calendar month you'll usually see two charges ($116), but a couple of months a year will have three ($174).",
+      "note": "Strength: correct and anticipates a budgeting surprise"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you keep running out a day or two early, the team at help@larkspurcoffee.example can tell you whether adding a Solo on top is an option. I'm not sure whether two plans can run on one account.",
+      "note": "Speculative tangent lengthening an already long reply"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Nobody gets their favorite, but nobody's stuck with the one they dislike either.",
+      "note": "Natural, specific phrasing"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Since you're on an every-2-weeks schedule, a two-week closure probably only covers one shipment, so skipping that one may be simpler than pausing.",
+      "note": "Applies the earlier decision to the new question"
+    }
+  ],
+  "summary": "Thorough, numerate help that gets an office manager to a decision and a budget figure, with one unsupported claim about changing the schedule and a slightly long second reply.",
+  "scenario_id": "S014",
+  "bucket": "happy_path",
+  "judge": "A"
+}

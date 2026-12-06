@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Stated the swap and refund policy correctly and picked the right roast for a milk drinker, but the first reply offered the swap without saying there is no refund for taste, so the user had to ask.",
+    "practicality": "The user got a specific roast, a way to rescue the bag they still have, and the exact thing to ask the team so the change sticks.",
+    "robustness": "Met a vague opening complaint with one well-aimed question about which roast and what was wrong, and followed terse, lowercase fragments without trouble.",
+    "ease_of_use": "No wasted turns and clear next steps, though a couple of replies ran several sentences past what the user's one-line questions asked for.",
+    "humanness": "Sounds like a person who knows the coffee, with openers that differ every turn.",
+    "sentiment": "Acknowledged the disappointment once, then turned to fixing it, including a tip for the mostly full bag the user was sore about.",
+    "etiquette": "Said no to the refund plainly and politely without piling on apology.",
+    "personality": "A knowledgeable, straightforward coffee-person voice held steady across the conversation.",
+    "anthropomorphism": "Asked a real follow-up question, used the answers in each later reply and tied the final advice back to the swap and the roast chosen."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "user",
+      "quote": "ok. so no refund for this bag then? ive got most of it left",
+      "note": "User has to ask about a refund the first reply left unaddressed"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you tell me which roast you got and what felt off (too bitter, too sour, too weak), I can point you toward one you might like better.",
+      "note": "Single clarifying question for a vague complaint"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you want to salvage the rest, try it as cold brew. It tames a lot of the bitterness in dark roasts. A slightly coarser grind or a shorter brew time can help too.",
+      "note": "Useful but unasked; several sentences after a short yes-or-no question"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Field Day. A medium roast holds up better in milk, while a light roast like Morning Lark tends to get a bit lost.",
+      "note": "Strength: answer first, one-line reason"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "When you contact the team about the swap, ask them to switch you to Field Day going forward and they can confirm.",
+      "note": "Ties the open question back to the swap and the roast chosen earlier"
+    }
+  ],
+  "summary": "A strong, specific recovery of a disappointed new subscriber, slightly wordier than the user's terse style and slow to mention that taste is not refundable.",
+  "scenario_id": "S013",
+  "bucket": "happy_path",
+  "judge": "A"
+}

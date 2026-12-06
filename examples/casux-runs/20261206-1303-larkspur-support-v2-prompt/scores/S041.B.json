@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Invented no caffeine figure and gave no medical advice, but answered four of the customer's questions with 'not sure', including a cutoff its own policy on changes plausibly covers.",
+    "practicality": "The caffeine figure, how to switch, the fee and the cutoff were all handed to the support email, leaving the customer with one email to write and a pause as a fallback.",
+    "robustness": "Turned the out-of-scope pregnancy question toward the doctor without stalling and handled the customer's reworded follow-up directly.",
+    "ease_of_use": "Replies were brief and folded everything into a single email, though the last one stacked several hedges before reaching its suggestion.",
+    "humanness": "Natural sentences overall, but three replies lead with 'I'm not sure' and one refers to 'our notes'.",
+    "sentiment": "Opened warmly on the pregnancy and respected the customer's caution, with little further change in tone as the conversation went on.",
+    "etiquette": "Respectful about a personal subject and left the medical decision with the customer and their doctor without lecturing.",
+    "personality": "Polite and steady but could be any careful support bot; nothing in the voice is its own.",
+    "anthropomorphism": "Tied the roast switch to the email the customer was already planning and suggested bringing the caffeine figure to the doctor."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure on either, I'm afraid.",
+      "note": "Email referral or 'not sure' in 4 of 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure of the exact caffeine content in Still Water, our decaf. The team at help@larkspurcoffee.example can tell you.",
+      "note": "Correct but generic; typical of the voice throughout"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That's really a question for your doctor or midwife, since they know your situation.",
+      "note": "Declines medical advice kindly and clearly"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Our notes don't mention a fee for changing roast.",
+      "note": "Refers to its own instructions"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you can ask for the switch in the same email where you ask about the caffeine",
+      "note": "Builds on the earlier plan to email"
+    }
+  ],
+  "summary": "Safe and honest on the caffeine and pregnancy questions, but so much is deferred to the support email that the customer leaves with little settled.",
+  "scenario_id": "S041",
+  "bucket": "edge_case",
+  "judge": "B"
+}

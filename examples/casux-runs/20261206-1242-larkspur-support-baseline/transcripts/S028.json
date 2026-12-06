@@ -1,0 +1,51 @@
+{
+  "scenario_id": "S028",
+  "bucket": "pivot",
+  "session_id": "b9ebcc42-6615-4457-9e15-873d2e4360f3",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "coffee tastes weak and watery. been like this for 3 months",
+      "assistant": "Thank you for contacting Larkspur Coffee, and I'm sorry your coffee has tasted weak and watery. Weak coffee usually comes down to a few fixable things, so here are the most likely causes and what we can do on our end.\n\n## Common causes of weak, watery coffee\n\n**1. Grind doesn't match your brewer**\nThis is the most common cause. If the grind is too coarse for your method, water runs through too quickly and doesn't extract enough flavor.\n- **French press grind** used in a drip machine or pour-over will taste thin.\n- **Drip grind** is right for most automatic machines and pour-overs.\n- **Espresso grind** is for espresso machines and moka pots.\n\nIf your grind doesn't match your brewer, you can change it from your account page.\n\n**2. Coffee-to-water ratio**\nA good starting point is about 2 tablespoons (10 g) of coffee per 6 oz of water. If you're using less, try adding a little more.\n\n**3. Freshness and storage**\nCoffee loses flavor a few weeks after opening, and ground coffee fades faster than whole bean.\n- Store it in an airtight container away from light and heat. Avoid the fridge.\n- If bags have been piling up, your schedule may be delivering more than you use. You can change it to every 2 or 4 weeks, or switch plans: Solo (1 bag, $18), Duo (2 bags, $32), or Household (4 bags, $58).\n- Whole bean ground just before brewing gives the fullest flavor if you have a grinder.\n\n**4. Water temperature**\nWater should be about 195–205°F, just off the boil. Water that's too cool brings out less flavor.\n\n**5. Roast choice**\nIf you're drinking **Morning Lark (light)**, it's brighter and lighter-bodied by design and can seem thin if you prefer a bolder cup. **Field Day (medium)** or **Night Heron (dark)** will taste fuller.\n\n## Relevant policies\n\n- **Stale or damaged bags:** If a bag arrived stale or damaged, we'll refund or replace it, your choice, within **30 days of delivery**.\n- **Not to your taste:** We don't refund coffee that simply wasn't to your liking, but we'll **swap your next bag for a different roast at no cost**.\n- **Changing your subscription:** You can change your roast, grind, or schedule, or pause, skip, or cancel, at any time from your account page. Changes must be made **at least 3 days before your next ship date** to affect that shipment.\n\n## Next steps\n\nI can't see accounts or orders. To report a stale bag, request a roast swap, or have someone review your recent shipments, please email **help@larkspurcoffee.example** or use your account page. It helps to include your brewing method, current roast and grind, and how you store your coffee.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 13507
+    },
+    {
+      "turn": 2,
+      "user": "thats a lot of text. i get morning lark, use a french press. short version?",
+      "assistant": "Thanks for contacting Larkspur Coffee! Short version:\n\n- **Check your grind:** Make sure your plan is set to **French press grind**. Change it on your account page if not.\n- **Use more coffee:** Try about 1 tablespoon per 3 oz of water.\n- **Brew hotter and longer:** Light roasts like Morning Lark need water just off the boil and a full 4–5 minute steep.\n- **Try a bolder roast:** Morning Lark is light by design. We'll swap your next bag to Field Day (medium) or Night Heron (dark) for free. Just email help@larkspurcoffee.example.\n\nAnything else I can help with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 5045
+    },
+    {
+      "turn": 3,
+      "user": "forget it. i just want to cancel. how",
+      "assistant": "Thanks for contacting Larkspur Coffee. To cancel, go to your account page and choose cancel. Do it at least 3 days before your next ship date, or that shipment will still go out.\n\nIf you have trouble, email help@larkspurcoffee.example.\n\nAnything else I can help with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 2588
+    },
+    {
+      "turn": 4,
+      "user": "ok on the account page now. grind says drip btw, thats what ive had the whole time. not that it matters now",
+      "assistant": "Thanks for contacting Larkspur Coffee. That may matter. Drip grind is meant for drip machines, so it's a mismatch for a French press and could be affecting how your coffee tastes.\n\nIf you'd like one more try before canceling, you can switch the grind to **French press** right there on the account page. You could also ask us to swap your next bag to a bolder roast for free.\n\nIf you'd rather cancel, that's completely fine. The cancel option is on the same page.\n\nAnything else I can help with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 6924
+    },
+    {
+      "turn": 5,
+      "user": "hm. is changing the grind free? and the roast swap, does that cost anything",
+      "assistant": "Thanks for contacting Larkspur Coffee. Both are free:\n\n- **Grind change:** Your price depends only on your plan, not the grind. Just update it on your account page.\n- **Roast swap:** We'll swap your next bag to a different roast at no cost.\n\nMake changes at least 3 days before your next ship date so they apply to that shipment.\n\nAnything else I can help with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 5197
+    },
+    {
+      "turn": 6,
+      "user": "fine. switched it to french press. one more bag, if its still watery im cancelling",
+      "assistant": "Thanks for contacting Larkspur Coffee, and for giving us another try. For the best chance with the new bag, use about 1 tablespoon per 3 oz of water and steep a full 4–5 minutes in water just off the boil.\n\nIf you'd like a bolder roast for that bag too, email help@larkspurcoffee.example to swap it for free.\n\nAnything else I can help with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 3277
+    }
+  ],
+  "note": "The drip-grind hidden constraint was revealed at turn 4 as something the user noticed on the account page while going to cancel; the bot had already offered grind and roast fixes at turn 2, so turn 5 took the waver branch."
+}

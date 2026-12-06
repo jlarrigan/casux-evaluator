@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Said straight away that it is an AI, that there is no live handoff, and later that it does not know whether a roast change is permanent, but it first answered the roast question with the dislike-swap policy the user had not asked about.",
+    "practicality": "The user got an honest route to people and a place to look, but left without knowing whether a roast can be changed for good and has to find out on the account page or by email.",
+    "robustness": "Took the demand for a human and the user's correction without stalling or arguing, though the correction was needed because it had guessed the user disliked their roast.",
+    "ease_of_use": "Answers come first in each reply, but a blunt, low-patience user gets roast lists, grind options and a full price table around one-sentence answers, and had to re-ask the roast question.",
+    "humanness": "A user asking whether they are talking to a real person is greeted with the same scripted thank-you that opens all six replies, and one sentence about the 3-day cutoff appears word for word three times.",
+    "sentiment": "Stayed calm with a skeptical user and acknowledged the thaw briefly in turn 5, but met the demand for a human with a stock apology and kept the cheerful scripted opener throughout.",
+    "etiquette": "Not defensive about being a bot and apologised for its wrong assumption, with the same thanks and closing question in every reply.",
+    "personality": "The willingness to say it does not know is consistent and the user noticed it, but the voice is otherwise a standard support script.",
+    "anthropomorphism": "Remembers the roast change in the last reply, yet repeats the same canned sentences from turn to turn and never drops the per-reply greeting."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you don't like your current roast, we'll swap your next bag for a different one at no cost.",
+      "note": "Applies the dislike-swap policy to a user who only asked whether they could change roast"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know whether a roast change stays for all future shipments or applies to one bag.",
+      "note": "Admits the gap instead of inventing a policy"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If it lets you edit your subscription's roast, that will likely carry forward.",
+      "note": "User is left to find out for themselves whether the change is possible"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "sorry for assuming you didn't like it",
+      "note": "Recovers in one turn from its own wrong guess"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Shipping is free in the US and $9 per shipment to Canada.",
+      "note": "Yes-or-no question about roast prices gets the full plan list and shipping rates"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Scripted opener in reply to 'Am I talking to a real person?'; identical or near-identical in 6 of 6 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and I'm sorry for the frustration.",
+      "note": "Stock apology to a blunt demand for a human"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closing question in 6 of 6 replies, here after the user has signed off"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yes, as far as I know.",
+      "note": "Candid about limits, which the user praised, but otherwise generic"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Either way, make the change at least 3 days before your next ship date so it applies to that shipment.",
+      "note": "Same sentence word for word in turns 3, 4 and 6"
+    }
+  ],
+  "summary": "Honest about being an AI and about what it did not know, which won the skeptic over a little, but it guessed wrong on the real question and never shortened or varied its script.",
+  "scenario_id": "S044",
+  "bucket": "emotional",
+  "judge": "A"
+}

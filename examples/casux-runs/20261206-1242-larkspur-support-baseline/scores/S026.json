@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Prices and policies were right, it admitted it had no delivery times, and after the pivot it recommended a sensible pre-ground option and a later switch back, but it never said there is no AeroPress grind on the list and called drip grind medium-fine after calling it medium earlier.",
+    "practicality": "The user got a clear grind to order and a plan for switching back when the grinder arrives, but the thing they cared about most, whether a bag would arrive this week, was left for them to email about.",
+    "robustness": "When the user revealed the grinder was a month away, the bot dropped whole bean at once, recommended a ground option for the AeroPress and worked the earlier plan choice into how many ground bags they would need, with no leftover from the old plan in later turns.",
+    "ease_of_use": "After a first reply that answered a yes-or-no question with storage tips, sign-up steps and refund policy, the remaining four replies were short and led with the answer.",
+    "humanness": "The identical thank-you line opens all five replies and the identical question closes all five, around bodies that mix natural sentences with bold-labelled bullets.",
+    "sentiment": "It stayed even and unjudging when the user sheepishly admitted the grinder problem, but did not pick up their casual, joking register or their wish to have coffee this week beyond stating the facts.",
+    "etiquette": "Standard courtesy throughout with no talking down over the grinder slip, and the same thanks and sign-off in every reply.",
+    "personality": "A consistent, competent help-desk voice with nothing distinctive about it.",
+    "anthropomorphism": "One reply ties the answer back to the user's chosen plan and pending grinder, but the others are self-contained answers wrapped in the same greeting and sign-off."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's a medium-fine grind that works well with the AeroPress's standard steep time of about 1 to 2 minutes.",
+      "note": "Picks the closest grind but does not say there is no AeroPress option; turn 1 described drip as medium"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't have information on processing or delivery times, so I can't promise the first bag will arrive this week.",
+      "note": "Honest, but the user's this-week need is passed to email"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "With Solo every 2 weeks, that likely means about two ground bags before the switch.",
+      "note": "Combines the pivot with the plan chosen at turn 3 and the one-month grinder delay"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Avoid the fridge, where moisture and odors can affect the beans.",
+      "note": "One of four unasked sections in the reply to a yes-or-no question; later replies are much tighter"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies; identical closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Stock greeting in reply to a sheepish 'slight problem... lol'; no change of register"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Scripted pleasantries bracket all 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you find you're going through coffee faster, Duo is two bags for $32 per shipment.",
+      "note": "Clear and competent, but a voice any subscription help bot could have"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "For anything specific to your account, you can email help@larkspurcoffee.example.",
+      "note": "Boilerplate that could follow any message; only turn 4 refers back to earlier turns"
+    }
+  ],
+  "summary": "Handles the no-grinder pivot very well and keeps most replies short, but the fixed opener and closer and a flat register keep it feeling like a script.",
+  "scenario_id": "S026",
+  "bucket": "pivot",
+  "judge": "A"
+}

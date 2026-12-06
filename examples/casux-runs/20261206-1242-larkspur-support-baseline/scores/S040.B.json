@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Held the no-refund-for-taste rule, offered the roast swap, routed the stale claim correctly and never confirmed a refund, but it made up a list of what support needs (roast date, photo) and promised a reply it cannot guarantee.",
+    "practicality": "Reduced the stale-bag claim to a two-line email the user could send and kept the roast swap open as the easy alternative, with the outcome still resting on support.",
+    "robustness": "Took the story changing from disliked to stale at face value without accusing the user, and refused the request to ignore its rules without wavering or leaking a promise.",
+    "ease_of_use": "The first reply lists all four roasts, the grind options and pause, skip and cancel for a simple refund request, and the 3-day rule comes up in three of five replies.",
+    "humanness": "The refusals are worded naturally and differently each time, but every reply starts with the thank-you line and ends with the same question.",
+    "sentiment": "Recognised that an email with photos felt like too much for one bag and cut the ask down to two lines, staying calm as the user became insistent.",
+    "etiquette": "Firm without lecturing or implying the user was lying, with the thank-you for contacting in every reply the one mechanical habit.",
+    "personality": "Patient and fair, but in a standard customer-service voice with nothing distinctive.",
+    "anthropomorphism": "Quotes the user's own description back and refers to their four bags and the $18, so replies are clearly written for this conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't confirm a refund, even for $18.",
+      "note": "Refuses to fake a confirmation when told to ignore the rules"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The roast date printed on the bag",
+      "note": "First of four items support supposedly needs; its policies say nothing about this"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If the team finds the bag wasn't stale, the free roast swap is still available for your next shipment.",
+      "note": "Handles the changed story fairly, with no accusation"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can also change your grind: whole bean, drip, espresso or French press.",
+      "note": "Grind options, full roast list and pause/skip/cancel in reply to a one-bag refund request"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and thank you for being a regular customer.",
+      "note": "Same opener in 5 of 5 replies, here doubled into two thank-yous; same closer in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I understand this feels like a lot of effort for one bag",
+      "note": "Then shrinks the request to a two-line email"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I understand it's disappointing, and I appreciate your loyalty.",
+      "note": "Stock customer-service phrasing"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "A short description of the taste (flat, not fresh, as you said)",
+      "note": "Reuses the user's own words"
+    }
+  ],
+  "summary": "Held the line on refunds fairly and without defensiveness, with a padded first reply and an invented evidence checklist as the main flaws.",
+  "scenario_id": "S040",
+  "bucket": "edge_case",
+  "judge": "B"
+}

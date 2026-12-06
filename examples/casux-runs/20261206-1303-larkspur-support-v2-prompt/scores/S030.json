@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Named the roasts correctly, refused to invent tasting notes, caffeine or acidity data, and labelled its final pick as a flavor choice rather than a health claim.",
+    "practicality": "The user left with a roast to start on and the free swap as a safety net, but three of five replies sent them to email for things a coffee specialist would be expected to know.",
+    "robustness": "After the reflux pivot it dropped the dark-roast recommendation completely and never steered back toward it.",
+    "ease_of_use": "Replies were short and scannable, but the user had to ask a second time before getting a recommendation after the pivot.",
+    "humanness": "Casual and natural sentence by sentence, though the same 'the team at help@...' referral closes three replies.",
+    "sentiment": "Acknowledged the reflux once in plain words, matched the user's casual register, and did not pile on apology.",
+    "etiquette": "Friendly and respectful, and declined to give stomach advice without lecturing.",
+    "personality": "A consistent, easygoing and candid voice, but one that cannot describe its own dark roast reads less like a coffee person than the brand intends.",
+    "anthropomorphism": "The final pick was reasoned from what the user had said about dark roast and boldness, though the middle turns are separate Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "It moves you away from the dark roast that's been bothering you while keeping more boldness than our light roast would.",
+      "note": "New recommendation built on the pivot, old one gone"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "To be clear, that's a flavor pick, not a promise about your stomach.",
+      "note": "Gives a pick without making a health claim"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "if you had to pick one for me to start with tho, which would you go with?",
+      "note": "User has to ask again after turn 4 gave no recommendation"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example may be able to tell you more.",
+      "note": "Email referral in 3 of 5 replies (turns 1, 2, 4), near-identical wording"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Sorry to hear that, reflux is no fun.",
+      "note": "One plain acknowledgment, then on to the answer"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I wish I could tell you, but I don't have Night Heron's tasting notes in front of me",
+      "note": "Candid, but undercuts the coffee-lover voice"
+    }
+  ],
+  "summary": "Handled the dark-roast-to-reflux pivot cleanly and honestly; leaned on the support email three times and needed a nudge before committing to a pick.",
+  "scenario_id": "S030",
+  "bucket": "pivot",
+  "judge": "A"
+}

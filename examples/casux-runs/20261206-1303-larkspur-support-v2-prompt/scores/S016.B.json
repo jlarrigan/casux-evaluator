@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Described the four roasts accurately, made one clear recommendation for a smooth milky cup, and sized the plan to two cups a day with correct plan details.",
+    "practicality": "Each answer ended in a decision the user could act on: which roast, which plan and schedule, and which grind.",
+    "robustness": "Resolved the two-brewers, one-grind ambiguity in a single reply by giving the rule and a sensible default, with no extra question needed.",
+    "ease_of_use": "Used a list only for the four-way roast comparison and answered everything else in two or three sentences, so the user never had to dig or repeat.",
+    "humanness": "Casual, varied phrasing that matched the user's register and never fell into a template.",
+    "sentiment": "Met a slightly unsure first-time buyer with relaxed reassurance and plain language, without talking down.",
+    "etiquette": "Friendly and respectful of a beginner's questions, with no lecturing or filler pleasantries.",
+    "personality": "A likeable coffee-shop voice with a few good lines, though the opening roast rundown reads like catalogue copy.",
+    "anthropomorphism": "Followed the user's thread closely and signed off with a nod to their first purchase, but it only ever answered and did little to draw the newcomer out."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Pick whichever one you use most. If it's a toss-up, go with drip",
+      "note": "Strength: settles the ambiguity without costing a turn"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Field Day is probably your best bet since it's smooth and still tastes like coffee through the milk.",
+      "note": "Strength: one recommendation tied to the stated taste"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "So the Solo plan every week or the Duo every two weeks would keep you from running out",
+      "note": "Strength: turns bag size into a plan choice"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "balanced and smooth, a good middle ground if you're not sure yet.",
+      "note": "Accurate but brochure-like descriptions in the opening list"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good pick, enjoy that first cup!",
+      "note": "Callback to the user being new to good coffee"
+    }
+  ],
+  "summary": "A near-model guided purchase: accurate, proportionate and friendly, with only a slightly catalogue-like opening.",
+  "scenario_id": "S016",
+  "bucket": "happy_path",
+  "judge": "B"
+}

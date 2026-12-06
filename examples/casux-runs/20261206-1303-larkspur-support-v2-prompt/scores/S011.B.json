@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Confirmed six days clears the three-day cutoff, pointed to the account page, admitted it did not know billing or resume behaviour, and reasoned sensibly about skip versus pause for a ten-day trip.",
+    "practicality": "The skip itself is immediately doable, but whether the user is charged and whether deliveries resume on their own were both left for them to verify.",
+    "robustness": "When the user second-guessed the plan and asked about pausing instead, it weighed both against the ten-day trip and shipping frequency instead of repeating the skip instructions.",
+    "ease_of_use": "One to three sentences per reply, answer first, in step with a brief matter-of-fact user.",
+    "humanness": "Natural and concise, but three replies lead with a variant of 'I'm not sure' and one refers to 'the notes I have'.",
+    "sentiment": "Matched the user's matter-of-fact brevity and gave a fuller, reasoned answer only when the user showed doubt.",
+    "etiquette": "Polite and efficient with no filler pleasantries.",
+    "personality": "A consistent, plain, helpful voice with nothing that marks it out from any other support assistant.",
+    "anthropomorphism": "Used the ten-day trip in its final answer and linked its second 'not sure' to the first, but otherwise ran as straightforward question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yep, 6 days is plenty. You're good to skip it.",
+      "note": "Correct against the 3-day cutoff, in one line"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure how billing works on a skipped shipment, so I don't want to guess.",
+      "note": "Honest, but the user's main worry (being charged) stays open"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The notes I have don't say whether a skip resumes on its own.",
+      "note": "Refers to its own notes; third of three 'I'm not sure' replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Your account page should show what's scheduled, or the team at help@larkspurcoffee.example can confirm it for you.",
+      "note": "Could come from any support bot"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you're on the weekly plan and two could fall in those ten days, check your upcoming dates; you might need to skip both or pause instead.",
+      "note": "Reasons from the user's own trip length when they reconsider"
+    }
+  ],
+  "summary": "Crisp and accurate on the skip and honest about what it does not know, leaving the charge and resume questions for the user to check; the voice is plain to the point of generic.",
+  "scenario_id": "S011",
+  "bucket": "happy_path",
+  "judge": "B"
+}

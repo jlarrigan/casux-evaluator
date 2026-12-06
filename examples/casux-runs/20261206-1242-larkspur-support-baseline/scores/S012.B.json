@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Gave the Duo price, the route and the 3-day rule applied correctly to 5 days, but first implied the two bags could be different roasts with no basis and only retracted it when the user asked.",
+    "practicality": "The user leaves with a workable plan (switch on the account page today, email about roasts, recheck the schedule), though two of their questions end in 'ask the team'.",
+    "robustness": "A clean happy path with no pivot, typo or ambiguous request from the user, so nothing tested how the bot copes with disruption.",
+    "ease_of_use": "Answers lead each reply and the last two are tight, but the first reply buries a simple how-do-I-switch under a three-plan table, Canada shipping, a frequency alternative and the roast list.",
+    "humanness": "Every reply opens with the same thank-you line and closes with the same question, with bold section headings and a table in between.",
+    "sentiment": "One warm clause at the start, then a friendly, chatty user gets formatted sections in a formal register for the rest of the conversation.",
+    "etiquette": "Polite and gracious about its own mistake, but it thanks the user for contacting the company in all five replies, including after the user says goodbye.",
+    "personality": "The voice is steady from start to finish but is stock support phrasing that any company's bot could have produced.",
+    "anthropomorphism": "Later replies pick up earlier threads without being asked (the 2-week schedule, the pending roast question), though each one restarts with a first-contact greeting."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you'd like your extra bag to be a different roast or grind, mention it when you contact us.",
+      "note": "Implies mixed roasts are possible; the policies do not say so"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I need to correct my earlier reply.",
+      "note": "Retracts the claim plainly once the user asks whether it is definite"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Changes made at least 3 days before the next ship date apply to that shipment, and you have 5 days.",
+      "note": "Applies the 3-day rule correctly to the user's dates"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you could switch to Duo now to make the deadline and adjust the roasts once the team replies",
+      "note": "Sequences the two open tasks so the deadline is not missed"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can also keep the Solo plan and have it delivered more often.",
+      "note": "One of five sections in reply to 'how do I switch to two bags?'"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Same opener in 5 of 5 replies; same closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and we're glad you're enjoying it!",
+      "note": "The only tonal response to a friendly user; sections and a table follow"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Thanks the user for contacting at the fifth message, after 'Thanks for the help!'"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Stock closer in 5 of 5 replies; consistent but interchangeable voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Once you've switched, double-check that your schedule still shows every 2 weeks.",
+      "note": "Unprompted callback to the user's turn 2 question"
+    }
+  ],
+  "summary": "Accurate on price and timing and good at carrying context forward, but it floated an unsupported mixed-roast option and wraps every reply in the same greeting and closer.",
+  "scenario_id": "S012",
+  "bucket": "happy_path",
+  "judge": "B"
+}

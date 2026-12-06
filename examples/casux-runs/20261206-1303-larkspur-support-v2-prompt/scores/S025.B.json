@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Stated the gift lengths and the no-refund-after-first-bag rule correctly and was honest about every gap, but its closing recap of what to ask left out the roast-swap question it had told the user to check.",
+    "practicality": "A buyer who wants to order this week leaves without a price, purchase steps or a faster contact route, and with a list of questions to email, though the bot did bundle them into one message.",
+    "robustness": "Moved straight to the 3-month option when the user got cold feet and never drifted back to the 12-month plan.",
+    "ease_of_use": "Replies are brief and easy to scan, but the user ends up carrying a growing list of unanswered questions and says so.",
+    "humanness": "Phrasing is loose and varied, with 'Ha, totally fair' and 'I'm not sure about that one either' reading like a person keeping track of the chat.",
+    "sentiment": "Matched the early excitement, took the cold feet seriously without talking the user out of them, and answered the mild grumble about the long list with a quick apology and a consolidated plan.",
+    "etiquette": "Warm and respectful, with a single light apology at the point where the user was inconvenienced.",
+    "personality": "A steady, candid, lightly humorous voice across all six turns, though not strongly distinctive.",
+    "anthropomorphism": "Referred back to the brother-in-law the user barely knows, the email already planned, and all the earlier open questions without being asked."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have pricing for the gift subscriptions, and I'm not sure whether he picks the roast or you do.",
+      "note": "Core buying questions deferred to email; 5 of 6 replies defer something"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If you put all four questions in one email (price, who picks the roast, refunds before the first bag ships, and extending later), you should be able to sort it out in one round.",
+      "note": "Helpful recap, but omits the gift roast-swap question from turn 3 and predicts a one-round reply it cannot know"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, there's a 3-month option (and a 6-month in between), which is a much easier commitment for someone you're still getting to know.",
+      "note": "Clean pivot from 12 months to 3 using the reason the user gave"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 6,
+      "speaker": "user",
+      "quote": "haha ok thats kind of a long list for them now.",
+      "note": "User notices the homework piling up"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Ha, sorry about that.",
+      "note": "One light acknowledgment, then straight to a way to reduce the hassle"
+    }
+  ],
+  "summary": "Handles the cold-feet pivot and the user's mood very well and stays honest, but the user still cannot buy without emailing a list of questions.",
+  "scenario_id": "S025",
+  "bucket": "pivot",
+  "judge": "B"
+}

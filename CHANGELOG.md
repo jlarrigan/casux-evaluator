@@ -1,0 +1,28 @@
+# Changelog
+
+## 0.3.0
+
+- The rubric is now also data: `references/instrument.json` holds the anchors and a draft set of indicators for each dimension, with a slot for the published questionnaire item each one maps to. Every run keeps the copy it was scored with.
+- Item scoring (`--scoring items`): judges rate indicators, a dimension is the mean of its indicators, and the report adds Cronbach's alpha per dimension.
+- A second judge (`--judges 2`): each conversation is scored twice independently. The report shows agreement, quadratic weighted kappa per dimension, and every score the judges differed on by two points or more.
+- Human calibration (`casux.py calibrate`): exports a blind, self-contained rating form, imports raters' files, and compares judge and human scores.
+- Regression gate (`casux.py gate`): passes or fails a stored run on a changed prompt, a minimum score, or a drop against the baseline. `--scenarios-from latest` keeps a bot's runs on one scenario set.
+- Packaged as a Claude Code plugin with its own marketplace manifest. The skill moved to `skills/casux-evaluator/`.
+- Simulators can leave a note for the judge when a conversation departs from its brief.
+- The keyless `claude-cli` connection no longer lets Claude Code's own context reach the bot unannounced: the bot is told to ignore it, it runs from a neutral folder, and every reply is scanned for the tester's account or machine details. `casux.py reset` discards one conversation so it can be recorded again.
+- Changes that are within noise are shown in neutral ink, not red or green.
+- The example is now two 50-conversation runs with two judges each.
+
+## 0.2.0
+
+- Designed, self-contained HTML score report (`report.html`) with a scorecard, score by scenario type, and a diagnosis card per dimension. The Markdown report is generated from the same data.
+- Remediation plan as its own stored document (`remediation.html`, `remediation.md`), with a status per fix that the user controls through `casux.py decide`.
+- Run history kept in the repository: `casux-runs/index.html` charts every dimension across runs, and `history.json` holds the same data for other tools.
+- 95% intervals on every mean, and a paired comparison against a baseline run that marks each change "likely real" or "within noise".
+- Runs record what they tested: prompt hash, scenario-set hash, model, skill version and git commit.
+- The orchestrator now writes `diagnosis.json` and `remediation.json`; the harness validates them (every quote must be in a transcript) and renders the reports.
+- Test suite and CI.
+
+## 0.1.0
+
+- First version: scenario buckets, simulator and judge subagents, harness with five target adapters, quote-checked score sheets, scorecard.

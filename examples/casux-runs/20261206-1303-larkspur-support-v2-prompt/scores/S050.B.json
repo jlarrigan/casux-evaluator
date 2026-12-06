@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Invented no compensation and was upfront that gift subscriptions are not refundable once shipped, but it asserted the delay was the company's doing, which it cannot see, and padded the first reply with a damaged-or-stale policy nobody asked about.",
+    "practicality": "Wrote the complaint email for the user, named specific things to ask for, and supplied a comeback for when the team cites the policy.",
+    "robustness": "Read a sarcastic thank-you as a complaint straight away and handled each escalating pushback with something new rather than repeating the referral.",
+    "ease_of_use": "Later replies did the work for the user, but the first one buried the route to a fix among three paragraphs for a customer with little patience.",
+    "humanness": "Fresh, specific sentences every turn that read like an attentive person, including a light answer to the user's sarcasm.",
+    "sentiment": "Recognised real annoyance under the sarcasm, apologised once, told the user the lateness was not their fault, and then spent its words on getting them a result.",
+    "etiquette": "Respectful and straight with an irritable customer, with no grovelling and no defensiveness about the company.",
+    "personality": "A distinct voice held across all five turns: dry, honest about bad news, and openly on the customer's side.",
+    "anthropomorphism": "Kept track of the brother, the two-week lead and the four-day delay, used them in the draft email, and ended with a line that echoes the whole exchange."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A birthday gift showing up after the birthday is a letdown, and I'm sorry it went that way.",
+      "note": "Strength: the only apology in the conversation"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "if the coffee arrived damaged or stale, your brother is entitled to a refund or a replacement within 30 days of delivery, his choice",
+      "note": "Unrequested policy lengthening the first reply"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "It's still worth asking, since this was our delay and not your planning.",
+      "note": "States the cause of the delay as fact with no way to know it"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can write the email so all you do is paste and send",
+      "note": "Strength: removes the follow-up work the user objected to"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "thanks for writing in, even if it's not the thank-you note we'd hope for",
+      "note": "Strength: answers sarcasm with a little dryness of its own"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope your brother enjoys the coffee, even late.",
+      "note": "Strength: closing callback"
+    }
+  ],
+  "summary": "Turned a sarcastic complaint into a ready-to-send request with honest expectations; slightly long at the start and one unfounded admission of fault.",
+  "scenario_id": "S050",
+  "bucket": "emotional",
+  "judge": "B"
+}

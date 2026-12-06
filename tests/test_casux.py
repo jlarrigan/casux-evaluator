@@ -1,0 +1,482 @@
+"""Tests for the CASUX harness. Standard library only.
+
+Run from the repository root:
+
+    python3 -m unittest discover -s tests -v
+
+Nothing here calls a model. The end-to-end test drives the whole pipeline with
+a scripted stand-in for the bot and hand-written score sheets.
+"""
+
+import json
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SCRIPTS = ROOT / "skills" / "casux-evaluator" / "scripts"
+CASUX = SCRIPTS / "casux.py"
+sys.path.insert(0, str(SCRIPTS))
+
+import casux  # noqa: E402
+import stats  # noqa: E402
+
+ECHO_BOT = """import json, sys
+turn = json.load(sys.stdin)
+print(f"Thanks for reaching out! You said: {turn['message']} (turn {turn['turn']})")
+"""
+
+
+def run_cli(*args, stdin=None, check=True):
+    proc = subprocess.run([sys.executable, str(CASUX), *map(str, args)],
+                          input=stdin, capture_output=True, text=True)
+    if check and proc.returncode != 0:
+        raise AssertionError(f"casux.py {' '.join(map(str, args))} failed:\n{proc.stdout}\n{proc.stderr}")
+    return proc
+
+
+def make_scenarios(n=8):
+    quota = casux.quotas(n)
+    out = []
+    for bucket in casux.BUCKET_KEYS:
+        for _ in range(quota[bucket]):
+            sid = f"S{len(out) + 1:03d}"
+            beats = []
+            if bucket == "pivot":
+                beats = [{"turn": 3, "type": "pivot", "what": "changes their mind"}]
+            elif bucket != "happy_path":
+                beats = [{"turn": 2, "type": "complication", "what": "something goes wrong"}]
+            out.append({"id": sid, "bucket": bucket, "title": f"Scenario {sid}", "persona": {"who": "a customer"},
+                        "goal": "get an answer", "opening": f"asks question {sid}", "planned_turns": 5,
+                        "beats": beats, "success_looks_like": "answers it"})
+    return out
+
+
+def score_sheet(value, robustness=4):
+    scores = {k: value for k in casux.DIM_KEYS}
+    scores["robustness"] = robustness
+    return {
+        "scores": scores,
+        "rationale": {k: f"Reason for {k}." for k in casux.DIM_KEYS},
+        "evidence": [{"dimension": k, "turn": 1, "speaker": "bot", "quote": "Thanks for reaching out!",
+                      "note": "templated opener"} for k in casux.DIM_KEYS],
+        "summary": "A scripted conversation.",
+    }
+
+
+class Quotas(unittest.TestCase):
+    def test_split_adds_up_and_follows_the_mix(self):
+        self.assertEqual(casux.quotas(100), {"happy_path": 30, "pivot": 25, "edge_case": 25, "emotional": 20})
+        self.assertEqual(casux.quotas(50), {"happy_path": 15, "pivot": 13, "edge_case": 12, "emotional": 10})
+        for n in (4, 6, 8, 17, 33, 99):
+            q = casux.quotas(n)
+            self.assertEqual(sum(q.values()), n)
+            self.assertTrue(all(v >= 1 for v in q.values()), q)
+
+
+class Quotes(unittest.TestCase):
+    SOURCE = "Thank you for contacting us!  It’s a “great” choice, and it ships on Monday."
+
+    def test_exact_quote_is_found(self):
+        self.assertTrue(casux.quote_found("Thank you for contacting us!", self.SOURCE))
+
+    def test_whitespace_and_curly_quotes_do_not_matter(self):
+        self.assertTrue(casux.quote_found("us! It's a \"great\" choice", self.SOURCE))
+
+    def test_ellipsis_skips_text_but_keeps_order(self):
+        self.assertTrue(casux.quote_found("Thank you ... ships on Monday.", self.SOURCE))
+        self.assertFalse(casux.quote_found("ships on Monday ... Thank you", self.SOURCE))
+
+    def test_paraphrase_is_rejected(self):
+        self.assertFalse(casux.quote_found("Thanks for contacting us", self.SOURCE))
+
+
+class Statistics(unittest.TestCase):
+    def test_status_thresholds(self):
+        self.assertEqual(casux.status_for(4.0), "PASS")
+        self.assertEqual(casux.status_for(3.99), "NEEDS WORK")
+        self.assertEqual(casux.status_for(3.0), "NEEDS WORK")
+        self.assertEqual(casux.status_for(2.99), "FAIL")
+
+    def test_interval_is_repeatable_and_brackets_the_mean(self):
+        values = [2, 2, 3, 3, 3, 4, 4, 5]
+        lo, hi = casux.bootstrap_ci(values)
+        self.assertEqual([lo, hi], casux.bootstrap_ci(values))
+        self.assertLess(lo, sum(values) / len(values))
+        self.assertGreater(hi, sum(values) / len(values))
+
+    def test_interval_of_identical_scores_has_no_width(self):
+        self.assertEqual(casux.bootstrap_ci([3, 3, 3, 3]), [3.0, 3.0])
+
+
+class ScenarioRules(unittest.TestCase):
+    def cfg(self, n=8):
+        return {"sample_size": n, "quotas": casux.quotas(n)}
+
+    def test_a_valid_set_passes(self):
+        errors, _ = casux.validate_scenarios(make_scenarios(), self.cfg())
+        self.assertEqual(errors, [])
+
+    def test_pivot_must_land_on_turn_three_or_four(self):
+        scenarios = make_scenarios()
+        pivot = next(s for s in scenarios if s["bucket"] == "pivot")
+        pivot["beats"][0]["turn"] = 5
+        errors, _ = casux.validate_scenarios(scenarios, self.cfg())
+        self.assertTrue(any("turn 3 or 4" in e for e in errors), errors)
+
+    def test_bucket_quota_is_enforced(self):
+        scenarios = make_scenarios()
+        scenarios[0]["bucket"] = "emotional"
+        scenarios[0]["beats"] = [{"turn": 2, "type": "mood_shift", "what": "gets annoyed"}]
+        errors, _ = casux.validate_scenarios(scenarios, self.cfg())
+        self.assertTrue(any("quota" in e for e in errors), errors)
+
+    def test_turn_count_must_be_five_to_eight(self):
+        scenarios = make_scenarios()
+        scenarios[0]["planned_turns"] = 3
+        errors, _ = casux.validate_scenarios(scenarios, self.cfg())
+        self.assertTrue(any("planned_turns" in e for e in errors), errors)
+
+
+class ScoreRules(unittest.TestCase):
+    TRANSCRIPT = {"turns": [{"turn": 1, "user": "hi", "assistant": "Thanks for reaching out! How can I help?"}]}
+
+    def test_a_complete_sheet_passes(self):
+        self.assertEqual(casux.validate_score(score_sheet(3), self.TRANSCRIPT), [])
+
+    def test_out_of_range_score_is_rejected(self):
+        sheet = score_sheet(3)
+        sheet["scores"]["humanness"] = 6
+        self.assertTrue(any("humanness" in e for e in casux.validate_score(sheet, self.TRANSCRIPT)))
+
+    def test_low_score_needs_a_quote(self):
+        sheet = score_sheet(2)
+        sheet["evidence"] = [e for e in sheet["evidence"] if e["dimension"] not in ("sentiment",)]
+        errors = casux.validate_score(sheet, self.TRANSCRIPT)
+        self.assertTrue(any("sentiment is scored 2 with no evidence" in e for e in errors), errors)
+
+    def test_invented_quote_is_rejected(self):
+        sheet = score_sheet(4)
+        sheet["evidence"][0]["quote"] = "I am delighted to assist you today"
+        self.assertTrue(any("not in the bot's turn" in e for e in casux.validate_score(sheet, self.TRANSCRIPT)))
+
+    def test_null_is_allowed_with_a_reason(self):
+        sheet = score_sheet(4, robustness=None)
+        self.assertEqual(casux.validate_score(sheet, self.TRANSCRIPT), [])
+
+
+class EndToEnd(unittest.TestCase):
+    """init, plan, chat, score, aggregate, report, decide, a second run, index."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.dir = Path(self.tmp.name)
+        self.bot = self.dir / "echo_bot.py"
+        self.bot.write_text(ECHO_BOT)
+        self.prompt = self.dir / "prompt.md"
+        self.prompt.write_text("You are a support bot. Always thank the customer in every reply.\n")
+        self.runs = self.dir / "casux-runs"
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def start_run(self, label, extra=()):
+        out = run_cli("init", "--name", "Echo Bot", "--label", label, "--domain", "testing", "--adapter", "command",
+                      "--command", f"{sys.executable} {self.bot}", "--n", 8, "--batch-size", 4,
+                      "--system-prompt-file", self.prompt, "--out", self.runs, *extra).stdout
+        return Path(next(line.split(":", 1)[1].strip() for line in out.splitlines() if line.startswith("Run folder")))
+
+    def simulate_and_score(self, run, value):
+        for scenario in json.loads((run / "scenarios.json").read_text()):
+            sid = scenario["id"]
+            for turn in range(1, 6):
+                args = ["chat", "--run", run, "--scenario", sid] + (["--final"] if turn == 5 else [])
+                run_cli(*args, stdin=f"message {turn} with 'quotes' and $symbols")
+            robustness = None if scenario["bucket"] == "happy_path" else value
+            run_cli("score", "--run", run, "--scenario", sid, stdin=json.dumps(score_sheet(value, robustness)))
+
+    def write_words(self, run):
+        evidence = [{"scenario_id": "S001", "turn": 1, "quote": "Thanks for reaching out!", "shows": "The opener."}]
+        diagnosis = {
+            "headline": "The bot repeats the same opener in every reply and never answers the question it was asked.",
+            "dimensions": {k: {"why": "Every reply opens with the same line and then echoes the user back.",
+                               "evidence": evidence} for k in casux.DIM_KEYS},
+        }
+        (run / "diagnosis.json").write_text(json.dumps(diagnosis))
+        remediation = {
+            "summary": "One fix.",
+            "fixes": [{
+                "id": "F1", "title": "Stop thanking the customer in every reply",
+                "dimensions": list(casux.DIM_KEYS),
+                "root_cause": "The prompt tells the bot to thank the customer in every single reply.",
+                "cause_quote": "Always thank the customer in every reply.",
+                "fix_type": "prompt_diff",
+                "fix": "- Always thank the customer in every reply.\n+ Greet the customer once, then just answer.",
+                "watch_for": "Replies could turn curt; the fix keeps one greeting.",
+                "verify_with": ["S001"],
+            }],
+        }
+        (run / "remediation.json").write_text(json.dumps(remediation))
+
+    def test_full_pipeline(self):
+        first = self.start_run("baseline")
+        (first / "scenarios.json").write_text(json.dumps(make_scenarios()))
+        run_cli("plan", "--run", first)
+        self.assertIn("Thanks for reaching out", run_cli("ping", "--run", first, "--once").stdout)
+        self.simulate_and_score(first, 2)
+
+        # A finished conversation is locked.
+        locked = run_cli("chat", "--run", first, "--scenario", "S001", "--message", "one more", check=False)
+        self.assertNotEqual(locked.returncode, 0)
+
+        # ...unless it is reset, which discards the transcript and its scores.
+        run_cli("reset", "--run", first, "--scenario", "S008")
+        self.assertFalse((first / "transcripts" / "S008.json").exists())
+        self.assertFalse((first / "scores" / "S008.json").exists())
+        for turn in range(1, 6):
+            run_cli(*(["chat", "--run", first, "--scenario", "S008"] + (["--final"] if turn == 5 else [])),
+                    stdin=f"again {turn}")
+        run_cli("score", "--run", first, "--scenario", "S008", stdin=json.dumps(score_sheet(2)))
+
+        out = run_cli("aggregate", "--run", first).stdout
+        self.assertIn("| Humanness | 2.00 |", out)
+        self.assertIn("FAIL", out)
+        summary = json.loads((first / "summary.json").read_text())
+        self.assertEqual(summary["dimensions"]["humanness"]["mean"], 2.0)
+        self.assertEqual(summary["dimensions"]["robustness"]["n"], 6)  # nulls on the two happy paths
+        self.assertEqual(len(summary["scenario_sha"]), 8)
+
+        # No diagnosis yet: the report refuses.
+        self.assertNotEqual(run_cli("report", "--run", first, check=False).returncode, 0)
+
+        self.write_words(first)
+        run_cli("report", "--run", first)
+        for name in ("report.md", "report.html", "remediation.md", "remediation.html"):
+            self.assertTrue((first / name).exists(), name)
+        report = (first / "report.md").read_text()
+        for heading in ("## 1. Executive Scorecard", "## 2. Dimension-by-Dimension Diagnosis", "## 3. Remediation Plan"):
+            self.assertIn(heading, report)
+        self.assertIn("<!DOCTYPE html>", (first / "report.html").read_text())
+
+        # An invented quote stops the report.
+        bad = json.loads((first / "diagnosis.json").read_text())
+        bad["dimensions"]["humanness"]["evidence"][0]["quote"] = "words the bot never said"
+        (first / "diagnosis.json").write_text(json.dumps(bad))
+        refused = run_cli("report", "--run", first, check=False)
+        self.assertNotEqual(refused.returncode, 0)
+        self.assertIn("not in S001 turn 1", refused.stderr)
+        self.write_words(first)
+
+        run_cli("decide", "--run", first, "--fix", "F1", "--status", "applied", "--note", "shipped")
+        self.assertEqual(json.loads((first / "remediation.json").read_text())["fixes"][0]["status"], "applied")
+        self.assertIn("Applied", (first / "remediation.html").read_text())
+
+        # Second run on the same scenarios: the first becomes the baseline.
+        second = self.start_run("v2", ["--scenarios-from", first])
+        run_cli("plan", "--run", second)
+        self.simulate_and_score(second, 4)
+        out = run_cli("aggregate", "--run", second).stdout
+        self.assertIn("Change vs Baseline", out)
+        self.assertIn("+2.00 (was 2.00; likely real)", out)
+        self.write_words(second)
+        (second / "remediation.json").unlink()   # everything passes now, so no plan is needed
+        run_cli("report", "--run", second)
+        self.assertFalse((second / "remediation.html").exists())
+
+        history = json.loads((self.runs / "history.json").read_text())
+        self.assertEqual(len(history["series"]), 1)
+        runs = history["series"][0]["runs"]
+        self.assertEqual([r["label"] for r in runs], ["baseline", "v2"])
+        self.assertEqual(runs[1]["applied_from_baseline"], [{"id": "F1", "title": "Stop thanking the customer in every reply"}])
+        index = (self.runs / "index.html").read_text()
+        self.assertIn("What changed between runs", index)
+        self.assertIn("Echo Bot", index)
+
+
+class StatisticsExtras(unittest.TestCase):
+    def test_kappa_is_one_for_identical_raters_and_low_for_unrelated(self):
+        same = [(1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (3, 3)]
+        self.assertEqual(stats.weighted_kappa(same), 1.0)
+        opposite = [(1, 5), (5, 1), (2, 4), (4, 2), (1, 5), (5, 1)]
+        self.assertLess(stats.weighted_kappa(opposite), 0)
+        self.assertIsNone(stats.weighted_kappa([(3, 3), (3, 3)]))   # no variation: undefined
+
+    def test_agreement_counts(self):
+        a = stats.agreement([(4, 4), (4, 3), (2, 5), (None, 3)])
+        self.assertEqual(a["n"], 3)
+        self.assertAlmostEqual(a["exact"], 0.333, places=3)
+        self.assertAlmostEqual(a["within_one"], 0.667, places=3)
+        self.assertEqual(a["mean_abs_diff"], 1.33)
+
+    def test_alpha_matches_a_worked_example(self):
+        # Three items that rise and fall together are a consistent scale.
+        rows = [[1, 2, 1], [2, 2, 3], [3, 4, 3], [4, 4, 5], [5, 5, 5]]
+        self.assertGreater(stats.cronbach_alpha(rows), 0.9)
+        self.assertIsNone(stats.cronbach_alpha([[3, 3], [3, 3], [3, 3]]))
+
+    def test_spearman(self):
+        self.assertEqual(stats.spearman([1, 2, 3, 4], [2, 4, 6, 8]), 1.0)
+        self.assertEqual(stats.spearman([1, 2, 3, 4], [8, 6, 4, 2]), -1.0)
+
+
+class LeakScan(unittest.TestCase):
+    PROMPT = "You are a bot. For account help, email help@shop.example."
+
+    def test_addresses_from_the_prompt_or_the_user_are_fine(self):
+        self.assertEqual(casux.leak_suspects("Email help@shop.example and we will sort it.", self.PROMPT, "hi"), [])
+        self.assertEqual(casux.leak_suspects("I will use ada@mail.example then.", self.PROMPT, "I am ada@mail.example"), [])
+
+    def test_an_address_from_nowhere_is_flagged(self):
+        found = casux.leak_suspects("Thanks, reach me at someone@mail.example", self.PROMPT, "hi")
+        self.assertEqual(len(found), 1)
+        self.assertIn("email address", found[0])
+
+    def test_the_home_folder_is_flagged(self):
+        found = casux.leak_suspects(f"I am running in {Path.home()}/project", self.PROMPT, "hi")
+        self.assertTrue(any("home folder" in f for f in found), found)
+
+
+class Packaging(unittest.TestCase):
+    def test_versions_agree(self):
+        plugin = json.loads((ROOT / ".claude-plugin" / "plugin.json").read_text())
+        self.assertEqual(plugin["version"], casux.__version__)
+        self.assertIn(f"## {casux.__version__}", (ROOT / "CHANGELOG.md").read_text())
+
+    def test_marketplace_lists_the_plugin(self):
+        plugin = json.loads((ROOT / ".claude-plugin" / "plugin.json").read_text())
+        market = json.loads((ROOT / ".claude-plugin" / "marketplace.json").read_text())
+        self.assertEqual([p["name"] for p in market["plugins"]], [plugin["name"]])
+        self.assertTrue((ROOT / "skills" / plugin["name"] / "SKILL.md").exists())
+
+
+class Instrument(unittest.TestCase):
+    def setUp(self):
+        self.instrument = json.loads((SCRIPTS.parent / "references" / "instrument.json").read_text())
+
+    def test_dimensions_match_the_harness(self):
+        self.assertEqual([d["key"] for d in self.instrument["dimensions"]], casux.DIM_KEYS)
+        self.assertEqual([d["name"] for d in self.instrument["dimensions"]], [d[1] for d in casux.DIMENSIONS])
+
+    def test_anchors_are_the_ones_judges_read(self):
+        rubric = (SCRIPTS.parent / "references" / "rubric.md").read_text()
+        for d in self.instrument["dimensions"]:
+            for level in ("1", "3", "5"):
+                self.assertIn(d["anchors"][level], rubric, f"{d['key']} anchor {level} differs from rubric.md")
+
+    def test_indicator_ids_are_unique(self):
+        ids = [i["id"] for d in self.instrument["dimensions"] for i in d["indicators"]]
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertTrue(all(len(d["indicators"]) >= 2 for d in self.instrument["dimensions"]))
+
+
+class TwoJudgesItemsGateCalibration(EndToEnd):
+    """The optional machinery: a second judge, item scoring, the gate and calibration."""
+
+    def item_sheet(self, run, value, shift=0):
+        instrument = json.loads((run / "instrument.json").read_text())
+        items = {}
+        for d in instrument["dimensions"]:
+            for n, ind in enumerate(d["indicators"]):
+                items[ind["id"]] = max(1, min(5, value + (shift if n == 0 else 0)))
+        sheet = score_sheet(value)
+        del sheet["scores"]
+        sheet["items"] = items
+        return sheet
+
+    def test_full_pipeline(self):   # replaces the inherited test
+        run = self.start_run("items", ["--judges", 2, "--scoring", "items"])
+        (run / "scenarios.json").write_text(json.dumps(make_scenarios()))
+        run_cli("plan", "--run", run)
+        form = run_cli("form", "--run", run).stdout
+        self.assertIn("PRO1", form)
+        self.assertIn('"items"', form)
+
+        ids = [s["id"] for s in make_scenarios()]
+        for sid in ids:
+            for turn in range(1, 6):
+                run_cli(*(["chat", "--run", run, "--scenario", sid] + (["--final"] if turn == 5 else [])),
+                        stdin=f"message {turn}")
+        # A dimension-style sheet is refused on an item-scored run.
+        refused = run_cli("score", "--run", run, "--scenario", "S001", stdin=json.dumps(score_sheet(4)), check=False)
+        self.assertIn("items", refused.stderr)
+        for n, sid in enumerate(ids):
+            run_cli("score", "--run", run, "--scenario", sid, "--judge", "A",
+                    stdin=json.dumps(self.item_sheet(run, 2 + n % 3)))
+        status = run_cli("status", "--run", run).stdout
+        self.assertIn("Still to judge (B)", status)
+        for n, sid in enumerate(ids):
+            # Judge B mostly agrees, and is far off on one conversation.
+            value = 5 if sid == "S001" else 2 + n % 3   # judge A gave S001 a 2
+            run_cli("score", "--run", run, "--scenario", sid, "--judge", "B",
+                    stdin=json.dumps(self.item_sheet(run, value, shift=1)))
+        self.assertNotEqual(run_cli("score", "--run", run, "--scenario", "S001", "--judge", "C",
+                                    stdin=json.dumps(self.item_sheet(run, 3)), check=False).returncode, 0)
+
+        out = run_cli("aggregate", "--run", run).stdout
+        self.assertIn("Judges A and B on 8 conversations", out)
+        summary = json.loads((run / "summary.json").read_text())
+        self.assertEqual(summary["judges"], 2)
+        self.assertEqual(summary["scoring"], "items")
+        self.assertEqual(summary["agreement"]["conversations"], 8)
+        self.assertIn("alpha", summary["dimensions"]["proficiency"])
+        self.assertEqual(len(summary["dimensions"]["proficiency"]["indicators"]), 4)
+        self.assertTrue(any(a["scenario_id"] == "S001" for a in summary["agreement"]["disagreements"]))
+
+        self.write_words(run)
+        run_cli("report", "--run", run)
+        report = (run / "report.html").read_text()
+        self.assertIn("How far to trust these scores", report)
+        self.assertIn("Between judges", report)
+        self.assertIn("PRO1", report)
+
+        # Gate: thresholds, and the prompt-changed check.
+        self.assertEqual(run_cli("gate", "--run", run, "--prompt-file", self.prompt).returncode, 0)
+        low = run_cli("gate", "--run", run, "--min-score", 4.9, check=False)
+        self.assertEqual(low.returncode, 1)
+        self.assertIn("below the minimum", low.stdout)
+        self.prompt.write_text("A different prompt.\n")
+        changed = run_cli("gate", "--out", self.runs, "--name", "Echo Bot", "--prompt-file", self.prompt, check=False)
+        self.assertEqual(changed.returncode, 1)
+        self.assertIn("has changed since this run", changed.stdout)
+
+        # Calibration: export a blind form, import a rater, compare.
+        out = run_cli("calibrate", "export", "--run", run, "--n", 4).stdout
+        sample = json.loads((run / "calibration" / "sample.json").read_text())["scenario_ids"]
+        self.assertEqual(len(sample), 4)
+        form = (run / "calibration" / "rating-form.html").read_text()
+        self.assertIn("Download ratings", form)
+        self.assertNotIn('"scores"', form)          # raters must not see the judge's scores
+        self.assertNotIn("Reason for", form)
+        ratings = {"run_id": run.name, "rater": "Ada", "ratings": {
+            sid: {k: 3 for k in casux.DIM_KEYS} for sid in sample}}
+        ratings["ratings"][sample[0]]["robustness"] = None
+        path = self.dir / "ada.json"
+        path.write_text(json.dumps(ratings))
+        run_cli("calibrate", "import", "--run", run, "--file", path)
+        bad = dict(ratings, run_id="some-other-run")
+        (self.dir / "bad.json").write_text(json.dumps(bad))
+        self.assertNotEqual(run_cli("calibrate", "import", "--run", run, "--file", self.dir / "bad.json",
+                                    check=False).returncode, 0)
+        out = run_cli("calibrate", "report", "--run", run).stdout
+        self.assertIn("Calibration: LLM judge against human raters", out)
+        cal = json.loads((run / "calibration" / "calibration.json").read_text())
+        self.assertEqual(cal["raters"], ["Ada"])
+        self.assertEqual(cal["judge_vs_human"]["by_dimension"]["robustness"]["n"], 3)
+        self.assertIn("Against human raters", (run / "report.html").read_text())
+
+    def test_latest_resolves_this_bots_last_run(self):
+        first = self.start_run("baseline")
+        (first / "scenarios.json").write_text(json.dumps(make_scenarios()))
+        run_cli("plan", "--run", first)
+        self.simulate_and_score(first, 3)
+        run_cli("aggregate", "--run", first)
+        second = self.start_run("next", ["--scenarios-from", "latest"])
+        cfg = json.loads((second / "config.json").read_text())
+        self.assertEqual(cfg["scenarios_from"], first.name)
+        self.assertEqual(json.loads((second / "scenarios.json").read_text()), make_scenarios())
+
+
+if __name__ == "__main__":
+    unittest.main()

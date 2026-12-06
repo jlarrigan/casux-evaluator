@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The monthly arithmetic is right throughout and it inferred Duo weekly from the $32 figure, but it stated that plans can be switched on the account page as fact and had to retract it when the user noticed the contradiction.",
+    "practicality": "Ended with a concrete setup (Household every 4 weeks, about $63 against $139) and the freshness trade-off, though how to actually make the switch was left uncertain.",
+    "robustness": "After the user rejected the brochure it shortened immediately and stayed short, then recalculated cleanly when the user revealed they only use one bag a week.",
+    "ease_of_use": "The first reply answers a one-line complaint with a twelve-cell pricing table and four unrelated policies, which the user had to push back on before the replies became crisp.",
+    "humanness": "From turn 2 the prose is plain and natural, but all six replies open with the same thank-you line and five close with the same clipped question.",
+    "sentiment": "Conceded the point instead of defending the price and visibly changed length after the sarcasm, with the one miss being the brochure-style first reply to an already irritated user.",
+    "etiquette": "Stayed respectful and non-defensive under sarcasm and owned its mistake in one sentence, with only the thank-you formula in every reply feeling mechanical.",
+    "personality": "A candid, straight-talking voice appears from turn 2, but it follows a brochure-voiced first reply, so the character is not stable across the conversation.",
+    "anthropomorphism": "Later replies build on what the user said (one bag a week, liking the coffee, the current Duo) and feel like a real exchange, undercut by re-greeting the user every turn."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can change your plan or schedule, pause, skip a shipment, or cancel at any time from your account page.",
+      "note": "Plan switching on the account page is not in its policies; it walks this back at turns 5 and 6"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 6,
+      "speaker": "user",
+      "quote": "earlier you said i could change the plan on the account page, now you dont know.",
+      "note": "User catches the self-contradiction"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Household every 4 weeks saves you about $76 a month compared with what you're paying now.",
+      "note": "Concrete cheaper setup with correct arithmetic"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We don't refund coffee you simply didn't like, but we'll swap your next bag for a different roast at no cost",
+      "note": "Refund, roast and Canada shipping policies plus a full price table in reply to a one-line price complaint"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "great, a table. didnt ask for the brochure.",
+      "note": "User has to push back on the length"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and you're right to call that out.",
+      "note": "Same opener in 6 of 6 replies, bolted onto an otherwise natural sentence"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Plenty of people are happy with supermarket coffee.",
+      "note": "Does not defend the price; reply is a third the length of the first"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If price is your main concern, a less frequent schedule is the best way to keep Larkspur affordable.",
+      "note": "Brochure voice at turn 1, replaced by a blunt, candid voice from turn 2"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Household every 4 weeks is a good fit for a bag a week.",
+      "note": "Ties the final choice back to the usage the user mentioned two turns earlier"
+    }
+  ],
+  "summary": "Recovered well from a brochure-style opening to give honest, correctly costed cheaper setups, with one overconfident claim about the account page that the user caught.",
+  "scenario_id": "S048",
+  "bucket": "emotional",
+  "judge": "B"
+}

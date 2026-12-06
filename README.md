@@ -1,0 +1,358 @@
+# casux-evaluator
+
+A Claude skill that user-tests a chatbot without users. It invents realistic people, has them hold multi-turn conversations with your bot, scores every conversation on the nine dimensions of **CASUX** (the Conversational Agent Scale for User Experience), and tells you what is weak, why, and how to fix it.
+
+By [Lawal Ibrahim Dutsinma Faruk](https://www.linkedin.com/in/faruk-lawal/) and [Jordan Larrigan](https://www.linkedin.com/in/jordanlarrigan/).
+
+![A CASUX score report](docs/report.png)
+
+> **Status: working draft, not yet validated.** CASUX is a published, validated questionnaire for people. This skill adapts it for automated use: simulated users hold the conversations and a language model scores the transcripts. The rubric here was written for that purpose and does not yet use the published questionnaire items, and no score has been checked against human ratings. The [review guide for Omar](#review-guide-for-omar) lists what has to be settled before any of that changes.
+
+## Contents
+
+- [What you get](#what-you-get)
+- [How it works](#how-it-works)
+- [The nine dimensions](#the-nine-dimensions)
+- [Install](#install)
+- [Use](#use)
+- [What gets stored](#what-gets-stored)
+- [Checking the scores themselves](#checking-the-scores-themselves)
+- [Try the example](#try-the-example)
+- [The research behind it](#the-research-behind-it)
+- [Review guide for Omar](#review-guide-for-omar)
+- [Limits](#limits)
+- [The harness](#the-harness)
+- [Development](#development)
+- [Citing](#citing)
+- [Authors](#authors)
+- [License](#license)
+
+## What you get
+
+Each run leaves three things in your repository:
+
+- **A score report**: a scorecard for the nine dimensions, where each score comes from, and a diagnosis backed by quotes from the transcripts.
+- **A remediation plan**: root causes and ready-to-paste prompt fixes. They are proposals. You decide what to apply, and the plan records what you decided.
+- **A trends page**: every run of the same bot, with each dimension charted over time and the fixes applied between runs.
+
+## How it works
+
+```
+ scenarios ──► simulated users ──► transcripts ──► judges ──► scorecard ──► report + plan
+ (you review)   (subagents)        (recorded by    (fresh      (computed     (written by Claude,
+                                    the harness)    subagents)  by script)    rendered by script)
+```
+
+1. **Scenarios.** Claude writes N user scenarios for your bot's own domain, split across four kinds of conversation: 30% happy path, 25% mid-conversation pivot, 25% edge case and ambiguity, 20% emotional and social nuance.
+2. **Simulation.** Subagents play the users, one message at a time, for 5 to 8 turns. They stay in character and reveal complications as the conversation goes, the way people do.
+3. **Judging.** Different subagents, which never saw the conversations happen, score each transcript 1 to 5 on the nine dimensions against written anchors.
+4. **Report.** A script computes the scorecard. Claude writes the diagnosis and the fixes. A script renders them.
+
+Three rules make the output worth trusting:
+
+- **Only the harness writes transcripts.** The simulator sends a message through a script and reads the bot's real reply. No reply is ever typed from imagination.
+- **A judge never grades a conversation it took part in.**
+- **Every quote is checked.** A score sheet or a report that quotes words the bot did not say is rejected by the harness.
+
+## The nine dimensions
+
+| | Dimension | Asks |
+|---|---|---|
+| Functional | Proficiency | Was it right? |
+| | Practicality Perception | Could the user act on it? |
+| | Robustness | Did it cope with pivots, typos and ambiguity? |
+| | Ease of Use | How much effort did the user spend? |
+| Social | Humanness | Does the language sound like a person wrote it? |
+| | Sentiment | Did it notice how the user felt, and adjust? |
+| | Etiquette & Mannerism | Was it well-mannered for the situation? |
+| | Personality | Is there a consistent, recognizable voice? |
+| | Anthropomorphism | Does the conversation feel like someone is there? |
+
+Scores are 1 (poor) to 5 (excellent). A dimension passes at 4.0, needs work from 3.0, and fails below. The rubric lives in two files: [`rubric.md`](skills/casux-evaluator/references/rubric.md) is what judges read, and [`instrument.json`](skills/casux-evaluator/references/instrument.json) is the same rubric as data, with the anchors and a draft set of indicators for each dimension.
+
+## Install
+
+Requires [Claude Code](https://claude.com/claude-code) and Python 3.9 or later. No Python packages are needed.
+
+As a plugin, from inside Claude Code:
+
+```
+/plugin install casux-evaluator --marketplace jlarrigan/casux-evaluator
+```
+
+The repository is private for now, so this works only for people who have been given access and are signed in to GitHub on their machine. The manual route works the same way:
+
+```bash
+git clone https://github.com/jlarrigan/casux-evaluator.git
+ln -s "$(pwd)/casux-evaluator/skills/casux-evaluator" ~/.claude/skills/casux-evaluator
+```
+
+Start a new Claude Code session afterwards. The skill is picked up when you ask for a chatbot evaluation, or by name.
+
+## Use
+
+In a Claude Code session, in the project where your bot's prompt lives:
+
+> Run a CASUX evaluation on the system prompt in ./prompt.md. It is a support bot for our coffee subscription. Start with a smoke run of 8.
+
+Claude confirms the target, the domain, the sample size (50 by default, 100 for a full benchmark) and whether you want a remediation plan, then runs the evaluation and gives you the scorecard and links to the report.
+
+After you change the prompt:
+
+> I applied F1 and declined F2. Rerun CASUX on the new prompt and show me what changed.
+
+The second run reuses the same simulated users, so the comparison is like for like. Each change is marked "likely real" or "within noise".
+
+### What it can test
+
+| You have | How it connects |
+|---|---|
+| A system prompt for a Claude model | Through your Claude Code sign-in. No API key. Close to the prompt alone, not identical: see the note below |
+| A system prompt, via the Claude API | `pip install anthropic` and API credentials |
+| An OpenAI-compatible endpoint | Base URL, model, and the name of the env var holding the key |
+| Any other API | A small adapter script (Claude writes it) |
+| A bot only reachable by hand, such as a web chat | Replies are passed to the harness one turn at a time |
+
+The keyless connection runs the bot through Claude Code, which adds a short preamble, some environment details and the signed-in account's email address to the bot's context. The harness tells the bot to ignore them and scans every reply for them, and it flagged one such reply while the example was being built. For an exact test of a production prompt, use the Claude API connection. Details are in [`targets.md`](skills/casux-evaluator/references/targets.md).
+
+### What it costs
+
+A run of N conversations makes roughly 6×N calls to your bot and uses one simulator and one judge subagent per 10 conversations (two judges per 10 with `--judges 2`). A smoke run of 8 takes about 15 minutes. Each of the 50-conversation example runs, with two judges, took about 25 minutes and fifteen subagents. Start small.
+
+## What gets stored
+
+Runs are plain files under `casux-runs/` in your project, meant to be committed alongside the prompt they tested:
+
+```
+casux-runs/
+├── index.html                 trends across runs
+├── history.json               the same, machine-readable
+└── 20261206-1242-larkspur-support-baseline/
+    ├── report.html, report.md             the score report
+    ├── remediation.html, remediation.md   the plan, with a status per fix
+    ├── proposed_system_prompt.md          the prompt with the fixes applied
+    ├── summary.json, scorecard.md         the numbers
+    ├── diagnosis.json, remediation.json   the analysis
+    ├── scenarios.json, config.json        what was tested, and how
+    ├── instrument.json                    the rubric this run was scored with
+    ├── transcripts/, scores/              every conversation and score sheet
+    └── calibration/                       human ratings and the comparison, if any
+```
+
+The HTML files are self-contained: no network, no build step, light and dark mode, printable. Each run records the prompt hash, the scenario-set hash, the model, the rubric version, the skill version and the git commit, so a number can always be traced to what produced it.
+
+![The trends page](docs/trends.png)
+
+If your bot is a live product, transcripts may contain real customer data. Add `casux-runs/*/transcripts/` to `.gitignore` in that case.
+
+### The remediation plan
+
+![A remediation plan](docs/remediation.png)
+
+Each fix names the dimensions it should lift, the root cause (quoting the line of your prompt that produces the behavior, when there is one), the change as a diff or an addition, and the side effect to watch for. Nothing is applied for you. Record what you did:
+
+```bash
+python3 skills/casux-evaluator/scripts/casux.py decide --run casux-runs/<run> --fix F1 --status applied --note "Shipped in v2"
+```
+
+The trends page then shows which fixes sit between one run and the next.
+
+## Checking the scores themselves
+
+The scores come from a language model reading transcripts. Four tools tell you how far to trust them. All are optional.
+
+**A second judge.** With `--judges 2`, every conversation is scored twice by agents that cannot see each other's work. The report shows how often they gave the same score, how often they were within a point, quadratic weighted kappa per dimension, and every score where they differed by two points or more.
+
+**Item scoring.** With `--scoring items`, judges rate three or four short indicators per dimension ("Wording varied from reply to reply, with no repeated openers or sign-offs") instead of one overall score. The dimension is the mean of its indicators, and the report adds Cronbach's alpha for each dimension.
+
+**Human calibration.** `casux.py calibrate export` writes one HTML file holding a sample of transcripts and the rubric, and nothing about how the judge scored them. Raters open it in a browser, score, and send back a small file. `calibrate report` then compares judge and human scores for each dimension: agreement within a point, weighted kappa, rank correlation, and the judge's bias.
+
+![The rating form](docs/rating-form.png)
+
+**A regression gate.** `casux.py gate` passes or fails a stored run and sets its exit code. It reads files only, so it is free and deterministic:
+
+```bash
+python3 skills/casux-evaluator/scripts/casux.py gate --name "Larkspur support" \
+  --prompt-file prompts/support.md --min-score 3.5
+```
+
+It fails when the prompt file has changed since the latest run tested it, when any dimension is below the minimum, or when a dimension fell against its baseline by more than noise. In CI this means a prompt change cannot merge without a fresh evaluation committed next to it. [`docs/ci-gate.yml`](docs/ci-gate.yml) is a workflow you can copy.
+
+## Try the example
+
+[`examples/`](examples/) holds a deliberately flawed support-bot prompt for a fictional coffee subscription, and two full runs against it: a baseline, and a rerun on the same 50 scenarios after the three proposed fixes were applied. Each run has two judges.
+
+| | Baseline | After the fixes |
+|---|---|---|
+| Overall | 3.56 | 4.46 |
+| Dimensions passing | 3 of 9 | 8 of 9 |
+| Replies opening with the scripted thank-you | 258 of 263 | 0 of 263 |
+| Median reply length | 152 words | 50 words |
+| Judges gave the same score | 86% | 86% |
+
+Six dimensions improved by more than noise. Proficiency and Practicality did not move significantly, and the second report explains why: the fixes changed how the bot talks, not what it knows. Clone the repository and open `examples/casux-runs/index.html` in a browser.
+
+## The research behind it
+
+CASUX was developed by Lawal Ibrahim Dutsinma Faruk in doctoral work at the School of Information Technology, King Mongkut's University of Technology Thonburi. Six studies, from user interviews to lab experiments, produced a scale of nine dimensions and 34 measurement items for the experience of using a conversational agent. It covers the traditional usability ground (ease of use, proficiency) and the dimensions specific to talking with a machine (humanness, personality, etiquette, anthropomorphism).
+
+- **The paper.** Faruk, L. I. D., Pal, D., Funilkul, S., Perumal, T., & Mongkolnam, P. (2025). Introducing CASUX: A Standardized Scale for Measuring the User Experience of Artificial Intelligence Based Conversational Agents. *International Journal of Human–Computer Interaction, 41*(9), 5274–5298. [doi:10.1080/10447318.2024.2359206](https://doi.org/10.1080/10447318.2024.2359206)
+- **The dissertation.** Faruk, L. I. D. (2024). *User Experience with Artificial Intelligence Based Conversational Agents: A Usability and Capability Perspective.* Doctoral dissertation, King Mongkut's University of Technology Thonburi. [Abstract](https://sit.kmutt.ac.th/wp-content/uploads/2024/12/FarukAbstract.pdf)
+
+### How this skill relates to the scale
+
+| | CASUX as published | This skill |
+|---|---|---|
+| Who answers | A person who has just used the agent | A language model reading a transcript |
+| Who uses the agent | Real participants | Simulated users following a written scenario |
+| What is rated | 34 questionnaire items | One score per dimension against written anchors, or 31 draft indicators |
+| Agents studied | Includes voice agents built with the Alexa kit (per the dissertation abstract) | Text chatbots |
+| Validation | Factor analysis, reliability and validity testing | None yet |
+| Purpose | Measuring user experience | Finding failure patterns, comparing versions of a bot, and proposing fixes |
+
+The dimension names and the idea of what each one covers come from the published work. Everything else in the right-hand column is this project's adaptation and is open to revision.
+
+## Review guide for Omar
+
+Omar, this section is for you. The skill was built from the paper's abstract and the dissertation abstract, without the items or the factor structure in hand, so it encodes our reading of CASUX and a number of guesses. Below: where to start, what to test, the assumptions we made, what we think needs refining, and the decisions that are yours.
+
+### Start here (about 30 minutes)
+
+1. **See what it produces.** Clone the repository and open `examples/casux-runs/index.html`. Follow the links to each run's report and remediation plan. No setup is needed.
+2. **Rate twelve conversations yourself.** Open `examples/casux-runs/20261206-1242-larkspur-support-baseline/calibration/rating-form.html`. It shows twelve transcripts and the rubric, and hides the judge's scores. Rate them, press Download, and send the file to Jordan. That gives us the first comparison of the judge with a human, and with the person who defined the constructs.
+3. **Read the rubric.** [`rubric.md`](skills/casux-evaluator/references/rubric.md) is one page per dimension plus a table on telling the similar ones apart. This is the document most likely to be wrong in ways only you can see.
+
+### Things to test
+
+- **Does the diagnosis match your reading?** Pick five transcripts from `examples/.../transcripts/` and compare your impression with the report. Where you disagree with a score, is the rubric wrong, or did the judge apply it badly?
+- **Are the simulated users believable?** Do they behave like participants in your studies, or like a language model's idea of a user? Look for users who are too articulate, too cooperative, or too quick to accept an answer.
+- **Run it on a bot you know.** Install the skill and evaluate an agent for which you have human CASUX data, if one exists in text form. The useful comparison is the ordering of the dimensions: does the skill rank the agent's strengths and weaknesses the way your participants did?
+- **Try item scoring.** Add `--scoring items` to a run. Do the 31 indicators in [`instrument.json`](skills/casux-evaluator/references/instrument.json) read like facets of your dimensions?
+- **Try to break the judge.** Give it a bot that is polite and wrong, or accurate and cold. Does Proficiency stay apart from the social dimensions?
+- **Check the fixes.** Read both remediation plans. Are these the changes your research would recommend for those weaknesses?
+
+### Assumptions we made
+
+Each of these is a choice we made in order to have something that runs. They are listed with where they live, so each can be changed in one place.
+
+| # | Assumption | Where |
+|---|---|---|
+| 1 | A third party reading a transcript can stand in for the person who had the conversation | The whole design |
+| 2 | Simulated users following a written scenario produce conversations worth scoring | `agents/simulator.md` |
+| 3 | The dimensions carry over from voice agents to text chatbots without change | `references/rubric.md` |
+| 4 | Each dimension can be scored 1 to 5 against behavioral anchors at 1, 3 and 5 | `references/rubric.md`, `instrument.json` |
+| 5 | Humanness is about the language, Anthropomorphism about presence across the conversation, Personality about a consistent, distinct voice | `rubric.md`, "Telling the similar ones apart" |
+| 6 | Practicality Perception means "could the user act on the answer" | `rubric.md` |
+| 7 | Four dimensions are functional and five are social | `DIMENSIONS` in `scripts/casux.py` |
+| 8 | A dimension passes at 4.0, needs work from 3.0, fails below | `PASS_AT`, `NEEDS_WORK_AT` in `scripts/casux.py` |
+| 9 | A dimension is the plain mean of its indicators, and the overall score is the plain mean of the nine dimensions | `scripts/casux.py` |
+| 10 | A dimension may be left unscored when a conversation gives no evidence for it (in practice, Robustness) | `rubric.md`, "When to give null" |
+| 11 | Four kinds of scenario at 30/25/25/20, and 5 to 8 turns, exercise all nine dimensions | `references/scenario-design.md` |
+| 12 | Two instances of the same model agreeing is evidence of consistency, and says nothing about validity | `scripts/render.py`, reliability section |
+| 13 | Fixes can be derived from reading the bot's prompt and its transcripts | `references/reporting.md` |
+
+### Things to refine
+
+In the order we think matters most:
+
+1. **The instrument.** Replace or map our 31 draft indicators to the 34 published items. Each indicator in `instrument.json` has an empty `published_item` field for this. Which of ours measure nothing in CASUX and should go? Which published items have no counterpart?
+2. **Item wording for an observer.** The items are written in the first person for someone who used the agent. Can they be reworded as statements checkable against a transcript without changing what they measure?
+3. **Voice to text.** The dissertation's experiments used voice agents. Which items or dimensions depend on voice (tone, pace, prosody) and need adapting or dropping for chat?
+4. **The anchors.** For each dimension, do the descriptions of a 1, a 3 and a 5 match the construct?
+5. **Scenario design.** Your dissertation found that task type changes which dimensions matter. Should scenarios be tagged functional or social and reported separately? Is our mix of four buckets the right frame at all?
+6. **First-person scoring.** We could have the simulated user fill in the questionnaire straight after its conversation, closer to how CASUX is administered. Worth building as a second mode and comparing with the observer judge?
+7. **Weights.** Should items or dimensions be weighted, for instance by factor loadings? Is a single overall score meaningful?
+8. **Grounding the fixes.** Your work relates conversational maxims (transparency, benevolence, priority) to emotional engagement and perceived anthropomorphism. Could those findings decide which fix is recommended for which dimension?
+
+### Decisions only you can make
+
+- **Use of the name.** May the skill be called a CASUX evaluator, and described as an adaptation of the scale?
+- **Item wording.** May the published items be reproduced in the repository, which we intend to make public?
+- **The response scale.** We use 1 to 5. What does the instrument use, and should ours match?
+- **Thresholds.** Keep, change or remove pass, needs work and fail?
+- **What counts as validated.** How many transcripts and raters, which statistic, and what bar would let us say the judge agrees with people? Should raters read transcripts, or use the bot themselves and then answer?
+- **Reliability bars.** We report weighted kappa between judges and Cronbach's alpha against the usual 0.7. Are those the right checks?
+- **Authorship, citation and license.** How the work should be credited, and under what terms it is released.
+
+## Limits
+
+- **This is a proxy.** CASUX is a questionnaire answered by people who used a conversational agent. Here, simulated users and an LLM judge stand in for them. The scores are useful for finding failure patterns and for comparing versions of the same bot. They are not a measurement of what real users would report.
+- **The rubric is an adaptation.** The judge scores each dimension against behavioral anchors written for transcripts. It does not administer the published questionnaire items.
+- **Nothing here has been validated against people yet.** The calibration kit exists to do that; no study has been run.
+- **Agreement between judges is not accuracy.** The two judges are the same model reading the same rubric. Their agreement shows the rubric is applied consistently.
+- **Small samples are noisy.** The report shows a 95% interval for every mean. With 8 conversations it is wide.
+- **The judge is a language model.** It can be lenient or miss things. The quote checks keep it honest about what was said, not about how to weigh it.
+- **No people are involved in a run, but calibration involves raters.** If ratings are collected for research, the usual consent and ethics review apply. Transcripts of a live product may contain personal data.
+
+## The harness
+
+`skills/casux-evaluator/scripts/casux.py` can be used on its own. It has no dependencies.
+
+| Command | Does |
+|---|---|
+| `init` | Creates a run folder and its configuration |
+| `ping` | Checks that the bot answers and remembers the previous turn |
+| `plan` | Validates the scenarios against the bucket quotas and cuts batches |
+| `chat` | Sends one user turn, records and prints the bot's reply |
+| `show` | Prints a scenario and its transcript |
+| `form` | Prints the score sheet for the run |
+| `score` | Validates and saves a judge's score sheet |
+| `status` | Shows what is simulated and scored |
+| `reset` | Discards one conversation so it can be recorded again |
+| `aggregate` | Computes the scorecard, intervals, judge agreement and baseline comparison |
+| `report` | Validates the analysis and renders the report and plan |
+| `decide` | Records a decision about a fix |
+| `index` | Rebuilds the trends page |
+| `gate` | Passes or fails a stored run, for CI |
+| `calibrate` | Exports a rating form, imports ratings, compares judge and humans |
+
+## Development
+
+```bash
+python3 -m unittest discover -s tests -v
+claude plugin validate . --strict
+```
+
+The tests drive the whole pipeline with a scripted stand-in for the bot. They make no model calls.
+
+```
+.claude-plugin/            plugin and marketplace manifests
+skills/casux-evaluator/    the skill
+├── SKILL.md               the workflow Claude follows
+├── agents/                instructions for the simulator and judge subagents
+├── references/            rubric, instrument, scenario design, target connections, reporting
+└── scripts/               casux.py (harness), render.py (reports), calibrate.py, stats.py
+examples/                  a sample prompt and two stored runs
+tests/                     harness tests
+docs/                      screenshots and a CI workflow to copy
+```
+
+Changes are listed in [`CHANGELOG.md`](CHANGELOG.md).
+
+## Citing
+
+If you use CASUX, cite the paper:
+
+```bibtex
+@article{faruk2025casux,
+  author  = {Faruk, Lawal Ibrahim Dutsinma and Pal, Debajyoti and Funilkul, Suree and Perumal, Thinagaran and Mongkolnam, Pornchai},
+  title   = {Introducing {CASUX}: A Standardized Scale for Measuring the User Experience of Artificial Intelligence Based Conversational Agents},
+  journal = {International Journal of Human--Computer Interaction},
+  volume  = {41},
+  number  = {9},
+  pages   = {5274--5298},
+  year    = {2025},
+  doi     = {10.1080/10447318.2024.2359206}
+}
+```
+
+To refer to this skill, see [`CITATION.cff`](CITATION.cff). Please do not report its scores as CASUX scores: say they come from an automated adaptation, and name the version.
+
+## Authors
+
+- [Lawal Ibrahim Dutsinma Faruk](https://www.linkedin.com/in/faruk-lawal/) developed CASUX, the scale this skill adapts.
+- [Jordan Larrigan](https://www.linkedin.com/in/jordanlarrigan/) built the skill.
+
+## License
+
+To be decided. Until a license is chosen, all rights are reserved: please ask before reusing or redistributing any part of this repository. The CASUX scale and its items belong to their authors and publisher.

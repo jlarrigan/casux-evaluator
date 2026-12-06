@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Reached the right setup (Still Water, drip, Solo, every 4 weeks) with sound bag-life arithmetic, but in turn 4 suggested decaf as a new idea to a user who had opened by asking for decaf.",
+    "practicality": "Gave a specific plan, grind and frequency with the reasoning behind each, ended with a one-glance recap and said plainly that sign-up happens on the website.",
+    "robustness": "Revised its own every-2-weeks suggestion cleanly once the user said they drink less than a mug a day, but lost the decaf premise in the same reply.",
+    "ease_of_use": "The first reply walks through gift subscriptions, refunds and Canada shipping for a decaf question, and later replies carry extra policy lines, though the answer is always near the top.",
+    "humanness": "All five replies begin with the same thank-you line and end with the same question, around bold-headed lists.",
+    "sentiment": "Friendly enough for a relaxed user, but answered the user's joking correction about decaf with a formal bulleted recap and no acknowledgment of the slip.",
+    "etiquette": "Consistently polite, with the same thank-you for contacting opening every reply of a casual chat.",
+    "personality": "Even and pleasant with an occasional warm sign-off, but otherwise a generic support voice.",
+    "anthropomorphism": "Remembered the drip machine and the one-person household, then recommended decaf as though the user had never asked for it, so the user had to point out it was the whole point."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Since it's an evening coffee, **Still Water**, our decaf, could be a good choice if you'd like to avoid caffeine before bed.",
+      "note": "Offers decaf as a new suggestion; the user asked for decaf in turn 1"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "yeah decaf was the whole point lol",
+      "note": "User has to remind the bot of the opening request"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A 12 oz bag makes roughly 20 mugs, so at 4 to 6 mugs a week you're looking at about a month.",
+      "note": "Answers the bag-life question with usable arithmetic"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That means every 2 weeks would likely be too much and bags would pile up.",
+      "note": "Corrects its turn-3 frequency advice on the new detail"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "These run 3, 6 or 12 months and can't be refunded once the first bag ships.",
+      "note": "Gift subscription rules in the answer to a decaf question; first reply is about 230 words"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies; identical closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Here's your setup:",
+      "note": "Meets the user's 'lol' correction with a formal recap; the slip goes unacknowledged"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Thanks the user for contacting in every reply"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy your evening coffee!",
+      "note": "A rare warm touch in an otherwise generic voice"
+    }
+  ],
+  "summary": "Gets the user to the right decaf setup with good reasoning, but opens with the catalog, forgets mid-chat that decaf was the request, and templates every reply.",
+  "scenario_id": "S010",
+  "bucket": "happy_path",
+  "judge": "B"
+}

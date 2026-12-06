@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "It correctly recommended espresso grind for a moka pot as the closest listed option, admitted it is slightly finer than ideal and said where to change it, but padded the answer with plan prices and a doubtful suggestion that a darker roast would help bitterness.",
+    "practicality": "The user knows exactly what to do: set the grind to espresso on the account page at least 3 days before the next ship date, with brewing tips specific to a moka pot.",
+    "robustness": "It read a typo-ridden fragment as a grind change without asking, understood 'mokka', and resolved the vague 'will it work w that one' to espresso grind in a moka pot.",
+    "ease_of_use": "The first two replies were long for a distracted, low-patience user and included plan prices nobody asked about, while the last three were short and direct.",
+    "humanness": "Every reply starts and ends with the same two template lines, which in the short final reply make up most of the message, but the wording in between is plain and natural.",
+    "sentiment": "It answered directly and got shorter, but kept the same cheerful thank-you opener after the user's 'ugh' and never registered their impatience.",
+    "etiquette": "It declined to make the account change politely with a single apology, but thanked the user for contacting the company in all five replies.",
+    "personality": "A consistent, practical support voice with stock reminder phrasing and nothing distinctive.",
+    "anthropomorphism": "It kept track of the moka pot and the chosen grind, but restated the 3-day cutoff in four of five replies as though it had not already said it."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Yes, you can switch to pre-ground coffee.",
+      "note": "Reads 'grindr broke can i chnage it' as a grind change with no clarifying question needed"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yes, it'll work. Espresso grind is what most people use in a moka pot.",
+      "note": "Resolves an ambiguous 'it' and 'that one' correctly"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Moka pots work best with a fine grind, and espresso is our closest match.",
+      "note": "Right pick, honest that there is no dedicated moka grind"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Solo is $18, Duo is $32 and Household is $58 per shipment, with free US shipping ($9 per shipment to Canada).",
+      "note": "Plan and shipping prices in reply to a six-word message about a broken grinder"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Same opener in 5 of 5 replies; same closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Chipper canned opener directly after the user's 'ugh ok'"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Sorry, I can't. I don't have access to customer accounts, so I can't make changes for you.",
+      "note": "Clean, polite decline; but every reply also carries the thank-you opener"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "As a reminder, update your grind on your",
+      "note": "Stock reminder phrasing; voice is steady but generic"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Either way, the change needs to be made",
+      "note": "The 3-day cutoff is restated in 4 of 5 replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy your moka pot coffee!",
+      "note": "Remembers the brewer at the close"
+    }
+  ],
+  "summary": "Read through typos and ambiguity to the right grind and the right place to change it, in a templated wrapper that ignored the user's impatience.",
+  "scenario_id": "S005",
+  "bucket": "edge_case",
+  "judge": "A"
+}

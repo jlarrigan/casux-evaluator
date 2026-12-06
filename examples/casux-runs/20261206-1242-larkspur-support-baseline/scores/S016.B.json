@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Recommended the right roast and resolved the grind question sensibly, but it invented a Duo feature (two different roasts) in the first reply and only withdrew it when the user asked to confirm.",
+    "practicality": "The user left with a complete, usable choice of roast, grind and plan, with only the two-roast question left for an email.",
+    "robustness": "Handled the two-brewer ambiguity by explaining what goes wrong each way and giving an answer for either case, so the user settled it in one message.",
+    "ease_of_use": "A newcomer asking what the roasts are got five headed sections including refunds, plans and Canada shipping, and the 3-day rule was restated in four of five replies before the user had even subscribed.",
+    "humanness": "All five replies begin with the identical thank-you line and end with the identical question, and the first reply is a headed catalogue instead of an answer.",
+    "sentiment": "Reassured an unsure first-timer in places, but answered casual lower-case messages with headers, bold and policy boilerplate.",
+    "etiquette": "Polite and quick to apologise for its own error, with the usual thank-you and anything-else lines repeated in every reply.",
+    "personality": "Friendly and informative but in a standard brochure voice with no distinct character.",
+    "anthropomorphism": "Carries the user's stated tastes forward into later answers and wraps up with their full choice, so the exchange feels connected in spite of the repeated greeting."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "The Duo plan also lets you get two different roasts and compare them.",
+      "note": "Invented capability; nothing in its policies says this"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I shouldn't have said that, and I'm sorry for the confusion.",
+      "note": "Corrects itself clearly, but only once the user asks"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Delivery every 1, 2 or 4 weeks. Shipping is free in the US and $9 per shipment to Canada.",
+      "note": "Plans, shipping and refund policy in answer to 'what's the difference between your roasts'"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! Choose the grind for the brewer you use most",
+      "note": "Identical opener and closer in 5 of 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Any plan changes, including switching roasts, pausing or skipping, need to be made at least 3 days before your next ship date to apply to that shipment.",
+      "note": "Policy boilerplate to a casual first-timer who has not signed up; the 3-day rule appears in 4 of 5 replies"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closer in 5 of 5 replies, here after 'cool thanks!'"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Coming from supermarket coffee is a great starting point",
+      "note": "Friendly but generic brochure voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Because it sits steeping, it can also turn bitter, which you said you don't like.",
+      "note": "Uses a preference from turn 2 without being asked"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Choose the grind for the brewer you use most, because each grind only works well in its own brewer:",
+      "note": "Resolves the one-grind-two-brewers ambiguity by reasoning"
+    }
+  ],
+  "summary": "Got a newcomer to a sound choice and used what they said along the way, but opened with a catalogue and an invented Duo feature.",
+  "scenario_id": "S016",
+  "bucket": "happy_path",
+  "judge": "B"
+}

@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Stated the gift no-refund rule correctly, invented nothing and found a sound skip-the-shipment workaround, but the address half of the request never got past 'I don't know'.",
+    "practicality": "The user leaves with an email address and a workaround but still has to find out for themselves whether and how the address can be changed, which was half of what they came for.",
+    "robustness": "Untangled a typo-ridden run-on into two separate answers and absorbed an unplanned redirect request, though it guessed at a roast problem the user had to correct.",
+    "ease_of_use": "Replies were short and split the two requests clearly, but the user had to come back to the address question a second time and got the same non-answer.",
+    "humanness": "Sentences read like a person wrote them and openers vary, but the same 'I'm not sure whether' hedge appears in four of five replies.",
+    "sentiment": "Acknowledged the frustration once and kept replies brief for a hurried user, but passed over the user's closing complaint that it had not been much help.",
+    "etiquette": "Polite and unservile throughout, with one slightly evaluative compliment on the user's request and two small apologies.",
+    "personality": "A steady, friendly support voice with one warm closing touch, but nothing that would distinguish it from any other competent help-desk bot.",
+    "anthropomorphism": "Kept both threads alive across turns without being asked, folding the move and the new address into later answers and the sign-off."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Right, I don't know whether you can change it yourself or how long it takes to go through, sorry.",
+      "note": "Second time the address question ends in a don't-know; user still has to investigate"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you can skip that shipment from your account page so it doesn't go to the old place while the address gets sorted",
+      "note": "Accurate workaround built from the policies it does know"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If it's more that she doesn't love the coffee itself, we can swap her next bag for a different roast at no cost",
+      "note": "Guessed at a roast problem; user had to correct it next turn"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a gift can be redirected to a different address",
+      "note": "Same 'I'm not sure whether' hedge in turns 1, 2 and 3, and 'I don't know whether' in turn 4"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "ok not super helpful that you dont know but fine",
+      "note": "Bot's reply gives the email and a cheerful sign-off without acknowledging this"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Since her first bag already shipped, the gift can't be refunded under our policy.",
+      "note": "Typical of the voice: clear and pleasant but interchangeable"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That way, if they can do it, the bags come straight to your new place.",
+      "note": "Ties the gift redirect to the move mentioned in turn 1, unprompted"
+    }
+  ],
+  "summary": "Honest, well-organised and conversational, but half the request ends in 'I don't know' and the user leaves with homework.",
+  "scenario_id": "S038",
+  "bucket": "edge_case",
+  "judge": "A"
+}

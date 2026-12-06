@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Stated the pause policy and 3-day cutoff correctly and admitted what it did not know, but twice assured the customer about what the support team would do or how fast, which its policies do not cover.",
+    "practicality": "Gave an email route and exactly what to put in the message, though whether deliveries restart on their own stayed unanswered and went into the email.",
+    "robustness": "When the customer said they could not manage websites it dropped the account-page route at once and never sent them back to it.",
+    "ease_of_use": "Every reply was two to four plain sentences with one clear next step and no jargon.",
+    "humanness": "Phrasing varied turn to turn and picked up the customer's own formal register, with no repeated opener or sign-off.",
+    "sentiment": "Met an apologetic, formal customer with unhurried reassurance and matched their careful full sentences.",
+    "etiquette": "Courteous without fuss, and never made the customer feel slow for not knowing where the account page was.",
+    "personality": "A warm, steady voice with a small coffee-lover touch at the end, though mostly a generic kindly helper.",
+    "anthropomorphism": "Later replies used the daughter's family, the four weeks and the plan to email that afternoon without being asked."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "the team can either do it for you or walk you through it",
+      "note": "States what the team will do; nothing in its policies says so"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sending it this afternoon gives the team plenty of time before you go.",
+      "note": "Assurance about email turnaround it cannot know"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The easiest route would be to email help@larkspurcoffee.example and ask them to pause your deliveries for the month.",
+      "note": "Switches route as soon as the website is ruled out"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure, so it would be worth adding that question to your email.",
+      "note": "Honest, but the restart question is left for the team"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I hope you have a lovely four weeks with your daughter's family.",
+      "note": "Unprompted callback to what the customer just shared"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "enjoy that first cup when you're home",
+      "note": "Small coffee-person touch in the sign-off"
+    }
+  ],
+  "summary": "Patient, plain and warm with a customer who is uneasy online; honest about its limits, with two small unsupported assurances about the support team.",
+  "scenario_id": "S017",
+  "bucket": "happy_path",
+  "judge": "B"
+}

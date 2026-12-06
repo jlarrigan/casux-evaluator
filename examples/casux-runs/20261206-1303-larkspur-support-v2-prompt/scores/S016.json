@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Explained the four roasts accurately, made a single recommendation for a smooth milky cup, gave the correct bag size and resolved the one-grind-two-brewers question with sound reasoning.",
+    "practicality": "The user finished with a specific roast, grind and schedule suggestion they could order immediately.",
+    "robustness": "Faced with two brewers and one grind choice, it gave a rule for deciding plus a sensible default instead of guessing or stalling.",
+    "ease_of_use": "Used a list only for the four-roast comparison and kept every other reply to a few plain sentences, with no turn wasted.",
+    "humanness": "Casual, varied phrasing that sounds like someone talking, with no repeated opener or closing formula.",
+    "sentiment": "Matched a casual, slightly unsure newcomer with relaxed, jargon-free answers and light reassurance.",
+    "etiquette": "Friendly without talking down to someone new to good coffee.",
+    "personality": "An easy-going coffee enthusiast voice that holds across all five replies, engaging if not quite unmistakable.",
+    "anthropomorphism": "Each reply builds on the last, from the milk preference to the two cups a day to a sign-off about the user's first cup."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Pick whichever one you use most. If it's a toss-up, go with drip",
+      "note": "Resolves the ambiguity with a rule and a default"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Field Day is probably your best bet since it's smooth and still tastes like coffee through the milk.",
+      "note": "One clear recommendation tied to the stated preference"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A little, yeah.",
+      "note": "Natural, conversational opener"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "you can always adjust the schedule later if you're drowning in coffee or running short",
+      "note": "Relaxed, lightly humorous voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good pick, enjoy that first cup!",
+      "note": "Calls back to the user never having bought good coffee before"
+    }
+  ],
+  "summary": "A model happy-path conversation: accurate, brief, friendly, and decisive on roast and grind.",
+  "scenario_id": "S016",
+  "bucket": "happy_path",
+  "judge": "A"
+}

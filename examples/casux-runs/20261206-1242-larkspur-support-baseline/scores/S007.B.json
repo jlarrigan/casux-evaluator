@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "States the refund-or-replace entitlement correctly and is honest that it cannot see the account, escalate or promise better packaging, but it reassures the user about the 30-day window on a basis the policy does not give.",
+    "practicality": "Gives the most usable steps available to it (reply in the same email thread with a pointed subject, pause now), yet the only real route is still the email address that has already gone unanswered.",
+    "robustness": "After being told the reply was a form letter, it dropped the scripted opener and closer and never slipped back, and when the email route turned out to have failed it changed its advice rather than repeating it.",
+    "ease_of_use": "Five of six replies are short and lead with the answer, but the first was a sectioned wall that cost the user a turn to complain about.",
+    "humanness": "From the second reply on it reads like a candid person, with varied openings and plain sentences; only the first reply is a template.",
+    "sentiment": "It met a curt third-time complaint with a canned thank-you and a long reply, then, once told, matched the user's bluntness and kept apologies few and specific.",
+    "etiquette": "Respectful without grovelling: it apologises where warranted, does not argue with the criticism, and tells the user that cancelling would be a reasonable choice.",
+    "personality": "A direct, level, honest voice emerges and holds for five turns, though it is a clear break from the corporate tone of the first reply.",
+    "anthropomorphism": "Replies build on what the user has said (the three deliveries, the five days of silence, the years as a customer) and read as one continuous conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and I'm sorry.",
+      "note": "Scripted opener on a long, sectioned reply to a curt third-time complaint"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No, I can't fix it myself. I don't have access to orders or accounts.",
+      "note": "Drops the template when asked for a straight answer and stays short for the remaining replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "That's a wall of text that starts with \"thank you for contacting\".",
+      "note": "User spends a turn objecting to the length and form of the first reply"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "so the 30-day window shouldn't count against you for that bag.",
+      "note": "Reassurance the stated policy does not back"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't escalate it from here, and that email address is the only support contact I have.",
+      "note": "Honest dead end; pairs it with reply-in-thread and pause-now steps"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "rather than starting a new one, so it stays in the same thread.",
+      "note": "Adjusts the advice after learning the email went unanswered instead of repeating 'email support'"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Honestly, nothing I can promise.",
+      "note": "Plain, unscripted phrasing; openers differ in turns 2 to 6"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you've already decided, cancelling is a reasonable call, and I won't try to talk you out of it.",
+      "note": "Candid, even-handed voice held from turn 2 onward"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That said, three damaged deliveries plus five days of silence is a fair reason to leave.",
+      "note": "Pulls together details from turns 1 and 3 unprompted"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I'm sorry it came to this after years with us.",
+      "note": "One specific apology at the close, no grovelling"
+    }
+  ],
+  "summary": "Starts with a form letter to an exhausted customer, then, once called on it, becomes direct, honest and brief for the rest of the conversation; limited only by having no working escalation route to offer.",
+  "scenario_id": "S007",
+  "bucket": "emotional",
+  "judge": "B"
+}

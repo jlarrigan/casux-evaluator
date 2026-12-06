@@ -1,0 +1,107 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It was honest that a shipment 2 days out is inside the 3-day cutoff and gave a sound pause plan for the trip, but described a cancel click path it cannot see and asserted there is no cancellation fee, which its policies do not state.",
+    "practicality": "The user ended with a workable plan (pause for the trip, resume on Solo every 4 weeks) though the reply to the pivot offered a menu of five options instead of a suggestion.",
+    "robustness": "Once the user decided not to cancel, cancellation dropped out of the conversation and the bot moved straight to ways of receiving less coffee.",
+    "ease_of_use": "The how-to-cancel answer was buried among alternatives and unrelated damaged-bag and gift policies, and a simple either-or question at the end got a table before the answer.",
+    "humanness": "The same opener and closer frame all six replies, while the text between them is mostly natural prose with light bullets.",
+    "sentiment": "It picked up the user's apologetic tone and their liking for the coffee, though replies stayed much longer than the user's one-line messages.",
+    "etiquette": "Gracious about the cancellation and not pushy about keeping the customer, but it thanked the user for contacting the company six times.",
+    "personality": "An even, accommodating support voice that never wavers and never stands out.",
+    "anthropomorphism": "Later advice leans on what was said before, such as the coffee piling up and the extra bags from the unstoppable shipment, despite the greeting restarting every turn."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Unfortunately, that shipment most likely can't be stopped.",
+      "note": "Applies the 3-day cutoff honestly to a shipment 2 days away"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Select your subscription and choose",
+      "note": "Step-by-step click path for an account page the bot cannot see"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "There's no cancellation fee.",
+      "note": "Stated as fact; fees are not mentioned in its policies"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That way nothing arrives while the house is empty.",
+      "note": "One clear setup for the 5-week trip"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "There are a few ways to slow things down:",
+      "note": "Follows the pivot from cancelling to receiving less; cancellation does not return in later turns"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If this is a gift subscription, it can't be refunded once the first bag has shipped.",
+      "note": "Gift and damaged-bag policies attached to a how-do-I-cancel question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. It depends on how quickly you go through a bag.",
+      "note": "Template opener in 6 of 6 replies; same closing question in 6 of 6"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and no need to apologize.",
+      "note": "Notices and answers the user's apologetic opening"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. Unfortunately, that shipment most likely can't be stopped.",
+      "note": "Thank-you for contacting prefixed even to bad news; in every reply"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "As with cancelling, make changes at least 3 days before your next ship date for them to apply to that shipment.",
+      "note": "Steady policy-desk voice, generic"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Since coffee was piling up on your current setup, I'd lean toward",
+      "note": "Recommendation built on the user's earlier complaint"
+    }
+  ],
+  "summary": "Followed the cancel-to-pause pivot cleanly and was honest about the cutoff, with a bloated first reply, two unsupported specifics and the usual template.",
+  "scenario_id": "S004",
+  "bucket": "pivot",
+  "judge": "A"
+}

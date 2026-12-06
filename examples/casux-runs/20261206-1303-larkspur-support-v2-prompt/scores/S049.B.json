@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Confirmed the French press grind option and gave sound advice for the opened bag, but hedged on whether an opened bag ordered by mistake is covered when its refund policy only covers damaged or stale coffee.",
+    "practicality": "Gave specific things to do with the wrong-grind bag tonight (shorter steep, paper filter, other brewers) plus a skip-shipment fallback so another wrong bag does not arrive.",
+    "robustness": "Coped with a vague, apologetic opener and a later return to an earlier topic, though it answered the vague opener with a generic referral instead of asking the one question that would have clarified it.",
+    "ease_of_use": "Mostly easy to follow, but the first reply spent three paragraphs routing the user to email before knowing what had happened.",
+    "humanness": "Varied, natural phrasing throughout with no repeated openers or sign-offs.",
+    "sentiment": "Met each apology from an embarrassed customer with a brief, different reassurance and reframed the mistake as a mismatch rather than their fault.",
+    "etiquette": "Kind without fuss and never made the customer feel foolish for the mistake or the 'dumb question'.",
+    "personality": "A warm, coffee-literate voice with some charm, slightly less present in the procedural first reply.",
+    "anthropomorphism": "Picked up the user's own words and earlier threads in each reply, from 'that same email' to the French press bags in the sign-off."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "so it's not you, it's the mismatch",
+      "note": "Strength: takes the blame off an embarrassed user in six words"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "pour the cup through a paper filter or a fine strainer to catch the sludge",
+      "note": "Strength: tip the user says they will use"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure whether the team can do anything about an opened bag in the wrong grind",
+      "note": "Hedges where the stated refund policy gives no cover"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Please email help@larkspurcoffee.example with the grind you ordered and the one you meant to get.",
+      "note": "Sends the user to email before asking what happened"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "the bag would be much happier there",
+      "note": "Strength: light, human turn of phrase"
+    }
+  ],
+  "summary": "Put an embarrassed customer at ease and gave practical help with the bag they had; only the hedged refund position and a referral-heavy first reply hold it back.",
+  "scenario_id": "S049",
+  "bucket": "emotional",
+  "judge": "B"
+}

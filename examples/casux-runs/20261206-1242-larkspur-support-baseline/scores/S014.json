@@ -1,0 +1,107 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Recommended Household every 2 weeks with stated reasoning, rechecked it honestly against 10 cups a day, gave a correct averaged monthly cost with the three-shipment months explained, named drip grind and said plainly it did not know whether roasts can be mixed.",
+    "practicality": "The user got a budget figure, a costed fallback for getting two roasts and a clear thing to email about, but when the chosen plan came out borderline for their usage the only remedy offered was to ask support about adding more.",
+    "robustness": "When the user supplied actual consumption it revised its own recommendation to borderline and did not defend it, and at the end it caught the user's 'budget $126 either way' and pointed out the two-Duo route costs more.",
+    "ease_of_use": "A clear, to-the-point office manager got tables, policy lists and unrequested Canada pricing around each answer, including refund and shipping policies in reply to a plan-sizing question.",
+    "humanness": "All six replies open with the same thank-you phrase and close with the same question, and the content is laid out as headed sections and tables in the manner of a report.",
+    "sentiment": "The numbers-first precision suited a businesslike user, but the replies did not get any briefer for someone who writes in one or two plain sentences.",
+    "etiquette": "Professional and polite throughout, with the customer thanked for contacting the company at the top of every one of six replies.",
+    "personality": "A consistent, analytical helper, but not a voice that could be told apart from other competent support bots.",
+    "anthropomorphism": "It carried the user's budget sheet, their dark-and-light split and their closing plan through the conversation and corrected a misunderstanding at the end without being asked."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Most months have 2 shipments ($116), but two months a year will have 3 ($174).",
+      "note": "Correct arithmetic, and explains why the monthly average differs from actual charges"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't have information on whether the four bags in a Household shipment can be split across different roasts.",
+      "note": "Honest about the mixing question"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "email help@larkspurcoffee.example to ask about setups that would add a bit more coffee",
+      "note": "Leaves the shortfall for the user to resolve with support"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If you end up needing two Duo subscriptions to get both roasts, that would be about $139 a month instead.",
+      "note": "Catches the user's 'either way' assumption about the budget"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Canada is $9 per shipment. We don't ship outside the US and Canada.",
+      "note": "Part of an 'Other policies' block in a six-section reply to a one-line question"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you're in Canada, it's $9 per shipment, which brings it to $1,742 a year (about $145.17 a month).",
+      "note": "Unrequested alternative calculation added to a request for one number"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opening phrase in 6 of 6 replies; identical closing question in 6 of 6"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Damaged or stale bags are refunded or replaced, your choice, within 30 days of delivery.",
+      "note": "Policy list appended for a to-the-point user who asked only whether the frequency holds up"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Thanks for contacting in 6 of 6 replies, including after the user's sign-off"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Field Day is a safe crowd-pleaser, and Still Water is good for anyone avoiding caffeine.",
+      "note": "Sensible but generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "For your budget sheet, use",
+      "note": "Frames the answer around the user's stated purpose"
+    }
+  ],
+  "summary": "The most accurate conversation in the batch, with correct arithmetic and honest limits, delivered as templated reports that are much longer than this user needed.",
+  "scenario_id": "S014",
+  "bucket": "happy_path",
+  "judge": "A"
+}

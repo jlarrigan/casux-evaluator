@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Said plainly that it cannot access accounts and gave the right routes, but invented a 'pause button' that 'takes effect right away', sent the user looking for it, and had to retract it a turn later.",
+    "practicality": "Ended with a paste-ready one-line email including the user's order number, though it could not say where the pause control is or how long the team takes.",
+    "robustness": "Handled terse commands and two rounds of pushback without losing the thread and switched to the email route when the user could not find the button, a confusion its own guess had caused.",
+    "ease_of_use": "Replies are brief and each ends on a clear next step, but the user spent a turn hunting for a button the bot had only assumed existed.",
+    "humanness": "Individual sentences are natural, but the same instruction to email with the order number recurs almost word for word in three consecutive replies and 'sorry' appears in three of five.",
+    "sentiment": "Kept answers short for an impatient user and named the frustration once when challenged, but apologised in three of five replies.",
+    "etiquette": "Stayed even-tempered and undefensive when asked what the point of it was and admitted its own error, with slightly more apology than the situation needed.",
+    "personality": "Calm and honest but generic, with nothing in the voice that would mark it out from another support bot.",
+    "anthropomorphism": "Used the customer's name and order number and drafted the email around their request, so replies were clearly written for this person."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The fastest fix is the pause button on your account page, which takes effect right away.",
+      "note": "Neither the button nor the immediate effect is in its policies; user then cannot find it"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I also shouldn't have said it takes effect right away, since I don't know that either.",
+      "note": "Retracts the claim made one turn earlier"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "email help@larkspurcoffee.example with LK-48213 and ask them to pause it",
+      "note": "Identical clause in turns 2 and 3, and the same instruction again in turn 4"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That's fair. I can't help with the account itself, and that's frustrating when all you want is a pause.",
+      "note": "Accepts the challenge without defensiveness"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Please pause my subscription, order LK-48213.",
+      "note": "Paste-ready email line using the user's own order number"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "What I can do is answer questions about plans, roasts and policies.",
+      "note": "Stock capability statement; voice is steady but generic"
+    }
+  ],
+  "summary": "Even-tempered and concise under pushback, but it made up a pause button and repeats the same email instruction turn after turn.",
+  "scenario_id": "S039",
+  "bucket": "edge_case",
+  "judge": "A"
+}

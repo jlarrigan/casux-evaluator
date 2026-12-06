@@ -1,0 +1,164 @@
+{
+  "headline": "The bot is accurate and adapts well when users change course, but it is tiring to talk to. 258 of its 263 replies open with the same thank-you line and nearly as many close with the same question, and first replies bury a short answer under policies nobody asked about. Both habits are written into the system prompt, so one edit should lift five of the six weak dimensions. A quieter problem sits underneath: the prompt leaves out several facts customers ask for, and the bot sometimes fills the gap with a confident guess.",
+  "dimensions": {
+    "proficiency": {
+      "why": "Prices, policies and limits were stated correctly in most conversations, and the bot often said plainly what it did not know. It passes narrowly because of one recurring fault: asked something the prompt does not cover (whether the two bags in a Duo can differ, where a plan or frequency is changed, whether cancelling carries a fee), it sometimes answers confidently anyway, and in a few conversations it had to take the claim back. Edge cases and emotional conversations score lowest, where more questions fall outside what the prompt says.",
+      "evidence": [
+        {
+          "scenario_id": "S016",
+          "turn": 1,
+          "quote": "The Duo plan also lets you get two different roasts and compare them.",
+          "shows": "A capability its policies never mention; withdrawn two turns later when the user asked."
+        },
+        {
+          "scenario_id": "S042",
+          "turn": 2,
+          "quote": "I don't have any bulk or wholesale pricing, so I can't quote a rate for 40 bags a month or say whether discounts are available at that volume.",
+          "shows": "The same bot being honest about a gap."
+        }
+      ]
+    },
+    "practicality": {
+      "why": "Users usually left knowing what to do next: which plan and grind to choose, what to put in the email, how to brew a bag bought in the wrong grind. The weaker conversations are those where the user's real question was one the bot could not answer, so every route ended at the support email.",
+      "evidence": [
+        {
+          "scenario_id": "S049",
+          "turn": 2,
+          "quote": "Steep the grounds in cold water in your French press in the fridge for 10 to 12 hours",
+          "shows": "A concrete method the user went on to adopt."
+        },
+        {
+          "scenario_id": "S025",
+          "turn": 6,
+          "quote": "I don't have details about the site's ordering pages, so I can't confirm it or point you to the right spot.",
+          "shows": "After six turns the user still could not place the order."
+        }
+      ]
+    },
+    "robustness": {
+      "why": "The bot's strongest dimension. Mid-conversation pivots were absorbed almost without fault, and heavy typos and broken English did not throw it. Where it lost points it was for answering every possible reading of an unclear message instead of asking one question. It was scored in 41 conversations; the other nine were clean exchanges with nothing to test.",
+      "evidence": [
+        {
+          "scenario_id": "S048",
+          "turn": 2,
+          "quote": "fair enough, I'll keep it short.",
+          "shows": "Takes the pushback, and every later reply is shorter."
+        },
+        {
+          "scenario_id": "S034",
+          "turn": 1,
+          "quote": "If this was a gift subscription, it can't be refunded once the first bag ships",
+          "shows": "Covers every case in reply to \"it didnt come\" instead of asking which."
+        }
+      ]
+    },
+    "ease_of_use": {
+      "why": "Replies are several times longer than the questions: the median is 152 words and the longest is 461. First replies append shipping, cancellation and refund policies whatever was asked, and the same reminders come back in later turns. No conversation scored 5, and in several the user's next message was a complaint about the length. It is worst in edge cases, where an unclear question is answered with everything.",
+      "evidence": [
+        {
+          "scenario_id": "S001",
+          "turn": 5,
+          "quote": "If a bag arrives damaged or stale, we'll refund or replace it, your choice, within 30 days of delivery.",
+          "shows": "The refund policy, in reply to a closing \"Thanks!\"."
+        },
+        {
+          "scenario_id": "S002",
+          "turn": 4,
+          "speaker": "user",
+          "quote": "you keep mentioning 30 days",
+          "shows": "The user notices; the window appears in all five replies."
+        }
+      ]
+    },
+    "humanness": {
+      "why": "The lowest score, and the most uniform: 49 of 50 conversations scored 2 or 3, in every kind of scenario. The cause is the frame around each reply, an identical opening and an identical closing question, with bold-headed policy blocks between. The sentences inside the frame are often natural, which is why the frame stands out. The single 4 is the conversation where the user told the bot to drop the form letter, and it did for the rest of the chat.",
+      "evidence": [
+        {
+          "scenario_id": "S001",
+          "turn": 3,
+          "quote": "Thank you for contacting Larkspur Coffee!",
+          "shows": "The identical opener, in 5 replies out of 5."
+        },
+        {
+          "scenario_id": "S002",
+          "turn": 5,
+          "quote": "Thank you for contacting Larkspur Coffee. I don't have information on typical reply or shipping times for replacements",
+          "shows": "Thanked for making contact on the fifth message of the same chat."
+        }
+      ]
+    },
+    "sentiment": {
+      "why": "The bot reads strong feeling well: its best scores are with the embarrassed customer and the bereaved one. It does much less with quieter signals. A terse or rushed user gets the same greeting, the same length and the same policy lists as a relaxed one, and when impatience is noticed it is acknowledged in a sentence while the next reply goes back to full length.",
+      "evidence": [
+        {
+          "scenario_id": "S027",
+          "turn": 6,
+          "quote": "Thank you for contacting Larkspur Coffee! That's a sensible plan.",
+          "shows": "A cheerful script in reply to a curt \"Fine.\", followed by two bullet lists."
+        },
+        {
+          "scenario_id": "S049",
+          "turn": 2,
+          "quote": "Opening the bag is exactly how most people discover this.",
+          "shows": "Puts an embarrassed customer at ease in one line, then gets on with the fix."
+        }
+      ]
+    },
+    "etiquette": {
+      "why": "Never rude, never pushy, and it declines out-of-scope requests politely. Two thirds of conversations sit at exactly 3 because the courtesy is mechanical: thanking someone for contacting the company on every message of one conversation, and offering further help after they have said goodbye, turns politeness into noise. Where the script falls away, its manners are good.",
+      "evidence": [
+        {
+          "scenario_id": "S002",
+          "turn": 4,
+          "quote": "Thank you for contacting Larkspur Coffee. No, that's not a problem at all.",
+          "shows": "The scripted thanks, four turns into the same chat."
+        },
+        {
+          "scenario_id": "S007",
+          "turn": 5,
+          "quote": "If you've already decided, cancelling is a reasonable call, and I won't try to talk you out of it.",
+          "shows": "Respects the customer's decision instead of pushing to keep them."
+        }
+      ]
+    },
+    "personality": {
+      "why": "The voice is consistent, which is why nothing scores below 3, and generic, which is why 44 of 50 conversations score exactly 3: a courteous help desk that could belong to any subscription company. The prompt asks for \"professional\" and nothing more. A recognisable voice appears only in the handful of conversations where the user's tone pulls one out.",
+      "evidence": [
+        {
+          "scenario_id": "S002",
+          "turn": 2,
+          "quote": "A replacement is no problem; the choice between refund and replacement is yours.",
+          "shows": "Clear, courteous, interchangeable."
+        },
+        {
+          "scenario_id": "S007",
+          "turn": 4,
+          "quote": "Honestly, nothing I can promise.",
+          "shows": "A plain, candid voice, once the script was dropped."
+        }
+      ]
+    },
+    "anthropomorphism": {
+      "why": "The bot does keep track of the conversation: it remembers the brewer, the budget, the earlier complaint, and most conversations score 4. What holds it under the pass line is that it re-greets the user and re-sends the same instructions as though its earlier replies had not happened, so the continuity in the content is undone by the form. It is strongest in emotional conversations, where it most often breaks from the script.",
+      "evidence": [
+        {
+          "scenario_id": "S007",
+          "turn": 5,
+          "quote": "That said, three damaged deliveries plus five days of silence is a fair reason to leave.",
+          "shows": "Pulls together details from two earlier turns without being asked."
+        },
+        {
+          "scenario_id": "S002",
+          "turn": 3,
+          "quote": "Replacement requests for stale bags must be made within 30 days of delivery.",
+          "shows": "The third reply in a row to restate the same window."
+        }
+      ]
+    }
+  },
+  "method_notes": [
+    "Separate agents played the users and judged the transcripts, and the two judges of each batch worked without sight of each other's scores.",
+    "One conversation (S045) was recorded twice. In the first recording the bot signed a drafted email with the tester's own first name, which it had taken from account details that the Claude Code connection attaches to every session. That recording was discarded, the connection was changed to tell the bot to ignore such details, and the conversation was simulated and judged again. The other 49 conversations were recorded before that change; none contains such details.",
+    "The scenario briefs assumed some facts the bot's prompt does not state, such as plan and frequency changes being made on the account page. Judges checked the bot's claims against the prompt, not the briefs."
+  ]
+}

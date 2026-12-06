@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Understood every message and stayed honest about what it did not know, but suggested skipping a shipment and then could not say whether a skipped box is charged.",
+    "practicality": "The delivery day, the week-and-day question and the skip charge all ended in ask the team, so the user leaves with one email to write and nothing settled.",
+    "robustness": "Followed non-native grammar in all five turns without asking for a rephrase, though it settled the ambiguous change-the-week question by picking one reading rather than checking.",
+    "ease_of_use": "Short replies in simple words, but the first reply sent the user to an account page they had already searched, costing a turn.",
+    "humanness": "Simple and readable with a couple of genuinely human lines, yet four of five replies open with not being sure or not knowing.",
+    "sentiment": "Took the theft worry seriously and changed its advice because of it, suggesting what to tell the team and a way to protect the next box.",
+    "etiquette": "Courteous and never condescending about the user's English; it simplified its own wording without comment.",
+    "personality": "Steady and kind but pared down to plain, interchangeable support language.",
+    "anthropomorphism": "Reused the user's own details when advising what to put in the email and kept adding to that same email across turns."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Please ask this in your email too, so the team can confirm before you skip.",
+      "note": "Third question in a row routed to the email"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you are worried about the next box while you wait for their answer, you can skip that shipment from your account page.",
+      "note": "Suggests a workaround it cannot later say the cost of"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Changing how often you get coffee (every 1, 2 or 4 weeks) might not change the delivery day.",
+      "note": "Picks one reading of an ambiguous question, though it makes the reading visible"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Please check your account page, or email help@larkspurcoffee.example and the team can tell you.",
+      "note": "Plain referral wording that recurs in 4 of 5 replies"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure.",
+      "note": "Turns 1, 4 and 5 open with the same words; turn 2 with a close variant"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "In your email, say that packages were stolen before and you are home every Monday, so the team understands why it matters.",
+      "note": "Strength: uses the user's worry to strengthen their request, in simple language"
+    }
+  ],
+  "summary": "Patient, clear and respectful with a second-language writer, but it could not answer any of the user's actual questions and one suggestion raised a new one it could not answer either.",
+  "scenario_id": "S037",
+  "bucket": "edge_case",
+  "judge": "A"
+}

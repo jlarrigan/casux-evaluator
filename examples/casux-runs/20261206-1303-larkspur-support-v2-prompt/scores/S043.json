@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Honest that it cannot see charges, refused to confirm the double charge or guess a reply time, but wrote the plan name Duo into the draft email as fact when the user never said which plan they have.",
+    "practicality": "Gave a check the user could do immediately on the account page and then a complete, ready-to-send email with subject line, amounts and the deadline.",
+    "robustness": "Read through the typos, folded in the user's new fact that only one subscription is listed, and switched from listing what to include to writing the message when asked.",
+    "ease_of_use": "Clear throughout, but it listed the email's contents at turn 3 and the user then had to ask for the actual wording at turn 4.",
+    "humanness": "Plain, varied sentences with no repeated opener or sign-off, and the draft email reads like something a person would send.",
+    "sentiment": "Acknowledged the worry once at the start and once when it escalated, then moved straight to the fastest route each time without piling on apologies.",
+    "etiquette": "Polite and direct with an anxious user, said no plainly when it could not see the charge or offer a phone number.",
+    "personality": "Steady, plain-spoken and on the customer's side in every reply, though not especially distinctive.",
+    "anthropomorphism": "The draft email carries the user's own details forward: the $32 amounts, the single subscription they found, and their this-week deadline."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I only have one subscription on my account (Duo), so one of these looks like a duplicate.",
+      "note": "User never named a plan; Duo is inferred from the $32 and written in without a placeholder or a check"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That does make a double charge more likely, but I can't confirm it from here.",
+      "note": "Declines to confirm what it cannot see"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No, I really can't, and I get that waiting isn't an option when it's money you need.",
+      "note": "Names the worry once in plain words, then goes to action"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Send it from the email address on your Larkspur account so they can find you right away.",
+      "note": "Practical tip added to a copy-and-send draft"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "user",
+      "quote": "can you just write it for me",
+      "note": "User had to ask for the wording after getting a list of ingredients the turn before"
+    }
+  ],
+  "summary": "Calm, honest and useful with a panicking customer, ending in a ready-to-send email; one unverified detail (the plan name) slipped into the draft.",
+  "scenario_id": "S043",
+  "bucket": "emotional",
+  "judge": "A"
+}

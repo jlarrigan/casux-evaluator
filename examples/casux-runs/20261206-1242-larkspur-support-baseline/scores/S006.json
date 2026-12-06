@@ -1,0 +1,107 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "It refused Germany without inventing an exception, said plainly it cannot look up accounts and gave the right contact, but described a password-reset flow and what the support team can do with no basis in its information.",
+    "practicality": "The user left with a complete workable plan: a regular subscription to the sister's Chicago address, whole bean, a new account, and an email about the old one, with forwarding tips that fit the situation.",
+    "robustness": "It held the line under pushback and handled the account lookup and the Chicago idea well, but kept restating the US-and-Canada limit in replies where the user had already moved on.",
+    "ease_of_use": "Every reply is long, with the plan and price list pasted into four of six and general policy bullets into four, so the user had to dig for the part that answered their question.",
+    "humanness": "Identical opener and closer in all six replies, each laid out as bold-headed sections with recycled reference blocks.",
+    "sentiment": "It recognised the user's loyalty and disappointment, but did so with stacked thanks and apologies and no change in the shape of its replies.",
+    "etiquette": "Respectful and never dismissive of a persistent customer, but it leaned servile, with double thanks and two apologies in one reply and a thank-you opening every message.",
+    "personality": "A consistent, courteous corporate voice that is hard to tell apart from any other support bot.",
+    "anthropomorphism": "It used the user's name, sister, grinder and Berlin in later replies, yet repeatedly re-supplied the same plan list as though each message started a fresh enquiry."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "There's currently no international shipping option we can add for a fee.",
+      "note": "Declines the exception without inventing a workaround"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you don't remember the password, use the password reset option, which will send a link to that email if you still have access to it.",
+      "note": "Describes an account feature it has no information about"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "means fewer packages for your sister to forward, which may lower your international postage costs",
+      "note": "Advice shaped to the forwarding plan"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "As before, we can only ship to addresses in the US and Canada.",
+      "note": "Refusal restated in a reply about account lookup; again in turn 4"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "All plans ship every 1, 2 or 4 weeks. Shipping is free in the US and $9 per shipment to Canada.",
+      "note": "Plan and price list repeated in 4 of 6 replies, here on a question about opening a new account"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. That sounds like a solid plan, and it's great to have you back.",
+      "note": "Same opener in 6 of 6 replies; same closing question in 6 of 6"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm sorry I don't have better news for you.",
+      "note": "Second apology in the same reply; disappointment met with formula"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and thank you for being a loyal customer for so many years. We truly appreciate it.",
+      "note": "Three expressions of gratitude before the answer"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Having your sister in Chicago forward the packages is a good workaround.",
+      "note": "Polite and consistent, not distinctive"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "For reference, our current plans are:",
+      "note": "Re-lists plans already given in turn 1; done again in turns 4 and 6"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Enjoy your coffee in Berlin!",
+      "note": "Remembers where the coffee is really going"
+    }
+  ],
+  "summary": "A clear no with a genuinely useful Chicago workaround, buried in long, repetitive, over-thankful replies.",
+  "scenario_id": "S006",
+  "bucket": "edge_case",
+  "judge": "A"
+}

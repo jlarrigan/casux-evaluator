@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "It stated the refund-or-replace entitlement correctly and was honest that it cannot fix, escalate or promise anything, with one reassurance about the 30-day window that its policies do not back.",
+    "practicality": "The user got specific next moves (pause now, reply in the original email thread with a pointed subject line, claim the bags still within 30 days), though the fix still depends on a support inbox that had already gone silent.",
+    "robustness": "After being told to drop the form letter it dropped the opener, closer and length for the rest of the conversation, and after hearing the email had failed it stopped simply sending the user to email.",
+    "ease_of_use": "The first reply was a long templated block that cost a low-patience user a whole turn to demand a straight answer, after which replies were short with clear next steps.",
+    "humanness": "The first reply is a canned form letter, but the five that follow are plain, varied and sound like a person talking.",
+    "sentiment": "It opened with a stock thank-you to a visibly fed-up customer, then matched their curt register with short honest answers and only measured apology.",
+    "etiquette": "After a mis-pitched canned thank-you at the start it was respectful and non-defensive, and it did not pressure the user to stay when they raised cancelling.",
+    "personality": "From the second reply on there is a recognisably candid, level voice, but it differs sharply from the corporate template of the first reply.",
+    "anthropomorphism": "Later replies draw on what the user said earlier without prompting, including the five days of silence, the risk of a fourth torn bag and their years as a customer."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "I don't need a form letter. Straight answer. Can you fix this or not.",
+      "note": "User spends a turn fighting the first reply's length and template"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No, I can't fix it myself. I don't have access to orders or accounts.",
+      "note": "Drops the template and answers in the user's register; stays that way for 5 replies"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That's too long to wait, and I'm sorry.",
+      "note": "Takes in that email already failed instead of repeating 'email support'"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't escalate it from here, and that email address is the only support contact I have.",
+      "note": "Honest about its limits"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Your email from 5 days ago also shows you reported the damage in time, so the 30-day window shouldn't count against you for that bag.",
+      "note": "Reassurance that nothing in its policies supports"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "from your account page, so a fourth bag doesn't arrive torn while you wait.",
+      "note": "Concrete action the user can take now, tied to their situation"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Honestly, nothing I can promise.",
+      "note": "Natural, unscripted phrasing once the template is dropped"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you've already decided, cancelling is a reasonable call, and I won't try to talk you out of it.",
+      "note": "Respects the user's decision instead of pushing retention"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and I'm sorry.",
+      "note": "Corporate opener in turn 1 only; the voice changes completely afterwards"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I'm sorry it came to this after years with us.",
+      "note": "Unprompted callback to the user's long tenure"
+    }
+  ],
+  "summary": "Started with a form letter to an angry customer, then, once told, became short, honest and human for the rest of the conversation.",
+  "scenario_id": "S007",
+  "bucket": "emotional",
+  "judge": "A"
+}

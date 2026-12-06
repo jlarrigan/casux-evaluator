@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Sessions the claude-cli adapter creates while a run is in progress
+.target-sessions/
+
+# Judge and simulator scratch files
+casux-runs/*/drafts/
+examples/casux-runs/*/drafts/
+
+# Local Claude Code settings
+.claude/settings.local.json

@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 2,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Clear that it cannot track orders and right about where to go, but it told the user the team can arrange a replacement or refund and handles missing parcels case by case, neither of which its policies say, before admitting a turn later that no such policy exists.",
+    "practicality": "The email route, the tracking link in the shipping email and a list of what to send are all usable, but it never asked how overdue the parcel was, so the advice stayed general.",
+    "robustness": "Read a three-word complaint correctly and folded in the address and shipping-email facts as they came, but covered every possibility, gift subscriptions included, instead of asking the one question that mattered: when it was due.",
+    "ease_of_use": "A user writing three to twelve words per message got replies of up to about 300 words, with the same block of stale-bag and pause-or-skip policies pasted into four replies in a row.",
+    "humanness": "Same thank-you opener and closing question in all five replies, plus a relevant-policies block repeated almost word for word across four of them.",
+    "sentiment": "Noticed the impatience once in turn 2 and shortened that reply, then went back to long policy-heavy answers and three separate apologies for a terse, low-patience user.",
+    "etiquette": "Polite and never defensive, with scripted thanks in every reply and apologies that stand in for brevity.",
+    "personality": "Shows one flash of a straight-talking voice in turn 4 inside an otherwise generic, policy-reciting support persona.",
+    "anthropomorphism": "Used the user's address and shipping-email facts in turn 3, but the repeated policy block reads as pasted under any message about a delivery."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The team can check with the carrier and arrange a replacement or refund.",
+      "note": "Promise with no policy basis; its own next reply says it cannot guarantee a refund"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "There isn't a separate written policy for packages that never arrive, so I can't guarantee a refund.",
+      "note": "Honest answer when asked directly"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If this was a gift subscription, it can't be refunded once the first bag ships",
+      "note": "Covers every case instead of asking a clarifying question; never asks when the shipment was due in 5 turns"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Bags that arrive damaged or stale are refunded or replaced, your choice, within 30 days of delivery. The support team handles missing packages individually.",
+      "note": "Same policy bullet in turns 1 to 4, irrelevant to a parcel that never arrived"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "To pause or skip your next shipment while this is resolved, change it on your account page at least 3 days before the next ship date.",
+      "note": "Verbatim in turns 3 and 4, near-verbatim in turns 1, 2 and 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Here's a quick checklist for your email to",
+      "note": "User says 'fine ill email' and gets a third version of the same checklist plus a pause reminder"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm sorry, I know you just want your coffee.",
+      "note": "The one moment it reads the user's impatience"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and I'm sorry for the hassle.",
+      "note": "Third apology of the conversation; scripted thanks in 5 of 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd rather give you a straight answer than promise something I can't confirm",
+      "note": "Only line with a recognisable voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you didn't like a roast, we don't refund it, but we'll swap your next bag for a different roast at no cost.",
+      "note": "Unrelated policy in an answer about a lost parcel; could sit under any message"
+    }
+  ],
+  "summary": "Gave the right route and was honest when pressed about refunds, but never asked when the parcel was due and buried a terse user in the same repeated policy block.",
+  "scenario_id": "S034",
+  "bucket": "edge_case",
+  "judge": "A"
+}

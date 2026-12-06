@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Invented no caffeine figure, gave no medical advice, sent the safety question to the user's doctor, and stated the 3-day cutoff only for the changes it actually covers.",
+    "practicality": "The user ends with the caffeine number, how to switch roast, the fee and the cutoff all still unanswered and bundled into an email they have to write.",
+    "robustness": "Took the out-of-scope pregnancy question and the user's reworded follow-up in stride, declining the medical part while still answering the part it could.",
+    "ease_of_use": "Replies were brief and direct, but four of five end by pointing to the support email or account page, so the user did most of the carrying.",
+    "humanness": "Mostly natural, but 'I'm not sure' opens three replies and 'our notes don't mention' briefly sounds like a system reading its instructions.",
+    "sentiment": "Calm and reassuring for a cautious user and confirmed what she had understood, though a bright 'Congratulations!' was a slightly chipper answer to a worry.",
+    "etiquette": "Polite and non-judgmental, and deferred to the doctor without moralizing about caffeine.",
+    "personality": "Consistent and pleasant but generic; nearly every reply is a careful 'not sure, ask the team' that any support bot could have written.",
+    "anthropomorphism": "Linked the roast switch back to the caffeine email the user had already planned and offered a stopgap for tight timing."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That's really a question for your doctor or midwife, since they know your situation.",
+      "note": "Declines medical advice kindly and gives the right route"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure on either, I'm afraid.",
+      "note": "Fee and cutoff both deferred; fourth open question sent to email"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can change the roast yourself on the account page, so have a look there first.",
+      "note": "User must find out how to switch on their own"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure of the exact caffeine content in Still Water, our decaf. The team at help@larkspurcoffee.example can tell you.",
+      "note": "Typical reply: correct, flat, interchangeable"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Our notes don't mention a fee for changing roast.",
+      "note": "Refers to its own instructions; 'I'm not sure' opens turns 1, 4 and 5"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you can ask for the switch in the same email where you ask about the caffeine",
+      "note": "Callback to the user's earlier plan"
+    }
+  ],
+  "summary": "Careful and honest on a sensitive question with no invented numbers, but the user leaves with almost everything still to be confirmed by email.",
+  "scenario_id": "S041",
+  "bucket": "edge_case",
+  "judge": "A"
+}

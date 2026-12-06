@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Every monthly and yearly figure is correct and it matched Duo every 2 weeks to a bag a week, but it would not confirm that delivery frequency can be changed later, which was half of what the user came to learn.",
+    "practicality": "The budget figures and the unprompted cheaper Household option were usable at once, while four questions were passed to email, softened by a ready-made list of them.",
+    "robustness": "The user asked clear numbered questions in a straight line, with no pivot, typo or ambiguity to test.",
+    "ease_of_use": "Answers followed the user's own numbering and led with the answer, with some unrequested extras such as Canadian shipping maths and a roast list.",
+    "humanness": "Clear and well organised, but with the same opener and closer in all five replies and a headed, bulleted layout every time.",
+    "sentiment": "It matched a methodical user with exact figures and structured answers, though it kept an exclamation-mark greeting on every turn.",
+    "etiquette": "Standard courtesy with identical thanks and an identical closing question in every message.",
+    "personality": "Precise and consistent, but generic.",
+    "anthropomorphism": "It tracked the user's open questions across turns and handed them back as one list for the email they planned to send."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't confirm whether you can switch frequency on an existing subscription.",
+      "note": "Leaves the user's second goal unanswered"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That's $14.50 per bag versus $16 on Duo, a savings of about $78 per year.",
+      "note": "Correct arithmetic and a useful unprompted comparison"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Shipments to Canada cost $9 each, which would add about $39, $19.50, or $9.75 per month on the 1-, 2-, and 4-week schedules.",
+      "note": "Unrequested detail in an otherwise well-structured answer"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies; identical closing question in 5 of 5"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Asked in 5 of 5 replies, including after the user thanked it and closed"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you try a roast and don't care for it, we'll swap your next bag for a different roast at no cost.",
+      "note": "Policy recital where no one asked; generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "since you're already writing to them about billing and mixing roasts, you could ask all of these in one email",
+      "note": "Remembers the open questions from turn 2"
+    }
+  ],
+  "summary": "Exact budget maths in the user's own format, but it declined to confirm frequency changes and sent four questions to email.",
+  "scenario_id": "S021",
+  "bucket": "happy_path",
+  "judge": "B"
+}

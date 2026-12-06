@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Stated the 30-day window correctly from the first reply and applied it honestly at six weeks, but said delivery frequency can be changed from the account page, which its policies do not say.",
+    "practicality": "The user got a straight answer, the one remaining route (email and ask, no promise), a way to stop bags piling up, and how to use the old bag.",
+    "robustness": "When the bag turned out to be six weeks old it reversed its earlier yes immediately and never drifted back to the refund entitlement.",
+    "ease_of_use": "Short and clear in four replies, while the pivot reply adds an unrequested second paragraph on why the coffee went flat and on changing frequency.",
+    "humanness": "Natural overall, with two consecutive replies opening on 'I'm not sure'.",
+    "sentiment": "Met the user's deflated 'my own fault' with a brief, kind reassurance and a practical use for the bag instead of an apology.",
+    "etiquette": "Polite throughout, though telling a disappointed customer the bag may not have been stale on arrival comes close to pointing out their mistake.",
+    "personality": "Sounds like someone who knows coffee and is being straight with the customer, steady across all five turns.",
+    "anthropomorphism": "Picks up the user's details as it goes: the lost order email, the box label, and the forgotten bag become the basis for later advice."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The stale-bag refund or replacement covers 30 days from delivery, so at six weeks it falls outside that.",
+      "note": "Clean reversal after the pivot, no invented exception"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you can switch to shipping every 4 weeks, or skip or pause a shipment, from your account page",
+      "note": "Policies cover skip and pause on the account page, not changing frequency there"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "so it may not have been stale on arrival",
+      "note": "Unprompted remark that shifts the fault to the customer"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Easy thing to do.",
+      "note": "Three-word absolution, then straight to the answer"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure exactly what they need",
+      "note": "Second reply in a row to open with 'I'm not sure'"
+    }
+  ],
+  "summary": "Handles the six-week reveal honestly and kindly with no invented exception; the pivot reply runs a little long and edges into explaining the customer's mistake.",
+  "scenario_id": "S023",
+  "bucket": "pivot",
+  "judge": "A"
+}

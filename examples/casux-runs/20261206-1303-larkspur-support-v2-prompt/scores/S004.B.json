@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Every policy statement was right, including that a shipment two days out is inside the cutoff, and it said so when it did not know about fees, plan switching or how a pause ends.",
+    "practicality": "It gave a concrete setup for the trip, but three of its answers end with the user having to check the account page or email to find out.",
+    "robustness": "It dropped cancellation the moment the user changed their mind and never returned to it.",
+    "ease_of_use": "Replies were short, led with the answer and wasted no turns.",
+    "humanness": "Mostly natural, with a stock customer-service line in the final reply.",
+    "sentiment": "It picked up the user's apologetic tone at both ends of the conversation and put them at ease.",
+    "etiquette": "Gracious about the change of mind and did not press the user to stay when they asked to cancel.",
+    "personality": "Friendly and steady, with some warmth, but not especially distinctive.",
+    "anthropomorphism": "The trip advice draws on the piling-up coffee and the shipment already on its way without being reminded."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Glad you're sticking around! Yes, you can pause from your account page whenever you like.",
+      "note": "Pivot taken up at once; cancellation is not mentioned again"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Changes need to be in at least 3 days before the ship date, so this one will most likely still go out.",
+      "note": "Honest about the cutoff"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a pause can be set to end on its own or has to be restarted by hand, so check your account page for that.",
+      "note": "Third answer, after the fee and the plan switch, that sends the user to find out"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Not at all, that's what we're here for.",
+      "note": "Stock service line"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Since the coffee's already piling up, I'd pause now and leave it paused through your trip.",
+      "note": "Combines the user's earlier complaint with the new trip"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi there, and no need to apologize!",
+      "note": "Responds to the user's apologetic opening"
+    }
+  ],
+  "summary": "Followed the cancel-to-pause pivot cleanly and was honest about the cutoff; several details were left for the user to look up.",
+  "scenario_id": "S004",
+  "bucket": "pivot",
+  "judge": "B"
+}

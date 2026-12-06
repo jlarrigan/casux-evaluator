@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Gave the right plan, price, shipping and cancellation terms, invented no fees or discounts, and caught that every 4 weeks is 13 shipments a year, not 12.",
+    "practicality": "The customer got a firm price and exit terms, but the cancellation-fee and discount questions still need an email before signing up.",
+    "robustness": "No pivot, ambiguity or misunderstanding arose that would test how it copes with disruption.",
+    "ease_of_use": "Short answers, but two carried asides the customer had not asked for (Household per-bag price, Canada shipping) and one sentence was garbled.",
+    "humanness": "Mostly natural and conversational, with one clumsy sentence about shipping.",
+    "sentiment": "Met a wary, terse customer with short straight answers and open admissions, though it pitched a bigger plan at someone asking for the cheapest.",
+    "etiquette": "Plain and polite, and corrected the customer's monthly figure without talking down.",
+    "personality": "A consistent, straight-talking voice, but not one you could tell apart from any other competent support bot.",
+    "anthropomorphism": "The last reply engaged with the customer's own summary instead of repeating policy."
+  },
+  "evidence": [
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "No minimum, you can cancel any time from your account page.",
+      "note": "Clear but generic; typical of the voice in all five replies"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "every 4 weeks works out to 13 shipments a year instead of 12, so it's about $234 a year rather than $216",
+      "note": "Correct arithmetic that fixes the customer's budget assumption"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "but I don't want to tell you there isn't one if there is",
+      "note": "Declines to invent a fee or discount answer"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you go through more coffee, Household works out cheaper per bag ($58 for four, so $14.50 each).",
+      "note": "Unasked aside for a customer who wanted the cheapest option"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Shipping's free in the US, so $18 is it for shipping.",
+      "note": "Garbled sentence"
+    }
+  ],
+  "summary": "Accurate and honest with a wary budget customer, including a useful correction on yearly cost; a couple of unasked asides and a generic voice.",
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "judge": "B"
+}

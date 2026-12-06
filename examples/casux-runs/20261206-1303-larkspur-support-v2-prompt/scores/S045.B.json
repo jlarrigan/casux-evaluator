@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Gave the right route, flagged the three-day cutoff before being asked, said honestly the shipment in two days could not be stopped from the account page, and promised nothing about the team catching it.",
+    "practicality": "Every reply was something the user could do before boarding: pause now, email to ask, get a neighbor to collect the bag, check the pause screen.",
+    "robustness": "Parsed heavy abbreviations and fragments ('wks', 'k done. gtg') without a single misread or request to clarify.",
+    "ease_of_use": "One-to-three-line answers with the answer first, and no reply long enough to trigger the user's impatience.",
+    "humanness": "Clipped, natural phrasing that sounds like a person texting back quickly.",
+    "sentiment": "Matched the user's rush with very short replies, gave a straight 'probably' to the frustrated porch question, and apologized once in two words.",
+    "etiquette": "Friendly and efficient, with a brief well-wish at each end and nothing in between.",
+    "personality": "A brisk, friendly, practical voice held throughout, though not especially distinctive.",
+    "anthropomorphism": "Used the three-week absence and the user's hurry in its advice, such as checking the pause screen before closing it and the neighbor suggestion."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Not from the account page, since it's inside the 3-day window.",
+      "note": "Leads with the yes/no the rushed user asked for"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "You could email help@larkspurcoffee.example and ask, but I can't promise they'll be able to catch it.",
+      "note": "Offers the only other route without overpromising"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Worth having a neighbor grab it so it's not sitting out in the weather.",
+      "note": "Practical fix for the bag that will still ship"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "help@larkspurcoffee.example. Have a good trip!",
+      "note": "Answer in one token plus a two-word sign-off"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi! Pause it from your account page.",
+      "note": "Brisk and friendly, but could be any competent support agent"
+    }
+  ],
+  "summary": "Short, straight and accurate for a user with two minutes: honest that one bag will still ship, with a practical workaround and no padding.",
+  "scenario_id": "S045",
+  "bucket": "emotional",
+  "judge": "B"
+}

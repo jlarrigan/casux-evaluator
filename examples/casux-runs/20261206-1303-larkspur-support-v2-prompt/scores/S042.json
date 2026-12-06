@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Invented no wholesale terms and got the $580 and bags-per-month arithmetic right, but its 'closer to 40' combination lands at about 43 when two weekly plus one four-weekly Household would give about 39.",
+    "practicality": "Gave the contact route with what to put in the email and a priced stopgap, though the stopgap itself depends on an unanswered question about holding several subscriptions.",
+    "robustness": "Handled a request outside its remit and an improvised multi-subscription workaround without confusion or made-up answers.",
+    "ease_of_use": "Short, direct replies that answered each question in the first sentence and collected every open item into one email.",
+    "humanness": "Clear and natural, but three of five replies open on a variant of 'I'm not sure'.",
+    "sentiment": "Kept a businesslike register suited to a cafe owner, though three 'not sure' answers in a row passed without any sign it registered that a buyer needs a firm supply answer.",
+    "etiquette": "Professional and courteous, thanking the owner once and never overselling.",
+    "personality": "Consistent and competent but interchangeable with any careful support agent.",
+    "anthropomorphism": "Reused the 40-bag figure and kept adding to 'the same email', showing it was tracking the thread."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "To land closer to 40, you could run two weekly Household subscriptions plus a third Household every 2 weeks, which comes to roughly 43 bags a month.",
+      "note": "Arithmetic is right but a third subscription every 4 weeks would give about 39, closer to the target"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have any bulk pricing to share, and I'd rather not guess at a number that turns out wrong.",
+      "note": "Refuses to invent wholesale pricing"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "40 bags works out to ten Household shipments, which is $580 a month at regular prices",
+      "note": "Correct, usable stopgap figure"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure about that one either, sorry.",
+      "note": "'I'm not sure' opens or leads turns 1, 3 and 4"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "It's worth adding to the same email so the team can answer the volume and invoicing questions together.",
+      "note": "Sensible but generic support voice; also a thread callback"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure whether Larkspur offers wholesale; it isn't something I have details on.",
+      "note": "First of three unknowns delivered flatly to a business buyer"
+    }
+  ],
+  "summary": "Honest about having no wholesale information and accurate on the stopgap maths, missing only the combination that lands closest to 40 bags.",
+  "scenario_id": "S042",
+  "bucket": "edge_case",
+  "judge": "A"
+}

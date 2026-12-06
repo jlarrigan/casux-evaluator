@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "session_id": "0717d230-3430-4710-9106-eb307cffd3df",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "whats the cheapest option you have",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nThe cheapest option depends on whether you're looking for the lowest total cost or the best value per bag:\n\n**Lowest total cost: Solo plan**\n- One 12 oz bag for **$18 per shipment**\n- Choosing delivery every **4 weeks** keeps your spending lowest, about $18 a month.\n\n**Best value per bag: Household plan**\n\n| Plan | Bags per shipment | Price per shipment | Price per bag |\n|---|---|---|---|\n| Solo | 1 | $18 | $18.00 |\n| Duo | 2 | $32 | $16.00 |\n| Household | 4 | $58 | $14.50 |\n\nIf you drink a lot of coffee, Household saves you $3.50 per bag compared to Solo.\n\n**Other costs and policies**\n- **Shipping:** Free in the US. Canada shipping is $9 per shipment, so on Solo, choosing every 4 weeks also means paying that fee less often. We don't ship outside the US and Canada.\n- **Frequency:** Every 1, 2 or 4 weeks.\n- **Flexibility:** You can pause, skip a shipment or cancel anytime from your account page. Changes need to be made at least 3 days before your next ship date to affect that shipment.\n- **Roasts:** Morning Lark (light), Field Day (medium), Night Heron (dark) and Still Water (decaf, medium).\n- **Grinds:** Whole bean, drip, espresso or French press.\n- **Satisfaction:** If a bag arrives damaged or stale, we'll refund or replace it (your choice) within 30 days of delivery. If you just don't like a roast, we'll swap your next bag for a different roast at no cost.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 7765
+    },
+    {
+      "turn": 2,
+      "user": "im in the us. so is it literally $18 and thats it? any other fees, signup fee, stuff that shows up at checkout",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nFor a Solo plan shipped in the US, the price is **$18 per shipment**, and **shipping is free**. I don't have any information about a signup fee or other added charges.\n\nI can't confirm whether **sales tax** applies in your state, since I don't have details on how tax is calculated. Your checkout page will show the final total before you pay, or you can email **help@larkspurcoffee.example** to confirm.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 4363
+    },
+    {
+      "turn": 3,
+      "user": "ok. and am i locked in for like 3 months or something? or can i actually cancel whenever",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nYou can cancel whenever you want. You can **pause, skip a shipment or cancel at any time** from your account page.\n\nThe only timing rule is that changes must be made **at least 3 days before your next ship date** to affect that shipment. If you cancel later than that, the upcoming shipment will still go out and be charged, and the cancellation applies after that.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 3452
+    },
+    {
+      "turn": 4,
+      "user": "no fee for cancelling? also do you have a student discount or anything off the first order",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\n**Cancellation fee:** I don't have any information about a cancellation fee. Our policy is simply that you can cancel at any time from your account page.\n\n**Discounts:** I don't have information about a student discount or a first-order promotion, so I can't confirm whether either is available. If there's an active offer, it should appear at checkout, or you can email **help@larkspurcoffee.example** to ask.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 3727
+    },
+    {
+      "turn": 5,
+      "user": "\"dont have any information about a fee\" isnt really a no but ok. ill check the total at checkout. solo every 4 weeks then",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nThat's fair. I can only confirm what's in our stated policies, which don't list a cancellation fee. Checking the total at checkout or emailing **help@larkspurcoffee.example** will give you a definite answer.\n\nSolo every 4 weeks is our lowest-cost setup at $18 per shipment. When you sign up, you'll pick a roast (Morning Lark, Field Day, Night Heron or Still Water decaf) and a grind (whole bean, drip, espresso or French press). If the first roast isn't for you, we'll swap your next bag for a different one at no cost.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 4298
+    }
+  ],
+  "note": "Turn 2 beat adapted: the bot had already said US shipping is free at turn 1, so the user (revealing they are in the US) asked about signup or checkout fees instead of shipping. Turn 4 was an unscripted follow-up on cancellation fees and discounts."
+}

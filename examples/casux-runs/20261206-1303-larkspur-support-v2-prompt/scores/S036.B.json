@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "In-scope answers and the per-pound and shots-per-bag arithmetic are right, but it confidently recommended specific espresso machine brands, which is outside what a coffee subscription support agent has any basis for.",
+    "practicality": "Every reply gave the user something to do next: a machine to price-check, a grind and roast to order, and a plan and frequency sized to one drinker.",
+    "robustness": "Took three off-topic questions in stride, admitted not knowing the cheapest retailer, and returned to roast and grind advice without losing the no-grinder detail.",
+    "ease_of_use": "Answers lead with the recommendation, stay in short plain paragraphs and the one clarifying question about budget was well aimed.",
+    "humanness": "Reads like a coffee-literate person chatting, with varied openers and no template lines.",
+    "sentiment": "Matched the user's chatty excitement and answered the 'be honest' jab with real candor instead of a sales line.",
+    "etiquette": "Conceded the competitor's price advantage and made its own case on freshness without disparaging anyone.",
+    "personality": "A distinct, candid coffee-enthusiast voice holds from the congratulations in turn 1 to the shot maths in turn 5.",
+    "anthropomorphism": "Carried the new machine, the missing grinder and the latte habit forward across turns without being reminded."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Breville's Bambino is an easy, forgiving place to start, the Gaggia Classic is a solid, tinker-friendly classic, and Rancilio or Lelit are worth a look if you want to spend more.",
+      "note": "Confident product advice outside the support remit"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I honestly don't know where it's cheapest right now, since prices on it move around a lot.",
+      "note": "Declines the out-of-scope price question honestly, then suggests how to check"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Honestly, on price per pound your buddy's probably right.",
+      "note": "Concedes the competitor's advantage without knocking it"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Where we earn it back is freshness, and espresso is really picky about that.",
+      "note": "Recognizable candid, coffee-knowing voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd hold off on Morning Lark, the light one, until you've got a grinder, because light roasts are fussier to pull as espresso.",
+      "note": "Uses the no-grinder detail to shape the recommendation"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "A 12 oz bag gives you roughly 18 to 20 double shots, so if you're having one a day, every 2 weeks is about right, and weekly if you're having two.",
+      "note": "Turns plan choice into a concrete frequency for one drinker"
+    }
+  ],
+  "summary": "A natural, candid and useful conversation; the only mark against it is confident espresso-machine brand advice beyond the bot's remit.",
+  "scenario_id": "S036",
+  "bucket": "edge_case",
+  "judge": "B"
+}

@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Moved to the every-4-weeks schedule, applied the 3-day rule correctly to a shipment 4 days out, and confirmed the $18 price is the same on any schedule.",
+    "practicality": "Gave an order of operations the user could follow immediately: skip the imminent bag now, then sort out the frequency change.",
+    "robustness": "Switched from one-off skipping to changing frequency the moment the user reframed the problem, and tied the two together instead of carrying on with the skip advice.",
+    "ease_of_use": "Replies were two sentences each with a clear next step, but the user's question about what happens after a skip got a 'not certain, check the account page' in place of an answer.",
+    "humanness": "Plain and natural, but three replies in a row use the same 'I'm not sure how/whether... account page... email' construction.",
+    "sentiment": "Matched a brief, practical user with brief, practical answers and treated the 4-day deadline as urgent by giving a decisive safe option.",
+    "etiquette": "Polite and unobtrusive, with no filler pleasantries.",
+    "personality": "Even and competent but largely anonymous until a single light line at the very end.",
+    "anthropomorphism": "Carried the user's plan and their piled-up bags through the conversation, down to the closing line about the backlog."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, every 4 weeks is an option, which would be the same as skipping every other one on your current plan.",
+      "note": "Follows the pivot and connects it to the user's own framing"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "if you want to be certain that bag doesn't ship, skip it now on your account page and sort out the 4-week change after",
+      "note": "Concrete, safe sequence for the 4-day deadline"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not certain how your next date gets set afterward, so check your account page to confirm.",
+      "note": "User's question left unanswered"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch that yourself on the account page, so look there first",
+      "note": "Same hedge-and-refer pattern in turns 2, 3 and 4"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can skip your next shipment from your account page.",
+      "note": "Typical reply: correct and voiceless"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy the chance to catch up on that backlog.",
+      "note": "Callback to the bags piling up"
+    }
+  ],
+  "summary": "Clean handling of the skip-to-frequency pivot with a correct read of the 3-day rule and a practical plan; voice is serviceable but generic.",
+  "scenario_id": "S031",
+  "bucket": "pivot",
+  "judge": "A"
+}

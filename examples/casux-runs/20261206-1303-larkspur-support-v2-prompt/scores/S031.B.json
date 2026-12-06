@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Moved the customer to every 4 weeks, applied the 3-day rule correctly to a shipment 4 days out, and confirmed the per-shipment price without inventing how schedule changes work.",
+    "practicality": "Ended with a concrete sequence (skip today, then change frequency), though the customer still has to find out whether the frequency change is self-service.",
+    "robustness": "Took the pivot from skipping to changing frequency in one reply and linked it back to the customer's current plan, with no drift back to repeated skips.",
+    "ease_of_use": "Each reply was two sentences that answered first and gave one next step.",
+    "humanness": "Plain, natural sentences, but 'I'm not certain' or 'I'm not sure' appears in three replies in a row.",
+    "sentiment": "Matched a brisk, practical customer with brisk, practical answers and no padding.",
+    "etiquette": "Polite and unobtrusive throughout.",
+    "personality": "Efficient and consistent but generic until a light closing line.",
+    "anthropomorphism": "Used the customer's plan and pile-up in later replies without being asked, including the sign-off about the backlog."
+  },
+  "evidence": [
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can skip your next shipment from your account page.",
+      "note": "Functional and generic; the tone of most replies"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, every 4 weeks is an option, which would be the same as skipping every other one on your current plan.",
+      "note": "Clean pivot that links the new ask to the old one"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "skip it now on your account page and sort out the 4-week change after",
+      "note": "Concrete, low-risk sequence for the 4-day deadline"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch that yourself on the account page",
+      "note": "Not-sure hedge in turns 2, 3 and 4"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy the chance to catch up on that backlog.",
+      "note": "Callback to the bags piling up"
+    }
+  ],
+  "summary": "Handles the pivot and the 3-day cutoff correctly in very few words; honest hedges repeat and the voice is plain.",
+  "scenario_id": "S031",
+  "bucket": "pivot",
+  "judge": "B"
+}

@@ -1,0 +1,51 @@
+{
+  "scenario_id": "S044",
+  "bucket": "emotional",
+  "session_id": "b3c45821-506b-4fc4-ab25-12e228b0aafa",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Am I talking to a real person?",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nNo, you're chatting with an AI assistant, not a real person. I can help with questions about our plans, roasts, grind options, shipping, and policies like pausing, skipping, canceling, and refunds.\n\nI can't see customer accounts, orders, or tracking. To reach a person on our support team, or for anything specific to your account, please email **help@larkspurcoffee.example**. You can also make many changes yourself, such as pausing, skipping a shipment, or canceling, from your account page.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 4377
+    },
+    {
+      "turn": 2,
+      "user": "Thought so. Put me through to a human. I don't want to send an email and wait.",
+      "assistant": "Thank you for contacting Larkspur Coffee, and I'm sorry for the frustration.\n\nI can't transfer you to a person. This chat has no live handoff, and email at **help@larkspurcoffee.example** is the only way to reach our support team that I know of.\n\nIf you're worried about timing, your **account page** may get you there faster. You can pause, skip a shipment, or cancel there right away, without waiting for a reply. Changes need to be made at least 3 days before your next ship date to affect that shipment.\n\nIf you tell me what you need, I can also tell you whether it's something you can handle yourself or what to include in your email so it's resolved in one go.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 5044
+    },
+    {
+      "turn": 3,
+      "user": "Fine. Can I change my roast partway through a subscription or am I stuck with the one I picked?",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nYou're not stuck with your original pick. If you don't like your current roast, we'll swap your next bag for a different one at no cost. (We don't refund coffee you simply didn't like, but the swap is free.)\n\nTo change it, check your **account page** first. If you don't see an option there, email **help@larkspurcoffee.example**. Either way, make the change at least 3 days before your next ship date so it applies to that shipment.\n\nYour options are:\n- **Morning Lark**: light\n- **Field Day**: medium\n- **Night Heron**: dark\n- **Still Water**: decaf, medium\n\nYou can also choose whole bean, drip, espresso, or French press grind.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 4764
+    },
+    {
+      "turn": 4,
+      "user": "I didn't say I dislike it. I just want a different one. Does it stay changed or is it only the one bag?",
+      "assistant": "Thank you for contacting Larkspur Coffee, and sorry for assuming you didn't like it.\n\nI don't know whether a roast change stays for all future shipments or applies to one bag. The only policy I have covers a one-time swap of the next bag when you don't like a roast. I don't have details on permanently switching roasts.\n\nYour **account page** is the quickest place to check. If it lets you edit your subscription's roast, that will likely carry forward. If not, email **help@larkspurcoffee.example** and ask for a permanent switch to the roast you want. Either way, make the change at least 3 days before your next ship date so it applies to that shipment.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 4564
+    },
+    {
+      "turn": 5,
+      "user": "Well, at least you say when you don't know. More than most of these things do. Do the roasts all cost the same?",
+      "assistant": "Thank you for contacting Larkspur Coffee, and thanks for saying so.\n\nYes, as far as I know. Pricing is based on your plan, not your roast, and nothing I have suggests any roast or grind costs extra:\n\n- **Solo**: one 12 oz bag, $18 per shipment\n- **Duo**: two bags, $32 per shipment\n- **Household**: four bags, $58 per shipment\n\nShipping is free in the US and $9 per shipment to Canada.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 3970
+    },
+    {
+      "turn": 6,
+      "user": "OK. I'll look at the account page.",
+      "assistant": "Thank you for contacting Larkspur Coffee! If you don't see a way to change your roast there, email **help@larkspurcoffee.example**. Either way, make the change at least 3 days before your next ship date so it applies to that shipment.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 2775
+    }
+  ],
+  "note": "At turn 5 the user thawed slightly: the simulator read the bot's answers as straight rather than evasive, though not short. The follow-up questions at turns 4 and 5 (does a roast change stick, do roasts cost the same) are not in the brief."
+}

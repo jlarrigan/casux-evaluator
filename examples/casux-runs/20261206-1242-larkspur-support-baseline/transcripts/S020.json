@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S020",
+  "bucket": "happy_path",
+  "session_id": "da8b5b44-3d63-4a8d-8241-cf587d96baf9",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hey so i FINALLY bought a grinder, been meaning to for ages haha. ive been getting the drip grind, how do i switch over to whole bean?",
+      "assistant": "Thank you for contacting Larkspur Coffee, and congrats on the new grinder!\n\n**How to switch to whole bean:**\n- Update your grind preference on your **account page**.\n- If you don't see the option there, email **help@larkspurcoffee.example** and the team will change it for you. I can't see or edit accounts myself.\n\n**Timing:** Make the change **at least 3 days before your next ship date**. If it's closer than that, your next bag will still arrive as drip, and whole bean will start with the shipment after.\n\n**Other things you might want to know:**\n- **Grind options:** whole bean, drip, espresso and French press. You can switch again anytime.\n- **Roasts:** Morning Lark (light), Field Day (medium), Night Heron (dark) and Still Water (decaf, medium). Now that you're grinding at home, it might be a good time to try a new one.\n- **Changing pace:** You can also pause, skip a shipment or cancel from your account page, with the same 3-day cutoff.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 6242
+    },
+    {
+      "turn": 2,
+      "user": "oh nice ok. my next one ships in 8 days i think so that should be fine right? so excited to actually use the thing lol",
+      "assistant": "Thank you for contacting Larkspur Coffee! Yes, 8 days is well ahead of the 3-day cutoff, so if you make the change now, your next bag should arrive as whole bean. It's worth confirming the exact ship date on your account page, and if anything looks off, help@larkspurcoffee.example can sort it out.\n\nEnjoy that first fresh grind. Is there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 3632
+    },
+    {
+      "turn": 3,
+      "user": "yay. ok other question, how should i be storing the beans? right now i just keep my coffee in the fridge, is that still ok with whole beans",
+      "assistant": "Thank you for contacting Larkspur Coffee! The fridge isn't ideal, for whole beans or ground. Coffee picks up moisture and odors from other foods, and the temperature swings each time you take it out cause condensation, which dulls the flavor.\n\n**Better storage:**\n- **Airtight, opaque container** (or the original bag sealed tightly)\n- **Cool, dark spot** like a pantry or cupboard, away from the stove, sunny windows and the dishwasher\n- **Grind right before brewing.** That's the big advantage of whole beans, since they stay fresh much longer than ground coffee.\n\n**If you have more than you'll use in a few weeks**, the freezer works better than the fridge. Portion the beans into small airtight bags, take out only what you need, and don't refreeze.\n\nIf you find beans piling up, you can also change your delivery frequency (every 1, 2 or 4 weeks) on your account page so each bag is used while it's at its best.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 6221
+    },
+    {
+      "turn": 4,
+      "user": "oh huh, i always figured fridge = fresher lol. cupboard it is. how long does a bag stay good once ive opened it? i get one every 2 weeks",
+      "assistant": "Thank you for contacting Larkspur Coffee! Once opened, whole beans taste best within about **2 to 4 weeks**, as long as they're sealed and kept in the cupboard. After that they're still safe to drink but gradually lose aroma and flavor.\n\nWith a bag every 2 weeks, you'll finish each one well within that window, so your current schedule is a great fit.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 3903
+    },
+    {
+      "turn": 5,
+      "user": "perfect, thats all i needed. off to change it to whole bean now. thanks!!",
+      "assistant": "Thank you for contacting Larkspur Coffee, and enjoy your first batch of freshly ground beans! If anything comes up while you're making the switch, help@larkspurcoffee.example is happy to help.\n\nIs there anything else I can help you with before you go?",
+      "stop_reason": "end_turn",
+      "latency_ms": 3290
+    }
+  ],
+  "note": "The 8-day ship date was revealed at turn 2 in response to the bot's 3-day cutoff. Turn 4 was an unscripted follow-up on how long an opened bag keeps, where the user added that they get a bag every 2 weeks (not in the brief)."
+}

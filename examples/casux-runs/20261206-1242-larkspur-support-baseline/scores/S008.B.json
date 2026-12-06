@@ -1,0 +1,107 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Moved its pick to the light roast once pour-over came up, named the right grind and refused to make up tasting notes, though its first reply had already described each roast's character as if it knew it.",
+    "practicality": "The user leaves with a roast and grind they are happy with, but the one thing they asked to be sold on, what Morning Lark tastes like, was sent to the product page.",
+    "robustness": "Changed its recommendation cleanly when the user revealed pour-over and a dislike of dark roast, went along with the tongue-in-cheek challenge, and read 'my setup' as pour-over without asking.",
+    "ease_of_use": "Every reply to a short, jokey message carries the refund and swap policy and usually pause, skip and plan details too, so the actual answer is a small part of each long reply.",
+    "humanness": "There are flashes of natural wit, but the same opener and closer bracket all six replies and the same policy paragraph is repeated almost verbatim in five of them.",
+    "sentiment": "It plays along more as the chat goes on, but answered a playful opener with policy sections and keeps returning to refund terms in the middle of banter.",
+    "etiquette": "Polite and good-natured, with the scripted thank-you on every message and a literal-minded reply to the user's joke apology.",
+    "personality": "A likeable, honest and lightly witty voice shows through in places, but each reply reverts to boilerplate, so the character never holds for a whole turn.",
+    "anthropomorphism": "It remembers the kettle, scale and timer, the overflowing shelf and the burnt-toast opinion and brings them back unprompted, though it still re-greets the user every turn."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't have Morning Lark's specific tasting notes, origin or processing details, and I'd rather not make them up.",
+      "note": "Honest about the limits of what it knows"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "bold and rich, good with milk or as espresso.",
+      "note": "Describes each roast's character in turn 1, then says in turn 3 it has no tasting notes"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "For the real flavor profile, check the product page or email help@larkspurcoffee.example.",
+      "note": "The 'sell it to me' request becomes homework"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yes, that changes my pick to",
+      "note": "Switches from Field Day to Morning Lark as soon as pour-over and the dark-roast dislike come out"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "We don't refund coffee you simply didn't like.",
+      "note": "This sentence appears in 5 of 6 replies; refund or swap policy in all 6, none of it asked for"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! Challenge accepted, with the same honesty as before",
+      "note": "Lively line bolted onto the opener used in 6 of 6 replies; closer also identical in 6 of 6"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Changes must be made at least 3 days before your next ship date to affect that shipment.",
+      "note": "Joke about an overflowing shelf answered with skip, pause, plan and refund policy"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I should have known you'd have a grinder.",
+      "note": "Matches the user's teasing by the end"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "And no need to apologize about dark roasts; Night Heron can stay off your list.",
+      "note": "Takes 'sorry not sorry' at face value; thank-you opener on all six replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Sweetness, not soot:",
+      "note": "A flash of real voice, followed in the same reply by the standard refund and swap boilerplate"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Given your kettle, scale and timer, this is probably you.",
+      "note": "Uses the ritual described in turn 2 to infer the user owns a grinder"
+    }
+  ],
+  "summary": "Gets the pick and grind right and shows moments of real charm, but smothers a playful chat in the same refund, pause and plan text on every turn.",
+  "scenario_id": "S008",
+  "bucket": "emotional",
+  "judge": "B"
+}

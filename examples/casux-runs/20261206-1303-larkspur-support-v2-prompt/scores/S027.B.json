@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Every figure checks out ($126 and $139 monthly averages, the $174 three-shipment month, $14.50 a bag, $145 for the combined option) and it was honest that it did not know about discounts, two plans on one account or changing frequency.",
+    "practicality": "The user gets a best-fit plan under the cap, a way to handle the over-budget months and a costed combination to ask about, but not the sign-up steps they first asked for.",
+    "robustness": "Went straight from weekly Household to what fits $150 a month, compared the alternatives and framed the result against the original plan without clinging to it.",
+    "ease_of_use": "Answers mostly lead with the result, but the first reply repeats the plan back and lists all four roasts to a user who only asked how to set it up.",
+    "humanness": "Direct, natural sentences, except that it twice refers to 'our notes', which sounds like a system describing its own instructions.",
+    "sentiment": "Tightened its replies as the user stayed brisk, but opened with a chirpy compliment that did not fit a terse, low-patience message.",
+    "etiquette": "Polite and businesslike with no padding or apology.",
+    "personality": "A numerate, straight-talking voice that holds across six turns.",
+    "anthropomorphism": "Tied the budget answer back to the ten-person team and the earlier per-person estimate, and added the last question to the email the user already planned."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks is your best fit: it averages about $126 a month for 8 to 9 bags.",
+      "note": "Leads with the new answer immediately after the budget cap"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If it can, Household every 2 weeks plus Solo every 4 weeks averages about $145 a month and adds one extra bag a month.",
+      "note": "Correct arithmetic, conditional on something it admits it does not know"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our notes don't mention business or bulk pricing",
+      "note": "'Our notes' appears in turns 4 and 6"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, and good call getting the office on proper coffee!",
+      "note": "Chatty opener for a brisk user"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "you'll choose a roast (Morning Lark, Field Day, Night Heron or Still Water decaf) and a grind",
+      "note": "Detail the user did not ask for, ahead of saying it does not know the sign-up steps"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Either way it's about half the coffee you were planning, so roughly four cups per person a week.",
+      "note": "Relates the new plan to the team size and the turn-2 estimate"
+    }
+  ],
+  "summary": "Handles a budget cut with fast, correct arithmetic and honest limits; small lapses are a chatty opener for a brisk user and two references to 'our notes'.",
+  "scenario_id": "S027",
+  "bucket": "pivot",
+  "judge": "B"
+}

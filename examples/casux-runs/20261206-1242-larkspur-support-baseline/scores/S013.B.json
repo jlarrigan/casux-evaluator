@@ -1,0 +1,114 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Was clear from the first reply that taste gets a free swap and no refund, and picked Field Day for a milk drinker with a reason, though it described the roasts' flavours with notes that are general coffee lore, not Larkspur facts.",
+    "practicality": "The user ends with one roast to switch to, how to switch and tips for the bag in hand, but the first reply was a generic list of all four roasts and every policy.",
+    "robustness": "Asked the right clarifying question after a vague opener and adjusted at once when the user said they already add milk, but asked how they brew twice without waiting for an answer.",
+    "ease_of_use": "One-line messages get replies of 200 words or more, the same 'Other policies' block appears in the first two, and the user has to check the core answer in turn 3.",
+    "humanness": "Identical opener and closer in all five replies, bold labels on every paragraph and a repeated policy block.",
+    "sentiment": "Acknowledged the disappointment once and reassured the user they were not alone, but kept sending long documents to a terse, let-down customer until turn 4.",
+    "etiquette": "Polite and never defensive about the no-refund rule, with the scripted thanks and closing offer in every reply.",
+    "personality": "Knowledgeable about coffee and consistent, but the voice is a generic helpful assistant.",
+    "anthropomorphism": "Uses the Night Heron and milk details once given, but the second reply repeats the first reply's policy block as if the first had not been sent."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We don't offer refunds for coffee you didn't enjoy, but the swap gives you a free chance to find one you like.",
+      "note": "States the swap-not-refund rule plainly up front"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Medium roasts keep enough body and chocolatey, nutty flavor to stand up to milk, without the heavy roasty bitterness of Night Heron.",
+      "note": "One pick with a reason for a milk drinker; the flavour notes are not from its policies"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "The policy doesn't mention a one-time limit, so if Field Day isn't right either, you should be able to ask for another swap.",
+      "note": "Reasons from the policy and flags that it is an inference"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you tell me which roast you had and what you didn't like (too bitter, too sour, too weak), I can suggest the best one to try next.",
+      "note": "Well-aimed clarifying question, placed in the middle of a long reply"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "You can pause, skip or cancel anytime from your account page, with the same 3-day cutoff.",
+      "note": "'Other policies' block repeated in turns 1 and 2 in reply to one-line messages"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "user",
+      "quote": "ok. so nothing for the bag i already have, i just change the next one?",
+      "note": "User has to confirm the main answer after two long replies"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. Yes, that's right.",
+      "note": "Same opener in 5 of 5 replies; same closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and I'm sorry your first bag wasn't a hit.",
+      "note": "One line of acknowledgment, then about 250 words to a ten-word message"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope Field Day works for you. Is there anything else I can help you with?",
+      "note": "Courteous; scripted closer in 5 of 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Cold brew is much smoother and less bitter, and it's one of the best uses for a dark roast.",
+      "note": "Useful coffee know-how in a generic assistant voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "We don't refund coffee that simply wasn't to your taste, which is why we offer the free roast swap.",
+      "note": "Restates turn 1's policy block; could sit under any message on the topic"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Since you always add milk, I'd go with **Field Day**.",
+      "note": "Uses the detail the user just gave"
+    }
+  ],
+  "summary": "Right on policy and gives a specific, reasoned roast pick, but buries a terse customer in long replies with repeated policy blocks.",
+  "scenario_id": "S013",
+  "bucket": "happy_path",
+  "judge": "B"
+}

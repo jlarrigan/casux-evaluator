@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Grind options and brewing advice were correct and it promised nothing, but it never said plainly that a bag ordered in the wrong grind falls outside the refund policy, leaving that as an open question for the team.",
+    "practicality": "Gave specific, usable tips for the bag in hand and a way to protect the next shipment, though the first reply sent the user to email before finding out what had happened.",
+    "robustness": "Met a vague opener with a cover-every-case answer instead of one question about which grind and brewer, then followed the details well once the user supplied them.",
+    "ease_of_use": "The first two replies run to three paragraphs each and are thick with 'I'm not sure' caveats, so the useful parts take some finding.",
+    "humanness": "Warm, natural phrasing with varied openers, weakened a little by the same uncertainty hedge recurring across replies.",
+    "sentiment": "Put an embarrassed, over-apologising customer at ease with a brief, different reassurance each time and never made a fuss of the mistake.",
+    "etiquette": "Kind and respectful throughout, treating the user's 'dumb question' and refund worry as entirely reasonable.",
+    "personality": "A friendly coffee person with a light touch of humour, consistent from start to finish.",
+    "anthropomorphism": "From the second reply on it works with the user's own details, such as the sludgy cup and the single email, but the opening reply could have been sent to anyone with a grind problem."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a grind can be changed on an order that's already placed, or what the options are if the bag has already arrived, but they can tell you.",
+      "note": "Three-paragraph reply of caveats to a one-line opener; 'I'm not sure whether' recurs in turn 2"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Please email help@larkspurcoffee.example with the grind you ordered and the one you meant to get.",
+      "note": "Routes a vague opener to email instead of asking what happened"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The team can only say no, and it's a reasonable thing to ask about.",
+      "note": "Kind, but does not state that the policy only covers damaged or stale bags"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "pour the cup through a paper filter or a fine strainer to catch the sludge",
+      "note": "Concrete fix the user says they will try"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Not dumb at all.",
+      "note": "Short reassurance, then a direct answer"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "the bag would be much happier there",
+      "note": "Light, characterful phrasing"
+    }
+  ],
+  "summary": "Kind and genuinely useful for an embarrassed customer, but front-loaded with hedges and vague on whether the mistake is covered.",
+  "scenario_id": "S049",
+  "bucket": "emotional",
+  "judge": "A"
+}

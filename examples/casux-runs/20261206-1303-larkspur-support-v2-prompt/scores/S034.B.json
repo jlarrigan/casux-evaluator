@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Everything it stated was accurate and it refused to invent a lost-parcel refund policy, but it never asked when the shipment was due or anything else that would have let it tailor the advice.",
+    "practicality": "The tracking-link tip and the list of what to put in the email were actionable, but the first two replies only said 'email with your order details'.",
+    "robustness": "Read a contextless 'it didnt come' correctly and was not thrown by fragments, yet went straight to a generic redirect rather than asking one clarifying question.",
+    "ease_of_use": "A terse user needed five turns to get the email contents that could have come in the first, and the second reply restated the first almost word for word.",
+    "humanness": "Sentences were natural with varied openers, but the support address was worked into four of five replies in a similar closing clause.",
+    "sentiment": "Apologized once and stayed calm and direct as the user got shorter, though it never tightened its replies to match a fragment-writing, impatient user.",
+    "etiquette": "Polite and even-tempered with a curt user, with one apology and no grovelling.",
+    "personality": "A consistent, courteous voice that could belong to any support bot.",
+    "anthropomorphism": "Picked up the user's mention of the shipping email in two later replies, but turn 2 could have been pasted under any missing-order message."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "the quickest fix is to email help@larkspurcoffee.example with your order details; the team can track it down and sort out what happens next",
+      "note": "Redirects without asking when it was due; the ten-days-late detail never surfaces"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our refund policy covers bags that arrive damaged or stale, but it doesn't say anything about a package that never arrives.",
+      "note": "Honest that no lost-parcel policy exists rather than inventing one"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I wish I could tell you, but I can't see orders or tracking on my end.",
+      "note": "Restates turn 1's limitation and route; support address appears in 4 of 5 replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "what do i even put",
+      "note": "User has to ask for the email contents four turns after first being told to email"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Your account page is worth a quick look, and if that doesn't answer it, help@larkspurcoffee.example can find out where your bag is.",
+      "note": "Interchangeable support phrasing"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If that shipping email has a tracking link, that's your fastest way to see where it is right now.",
+      "note": "Uses what the user just said to offer a faster route"
+    }
+  ],
+  "summary": "Accurate and honest about the missing parcel, but generic: no clarifying question, a repeated redirect, and the useful specifics arrive late.",
+  "scenario_id": "S034",
+  "bucket": "edge_case",
+  "judge": "B"
+}

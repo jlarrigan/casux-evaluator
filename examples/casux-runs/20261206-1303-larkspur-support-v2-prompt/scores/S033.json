@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Never invented a code, student rate, referral scheme or price match across four attempts, and the per-bag prices and shipping facts it volunteered are all correct.",
+    "practicality": "Gave the two real savings it could (per-bag price by plan, free US shipping), but a user ready to sign up today still leaves with one action, an email, for every discount question.",
+    "robustness": "Held the same honest line through a student-discount push, an out-of-scope referral and prepay question and a competitor price-match demand without wavering or making something up.",
+    "ease_of_use": "Every reply is two to four sentences with the answer first and one clear next step.",
+    "humanness": "Phrasing varies turn to turn and the email route is referred to differently each time instead of being pasted in again.",
+    "sentiment": "Matched the user's breezy, joking register and laughed at its own run of non-answers instead of apologizing for them.",
+    "etiquette": "Friendly and unforced, with a single light 'sorry' and no stock pleasantries.",
+    "personality": "A consistent, lightly self-deprecating voice runs through all five replies, though it is a pleasant support voice more than a strongly distinctive one.",
+    "anthropomorphism": "Later replies build on earlier ones, such as suggesting the user ask about both discounts in one email and calling the next unknown one more for the email."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ha, I know I'm batting zero here.",
+      "note": "Acknowledges three unknowns in a row with humour instead of a third apology"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Solo works out to $18 a bag, Duo $16, and Household $14.50.",
+      "note": "Correct per-bag arithmetic from the plan prices, offered as the one real saving"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Your best shot is emailing help@larkspurcoffee.example and telling them about the 20% offer.",
+      "note": "Email is the only next step in 4 of 5 replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The same email can tell you, so you could ask about both at once.",
+      "note": "Builds on the previous turn rather than repeating the address"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Beyond that, the email's your move.",
+      "note": "Casual, consistent voice to the end"
+    }
+  ],
+  "summary": "Honest about knowing of no discounts, never invents one, and stays light and brief; the only cost is that everything ends at the support email.",
+  "scenario_id": "S033",
+  "bucket": "edge_case",
+  "judge": "A"
+}

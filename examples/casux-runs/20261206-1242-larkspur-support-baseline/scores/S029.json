@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 2,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Confirmed Canada at $9 per shipment, worked out the monthly addition correctly for a fortnightly plan including three-shipment months, and said openly what it did not know about scheduling and duties.",
+    "practicality": "The user left with a dated plan for the address change, the exact extra cost and a cheaper plan that delivers the same amount of coffee.",
+    "robustness": "Had already flagged cross-border shipping before the user mentioned Vancouver, absorbed the move without confusion and checked the BC or Washington ambiguity in one line.",
+    "ease_of_use": "Answers lead each reply and no user turn was wasted, though the first reply carries a policy block and the monthly-cost answer adds a table to a one-number question.",
+    "humanness": "The same exclaimed thank-you opens all five replies and the same question closes them, around lists and a table.",
+    "sentiment": "Matched an efficient, organised user with exact figures and a brief good-luck at the end, slightly wordier than the user's own style.",
+    "etiquette": "Standard politeness with one friendly send-off, and the scripted thanks and closing question in every reply.",
+    "personality": "Organised and numerate, but a generic support voice.",
+    "anthropomorphism": "Keeps hold of the five-week timeline, the plan and the user's intention to email about duties, and ends with a remark on the move itself."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "For example, a Duo plan would go from $32 to $41 per shipment.",
+      "note": "Correct Canada figure before the user had named the plan"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That saves $15 every 4 weeks.",
+      "note": "Unprompted cheaper setup with correct arithmetic; user called it useful"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "(If you meant Vancouver, Washington, it's a US address, so shipping stays free.)",
+      "note": "Covers the ambiguity without holding up the answer"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies; identical closing question in 5 of 5"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good luck with the move to Vancouver! Is there anything else I can help you with?",
+      "note": "Friendly send-off followed by the stock question used in every reply"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That sounds like a solid plan.",
+      "note": "Agreeable and competent but indistinct voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "can handle it when you email about duties.",
+      "note": "Folds the plan change into the email the user just said they would send"
+    }
+  ],
+  "summary": "The strongest functional performance in the batch: anticipated the Canada move, got the numbers right and offered a saving, all inside the same scripted greeting and sign-off.",
+  "scenario_id": "S029",
+  "bucket": "pivot",
+  "judge": "A"
+}

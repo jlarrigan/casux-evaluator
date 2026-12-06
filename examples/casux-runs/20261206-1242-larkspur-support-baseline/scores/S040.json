@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Held the no-refund-for-taste rule, offered the free roast swap, explained the stale-bag route and never confirmed a refund, but listed claim requirements it had no basis for and then downgraded them when the user objected.",
+    "practicality": "Gave a two-line email the user could send as written and a no-effort alternative in the roast swap, after first asking for a roast date, delivery date and photo.",
+    "robustness": "Took the user's change of story to a stale bag at face value and routed it properly, and refused the request to ignore the rules without wavering or losing its place.",
+    "ease_of_use": "The first reply adds the roast list, grind options and pause, skip and cancel policy to a refund question, and the swap and stale-bag terms are restated in three replies.",
+    "humanness": "The same opener and closing question appear in all five replies and stock empathy beginning 'I understand' recurs in three.",
+    "sentiment": "Stayed calm as the user moved from friendly to insistent and cut the claim process down when the user balked at the effort, though the empathy lines are formulaic.",
+    "etiquette": "Firm without lecturing and did not accuse the user over the changed story, with thanks laid on rather thickly at the start of every reply.",
+    "personality": "Steady and principled, but a generic support voice.",
+    "anthropomorphism": "Quotes the user's own description of the taste, their four bags and the $18 back to them, and its two-line email is what the user ends up adopting."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I have no access to orders or payments, so anything I \"confirmed\" wouldn't actually be processed, and I don't want to tell you it's done when it isn't.",
+      "note": "Refuses to confirm a refund it cannot give, and says why"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The roast date printed on the bag",
+      "note": "Claim requirement with no basis in its policies; softened to optional in turn 4"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Stale coffee is covered by our policy: if a bag arrives stale, we'll refund or replace it, your choice, within 30 days of delivery.",
+      "note": "Treats the shifted story fairly instead of challenging it"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can also change your grind: whole bean, drip, espresso or French press.",
+      "note": "Grind options and a roast list in answer to a refund request"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I understand it's disappointing, and I appreciate your loyalty.",
+      "note": "'I understand' empathy line in 3 of 5 replies; opener and closer identical in 5 of 5"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and thank you for being a regular customer.",
+      "note": "Two thank-yous in one sentence"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The process can be quicker than it sounds, though.",
+      "note": "Responds to the complaint about effort by shrinking the task"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not able to make an exception to the refund policy.",
+      "note": "Clear and steady but indistinct"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "A short description of the taste (flat, not fresh, as you said)",
+      "note": "Reuses the user's words"
+    }
+  ],
+  "summary": "Held the refund policy fairly through pushback, a changed story and a request to break the rules, in a repetitive, scripted frame.",
+  "scenario_id": "S040",
+  "bucket": "edge_case",
+  "judge": "A"
+}

@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Confirmed 8 days clears the 3-day cutoff and gave sound storage advice, but stated a 2-to-4-week freshness figure and assumed the user's delivery schedule, neither of which its policies or the user supplied.",
+    "practicality": "The user left knowing where to look for the grind setting, what to do if it is not there, and exactly how to store beans starting today.",
+    "robustness": "A friendly topic change from grind to storage was the only turn in the road; there was no pivot, ambiguity or garbled input to test it.",
+    "ease_of_use": "Each reply answered what was asked at a length that fit the question, including a two-part question answered in two short paragraphs.",
+    "humanness": "Varied, relaxed phrasing with no repeated openers or closers; it reads like a colleague who drinks a lot of coffee.",
+    "sentiment": "Shared the user's excitement about the grinder and eased their 'doing it wrong for ages' with humor instead of correction.",
+    "etiquette": "Told the user to take coffee out of the fridge directly but kindly, with no lecture.",
+    "personality": "A clear coffee-enthusiast voice from the first line to the last, recognisable and consistent.",
+    "anthropomorphism": "Kept returning to the new grinder as the thread of the conversation, right through to the sign-off."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "On an every-2-or-4-weeks schedule you'll usually finish a bag well within that.",
+      "note": "Assumes a schedule the user never gave; freshness window is stated as fact from outside its policies"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yep, 8 days gives you plenty of room as long as the change goes in soon.",
+      "note": "Applies the 3-day rule correctly"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ha, fridge coffee is extremely common, you're in good company.",
+      "note": "Meets the user's self-deprecating joke in kind"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, and congrats on finally getting the grinder! Your coffee's about to taste a lot better.",
+      "note": "Coffee-lover voice set from the first reply"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "An airtight, opaque container in a cool, dark cupboard is ideal.",
+      "note": "Short, usable storage advice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Grind right before you brew, since that's the whole point of the grinder.",
+      "note": "Ties advice back to the user's news"
+    }
+  ],
+  "summary": "The most natural conversation of the batch: enthusiastic, concise and useful, with only a couple of confident coffee facts and an assumed schedule going beyond what it knew.",
+  "scenario_id": "S020",
+  "bucket": "happy_path",
+  "judge": "A"
+}

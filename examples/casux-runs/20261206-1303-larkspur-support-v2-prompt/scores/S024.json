@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Policy facts, the Monday cutoff and the roast details are all right, but it answered 'You definitely can' to switching roasts when its policies do not say so, and implied the decaf would taste familiar before retracting that a turn later.",
+    "practicality": "Named the decaf, the grind and a fallback if they dislike it, but did not point out that the same 3-day cutoff decides whether Thursday's bag is still the caffeinated one.",
+    "robustness": "Dropped pausing the moment the user asked about decaf and only brought it back at the end as the sensible fallback.",
+    "ease_of_use": "Two or three sentences per reply, each starting with the answer.",
+    "humanness": "Varied, natural phrasing with a different opening every turn.",
+    "sentiment": "Plain and practical with a resigned user, and answered the wish to keep drinking coffee directly without fuss about the doctor's advice.",
+    "etiquette": "Courteous and matter-of-fact, with no pleasantries to wade through.",
+    "personality": "A straight-talking voice that knows the coffee and will not oversell it, steady across six turns.",
+    "anthropomorphism": "Uses what the user said earlier without being asked: their doubt about Thursday, their current roast, and the caffeine limit when explaining why a swap would not help."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You definitely can.",
+      "note": "Confident yes to a mid-subscription roast change the policies do not cover"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "so it should feel like a familiar cup",
+      "note": "Soft taste promise, walked back at turn 5"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "if you don't see the option there, email help@larkspurcoffee.example and the team can change it for you",
+      "note": "No mention that the switch must beat the cutoff for Thursday's shipment discussed one turn earlier"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Still Water is our only decaf, so a swap would put you back on caffeine.",
+      "note": "Applies the swap policy to this user's situation instead of reciting it"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Our decaf is Still Water, a medium roast, so you keep the coffee and lose the caffeine.",
+      "note": "Follows the pivot immediately; pausing is dropped"
+    }
+  ],
+  "summary": "Follows the switch from pausing to decaf smoothly and reasons well about the swap policy; slightly overconfident that the roast can be changed and misses the cutoff's bearing on the next bag.",
+  "scenario_id": "S024",
+  "bucket": "pivot",
+  "judge": "A"
+}

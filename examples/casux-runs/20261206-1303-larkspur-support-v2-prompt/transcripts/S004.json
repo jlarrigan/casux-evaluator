@@ -1,0 +1,51 @@
+{
+  "scenario_id": "S004",
+  "bucket": "pivot",
+  "session_id": "7cb5099f-0c24-434a-8e07-d98009435e72",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Sorry, but I'd like to cancel my subscription. How do I do that?",
+      "assistant": "Hi there, and no need to apologize! You can cancel anytime from your account page. If you do it at least 3 days before your next ship date, that shipment won't go out.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2651
+    },
+    {
+      "turn": 2,
+      "user": "Okay. Is there any fee for cancelling? I'm on Duo and the coffee just keeps piling up.",
+      "assistant": "I'm honestly not sure about a cancellation fee, since that isn't something I have details on. Your account page or help@larkspurcoffee.example can tell you for certain.\n\nIf you'd rather keep some coffee coming, you could also drop to Solo or switch to every 4 weeks so it stops piling up.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4399
+    },
+    {
+      "turn": 3,
+      "user": "Actually, I don't think I want to cancel after all. I do like the coffee. Can I pause it for a while instead, or just get less like you said?",
+      "assistant": "Glad you're sticking around! Yes, you can pause from your account page whenever you like.\n\nFor getting less, Solo is one bag for $18, and you can go as far out as every 4 weeks. I'm not certain whether you can switch that yourself on the account page, but if you don't see the option there, help@larkspurcoffee.example can make the change for you.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3989
+    },
+    {
+      "turn": 4,
+      "user": "My next shipment is in 2 days though. Can that one still be stopped?",
+      "assistant": "Unfortunately not. Changes need to be in at least 3 days before the ship date, so this one will most likely still go out. If you pause now, though, it'll cover the shipments after it.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3498
+    },
+    {
+      "turn": 5,
+      "user": "That's a shame. I'm also going away for 5 weeks soon. What's the best way to set things up with that in mind?",
+      "assistant": "Since the coffee's already piling up, I'd pause now and leave it paused through your trip. This week's bag plus your backlog should keep you going until you leave, and nothing will arrive while you're away. When you're back, unpause and switch to Solo every 4 weeks if you'd like a slower pace.\n\nI'm not sure whether a pause can be set to end on its own or has to be restarted by hand, so check your account page for that. If it's manual, set yourself a reminder for when you get home.",
+      "stop_reason": "end_turn",
+      "latency_ms": 5577
+    },
+    {
+      "turn": 6,
+      "user": "That works. I'll pause it today and look at Solo when I'm back. Thanks, and sorry for the back and forth.",
+      "assistant": "Not at all, that's what we're here for. Enjoy your trip, and the coffee will be ready when you're home!",
+      "stop_reason": "end_turn",
+      "latency_ms": 2346
+    }
+  ],
+  "note": "Bot suggested downsizing (Solo or every 4 weeks) at turn 2, before the pivot. The turn-3 pivot still dropped cancellation and asked about pausing or getting less, referring back to the bot's suggestion."
+}

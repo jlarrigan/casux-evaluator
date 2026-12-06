@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It never invented a gift price or a way to credit an existing account, labelled its $54 estimate as a rough figure from regular pricing, and stated the gift refund rule correctly.",
+    "practicality": "The giver left with a two-step plan and a workable fallback, but nothing can be bought until support answers the questions the bot could not.",
+    "robustness": "On learning the coworker already subscribes, it dropped the plain 3-month gift, said it did not know about credit, and offered two alternatives that fit the new situation.",
+    "ease_of_use": "The first reply listed Canadian shipping and damaged-bag policy but no price estimate, so the user had to ask whether $60 would cover it; later replies were proportionate.",
+    "humanness": "There are lively, natural lines in the body, but every reply opens with the same thanks and closes with the same question.",
+    "sentiment": "It kept pace with a cheerful, joking user and treated the 'oh no' moment lightly, though the bulleted policy blocks sit at odds with their chatty tone.",
+    "etiquette": "Friendly and tactful about a group gift and the recipient, with the ritual thanks in every message as the lapse.",
+    "personality": "An upbeat, practical voice with a touch of dry humour held across all five turns, flattened somewhat by the script around it.",
+    "anthropomorphism": "It carried the $60 budget, the colleague's departure and the surprise element forward without being asked, while still greeting the user anew each turn."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't have information on whether a gift can be added to an existing subscription or turned into account credit.",
+      "note": "Does not invent an account-credit mechanism"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "It's extra coffee alongside her usual order rather than a duplicate.",
+      "note": "Reshapes the gift idea around the new fact"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I don't have the exact total or shipping schedule for a 3-month Solo gift.",
+      "note": "No estimate offered until the user asked at turn 2, despite four policy bullets in the same reply"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "we collected about $60, is that roughly gonna cover it? is it like 3 bags or more than that",
+      "note": "Follow-up the first reply could have pre-empted"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! Yes, that should work.",
+      "note": "Identical opener in 5 of 5 replies; identical closing question in 5 of 5"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A French press owner won't get much use from an espresso grind.",
+      "note": "A line with some character"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "it may help to quietly find out which roast she usually gets so you can pick something different",
+      "note": "Builds on the turn 3 idea and the fact it is a surprise"
+    }
+  ],
+  "summary": "Handles the gift pivot honestly and with some warmth, but the opening reply was a policy list that left out the one number the user needed.",
+  "scenario_id": "S032",
+  "bucket": "pivot",
+  "judge": "B"
+}

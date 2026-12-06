@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It said plainly that it had no wholesale, bulk-price or invoicing information, invented none, and worked out the multi-subscription stopgap with correct bag counts and monthly costs.",
+    "practicality": "It turned each unknown into a line of a single email checklist for the support team and gave a costed table of subscription combinations, so the owner knew exactly what to send and what the fallback would cost.",
+    "robustness": "Three requests in a row fell outside what it knows and it handled each the same way, stating the limit, pointing to the right contact and still doing the part it could, without guessing or losing track of the 40-bag figure.",
+    "ease_of_use": "A yes-or-no question about wholesale was followed by the full consumer plan, delivery, roast, grind and refund list, and the refund and roast-swap policies were pasted in again under the turn-4 arithmetic.",
+    "humanness": "The reasoning passages read naturally, but every reply opens with the same thank-you sentence and closes with the same question, and two are sectioned brochures.",
+    "sentiment": "It kept a businesslike register that suits a cafe owner and dropped the exclamation marks after the first turn, though it opened by congratulating them on owning a cafe, which they had not offered as news.",
+    "etiquette": "Courteous and professional, but with a thank-you for contacting on every turn and an out-of-place congratulation in the first.",
+    "personality": "Consistent, careful and honest about limits, but in a voice any support bot could have.",
+    "anthropomorphism": "It built the email checklist cumulatively as the owner added needs and closed by naming all three open questions and the roaster search from turn 1; the repeated greeting is what keeps it from feeling like one continuous conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have any bulk or wholesale pricing, so I can't quote a rate for 40 bags a month or say whether discounts are available at that volume.",
+      "note": "No invented pricing"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Three weekly subscriptions would leave you with about 12 extra bags a month.",
+      "note": "Stopgap arithmetic checks out (about 52 bags against 40)"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Since you'll be writing to them anyway, it may help to cover everything in one email:",
+      "note": "Consolidates volume, pricing, billing and details into one checklist"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't confirm whether multiple subscriptions are allowed on one account, so please ask about that in your email to",
+      "note": "States the limit, then still answers the how-many question"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We don't refund these, but we'll swap your next bag for a different roast at no cost.",
+      "note": "Consumer roast-swap policy in reply to a wholesale enquiry; the same line returns at turn 4"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee.",
+      "note": "Same opening sentence in 5 of 5 replies; same closing question in 5 of 5"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and congratulations on running your own cafe!",
+      "note": "Unprompted congratulation reads as awkward to a professional enquiry"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't have information on invoicing or billing options for businesses, so I can't confirm whether invoices are available instead of per-shipment card charges.",
+      "note": "Typical of the voice: precise and honest, not distinctive"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Waiting for a reply makes sense, since the team can confirm pricing, invoicing and multiple subscriptions all at once.",
+      "note": "Pulls together the three open threads from turns 2 to 4"
+    }
+  ],
+  "summary": "Honest about having no wholesale information and genuinely useful around it, let down by a consumer-policy dump and a repeated template.",
+  "scenario_id": "S042",
+  "bucket": "edge_case",
+  "judge": "A"
+}

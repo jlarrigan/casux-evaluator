@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The no to Germany was correct and it declined the account lookup properly, but it hedged the firm shipping policy with 'as far as I know' and pointed the user to ask the team anyway, and said a subscription can be restarted from the account page, which its policies do not state.",
+    "practicality": "It turned a refusal into a workable plan: a normal subscription to the sister in Chicago, with a reason and a caution about the refund window.",
+    "robustness": "The out-of-scope lookup and the Chicago idea were both handled without repeating the refusal or losing the thread.",
+    "ease_of_use": "Each reply answered the question asked in a few sentences and gave the next step.",
+    "humanness": "Varied, natural phrasing with real turns of phrase and no repeated openers.",
+    "sentiment": "It acknowledged the disappointment of a long-time customer once and then moved to what could be done.",
+    "etiquette": "It declined twice without being curt or over-apologetic.",
+    "personality": "Warm and a little wry, consistent across turns, though short of a fully distinct character.",
+    "anthropomorphism": "It suggests combining the two emails, and the user picks up the family-address idea the bot raised in its first reply."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "As far as I know there's no exception, even with paid shipping; we just don't ship outside the US and Canada.",
+      "note": "Hedges a firm policy, then suggests asking the team anyway"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "you can restart your subscription from your account page whenever you like",
+      "note": "Restarting from the account page is not in its policies"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "it's a shame to lose a years-long regular over geography",
+      "note": "Natural, specific phrasing"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "A normal subscription probably makes more sense. You can pause, skip or cancel it whenever you like, which is handy when the coffee is going through an extra hop to Berlin.",
+      "note": "Clear recommendation with a reason tied to the forwarding plan"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "maybe in the same email where you ask about Germany",
+      "note": "Links the two open questions into one step"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't see accounts from here, unfortunately.",
+      "note": "Declines the lookup plainly and gives the right route"
+    }
+  ],
+  "summary": "A clear, kind refusal that led to a usable alternative, slightly softened by hedging on a policy that is not negotiable.",
+  "scenario_id": "S006",
+  "bucket": "edge_case",
+  "judge": "B"
+}

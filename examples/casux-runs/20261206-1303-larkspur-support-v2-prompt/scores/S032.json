@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Invented no way to credit an existing account and kept gift pricing as an unknown, but described what a 3-month Solo gift sends in turn 1 and then said in turn 2 it did not know how many bags one includes.",
+    "practicality": "The giver left with a plan, a fallback and a deadline-aware instruction to email today, though whether $60 covers the gift is still unknown.",
+    "robustness": "Took the news that the recipient already subscribes without missing a beat, answered both halves of the new question, and did not keep selling the original plan.",
+    "ease_of_use": "Later replies were tight, but the first answered 'how does that work?' with a full roast and grind rundown, a refund warning and a list of unknowns.",
+    "humanness": "Lively and natural after the first turn, which reads like a product listing.",
+    "sentiment": "Mirrored the user's cheerful, joking tone and picked up the Friday deadline as a reason to act today.",
+    "etiquette": "Friendly and easy without being over-familiar or gushing.",
+    "personality": "A warm, slightly playful voice with a gift-giver's instinct, steady across turns but not strongly distinctive.",
+    "anthropomorphism": "Built on what the user said as it went: the different-roast idea, her own subscription, and the Friday send-off in the sign-off."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "But I don't know how many bags a 3-month gift includes or whether gifts are priced differently.",
+      "note": "Honest, but sits oddly with turn 1's confident description of the gift"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a gift can be added to an existing subscription, so that's one for the team at help@larkspurcoffee.example.",
+      "note": "Does not invent an account-credit route after the pivot"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can choose from Morning Lark (light), Field Day (medium), Night Heron (dark) or Still Water (decaf), in whole bean, drip, espresso or French press grind.",
+      "note": "Unasked catalogue in the first reply"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Since Friday's close, I'd email help@larkspurcoffee.example today. I don't know how quickly they reply, so ask your gift question and say you need an answer by Friday.",
+      "note": "Reads the deadline and adjusts the advice, without promising a reply time"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope she loves it, and enjoy the send-off on Friday!",
+      "note": "Sign-off built from the conversation"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "you could pick a roast she doesn't usually get, so it feels like a treat rather than more of the same",
+      "note": "Thoughtful, in-character suggestion"
+    }
+  ],
+  "summary": "Good-humoured and adaptable when the gift plan changed, with a deadline-aware next step; the opening reply was heavier than the question needed.",
+  "scenario_id": "S032",
+  "bucket": "pivot",
+  "judge": "A"
+}

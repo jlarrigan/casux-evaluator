@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Canada shipping was added to every figure straight after the Toronto reveal, the arithmetic is right, and it found a Duo-every-4-weeks option that fits the $150 budget while saying plainly that gift pricing is not something it knows for certain.",
+    "practicality": "The user ends with one concrete gift to buy and an expected total, but still has to confirm the price and the 4-week schedule at checkout or by email.",
+    "robustness": "The move to Toronto was absorbed in one reply and $9 shipping stayed in every later calculation, with no return to US-free-shipping assumptions.",
+    "ease_of_use": "The first reply was a full catalogue of plans, roasts, grinds and policies that the user called a lot; the middle replies are tight, but the last one piles four policy reminders onto a yes-or-no question.",
+    "humanness": "The body text is conversational and even self-aware, but every one of six replies starts with the same thank-you line and ends with the same anything-else question.",
+    "sentiment": "When the user said the first answer was a lot, the bot apologised once and actually shortened and simplified its replies, though the long reminder list returns at the end.",
+    "etiquette": "Courteous and never condescending to a non-coffee person, but the scripted thank-you and closing question repeat in all six messages.",
+    "personality": "Friendly and mildly encouraging, the same throughout, but an interchangeable support voice.",
+    "anthropomorphism": "It keeps a running picture of the gift (decaf, drip, Toronto, the birthday) and recaps it unprompted, though each reply still re-greets the user as if the chat had just started."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Good news: we ship to Canada, so Toronto works.",
+      "note": "Pivot handled immediately, then per-shipment price recomputed as $27"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "You pay shipping half as often, so it comes in under your budget.",
+      "note": "Finds a correct option ($41 x 3 = $123) that fits $150 with shipping"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "These are estimates, so double-check the total at checkout",
+      "note": "Concrete option, but the total and schedule are left for the user to verify"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "ok thats a lot lol.",
+      "note": "Reaction to a first reply listing plans, roasts, grinds, shipping and four policies for 'how do gifts work'"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Sorry for the info dump. Here's the simple version:",
+      "note": "Natural, self-aware phrasing, yet it follows the fixed thank-you opener used in 6 of 6 replies"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! I don't have the exact shipment count",
+      "note": "Same opener in 6 of 6 replies; 'Is there anything else I can help with?' closes 6 of 6"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Sorry for the info dump. Here's the simple version:",
+      "note": "Noticed the user was overwhelmed and cut the reply down to three picks"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Hope he enjoys it! Is there anything else I can help with?",
+      "note": "Warm close, but the scripted thank-you and this question bracket all six replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Still Water, our decaf. Good pick.",
+      "note": "Pleasant, lightly encouraging voice; consistent but generic"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Order early so the first bag reaches Toronto by his birthday.",
+      "note": "Reuses the birthday and the Toronto move from earlier turns without being asked"
+    }
+  ],
+  "summary": "Handles the Canada pivot and the budget cleanly and adapts once the user says the first answer was too much, but the fixed opener and closer never go away and the policy list creeps back at the end.",
+  "scenario_id": "S003",
+  "bucket": "pivot",
+  "judge": "B"
+}

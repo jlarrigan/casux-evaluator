@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Gave the gift lengths, espresso grind and the no-refund rule correctly and declined to invent gift prices, but called two roasts popular for espresso with nothing to base that on.",
+    "practicality": "The user left knowing exactly what to select (3 months, espresso grind, free US shipping) but still has to email for the total price.",
+    "robustness": "A clean happy-path conversation with no pivot, typo or ambiguity, so nothing tested how it copes with disruption.",
+    "ease_of_use": "The first reply answers a two-part question with seven headed sections covering plans, Canada shipping and four policies, while later replies are appropriately brief.",
+    "humanness": "All five replies begin and end with the same two sentences, and the first is a headed bullet dump.",
+    "sentiment": "Matched the user's warm tone with brief, fitting remarks about the gift at the start and end, though the first reply buried that warmth under policy.",
+    "etiquette": "Courteous throughout, with the company thank-you and the closing question repeated in every reply.",
+    "personality": "Pleasant and steady, but a generic support voice that any subscription company's bot could have produced.",
+    "anthropomorphism": "Carries the friend's espresso machine, the missing grinder and the 3-month decision forward without being asked, despite re-greeting every turn."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have gift subscription pricing or information about discounts for longer gifts, so I can't give you exact totals for 3 versus 6 months.",
+      "note": "Does not invent gift prices or a discount"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "are both popular choices for espresso.",
+      "note": "Popularity claim has no basis in its information"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We can't ship outside the US and Canada.",
+      "note": "One of seven headed sections in reply to 'how do gifts work and what lengths'"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical closing question in 5 of 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Once the first bag ships, gift subscriptions can't be refunded, including for the remaining months.",
+      "note": "Clear and plain, but an interchangeable policy voice"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "what a thoughtful thank-you gift!",
+      "note": "Picks up the user's warmth in one short clause"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "A 3-month espresso-grind subscription sounds like a lovely thank-you.",
+      "note": "Sums up the user's choices from three separate turns"
+    }
+  ],
+  "summary": "Accurate and warm on a simple gift question, honest about prices it does not have, but opens with a wall of policy and frames every reply with the same two lines.",
+  "scenario_id": "S015",
+  "bucket": "happy_path",
+  "judge": "A"
+}

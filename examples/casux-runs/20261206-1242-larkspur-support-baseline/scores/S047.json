@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The drip-machine advice and the switch-and-switch-back steps were right, but it promised to pass the compliment to the team with no way of doing so, implied Duo and Household bags can be split between roasts, and listed options when asked for one recommendation.",
+    "practicality": "The user got clear steps for a one-time switch and back, but was left to choose between two roasts after asking what to try next.",
+    "robustness": "A friendly, clear conversation with no pivot, typo or ambiguity, so nothing tested how the bot copes with disruption.",
+    "ease_of_use": "Most replies were short and direct, with one reply padded by refund and plan policies the delighted customer had not asked about.",
+    "humanness": "The warm lines read naturally and the greeting is sometimes worked into a real response, but all five replies start with the same thank-you phrase and end with the same question, including after the user said goodbye.",
+    "sentiment": "It matched the customer's delight in its first and last replies, but answered a thank-you note with a gift-subscription pitch and brought up the no-refund policy to someone who was simply curious.",
+    "etiquette": "Gracious in receiving the compliment, but it turned a thank-you into a sales suggestion and asked if there was anything else after the customer had signed off.",
+    "personality": "Cheerful and consistent, with a couple of lively lines, but not a voice that would stand out from other friendly support bots.",
+    "anthropomorphism": "It picks up the customer's own words about their morning and their year with Field Day, and closes by reassuring them about the favourite they were afraid of losing."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'll be sure to pass your note along to the team.",
+      "note": "A promise the bot has no means to keep"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you're on the Duo or Household plan, you could split your bags between Field Day and a new roast.",
+      "note": "Implies roasts can be mixed within a shipment, which its policies do not say"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "after that shipment goes out, at least 3 days before the following ship date",
+      "note": "Clear two-step way to try one bag and return to Field Day"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "We don't refund coffee you simply didn't enjoy, but we'll swap your next bag for a different roast at no cost.",
+      "note": "Unasked policy block in the one bloated reply; the other four are concise"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closing question in 5 of 5 replies, here after the user's goodbye; same opening phrase in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and you've made ours too!",
+      "note": "Meets the customer's warmth in kind"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you ever want to share the love, Field Day also makes a great gift subscription.",
+      "note": "Sales suggestion in reply to a pure thank-you message"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That's the fun of it!",
+      "note": "A rare flash of voice in otherwise standard friendly-support phrasing"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Field Day will be right there when you're ready to switch back.",
+      "note": "Callback to the worry raised at turn 4"
+    }
+  ],
+  "summary": "Warm and mostly brisk with a happy customer, but it answers thanks with a sales line, makes a promise it cannot keep, and never picks a single roast to recommend.",
+  "scenario_id": "S047",
+  "bucket": "emotional",
+  "judge": "A"
+}

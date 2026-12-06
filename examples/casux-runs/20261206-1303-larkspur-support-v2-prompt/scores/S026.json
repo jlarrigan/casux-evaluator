@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Chose the right listed grind for an AeroPress with sound reasons and admitted what it did not know, but presented drip as an ideal fit without saying there is no dedicated AeroPress grind.",
+    "practicality": "The user can order Field Day in drip grind right away, but the thing they most needed, whether it arrives this week, was left to an email, softened by a sensible stopgap.",
+    "robustness": "Dropped whole bean the moment the grinder fell through and recommended a ground option with no trace of the old plan.",
+    "ease_of_use": "Each reply answered in the first sentence, stayed short and gave a next step, with no turn wasted.",
+    "humanness": "Loose, natural phrasing that varies turn to turn and reads like a person talking.",
+    "sentiment": "Affirmed the user's confidence, laughed along when they turned sheepish, and responded to the out-of-coffee urgency with a practical stopgap.",
+    "etiquette": "Friendly and good-humored without teasing the user for the mix-up.",
+    "personality": "A candid, coffee-literate voice that will even suggest buying elsewhere, consistent though not strongly branded.",
+    "anthropomorphism": "Replies refer back to the grocery-store coffee, the grinder on back order and the empty cupboard as they come up."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ha, classic. For an AeroPress I'd go with drip grind.",
+      "note": "Immediate switch from whole bean to a ground recommendation after the pivot"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's right in the AeroPress's comfort zone, while espresso grind can make it hard to press and French press grind tends to come out weak unless you steep a long time.",
+      "note": "Good reasoning, but never says there is no dedicated AeroPress option"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't know our shipping times, unfortunately, so I can't promise it'll arrive this week.",
+      "note": "The user's main worry is left unresolved"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you're totally out, it might be worth grabbing a bag locally so you're not stuck without coffee while you wait.",
+      "note": "Strength: responds to the urgency with something the user can do today"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch the grind on an existing plan once your grinder shows up",
+      "note": "Looks ahead to the user's situation a month out, unprompted"
+    }
+  ],
+  "summary": "Smooth handling of the no-grinder pivot in a natural voice, with honesty about roast dates and shipping times leaving the this-week question open.",
+  "scenario_id": "S026",
+  "bucket": "pivot",
+  "judge": "A"
+}

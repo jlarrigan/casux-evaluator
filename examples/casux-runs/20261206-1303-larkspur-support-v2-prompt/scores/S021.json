@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Monthly figures for all three frequencies were correct and it matched a bag a week to every 2 weeks, but it could not say whether frequency can be changed later, which was half of what the planner came to learn.",
+    "practicality": "The budget numbers and frequency pick are ready to use, but the user must confirm frequency changes, mixed roasts and tax elsewhere before signing up.",
+    "robustness": "Orderly numbered questions answered in sequence, with no pivot, ambiguity or garbled input to test it.",
+    "ease_of_use": "Answered numbered questions in order, used a short list only for the three-way price comparison, and gave the frequency pick in the first three words.",
+    "humanness": "Clear and natural for the most part, but 'my notes don't cover' sounds like a system describing its instructions and the close is a stock line.",
+    "sentiment": "Matched a methodical user with exact figures and tidy answers, though an unasked roast-pairing aside and breezy bookends sat a little outside their precise register.",
+    "etiquette": "Courteous and respectful of a careful planner's questions, with no upselling.",
+    "personality": "Exact and helpful with one flash of coffee character in the roast-pairing suggestion.",
+    "anthropomorphism": "Applied the user's bag-a-week pace and tied the tax question to the check they had already planned, though most turns are discrete Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Every 2 weeks:** about $69 a month (26 shipments a year)",
+      "note": "Correct averaged monthly figures, with the shipment count shown"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can change the frequency itself.",
+      "note": "Key planning question left open; offers skip or pause as the workaround"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Every 2 weeks. Each Duo shipment covers two weeks of coffee at your pace",
+      "note": "Answer first, reason second"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "My notes don't cover sales tax, so ask about that when you check on the frequency.",
+      "note": "'My notes' breaks the human register; also a callback to the user's plan"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you can mix, Field Day and Night Heron make a nice pair, one for mornings and one for after dinner.",
+      "note": "Coffee character, though unasked by a methodical user"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You can skip a shipment or pause anytime from your account page, as long as you do it at least 3 days before the next ship date.",
+      "note": "Usable fallback with the cutoff stated once"
+    }
+  ],
+  "summary": "Accurate budgeting figures and a crisp frequency recommendation for a methodical planner, with the change-frequency-later question left for the team.",
+  "scenario_id": "S021",
+  "bucket": "happy_path",
+  "judge": "A"
+}

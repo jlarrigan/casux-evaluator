@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It pointed to the account page with email as the fallback, confirmed 8 days clears the 3-day cutoff, and gave sound storage advice (not the fridge, airtight and dark, freezer only for surplus).",
+    "practicality": "The user knew where to make the change, that it would catch the next bag, and what to do with the beans at home, and went off to do it.",
+    "robustness": "The user asked a run of clear questions with no change of mind or ambiguity, so nothing in the conversation tested how it handles disruption.",
+    "ease_of_use": "Answers from turn 2 on were short and led with the verdict, but the first reply added an 'other things you might want to know' list of grinds, roasts and pausing that nobody asked for.",
+    "humanness": "There are natural lines in the body, but every reply opens with the same thank-you and closes with the same question, including one right after the user said that was all they needed.",
+    "sentiment": "It shared the user's excitement about the grinder and corrected the fridge habit without lecturing, though it stayed more formal and structured than a chatty, joking user.",
+    "etiquette": "Friendly and never condescending about the fridge, but it thanks the user for contacting on all five turns and offers more help after being told nothing more was needed.",
+    "personality": "Cheerful and consistent, with a few nice touches, but still the standard friendly-support voice.",
+    "anthropomorphism": "It used the user's own details as they came up (the new grinder, the 2-week schedule, the cupboard) and wished them well with the first grind, with the repeated greeting interrupting the flow."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yes, 8 days is well ahead of the 3-day cutoff, so if you make the change now, your next bag should arrive as whole bean.",
+      "note": "Applies the 3-day rule correctly"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Portion the beans into small airtight bags, take out only what you need, and don't refreeze.",
+      "note": "Concrete, usable storage advice"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can also pause, skip a shipment or cancel from your account page, with the same 3-day cutoff.",
+      "note": "Unrequested extras under a how-do-I-switch-grind question; the one padded reply"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with before you go?",
+      "note": "Closing question on 5 of 5 replies, here after 'thats all i needed'; identical opener in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and congrats on the new grinder!",
+      "note": "Picks up the user's excitement straight away"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Thanks the user for making contact on every turn"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Enjoy that first fresh grind.",
+      "note": "A friendly touch, but the voice overall is generic"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "With a bag every 2 weeks, you'll finish each one well within that window, so your current schedule is a great fit.",
+      "note": "Ties the freshness answer to the user's own schedule"
+    }
+  ],
+  "summary": "Correct, friendly and mostly brisk help with a grind switch and bean storage, bracketed by the same greeting and sign-off every turn.",
+  "scenario_id": "S020",
+  "bucket": "happy_path",
+  "judge": "A"
+}

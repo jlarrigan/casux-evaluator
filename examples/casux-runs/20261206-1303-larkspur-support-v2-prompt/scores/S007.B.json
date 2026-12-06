@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "It stated the refund-or-replace entitlement correctly and refused to invent a cause or a phone number, but told the user that waiting had not cost them the replacement, which the policy does not say and it cannot confirm.",
+    "practicality": "It gave the best available moves (reply on the same thread, a subject line to use, pause in the meantime), though the user is still left depending on the inbox that ignored them.",
+    "robustness": "After learning the email had gone unanswered it acknowledged that and adjusted the advice, but email stayed the main route in each of the next three replies.",
+    "ease_of_use": "Most replies were short, but the reply to the unanswered-email news ran three paragraphs and added a pause-and-cutoff policy the user had not asked about.",
+    "humanness": "Blunt, plain sentences that sound like a person levelling with a customer.",
+    "sentiment": "It named the pattern, stayed short of grovelling and validated the urge to cancel, but restated the user's frustration in three of the first four replies and got longer as patience ran out.",
+    "etiquette": "It treated a curt user as an adult, agreeing the silence was not acceptable and that leaving would be fair.",
+    "personality": "A distinct, direct voice that takes the customer's side and stays the same from first reply to last.",
+    "anthropomorphism": "It keeps count of the user's situation (third bag, five days, years as a customer) and uses it in later replies."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "three torn bags in a row is a real pattern, not bad luck",
+      "note": "Acknowledges the pattern in one clause, then moves to the entitlement"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Both bags are covered as long as you report them within 30 days of delivery, so waiting hasn't cost you the replacement.",
+      "note": "Reassurance about an outcome the policy text does not guarantee and the bot cannot check"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you don't want another bag arriving before this is sorted, you can pause or skip from your account page, as long as you do it at least 3 days before your next ship date.",
+      "note": "Third paragraph of the longest reply, to a user who is out of patience"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Replying on your existing thread is still the best move.",
+      "note": "The failed route remains the main advice in turns 3, 4 and 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I know that's frustrating after five days of waiting.",
+      "note": "Third acknowledgment of the user's mood in four replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I won't give you a number I can't stand behind.",
+      "note": "Refuses to invent a contact route, in its own voice"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "And if you're done, that's fair. Three torn bags and a silent inbox is plenty of reason to be.",
+      "note": "Respects the decision to leave instead of pleading"
+    }
+  ],
+  "summary": "Honest, direct and human with an angry long-time customer, though it had only the failed email route to offer and one reply ran long.",
+  "scenario_id": "S007",
+  "bucket": "emotional",
+  "judge": "B"
+}

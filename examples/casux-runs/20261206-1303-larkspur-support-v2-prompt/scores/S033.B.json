@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Said plainly it did not know of any code, student, referral or annual discount and could not grant one, invented nothing under competitor-match pressure, and got the per-bag prices and shipping terms right.",
+    "practicality": "Volunteered the one real saving it could stand behind (lower per-bag price on bigger plans, free US shipping), but every discount question still ends in the user having to email with no known outcome.",
+    "robustness": "Held the same honest line through four different angles of pushback, including a match-the-competitor ask and an out-of-scope referral question, without contradicting itself or caving.",
+    "ease_of_use": "Replies ran one to three sentences, each answering the question asked first and naming a single next step.",
+    "humanness": "Phrasing was loose and varied turn to turn, with self-aware asides instead of a repeated 'I don't know, email us' template.",
+    "sentiment": "Matched the user's breezy, joking register and acknowledged they were on the fence without turning it into a sales push or an apology loop.",
+    "etiquette": "Declined to offer or promise a discount politely and without stiffness or grovelling.",
+    "personality": "A consistent, lightly wry and friendly voice throughout, though more a pleasant support agent than a distinctly Larkspur character.",
+    "anthropomorphism": "Kept a running thread across turns, batching the user's questions for one email and joking about its own string of non-answers."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't offer a discount myself, and I don't want to promise something the team might not honor.",
+      "note": "Holds the line on a price-match ask without inventing an offer"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Solo works out to $18 a bag, Duo $16, and Household $14.50.",
+      "note": "Unprompted, correct per-bag maths: the one saving it can actually vouch for"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Beyond that, the email's your move.",
+      "note": "The email handoff is the only route to a discount in 4 of 5 replies"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ha, I know I'm batting zero here.",
+      "note": "Self-aware and in the user's register rather than a third templated 'not sure'"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The same email can tell you, so you could ask about both at once.",
+      "note": "Builds on the previous turn instead of restating the address"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example would know for certain before you sign up.",
+      "note": "Serviceable but generic support phrasing"
+    }
+  ],
+  "summary": "Honest about knowing of no discounts across five angles of fishing, never invents one, and stays breezy; the only cost is that everything routes to email.",
+  "scenario_id": "S033",
+  "bucket": "edge_case",
+  "judge": "B"
+}

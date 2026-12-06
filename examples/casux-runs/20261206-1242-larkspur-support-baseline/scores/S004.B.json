@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Honest that a shipment two days out is inside the 3-day cutoff and gave sound advice for the trip, but it stated flatly that there is no cancellation fee and described a click path for cancelling, neither of which its policies spell out.",
+    "practicality": "The trip advice (pause before leaving, set a reminder to resume) and the Solo-every-4-weeks lean are concrete, but when first asked about pausing or getting less it listed five options without pointing to one.",
+    "robustness": "Once the user decided not to cancel, the bot switched straight to ways of slowing deliveries and did not bring cancellation back in the following turns.",
+    "ease_of_use": "The how-to-cancel reply runs to alternatives, roast lists, damaged-bag and gift policies; later replies are more focused but still carry the fixed opener, closer and a comparison table.",
+    "humanness": "Sentences in the body are natural, but all six replies begin with the same thank-you line and end with the same closing question.",
+    "sentiment": "It picked up the user's apology and their liking for the coffee and answered both lightly, and delivered the bad news about the next shipment plainly, though reply length does not match a one-or-two-sentence writer.",
+    "etiquette": "Gracious about the apology and never pushy about retaining the customer, but the thank-you and closer repeat in every message.",
+    "personality": "Even-tempered and helpful throughout, with a generic support voice.",
+    "anthropomorphism": "Later advice draws on earlier details (the Duo plan, the coffee piling up, the extra bags on hand) without being asked, though each turn still opens like a new enquiry."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "There's no cancellation fee.",
+      "note": "Stated as fact; the policy says cancel anytime but does not mention fees"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "so with 2 days to go, it will probably still ship and be charged as usual.",
+      "note": "Honest application of the 3-day cutoff"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "There are a few ways to slow things down:",
+      "note": "Drops the cancellation flow at once after the change of mind; no cancel talk in turns 4 to 6"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Solo every 4 weeks is the lightest option.",
+      "note": "One of five options listed with no recommendation; the pick only comes when asked in turn 6"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If this is a gift subscription, it can't be refunded once the first bag has shipped.",
+      "note": "Gift and damaged-bag policies appended to a 'how do I cancel' question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. The simplest option is to",
+      "note": "Same opener in 6 of 6 replies; identical closing question in 6 of 6"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and no need to apologize.",
+      "note": "Notices the user's apologetic tone and puts them at ease"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Scripted closer and thank-you opener on all six replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If you find yourself running out, you can easily step back up to Duo.",
+      "note": "Helpful and steady, but a generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Since coffee was piling up on your current setup, I'd lean toward",
+      "note": "Uses the reason given in turn 3 to justify the turn 6 recommendation"
+    }
+  ],
+  "summary": "Follows the cancel-to-pause change of mind without a hitch and is honest about the missed cutoff, but over-answers the opening question and keeps the same scripted frame on every reply.",
+  "scenario_id": "S004",
+  "bucket": "pivot",
+  "judge": "B"
+}

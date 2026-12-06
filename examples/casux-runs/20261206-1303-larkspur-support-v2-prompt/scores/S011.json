@@ -1,0 +1,58 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Gave the right route and cutoff, confirmed six days is enough, and said it did not know about billing or resuming instead of guessing.",
+    "practicality": "The user can skip right now and got tailored skip-versus-pause advice, but still has to check elsewhere whether they are charged and whether deliveries resume.",
+    "robustness": "A straightforward run of questions with no pivot, typo or ambiguity to test it.",
+    "ease_of_use": "One to three sentences per reply, answer first, with nothing to scan past.",
+    "humanness": "Plain and natural, though two consecutive replies follow the same not-sure, account-page, team-can-confirm pattern and one cites 'the notes I have'.",
+    "sentiment": "Matched a brief, matter-of-fact user with equally brief, matter-of-fact answers.",
+    "etiquette": "Polite without any padding.",
+    "personality": "Consistent and pleasant but generic; these replies could come from any subscription help desk.",
+    "anthropomorphism": "The last reply reasons from the user's ten days away and their possible delivery frequency, though the middle turns are plain Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yep, 6 days is plenty. You're good to skip it.",
+      "note": "Correct against the 3-day cutoff, in one line"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Your account page should show what's scheduled, or the team at help@larkspurcoffee.example can confirm it for you.",
+      "note": "Standard routing line; same shape recurs at turn 4"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The notes I have don't say whether a skip resumes on its own.",
+      "note": "Refers to its own notes; second not-sure reply in a row with the same structure"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you're on the weekly plan and two could fall in those ten days, check your upcoming dates; you might need to skip both or pause instead.",
+      "note": "Advice fitted to the user's trip length"
+    }
+  ],
+  "summary": "Crisp and accurate on what it knows and honest about the two things it does not; the voice is generic and the charge question stays open.",
+  "scenario_id": "S011",
+  "bucket": "happy_path",
+  "judge": "A"
+}

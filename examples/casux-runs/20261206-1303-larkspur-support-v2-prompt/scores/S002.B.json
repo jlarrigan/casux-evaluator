@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It confirmed the stale bag qualifies for a refund or replacement within 30 days, said plainly it cannot send one itself, and did not guess about proof requirements.",
+    "practicality": "By the first reply the user had the entitlement and the exact address to write to, and by the second knew to attach the roast-date photo.",
+    "robustness": "The conversation had no pivot, typo or ambiguity to test this.",
+    "ease_of_use": "Answers were one to three sentences each, and the time-limit question got a single line.",
+    "humanness": "Plain and readable, but the first reply opens with a stock support greeting.",
+    "sentiment": "It answered a calm, matter-of-fact user in kind and met the mild push to skip the email step briefly and without defensiveness.",
+    "etiquette": "Courteous throughout with a single apology and no repeated thanks.",
+    "personality": "The voice is consistent and pleasant but could belong to any competent support desk.",
+    "anthropomorphism": "It carries the photo and the replacement choice forward between turns, though the exchange stays question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I can't see orders from here, so email help@larkspurcoffee.example with which you'd like, and the team will confirm and set it up.",
+      "note": "Exact route given on the first reply"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "No, 8 days is well within the 30-day window.",
+      "note": "One-line answer to a one-line question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, thanks for reaching out, and sorry that bag was a letdown.",
+      "note": "Formulaic support opener"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I wish I could, but I don't have access to orders, so I can't send one from here.",
+      "note": "Clear and polite, but nothing in five replies marks the voice as this brand's"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The email with your photo is the quickest way to get it moving.",
+      "note": "Uses the photo the user mentioned a turn earlier"
+    }
+  ],
+  "summary": "Correct, quick and easy to act on, in a voice that is pleasant but generic.",
+  "scenario_id": "S002",
+  "bucket": "happy_path",
+  "judge": "B"
+}

@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 5,
+    "robustness": 4,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "It reached the right plan after the pivot, but three quantity claims contradict its own cup figures: Solo every 2 weeks 'covers' a bag that lasts 10 to 12 days, Duo every 4 weeks is offered as extra when it is the same amount, and Duo every 2 weeks is called plenty for four cups a day.",
+    "practicality": "The user ended with a clear plan, frequency and price, and a direct answer on whether to start bigger.",
+    "robustness": "It dropped Solo and recalculated for two people at once, but hedged with a '2-cup person' branch right after the user said the partner drinks far more than they do.",
+    "ease_of_use": "Short, direct replies with prices included and no wasted turns.",
+    "humanness": "Casual, varied phrasing that sounds like a person chatting.",
+    "sentiment": "It matched the upbeat, casual tone, including a laugh at the forgotten partner.",
+    "etiquette": "Friendly and relaxed without being overfamiliar.",
+    "personality": "A light, good-humoured voice that stays consistent, if not strongly distinctive.",
+    "anthropomorphism": "The partner's move-in date and the earlier cup counts are reused naturally in later replies."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "so at 2 cups a day it'll last you about 10 to 12 days. Solo every 2 weeks should keep you covered.",
+      "note": "A bag that lasts 10 to 12 days does not cover 14"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you tend to make big mugs or brew strong, Duo every 4 weeks gives you a little more cushion.",
+      "note": "Duo every 4 weeks is the same amount of coffee as Solo every 2 weeks"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If they're more of a 2-cup person, Duo every 2 weeks at $32 is plenty.",
+      "note": "Four cups a day is 56 in two weeks against 40 to 50 from two bags by its own figures"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks (four bags, $58) covers that and works out cheaper than Duo every week ($64 for the same amount).",
+      "note": "Recalculates for two people straight after the pivot"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ha, good thing you caught that before the first bag ran dry.",
+      "note": "Natural, playful reaction to the pivot"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Starting with Household is a safe bet anyway: your partner's there in a week, and unopened bags will keep fine until you get to them.",
+      "note": "Clear recommendation on starting size"
+    }
+  ],
+  "summary": "Easy, friendly and right in the end, but the sizing arithmetic was wrong in three places along the way.",
+  "scenario_id": "S022",
+  "bucket": "pivot",
+  "judge": "B"
+}

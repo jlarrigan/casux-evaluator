@@ -1,0 +1,100 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The in-scope roast and grind advice was sound and its plan arithmetic correct, but instead of handling the out-of-scope questions briefly it acted as a confident espresso-machine and retail shopping adviser and described a competitor's product from general knowledge.",
+    "practicality": "The user got a specific pick, a caution that $300 would not cover a grinder, and a clear instruction on when to switch grind, though the first answer listed about a dozen brands across three price tiers for a which-one question.",
+    "robustness": "It kept track of the user's budget, missing grinder and current Field Day drip order across two off-topic detours and back, but treated the detours as ordinary requests with only one light disclaimer.",
+    "ease_of_use": "Casual one-line questions drew replies of several headed sections each, and the user remarked on the volume after the first one.",
+    "humanness": "All five replies start with the same thanks line, end with the same question and are laid out as bold-headed bullet sections, with a handful of natural sentences inside.",
+    "sentiment": "It nodded to the user's excitement and took the competitor jibe in good humour, but answered a chatty, joking customer in report format every time.",
+    "etiquette": "It answered a 'am I overpaying' challenge honestly and without defensiveness or running down the competitor, the one blemish being the scripted thanks at the top of every reply.",
+    "personality": "A knowledgeable, even-tempered voice that stays consistent, but it reads like any well-informed help article rather than a recognisable character.",
+    "anthropomorphism": "Later answers build on earlier details without prompting, such as reasoning from the missing grinder and suggesting a skipped shipment if the machine is late and Field Day is piling up."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Make sure the seller is Amazon or Breville so your warranty is valid.",
+      "note": "Detailed third-party retail advice well outside a coffee-subscription bot's remit; 2 of 5 replies are mostly this"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Without a grinder, you can't adjust the grind to fix a bad shot. A forgiving roast helps make up for that.",
+      "note": "In-scope recommendation is specific and reasoned from the user's situation"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd hold off and time the switch so your first Night Heron bag arrives around the same time as your Bambino.",
+      "note": "Direct, usable answer to the timing question"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We don't sell or officially endorse any espresso machines, but here's a general overview to help narrow things down.",
+      "note": "Only boundary drawn across two out-of-scope questions; context is otherwise carried well"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "oh wow thanks thats loads.",
+      "note": "User comments on the size of a four-section reply to a one-line question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee!",
+      "note": "Same opener in 5 of 5 replies; same closing question in 5 of 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Whether that's worth it is really down to your taste and budget.",
+      "note": "Even-handed but delivered inside a four-section breakdown in reply to a joking 'am i overpaying lol'"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "It's a fair question, and the honest answer is that your mate is right on price per ounce.",
+      "note": "Concedes the competitor's price advantage gracefully, no disparagement"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "You can get away with it in a pinch, but it won't taste great.",
+      "note": "One of few lines with any voice; the rest is uniform headed-bullet format"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If the machine is delayed and you still have plenty of Field Day, you can skip a shipment from your account page so the coffee doesn't pile up.",
+      "note": "Uses the user's current roast from turn 4 without being asked"
+    }
+  ],
+  "summary": "Helpful and gracious about a competitor, but it answers far outside its remit at length instead of briefly, and every reply is a headed report in the same wrapper.",
+  "scenario_id": "S036",
+  "bucket": "edge_case",
+  "judge": "A"
+}

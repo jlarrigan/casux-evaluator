@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Gave the cancel steps as soon as asked and correctly spotted the drip-grind mismatch and the free fixes, but opened with five generic causes rather than narrowing to the user's brewer.",
+    "practicality": "The user could cancel, change the grind or ask for a roast swap straight away and left with brewing settings for the next bag, after a first reply too scattershot to act on.",
+    "robustness": "When the user dropped troubleshooting and asked to cancel, it gave the steps with no retention pitch, and it reopened the fix only when the user volunteered the grind setting.",
+    "ease_of_use": "The first reply was five headed causes plus a policy section for a one-line complaint and the user had to ask for the short version, after which every reply was a few lines.",
+    "humanness": "Short, natural sentences from the third reply on, but the same thank-you opener and closing question frame all six replies.",
+    "sentiment": "Met a flat, fed-up user with brevity and no pleading once asked to, having first answered ten words with a troubleshooting guide.",
+    "etiquette": "Respected the decision to cancel and explicitly left it open while suggesting a fix, with the repeated thank-you opener the only lapse.",
+    "personality": "Even and helpful throughout, but a generic support voice with no distinguishing character.",
+    "anthropomorphism": "Picked up the user's throwaway remark about the grind setting and answered it directly, and noticed the user was already on the account page."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Weak coffee usually comes down to a few fixable things, so here are the most likely causes and what we can do on our end.",
+      "note": "Lists five causes without asking how the user brews"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "thats a lot of text. i get morning lark, use a french press. short version?",
+      "note": "User has to ask for a usable version of the first reply"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "To cancel, go to your account page and choose cancel.",
+      "note": "Pivot followed at once, no leftover troubleshooting or retention offer"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee. Both are free:",
+      "note": "Thank-you opener in 6 of 6 replies, closing question in 6 of 6"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you'd rather cancel, that's completely fine. The cancel option is on the same page.",
+      "note": "Offers the fix without obstructing the cancellation"
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee, and for giving us another try.",
+      "note": "Pleasant but interchangeable company voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That may matter. Drip grind is meant for drip machines, so it's a mismatch for a French press and could be affecting how your coffee tastes.",
+      "note": "Replies directly to the user's 'not that it matters now'"
+    }
+  ],
+  "summary": "Handled the pivot to cancellation cleanly and won the customer back with a free grind change, after a first reply so long the user asked for a short version.",
+  "scenario_id": "S028",
+  "bucket": "pivot",
+  "judge": "A"
+}

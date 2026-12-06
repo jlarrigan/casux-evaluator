@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Cancellation route, the 3-day cutoff and the 2-days-out consequence were all correct, but it first said a drip grind makes French press coffee thin and later had to retract that.",
+    "practicality": "The cancel instruction and the final 'more scoops' fix are things the user can do at once, though the early replies offered several fixes at once and the fee questions were left to the account page.",
+    "robustness": "When the user dropped troubleshooting and asked to cancel, it answered in two sentences with no retention attempt and never dragged the old advice back until the user reopened it.",
+    "ease_of_use": "A six-word complaint from a terse user drew a three-paragraph reply and then a bulleted brewing recipe with ratios, which the user rejected outright; later replies were properly short.",
+    "humanness": "Language is natural and varied with a good closing line, though the second reply slips into a bulleted how-to.",
+    "sentiment": "Opened upbeat and instructional with a flat, fed-up customer and only tightened its replies after the user gave up, then adapted well.",
+    "etiquette": "Did not obstruct the cancellation and owned its own error plainly, though the opening 'that's the brew, not the beans' leans toward telling the customer it is their fault.",
+    "personality": "A recognisable coffee-enthusiast voice that stays the same person through troubleshooting, cancellation and correction.",
+    "anthropomorphism": "Repeatedly used earlier context unprompted: the three months, the refusal to weigh coffee, the shipment two days out and the steep time."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "About 1 part coffee to 15 parts water, so roughly 60 g for a 32 oz press",
+      "note": "Bulleted recipe with gram weights for a short, fed-up user; next message is 'im not weighing coffee'"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, sorry your coffee's coming out flat! Usually that's the brew, not the beans.",
+      "note": "Chipper opener and a long reply to a six-word complaint from a fed-up subscriber"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Fair enough. You can cancel anytime from your account page.",
+      "note": "Clean response to the pivot, no retention pitch"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I steered you wrong earlier: drip grind is finer than French press grind, which usually makes the cup muddy or bitter, not weak.",
+      "note": "Retracts its own turn 1 claim that drip grind in a French press tastes thin"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "No scale needed, just add a couple more scoops than you're using now.",
+      "note": "Remembers the user's turn 3 refusal to weigh coffee"
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I hope that next bag finally tastes like coffee.",
+      "note": "Wry, coffee-person sign-off"
+    }
+  ],
+  "summary": "Handles the cancel pivot cleanly and remembers everything, but over-explains brewing to a terse, fed-up user and contradicts itself on grind.",
+  "scenario_id": "S028",
+  "bucket": "pivot",
+  "judge": "A"
+}

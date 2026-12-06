@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "All the plan arithmetic was right and it refused to invent a pricing rationale or a switching fee, but it treated an obvious existing customer as a prospect and said plans can be switched on the account page, which its policies do not state.",
+    "practicality": "The user ended with a concrete cheaper setup and its weekly cost, leaving only the fee question to check on the account page before confirming.",
+    "robustness": "Once told the user was already on Duo weekly it owned the mistake in three words and re-did the numbers for their plan, though the wrong assumption was avoidable from the opening message.",
+    "ease_of_use": "Short replies with the numbers up front, with one exchange wasted on a trial pitch the user had to bat away.",
+    "humanness": "Reads like a candid person, with a small tic of opening on 'fair' in three of six replies.",
+    "sentiment": "Conceded the user's points instead of defending the price and stayed brief, but answered 'why does it cost so much' from an irritated subscriber with an invitation to try the service.",
+    "etiquette": "Never defensive or servile under sarcasm: one short apology for its own error and otherwise level, respectful replies.",
+    "personality": "A distinct, steady voice: frank, unsalesy and on the customer's side, even telling them the supermarket bag is a fine choice.",
+    "anthropomorphism": "Responded to each jab specifically and picked up the user's admission that they like the coffee, but missed the cue in the first message that they were already paying $32 a week."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you're curious, Solo every 4 weeks is a cheap way to try us, and you can cancel anytime from your account page.",
+      "note": "Trial pitch to an annoyed existing customer; user snapped back"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Four bags every 2 weeks gives you the same coffee you get now for $58, which works out to $29 a week instead of $32.",
+      "note": "Strength: correct, tailored arithmetic"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can switch from your account page.",
+      "note": "Stated as fact; policies only list pause, skip and cancel there"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Honestly, I don't have a breakdown of what goes into our pricing, so I won't make one up.",
+      "note": "Strength: frank voice that holds for all six turns"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Fair point, $3 isn't much.",
+      "note": "'Fair enough' / 'Fair point' / 'Sounds fair' open 3 of 6 replies"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Sorry, my mistake.",
+      "note": "Strength: one brief apology, then straight to the fix"
+    }
+  ],
+  "summary": "Disarmed an irritated subscriber with honest numbers and no defensiveness; one misjudged sales line in turn 2 is the only real stumble.",
+  "scenario_id": "S048",
+  "bucket": "emotional",
+  "judge": "B"
+}

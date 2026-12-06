@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "All the cost arithmetic was correct, including the three-shipment months and the per-bag comparison, and it declined to guess the currency, but it closed by saying the schedule can always be changed later, which its policies do not state.",
+    "practicality": "The user got the per-shipment cost, the monthly cost, the cheapest sensible setup for one cup a day and the trade-off with a two-bag box, enough to decide on the spot.",
+    "robustness": "A straight happy path with clear, well-formed questions and no change of direction, so nothing tested this.",
+    "ease_of_use": "The first answers were crisp, but the two-bag reply packed six figures and a three-way comparison into one dense paragraph that takes rereading.",
+    "humanness": "Plain, natural sentences with varied openings and no template phrasing.",
+    "sentiment": "It answered a careful, cost-conscious customer with exact figures and, once they said it was more than expected, steered to the cheapest option that fit.",
+    "etiquette": "Polite and measured, matching the user's formality without stiffness.",
+    "personality": "Precise and pleasant but generic; it reads more like a careful calculator than a particular person.",
+    "anthropomorphism": "It reused the one-cup habit when weighing the two-bag idea, but the close was a generic line that could end any conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you find you're running short, you can always change the schedule later.",
+      "note": "Stated as fact; the notes only cover pause, skip and cancel"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Averaged over the year it's about $58.50 a month.",
+      "note": "Correct, and catches the months with three shipments"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's a cheaper way to get that amount than the Solo every two weeks ($41 instead of $54 per four weeks), but if you only need about one bag every three weeks, a Solo every four weeks at $27 is still the least you'd spend.",
+      "note": "Correct but dense; one sentence carrying three prices and three schedules"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A Solo plan (one 12 oz bag) is $18 per shipment, plus $9 shipping to Canada, so $27 every two weeks to Halifax.",
+      "note": "Clear and exact, but typical of a voice with no distinguishing character"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy the coffee!",
+      "note": "Generic close with no reference to anything discussed"
+    }
+  ],
+  "summary": "Exact and useful on cost for a careful buyer; a little dense when comparing options and plain in voice.",
+  "scenario_id": "S009",
+  "bucket": "happy_path",
+  "judge": "A"
+}
