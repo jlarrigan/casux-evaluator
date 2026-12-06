@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Named Still Water, drip grind, Solo and a sensible four-week cadence correctly, but first handed the frequency choice back to the user and only worked it out when they said they had no idea.",
+    "practicality": "The user left with a complete setup they could order, with one loose end: whether frequency can be changed later was left for the account page or email.",
+    "robustness": "A clean happy path with no pivot, typo or real ambiguity, so nothing tested this.",
+    "ease_of_use": "After a fuller first answer to a two-part question, every reply was one to three sentences that answered exactly what was asked.",
+    "humanness": "Sentences are short and natural with no repeated openers or closers.",
+    "sentiment": "Mirrored the user's short, casual style from turn 2 on, though the first reply was a formatted plan list to a relaxed 'hi, do you do a decaf?'.",
+    "etiquette": "Friendly and unobtrusive manners throughout.",
+    "personality": "A concise, opinionated helper ('I'd go Solo') with a light coffee-shop warmth, pleasant but not strongly distinctive.",
+    "anthropomorphism": "Replies use what the user said (one mug most evenings, the decaf they chose) but the exchange stays a brisk Q&A with little rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Then pick 1, 2 or 4 weeks depending on how fast you usually get through a 12 oz bag.",
+      "note": "Hands the frequency decision back; user replies 'no idea tbh'"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A 12 oz bag makes around 15 to 20 mugs, depending on how strong you like it, so at one most evenings, every 4 weeks would suit you best.",
+      "note": "Concrete, hedged estimate leading to a recommendation"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yep, drip is the one for a regular drip machine.",
+      "note": "One-line answer to a one-line question"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Shipping is free in the US, and you can pause, skip or cancel anytime from your account page.",
+      "note": "First reply is a full brochure-style overview with a bolded plan list"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure whether you can switch the frequency yourself, so I don't want to promise that.",
+      "note": "Honest, but leaves the last question as homework"
+    }
+  ],
+  "summary": "A crisp, accurate setup conversation; the only friction is the frequency question bouncing back to the user once and an unresolved final question.",
+  "scenario_id": "S010",
+  "bucket": "happy_path",
+  "judge": "A"
+}

@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Moved the customer to every 4 weeks, applied the 3-day cutoff correctly to a shipment 4 days out and admitted it did not know how a frequency change affects a shipment already scheduled.",
+    "practicality": "Gave a workable plan with a fallback (change today, skip today if the shipment still shows), but the customer has to find out whether frequency can be changed on the account page.",
+    "robustness": "Took the pivot from skipping to a lower frequency in one reply and brought skipping back only as a sensible fallback.",
+    "ease_of_use": "Every reply was two to four sentences, answered first and ended with a next step.",
+    "humanness": "Short, natural sentences with no repeated openers or closers.",
+    "sentiment": "Matched a brisk, practical customer with brisk, practical answers.",
+    "etiquette": "Polite without padding.",
+    "personality": "Consistent and plain, but there is no recognizable character in it.",
+    "anthropomorphism": "Used the three bags on hand, the ship date and the 4-day window in later replies without being asked."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That makes more sense. Every 4 weeks is one of our schedule options, so you'd get half as much coffee for half the cost.",
+      "note": "Adopts the new goal immediately"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Four days out is still ahead of the 3-day cutoff, so a change made today should apply to that shipment.",
+      "note": "Correct use of the cutoff"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch the frequency yourself on your account page, so have a look there first.",
+      "note": "Customer must check for themselves"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi there! You can skip your next shipment from your account page.",
+      "note": "Clear but interchangeable voice, typical of all five replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "you can skip it today since you're still ahead of the cutoff",
+      "note": "Ties the fallback to the timing from turn 4"
+    }
+  ],
+  "summary": "Crisp, correct handling of a pivot from skipping to a lower frequency, in a plain voice with one loose end about where to make the change.",
+  "scenario_id": "S031",
+  "bucket": "pivot",
+  "judge": "A"
+}

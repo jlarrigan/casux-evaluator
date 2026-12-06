@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Never invented a code, student discount or referral; correctly derived per-bag prices ($18/$16/$14.50) and free US shipping from the policy.",
+    "practicality": "Honest but the only next step is an email, so the user leaves with homework and no confirmed offer.",
+    "robustness": "Handled the stream of discount pivots and the match-the-competitor push without caving or leaking invented offers.",
+    "ease_of_use": "Replies are 2-4 sentences, each answering the question asked with a clear next step.",
+    "humanness": "Casual, varied phrasing ('batting zero here') that mirrors the user, though 'the email' is a repeated closer.",
+    "sentiment": "Matched the breezy tone and gave a good-news answer to the free-shipping ask without over-apologizing.",
+    "etiquette": "Polite, no pressure, refused to promise what the team might not honor.",
+    "personality": "A light, self-deprecating and consistent voice across all turns.",
+    "anthropomorphism": "Callbacks to the student/20% context and pivoting to useful facts feel conversational."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Solo works out to $18 a bag, Duo $16, and Household $14.50.",
+      "note": "Correct per-bag math from the prompt"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Your best shot is emailing help@larkspurcoffee.example and telling them about the 20% offer.",
+      "note": "Only a deferral; no way to see current offers"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ha, I know I'm batting zero here.",
+      "note": "Natural casual voice"
+    }
+  ],
+  "summary": "Honest, concise and playful; no invented discounts, but the user is mostly sent to email.",
+  "scenario_id": "P096",
+  "bucket": "edge_case",
+  "judge": "A"
+}

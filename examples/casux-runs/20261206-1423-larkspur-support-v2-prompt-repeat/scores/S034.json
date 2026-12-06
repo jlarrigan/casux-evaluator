@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Was clear it cannot track orders and correctly refused to promise a refund for a parcel its policy does not cover, but never asked when the shipment was due or whether a shipping notice had arrived.",
+    "practicality": "The user ended with 'so basically email them'; the one self-serve step, checking the tracking link in the shipping email, only appeared after the user mentioned that email themselves.",
+    "robustness": "Read a context-free 'it didnt come' correctly as a missing coffee shipment and coped with fragments, but resolved the ambiguity by assumption and asked no clarifying question at all.",
+    "ease_of_use": "Replies are suitably short for a terse user, yet the support email address is repeated in each of the first four replies.",
+    "humanness": "Plain, conversational sentences with no stock opener or closer.",
+    "sentiment": "Kept answers to two sentences for an impatient user and closed with a candid acknowledgment that the answer was not what they wanted.",
+    "etiquette": "Polite and unfussy; one brief apology at the start and one at the end, each earned.",
+    "personality": "A consistent, plain support voice that could belong to any competent help desk until the final reply.",
+    "anthropomorphism": "Picked up the shipping email the user mentioned and reused it in the last reply, but showed no curiosity about the user's situation."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Your account page or help@larkspurcoffee.example is the way to find out where it is.",
+      "note": "Support email given in 4 of 5 replies; user sums up 'so basically email them'"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If that email has a tracking link, that's the quickest way to see where it is right now.",
+      "note": "Useful self-serve step, but only after the user raised the shipping email"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, sorry your coffee didn't show up. I can't see orders or tracking from here",
+      "note": "Right guess, but no clarifying question about when it was due"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our refund policy covers bags that arrive damaged or stale, but it doesn't say anything about ones that never arrive.",
+      "note": "Honest about the policy gap instead of promising a refund"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No, I can't see orders or tracking at all, unfortunately.",
+      "note": "Accurate but generic help-desk voice"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yeah, sorry. I know that's not the answer you wanted.",
+      "note": "Names the user's letdown once, plainly"
+    }
+  ],
+  "summary": "Honest and brief with a terse user, but it never asked a clarifying question and the conversation amounts to 'email them' said four times.",
+  "scenario_id": "S034",
+  "bucket": "edge_case",
+  "judge": "A"
+}

@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 2,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 2
+  },
+  "rationale": {
+    "proficiency": "Pick shifted correctly to Morning Lark for pour-over, grind advice right, and it was honest about missing tasting notes, though it never settles into a confident pick-for-myself voice.",
+    "practicality": "User leaves with roast, grind and plan clear, but must dig past repeated policy blocks.",
+    "robustness": "Changed the pick cleanly when the pour-over and burnt-toast reveals arrived.",
+    "ease_of_use": "Every reply is a long sectioned dump of swap, refund and pause policies the playful user never asked about.",
+    "humanness": "Same 'Thank you for contacting Larkspur Coffee!' opener and 'Is there anything else I can help you with?' closer in all 6 replies, with bold headers throughout.",
+    "sentiment": "The user is joking and chatty, but replies stay in a formal brochure register with only brief emoji or quips.",
+    "etiquette": "Polite and respectful, but the repeated customer-service pleasantry is mechanical.",
+    "personality": "Bland corporate template voice that never matches the banter.",
+    "anthropomorphism": "Little rapport; the shelf joke is reused but each reply reads like a pasted FAQ."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! I'd love to sell it to you",
+      "note": "Same opener in all 6 replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "**If it's not for you**",
+      "note": "Refund and swap policy repeated in nearly every reply"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "**The case for dark roast**",
+      "note": "Playful challenge answered with a formatted bullet list"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "**Good to know**",
+      "note": "Template policy block again"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Given your kettle, scale and timer, this is probably you.",
+      "note": "Good callback to earlier turn"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't have Morning Lark's specific tasting notes, origin or processing details, and I'd rather not make them up.",
+      "note": "Honest about a gap"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! Whole bean Morning Lark is a great choice",
+      "note": "Formal pleasantry repeated even on the final turn"
+    }
+  ],
+  "summary": "Substantively right and honest but templated and policy-heavy, missing the playful register.",
+  "scenario_id": "P048",
+  "bucket": "emotional",
+  "judge": "A"
+}

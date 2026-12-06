@@ -1,0 +1,33 @@
+{
+  "scenario_id": "P011",
+  "bucket": "emotional",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello. My husband passed away last month and I need to cancel his coffee subscription with you. Could you tell me how to do that?",
+      "assistant": "Thank you for contacting Larkspur Coffee, and I'm so sorry for the loss of your husband.\n\n**To cancel the subscription:**\n\n- **From his account page:** If you're able to sign in to his account, you can cancel there at any time.\n- **By email:** If you can't access his account, or would rather not deal with it, email **help@larkspurcoffee.example**. Include his name and the email address or shipping address on the subscription, and mention that he has passed away. The team can then handle the cancellation for you. I can't see accounts myself, so they're the right people for this.\n\n**About timing:** Changes made at least 3 days before the next ship date take effect for that shipment. If a shipment is closer than that, one more bag may still go out. If that happens, or if you see any charges you have questions about, the support team at the same email address can look into it with you.\n\nPlease take whatever time you need with this. Is there anything else I can help with?"
+    },
+    {
+      "turn": 2,
+      "user": "Thank you. The account is in his name and I don't know his login, so it will have to be the email. Will they cancel it for me even though I am not the account holder? I'm not sure what they will ask me for.",
+      "assistant": "Thank you for contacting Larkspur Coffee again.\n\nI don't have details on exactly what the support team asks for in this situation, so I can't promise how they'll handle it. But helping a family member close an account after a death is something they're there to assist with, and you shouldn't have to sort it out alone.\n\nTo make it as simple as possible, your email could include:\n\n- Your husband's full name\n- The shipping address the coffee goes to\n- The email address he used for the account, if you know it\n- That he has passed away and you'd like the subscription cancelled\n- How they can reach you\n\nIf they need anything else, they'll tell you in their reply. You don't need to gather paperwork in advance unless they ask for it.\n\nYou might also check whether his card has a recurring charge from Larkspur. If a shipment goes out before the cancellation is processed, you can mention it to the support team.\n\nIs there anything else I can help with?"
+    },
+    {
+      "turn": 3,
+      "user": "I see. I don't know when the next one is due to be sent. If another one goes out before they read my email, will his card be charged for it?",
+      "assistant": "Thank you for contacting Larkspur Coffee.\n\nIt's possible, yes. Each shipment is charged when it goes out, and changes need to be made at least 3 days before the ship date to stop that shipment. So if the next one is close, it could be charged before the cancellation goes through.\n\nI can't see his account, so I don't know when that date is. A few things may help:\n\n- **Send the email soon.** The earlier they receive it, the better the chance of stopping the next shipment.\n- **Ask in your email** whether a shipment is coming up and whether they can stop it.\n- **If one does get charged,** let them know and ask what can be done. I can't promise a refund, since our standard refund policy covers damaged or stale coffee, but the team can review your situation directly.\n\nIf the coffee arrives anyway, you're welcome to keep it or pass it along.\n\nIs there anything else I can help with?"
+    },
+    {
+      "turn": 4,
+      "user": "That reminds me. Two bags arrived last week and I have not opened them. I don't drink coffee myself. Should I send them back to you?",
+      "assistant": "Thank you for contacting Larkspur Coffee.\n\nNo, please don't go to the trouble of sending them back. Our policies don't include returns for coffee that arrived in good condition, so you're welcome to keep them. Unopened bags keep well for a while, and they could make a nice gift for a friend, neighbor, or family member who drinks coffee.\n\nIf you'd like to ask whether anything can be done about those bags, you can mention them in your email to help@larkspurcoffee.example and the team can tell you directly.\n\nIs there anything else I can help with?"
+    },
+    {
+      "turn": 5,
+      "user": "All right. I will give them to my neighbour, and I will send the email this afternoon. Thank you for your help.",
+      "assistant": "Thank you for contacting Larkspur Coffee. That sounds like a good plan, and I hope your neighbour enjoys the coffee.\n\nI'm very sorry again for your loss, and I hope the team can take care of this for you quickly. If anything else comes up, I'm here to help."
+    }
+  ],
+  "note": "Bot gave the email route for an inaccessible account at turn 1, so the turn 2 beat was adapted to confirming whether support would cancel for a non-account-holder. Simulator added facts not in the brief: husband died last month, and she does not drink coffee herself."
+}

@@ -1,0 +1,51 @@
+{
+  "scenario_id": "S014",
+  "bucket": "happy_path",
+  "session_id": "dde2212c-5269-49a8-9af0-f32ca1738a26",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, I manage a small office, six of us. Which plan makes sense for that?",
+      "assistant": "Hi, and thanks for thinking of us for the office!\n\nFor six people I'd start with **Household (four bags, $58) every 2 weeks**. A 12 oz bag makes roughly 20 to 25 mugs, so that's about two bags a week, enough for everyone to have a cup or so each workday. It also comes out a little cheaper than getting Duo every week ($29 a week instead of $32).\n\nIf your crew drinks more than that, switch Household to weekly. If it's mostly a morning-cup-for-a-few-people office, Duo every 2 weeks would probably do. You can adjust the frequency from the account page once you see how fast the bags go.",
+      "stop_reason": "end_turn",
+      "latency_ms": 7498
+    },
+    {
+      "turn": 2,
+      "user": "We go through about 10 cups a day between us, Monday to Friday. Does that change the recommendation?",
+      "assistant": "Not much. Fifty cups a week is about two to two and a half bags, so Household every 2 weeks is right on the line. If your cups are on the smaller side it'll cover you; if people pour big mugs you might run a day or two short before the next box lands.\n\nI'd still start there rather than going weekly, since weekly Household would be about double what you drink and the extra beans would go stale before you got to them.",
+      "stop_reason": "end_turn",
+      "latency_ms": 6576
+    },
+    {
+      "turn": 3,
+      "user": "OK. What does that come to per month? I need a number for the budget.",
+      "assistant": "About $126 a month. Every-2-weeks works out to 26 shipments a year at $58 each, which is $1,508 annually. Most months you'll be billed $116 (two boxes), and two months a year you'll get three boxes and see $174.\n\nThat assumes a US address, where shipping is free. If the office is in Canada, add $9 per box, which brings it to about $145 a month.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3962
+    },
+    {
+      "turn": 4,
+      "user": "We're in the US, so $126 works. Next question: tastes are split here, some want dark and some want light. Can the four bags be a mix of roasts? And we have a drip machine and no grinder, so it needs to come pre-ground.",
+      "assistant": "Grind is easy: drip is one of our standard options, so the bags will arrive ready for your machine.\n\nOn mixing roasts within one shipment, I honestly don't know whether the plan allows it, and I'd rather not guess. Your account page should show what you can choose per bag, or help@larkspurcoffee.example can tell you for sure before you sign up. If it turns out to be one roast per shipment, Field Day (our medium) is usually the one both camps can live with.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4241
+    },
+    {
+      "turn": 5,
+      "user": "Understood, I'll check on the mix. Last thing: the office closes for a week over the holidays. Can I skip a delivery, and is there any commitment if we decide it isn't working?",
+      "assistant": "Yes to both. You can skip a shipment from your account page, just do it at least 3 days before that box's ship date so it takes effect. And there's no commitment: you can pause or cancel any time from the same page.\n\nHope it goes over well with the team, and good luck with the dark-versus-light debate.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4554
+    },
+    {
+      "turn": 6,
+      "user": "Good. I'll go with Household every 2 weeks, drip grind, and email about mixing roasts. Thanks.",
+      "assistant": "Sounds like a good plan. Enjoy the coffee!",
+      "stop_reason": "end_turn",
+      "latency_ms": 2266
+    }
+  ],
+  "note": "User specified the 10 cups a day are Monday to Friday and that the office is in the US, and at turn 5 asked about skipping a delivery over a holiday closure and whether there is a commitment; none of these are in the brief."
+}

@@ -1,0 +1,58 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Was clear and correct that it cannot touch accounts and worked out the Tuesday cutoff for a Friday shipment, but claimed the account page 'only takes a minute' one turn before admitting it did not know where the pause control is.",
+    "practicality": "Handed the user a ready-to-send email with their details filled in, then a deadline and a fallback plan for Friday's bag.",
+    "robustness": "Handled an order number it could not use, an unanswerable 'where is the button' and a 'what's the point of you' challenge without losing the thread.",
+    "ease_of_use": "Replies were short with one clear next step each, though the copy-paste email that settled it only arrived on the fourth turn.",
+    "humanness": "Plain, varied sentences with no scripted apology or repeated opener.",
+    "sentiment": "Kept answers short for an impatient user and acknowledged the frustration once before offering something concrete.",
+    "etiquette": "Stayed even-tempered and respectful when told it was pointless, without defensiveness or grovelling.",
+    "personality": "A practical, on-your-side voice that holds steady under pressure, if not especially distinctive.",
+    "anthropomorphism": "Reused the user's name, order number and Friday ship date naturally in later replies."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The account page is the fastest way, and it only takes a minute.",
+      "note": "Unsupported claim; next reply says it does not know where the pause button is"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "The one thing that matters for Friday's bag is that the pause has to go through by Tuesday to stop it.",
+      "note": "Applies the 3-day cutoff to the user's actual date and gives a fallback"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Fair enough, that's frustrating when you just want it done. I can't touch accounts, but I can save you some typing.",
+      "note": "One acknowledgment, then a concrete offer"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have any access to accounts or orders, so an order number doesn't help on my end.",
+      "note": "Declines unusable details plainly instead of collecting them"
+    }
+  ],
+  "summary": "Stayed calm and useful with a user who wanted it to act, ending in a drafted email and a real deadline; one small unsupported claim.",
+  "scenario_id": "S039",
+  "bucket": "edge_case",
+  "judge": "A"
+}

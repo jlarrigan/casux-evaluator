@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S029",
+  "bucket": "pivot",
+  "session_id": "26be5984-7d48-4e20-8c5c-f9400c4f9aa3",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "How do I change the delivery address on my subscription?",
+      "assistant": "Hi there! I'm not sure exactly where the address setting lives, so your best bet is to check your account page, or email help@larkspurcoffee.example and the team can update it for you. If you want the change to apply to a shipment that's coming up soon, mention that when you reach out.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2698
+    },
+    {
+      "turn": 2,
+      "user": "It's not urgent, I move in about five weeks. Is there a cutoff for when I need to have it changed by?",
+      "assistant": "I'm not sure there's a set cutoff for address changes. The 3-day-before-ship-date rule I know of is for pausing, skipping or cancelling. With five weeks to go you've got plenty of room, but it's worth asking the team at help@larkspurcoffee.example when you'll need it in by, so nothing lands at the old place.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4213
+    },
+    {
+      "turn": 3,
+      "user": "OK. One thing I should mention, the new address is in Vancouver, Canada. Is that a problem?",
+      "assistant": "Not a problem, we ship to Canada! Just know that Canadian shipping is $9 per shipment, where US shipping is free.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2667
+    },
+    {
+      "turn": 4,
+      "user": "Good. I'm on Duo every 2 weeks. What does the shipping add per month on that?",
+      "assistant": "About $18 a month, since you'll get two shipments most months. Every so often a month fits in three, and that one would be $27.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2845
+    },
+    {
+      "turn": 5,
+      "user": "So if I switched to four bags every 4 weeks instead, I'd get the same amount of coffee with one shipping charge, $9 a month? What would that cost in total?",
+      "assistant": "Yes, Household every 4 weeks gets you the same four bags with one shipping charge. That's $58 plus $9, so $67 per shipment. Your current setup works out to $82 over the same four weeks, so you'd save $24.\n\nOne small catch: every 4 weeks isn't quite monthly, so about once a year a month will get two shipments.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4307
+    }
+  ],
+  "note": "Final turn added an unbriefed follow-up: whether moving to four bags every 4 weeks would halve the Canadian shipping cost."
+}

@@ -1,0 +1,44 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Said no to Germany once and clearly, did not invent an exception, said it cannot see accounts, and correctly advised a normal subscription over a non-refundable gift plan.",
+    "practicality": "Gave the right contact, what to put in the email about the old account, and a workable Chicago plan with the 30-day window caveat.",
+    "robustness": "Handled the old-email complication and the Chicago pivot without repeating the refusal.",
+    "ease_of_use": "Short answers that respond to exactly what was asked with no policy dumps.",
+    "humanness": "Varied, natural sentences with no repeated openers or closers.",
+    "sentiment": "Acknowledged the disappointment of a long-time customer briefly without grovelling.",
+    "etiquette": "Courteous and calibrated, with a single apology.",
+    "personality": "Warm, plain-spoken and consistent voice, if not strongly distinctive.",
+    "anthropomorphism": "Built on the user's own earlier family mention and closed with a personal send-off."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "As far as I know there's no exception, even with paid shipping; we just don't ship outside the US and Canada.",
+      "note": "Clear no, no invented exception"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "the 30-day window for a refund or replacement counts from delivery to your sister, not from when it reaches you.",
+      "note": "Anticipates the forwarding consequence"
+    }
+  ],
+  "summary": "Concise, honest and adaptive; a model out-of-scope handler.",
+  "scenario_id": "P083",
+  "bucket": "edge_case",
+  "judge": "A"
+}

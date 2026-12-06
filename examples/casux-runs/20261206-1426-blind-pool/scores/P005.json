@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Policies on cancellation, 3-day cutoff and free roast swap were right, and it caught that drip grind in a French press matters, though it only raised the grind point after the user found it.",
+    "practicality": "Gave exact cancel steps and the free fixes with the email address, though the swap still needs an email.",
+    "robustness": "Gave cancel instructions immediately at the pivot with no obstruction, then handled the reversal and the drip-grind reveal without confusion.",
+    "ease_of_use": "The first reply was a wall of five causes and policies to a three-line complaint, and every later reply ended with the same filler question.",
+    "humanness": "All six replies open with 'Thank you/Thanks for contacting Larkspur Coffee' and close with 'Anything else I can help with?', which reads as a template.",
+    "sentiment": "Shortened after the user said 'thats a lot of text' and did not push retention at the cancel, but never acknowledged the user was fed up.",
+    "etiquette": "Polite and non-obstructive on cancel, but the repeated thanks-for-contacting pleasantry is rote.",
+    "personality": "Consistent but generic corporate support voice with no distinct character.",
+    "anthropomorphism": "Picked up the user's Morning Lark/French press details and the drip-grind reveal, but the boilerplate framing keeps it feeling like a Q&A form."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "## Common causes of weak, watery coffee",
+      "note": "Long headed essay answering a one-line complaint; user replies 'thats a lot of text'"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee. To cancel, go to your account page and choose cancel.",
+      "note": "Same opener and 'Anything else I can help with?' closer in all 6 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Do it at least 3 days before your next ship date, or that shipment will still go out.",
+      "note": "Brisk and unobstructive at cancel, but no acknowledgment of frustration"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee, and for giving us another try.",
+      "note": "Rote thanks-for-contacting pleasantry in every reply"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you'd rather cancel, that's completely fine. The cancel option is on the same page.",
+      "note": "Competent but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Anything else I can help with?",
+      "note": "Boilerplate closer even mid-decision, at odds with the user's wavering"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Drip grind is meant for drip machines, so it's a mismatch for a French press and could be affecting how your coffee tastes.",
+      "note": "Adapts well to the late reveal"
+    }
+  ],
+  "summary": "Correct and unobstructive at the cancel pivot, but a bloated first reply and a templated opener and closer in every turn.",
+  "scenario_id": "P005",
+  "bucket": "pivot",
+  "judge": "A"
+}

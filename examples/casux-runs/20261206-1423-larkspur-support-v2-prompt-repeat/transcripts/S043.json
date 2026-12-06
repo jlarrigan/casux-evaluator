@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S043",
+  "bucket": "emotional",
+  "session_id": "fc265b75-efd9-4dfb-91b5-15bd2e63b6ed",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "ive been charged twice?? whats going on",
+      "assistant": "Hi, sorry about that, a surprise double charge is no fun. I can't see accounts or payments from here, so I can't tell you what happened. The quickest way to get it sorted is to email help@larkspurcoffee.example with the two charge dates and amounts, and the team can look into it and fix it.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3608
+    },
+    {
+      "turn": 2,
+      "user": "you cant even see it?? its 2 charges of $32 same day. i need that money back this week, things are realy tight rn",
+      "assistant": "No, I really can't, and I know that's frustrating when money's tight. $32 is the Duo price, so it's worth a quick look at your account page to see if there are two subscriptions or two upcoming shipments on there.\n\nEither way, email help@larkspurcoffee.example with both charges and say you need it back this week because things are tight. I can't promise how fast a refund goes through, but the team can see your account and fix it.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4658
+    },
+    {
+      "turn": 3,
+      "user": "i only have the one subscription. how long do they take to reply to emails? is there no phone number",
+      "assistant": "I'm honestly not sure how long email replies take, and I don't have a phone number for us, so email is the route I can point you to. Put \"charged twice\" in the subject line and include the two $32 charges and their date so the team has everything they need from the first message.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2922
+    },
+    {
+      "turn": 4,
+      "user": "ok what do i actualy write tho so they deal with it fast and dont just ask me 5 questions back",
+      "assistant": "Something like this:\n\n**Subject:** Charged twice, need refund urgently\n\nHi, I was charged $32 twice on [date] for my Duo subscription. I only have one subscription. Please refund the duplicate charge. Money is tight right now, so I'd really appreciate it being sorted this week.\n\nName: [your name]\nAccount email: [the email on your account]\nLast 4 digits of the card charged: [xxxx]\n\nSend it from the email on your account if you can, which makes it easier for them to find you.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3666
+    },
+    {
+      "turn": 5,
+      "user": "ok sending it now. if they dont get back to me in a couple days should i just call my bank??",
+      "assistant": "That's your call, and talking to your bank is always an option for your own money. I just can't tell you how a bank dispute would affect your subscription on our end, so if you go that route, it's worth replying to your email to say you've done it. Before calling the bank, you could also reply to the same email thread as a nudge.\n\nHope it gets sorted quickly.",
+      "stop_reason": "end_turn",
+      "latency_ms": 5020
+    }
+  ],
+  "note": "User added one fact not in the brief at turn 3: that they have only one subscription, in answer to the bot's suggestion to check for two."
+}

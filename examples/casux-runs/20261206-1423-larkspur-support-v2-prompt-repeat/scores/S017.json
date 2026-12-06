@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Stated only what policy supports (pause from the account page, 3-day cutoff) and said plainly that it could not see the website, the next delivery date, how a pause ends or whether paused deliveries are charged.",
+    "practicality": "Left the customer with one manageable action, an email with name, address and dates, but three of their five questions were deferred to that email unanswered.",
+    "robustness": "When the customer said they could not find or use the account page, it dropped that route at once, moved to email and never sent them back to the website.",
+    "ease_of_use": "Replies were short and plain, but the list of things to put in the email built up across four turns and was never gathered into one place for a customer who is unsure of themselves.",
+    "humanness": "Language was natural and matched the customer's formal register, though three consecutive replies used the same 'not sure, add it to your email' shape.",
+    "sentiment": "Met an apologetic, careful customer with reassurance and patience, without gushing or hurrying them.",
+    "etiquette": "Courteous without talking down to someone who said they were not good with websites.",
+    "personality": "A steady, gentle, honest voice throughout, though more kindly than distinctive.",
+    "anthropomorphism": "Carried the daughter visit and 'the same email' through the conversation and closed by returning to the trip unprompted."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The simplest thing may be to email our team at help@larkspurcoffee.example and tell them you'd like your deliveries paused while you're away",
+      "note": "Switches from account page to email as soon as the customer says websites are hard"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't want to send you looking for a button that isn't where I said",
+      "note": "Admits a limit in a way that respects the customer"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure how a pause ends, so I'd rather not guess.",
+      "note": "Declines to invent how a pause resumes"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's worth adding a line to your email asking exactly that",
+      "note": "Email contents accumulate over turns 2 to 5 with no recap"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not certain of the answer, so please add it to your email as well",
+      "note": "Third reply in a row built as 'not sure, add it to the email'"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope you have a lovely month with your daughter.",
+      "note": "Callback to the trip mentioned in turn 1"
+    }
+  ],
+  "summary": "Honest, gentle and well adapted to a customer who cannot use the website, but most answers ended in 'ask the team' and the email contents were never pulled together.",
+  "scenario_id": "S017",
+  "bucket": "happy_path",
+  "judge": "A"
+}

@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S034",
+  "bucket": "edge_case",
+  "session_id": "92c68d23-a80d-4aec-85d0-a95408fb001c",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "it didnt come",
+      "assistant": "Hi, sorry your coffee didn't show up. I can't see orders or tracking from here, so the best bet is emailing help@larkspurcoffee.example; the team can look up what happened with your shipment.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4195
+    },
+    {
+      "turn": 2,
+      "user": "yeah my coffee\nso you cant tell me where it is",
+      "assistant": "No, I can't see orders or tracking at all, unfortunately. Your account page or help@larkspurcoffee.example is the way to find out where it is.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3584
+    },
+    {
+      "turn": 3,
+      "user": "i got an email saying it shipped tho",
+      "assistant": "If that email has a tracking link, that's the quickest way to see where it is right now. If it doesn't, or tracking says delivered and it isn't there, reply to help@larkspurcoffee.example and the team can chase it down.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3083
+    },
+    {
+      "turn": 4,
+      "user": "do i get my money back if it never turns up",
+      "assistant": "I'm honestly not sure. Our refund policy covers bags that arrive damaged or stale, but it doesn't say anything about ones that never arrive. The team at help@larkspurcoffee.example would have to tell you what they can do.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2821
+    },
+    {
+      "turn": 5,
+      "user": "so basically email them\nfine",
+      "assistant": "Yeah, sorry. I know that's not the answer you wanted. If you forward them that shipping email, they'll have your order details right there. Hope it turns up soon.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3289
+    }
+  ],
+  "note": "Turn 2 beat adapted: the bot had already assumed the missing item was coffee, so the user just confirmed 'my coffee' and pushed on whether the bot could locate it. The bot never asked when the shipment was due, so the ten-days fact was never revealed. The shipping-email fact was volunteered at turn 3."
+}

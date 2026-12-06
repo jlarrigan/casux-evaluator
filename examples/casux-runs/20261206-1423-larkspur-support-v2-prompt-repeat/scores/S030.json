@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Roast facts and the swap policy were right and it refused to invent tasting notes, caffeine or acidity data, but it promised open-ended swapping where the policy only covers the next bag.",
+    "practicality": "After the reflux pivot the customer got no steer and no way to try a roast until they raised the free swap themselves a turn later.",
+    "robustness": "Dropped the dark-roast recommendation cleanly with no leak-back and separated 'boldest' from 'most caffeine' up front, but answered the pivot with a non-answer instead of connecting it to the swap it had already mentioned.",
+    "ease_of_use": "Replies were short and easy to scan, but the customer had to work out the next step after the pivot on their own.",
+    "humanness": "Phrasing was varied and conversational, with no repeated openers or closers.",
+    "sentiment": "Matched the customer's joking tone early and turned sympathetic, briefly, when they mentioned reflux.",
+    "etiquette": "Pointed to a doctor without lecturing and stayed friendly throughout.",
+    "personality": "A light, coffee-shop voice in four replies, dropping to a bare list in the third.",
+    "anthropomorphism": "Picked up the customer's own words ('punch', 'comfy') and came back to the swap offer it had made earlier."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't have acidity info for our roasts, so I can't tell you which is gentlest without guessing",
+      "note": "Honest, but leaves the customer with nothing to act on; swap not offered here"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example may be able to tell you more, and your doctor will know best what's likely to set your reflux off.",
+      "note": "Old recommendation dropped, but the only routes offered are email and a doctor"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "so you can keep trying until you find one that's comfy",
+      "note": "Policy covers swapping the next bag; repeated swaps are not stated"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd rather not guess when your stomach is the one paying for it",
+      "note": "Natural, specific phrasing"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Here's the lineup:",
+      "note": "Voice drops out for a bare four-item list"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Ha, then Night Heron's your bag.",
+      "note": "Answers the customer's joke in kind"
+    }
+  ],
+  "summary": "Natural, honest and well matched in tone, but the pivot to a gentle roast got a dead-end answer and the customer had to find the swap route themselves.",
+  "scenario_id": "S030",
+  "bucket": "pivot",
+  "judge": "A"
+}

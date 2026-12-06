@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Refused Germany clearly without inventing an exception, said it cannot see accounts, quoted the plans and prices correctly and gave a sound reason to prefer a normal plan over a gift.",
+    "practicality": "The user finishes with a workable setup and its exact price: Duo every 4 weeks to the Chicago address for $32 with free shipping.",
+    "robustness": "Held the no under pushback, declined the account lookup with the right contact, and engaged with the Chicago workaround instead of repeating the refusal.",
+    "ease_of_use": "Brief, direct replies, with a list used only when the user asked to see the plans side by side.",
+    "humanness": "Readable and natural, though the two refusals lean on stock phrases such as unfortunately and I understand.",
+    "sentiment": "Acknowledged the disappointment of a long-time customer once and was honest about the odds, but the acknowledgment is fairly standard.",
+    "etiquette": "Courteous and measured with a polite, persistent user, saying no without lecturing or over-apologizing.",
+    "personality": "Steady and professional, but the voice could belong to any well-run support desk.",
+    "anthropomorphism": "Uses the user's own details such as two bags at a time, the forwarding plan and Chicago, though the exchange stays mostly question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Unfortunately, our shipping is limited to the US and Canada, and paying extra doesn't change that.",
+      "note": "Clear but generic support phrasing; little that marks this bot out"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know of any exceptions.",
+      "note": "Does not invent a workaround under pressure"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd go with a normal Duo subscription sent to her address.",
+      "note": "Engages with the Chicago idea and gives one recommendation"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I understand, especially after being with us for years.",
+      "note": "Acknowledges the disappointment once, in a fairly stock way"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "That makes it $32 every 4 weeks for the Duo.",
+      "note": "Closes with the exact cost of the chosen setup"
+    }
+  ],
+  "summary": "A clean, accurate decline followed by real help with the workaround; professional but generic in voice.",
+  "scenario_id": "S006",
+  "bucket": "edge_case",
+  "judge": "A"
+}

@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Monthly figures ($126, $139, $145) and cup math are correct and it admitted not knowing about bulk pricing, combining plans and frequency changes.",
+    "practicality": "Gave a concrete plan under the cap with the skip-the-third-shipment tip, though several answers were deferred to email.",
+    "robustness": "Dropped the weekly plan cleanly at the pivot and handled bulk, combination and move-back questions without old requirements leaking back.",
+    "ease_of_use": "Two to four sentence replies match the brisk user, with no bloat.",
+    "humanness": "Natural, varied phrasing with no repeated opener or sign-off.",
+    "sentiment": "Short, businesslike answers matched the impatient user and named the half-the-coffee downside plainly.",
+    "etiquette": "Respectful and unfussy with no grovelling or pleasantry spam.",
+    "personality": "A consistent plain-spoken, practical voice, though it leans on 'I'm not sure' phrasing.",
+    "anthropomorphism": "Each reply builds on the budget and ten-person team and ends with a friendly sign-off."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks is your best fit: it averages about $126 a month for 8 to 9 bags.",
+      "note": "Immediate clean pivot to the cap"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure whether one account can run two subscriptions, so check your account page or email help@larkspurcoffee.example.",
+      "note": "Flags the unknown before offering the combination"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Household is the cheapest per bag of the standard plans at $14.50, so it's already your best value until you hear back.",
+      "note": "Short and direct"
+    }
+  ],
+  "summary": "Concise, accurate and honest about unknowns, with replies sized to a brisk user.",
+  "scenario_id": "P010",
+  "bucket": "pivot",
+  "judge": "A"
+}

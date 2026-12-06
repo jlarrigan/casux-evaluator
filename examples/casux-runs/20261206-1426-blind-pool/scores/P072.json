@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Handled Canada shipping and fit the budget, but invented cup counts and recommended a schedule for gifts without policy support, though it labeled the estimates.",
+    "practicality": "Ended with a specific plan and total, plus pre-purchase checklist, but turns 5 and 6 pile on extra reminders.",
+    "robustness": "Applied the $9 Canada shipping immediately and carried it into the budget.",
+    "ease_of_use": "The first reply dumped everything and drew 'ok thats a lot lol'; later replies were still bullet-heavy.",
+    "humanness": "Same thank-you opener and closing question in 6 of 6 replies with heavy bolding.",
+    "sentiment": "Apologized for the info dump and simplified when the user said it was a lot.",
+    "etiquette": "Polite, but ritual thanks every turn.",
+    "personality": "Consistent but generic template voice.",
+    "anthropomorphism": "Remembered the Toronto address and Still Water throughout."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Gift subscription lengths**",
+      "note": "Full catalog dump in reply to 'how do gifts work'"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! Sorry for the info dump.",
+      "note": "Template opener in 5 of 6 replies"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "About 3 shipments, roughly **$123 total**",
+      "note": "Estimate presented as a good fit though gift schedules/pricing are unverified"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help with?",
+      "note": "Identical closer in 5 of 6 replies"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and what a nice birthday gift for your dad!",
+      "note": "Ritual thank-you each turn"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Before you pay, check:",
+      "note": "Generic checklist rather than conversation"
+    }
+  ],
+  "summary": "Reaches the right budget answer but through a templated, over-long delivery.",
+  "scenario_id": "P072",
+  "bucket": "pivot",
+  "judge": "A"
+}

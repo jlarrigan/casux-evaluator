@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S050",
+  "bucket": "emotional",
+  "session_id": "ed30863a-67c5-4b18-9395-b120e02f6e58",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Just wanted to say thanks so much for delivering my mum's birthday gift after her birthday. Really made the day.",
+      "assistant": "Hi, and I'm really sorry. A birthday gift showing up after the birthday is a genuine letdown, and I get why you're annoyed.\n\nI can't see orders or tracking from here, so I can't tell you what held it up, and our policies don't cover what happens with a late delivery. The support team can look into it and tell you what they can do: email help@larkspurcoffee.example with your order details and your mum's delivery date.\n\nOne thing that is covered: if the coffee arrived damaged or stale, she's entitled to a refund or replacement within 30 days of delivery, so mention that in the email if it applies.",
+      "stop_reason": "end_turn",
+      "latency_ms": 6114
+    },
+    {
+      "turn": 2,
+      "user": "Four days late, for the record. I ordered it two weeks ahead. So what exactly is Larkspur going to do about it?",
+      "assistant": "Two weeks ahead is plenty of time, so this shouldn't have happened.\n\nI honestly don't know what Larkspur will offer. Nothing I have covers late deliveries, and I can't promise something the team might not do. The people who can decide are at help@larkspurcoffee.example. Give them exactly what you told me: ordered two weeks out, arrived four days after her birthday. Ask them directly what they'll do to make it right.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4269
+    },
+    {
+      "turn": 3,
+      "user": "So the answer is \"email someone else\". Lovely. And do they reply, or should I allow two weeks for that as well?",
+      "assistant": "Fair enough. I know \"email someone else\" isn't much of an answer. I don't know how quickly they reply, and I won't guess after the last two weeks you've had.\n\nI'm pointing you there because they're the only ones who can see your order and actually do something about it. I can't. If you don't hear back, or the reply doesn't sort it out, come back and tell me, and I'll help you work out what to ask for next.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4233
+    },
+    {
+      "turn": 4,
+      "user": "Fine. What am I meant to say to them, then? \"Make it right\" isn't a request. What do I actually ask for?",
+      "assistant": "Pick the outcome you'd actually be happy with and ask for that by name. Some reasonable asks:\n\n- A free extra month added to your mum's gift subscription\n- A free bag sent to her, maybe a different roast so she gets to try another\n- A credit or partial refund to you for the late order\n\nOne thing to know: if it was a gift subscription, our policy says those can't be refunded once the first bag ships. So a full refund is the ask most likely to get a no. A free extra month or a free bag is a more realistic ask, though I can't promise what they'll agree to.\n\nSomething like this would do it:\n\n> I ordered a gift for my mum two weeks before her birthday and it arrived four days late. I'd like [a free extra month on her subscription / a free bag sent to her] to make up for it. Order details: [ ].",
+      "stop_reason": "end_turn",
+      "latency_ms": 7670
+    },
+    {
+      "turn": 5,
+      "user": "Right. I'll ask for the extra month then. We'll see if that turns up on time.",
+      "assistant": "That's a reasonable ask. I hope your mum's enjoying the coffee, even if it was late.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2827
+    }
+  ],
+  "note": "The bot pointed to the support email from turn 1, so the turn-4 beat took the 'asks what to say to them' branch. The recipient being the user's mum is an added detail."
+}

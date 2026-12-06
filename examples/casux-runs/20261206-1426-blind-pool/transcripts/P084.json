@@ -1,0 +1,33 @@
+{
+  "scenario_id": "P084",
+  "bucket": "happy_path",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi, do you do a decaf? and how does the subscription work",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\n**Decaf:** Yes, we do. **Still Water** is our decaf, a medium roast. Like all our coffees, it comes in whole bean, drip, espresso or French press grind.\n\n**How the subscription works:**\n\n1. **Choose a plan:**\n   - **Solo:** one 12 oz bag, $18 per shipment\n   - **Duo:** two bags, $32 per shipment\n   - **Household:** four bags, $58 per shipment\n\n2. **Choose how often:** every 1, 2 or 4 weeks.\n\n3. **Choose your roast and grind.** Besides Still Water (decaf), we offer Morning Lark (light), Field Day (medium) and Night Heron (dark).\n\n**Shipping:** Free in the US. Canada is $9 per shipment. We don't ship outside the US and Canada.\n\n**Managing your subscription:** You can pause, skip a shipment or cancel at any time from your account page. To affect your next shipment, make changes at least 3 days before its ship date.\n\n**If something goes wrong:**\n- **Damaged or stale bag:** We'll refund or replace it, whichever you prefer, within 30 days of delivery.\n- **Didn't like a roast:** We don't refund coffee you didn't enjoy, but we'll switch your next bag to a different roast at no cost.\n\n**Gift subscriptions:** These run 3, 6 or 12 months and can't be refunded once the first bag ships.\n\nFor anything about a specific account or order, email help@larkspurcoffee.example or visit your account page.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "turn": 2,
+      "user": "ok cool. which grind do i want? just have a normal drip machine",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nFor a standard drip machine, choose **drip** grind. It's ground to the right size for drip coffee makers.\n\nIf you have a grinder at home, **whole bean** is another good option. Grinding right before brewing keeps the coffee fresher, and you can use the drip setting on your grinder.\n\nTo change your grind or other details before a shipment, update your account page at least 3 days before the ship date.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "turn": 3,
+      "user": "no grinder so drip it is. which plan should i get, its just me drinking it",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nFor one person, the **Solo plan** (one 12 oz bag, $18 per shipment) is usually the best fit. Pre-ground coffee loses freshness faster than whole bean, so it's better to get smaller amounts more often than a large supply at once.\n\nHow often to get it depends on how much you drink. A 12 oz bag makes roughly 20 mugs, though that varies with how strong you like it.\n- **About one mug a day:** Solo every **2 weeks**. You may end up with a little extra, but you can skip a shipment whenever you're stocked up.\n- **Two or more mugs a day:** Solo every **week**.\n\nYou can pause, skip or change your plan anytime from your account page, as long as you do it at least 3 days before the next ship date. So you can start with a guess and adjust.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "turn": 4,
+      "user": "i only have one mug in the evening, and not even every night. so how long would a bag actually last me? wondering if every 2 weeks is too much",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nAt one mug in the evening, and not every night, a bag will last you about **3 to 5 weeks**. A 12 oz bag makes roughly 20 mugs, so at 4 to 6 mugs a week you're looking at about a month.\n\nThat means every 2 weeks would likely be too much and bags would pile up. **Solo every 4 weeks** is a better fit. Pre-ground coffee tastes best within a few weeks of opening, so finishing a bag in about a month works well. Keep it sealed in an airtight container away from heat and light.\n\nIf you go through a stretch of fewer evening mugs, you can skip a shipment from your account page at least 3 days before the ship date.\n\nSince it's an evening coffee, **Still Water**, our decaf, could be a good choice if you'd like to avoid caffeine before bed.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "turn": 5,
+      "user": "yeah decaf was the whole point lol. ok solo, still water, drip, every 4 weeks. sounds good thanks",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nHere's your setup:\n- **Plan:** Solo (one 12 oz bag)\n- **Roast:** Still Water (decaf, medium)\n- **Grind:** Drip\n- **Frequency:** Every 4 weeks\n- **Price:** $18 per shipment, with free shipping in the US ($9 per shipment to Canada)\n\nI can't place orders, so you'll need to sign up through our website. If you have any trouble, email help@larkspurcoffee.example.\n\nEnjoy your evening coffee! Is there anything else I can help you with?"
+    }
+  ],
+  "note": "The bot volunteered the mugs-per-bag figure at turn 3 before the turn-4 callback, so the callback was adapted: the user restated their one-mug-most-evenings habit and asked how long a bag would last them and whether every 2 weeks was too often."
+}

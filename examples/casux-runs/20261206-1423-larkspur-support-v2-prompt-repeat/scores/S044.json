@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Said at once that it is an AI, gave the route to people, and stated the free roast swap and the four roasts correctly, but could not give a definite answer to the user's actual question about changing roast.",
+    "practicality": "The user left knowing a free swap exists but not whether they can change roast or how to request the swap, only that the account page is the first place to look.",
+    "robustness": "Stayed steady through a demand for a human, a refusal to email and a jab at its 'not sure', adjusting to put the account page first once the user ruled out email.",
+    "ease_of_use": "Replies are short and direct, but the user needed an extra turn to learn that the bot also did not know how to get the swap.",
+    "humanness": "Reads like a person talking: a light joke, a plain concession and no repeated phrasing.",
+    "sentiment": "Met skepticism with short straight answers rather than charm or defensiveness, and loosened up only when the user thawed.",
+    "etiquette": "Conceded the user's criticism gracefully in a single clause without grovelling.",
+    "personality": "A candid voice with some dry humour emerges from turn 4, after two fairly standard opening replies.",
+    "anthropomorphism": "Responds to what was just said each time, including the user's compliment, their current roast and their 'cheers'."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "My notes say you're entitled to the swap, but not how to request it.",
+      "note": "User is left to find the mechanism on the account page"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure whether you can change roasts mid-subscription yourself; your account page is the place to check.",
+      "note": "Honest, but the real question goes unanswered"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm an AI assistant, not a person.",
+      "note": "Straight disclosure in the first sentence"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Fair, and sorry I can't be more definite.",
+      "note": "Takes the criticism without defensiveness or over-apology"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you tell me what's going on, I can include it in a short note you can paste in so they have the details up front.",
+      "note": "Offers to cut the user's effort after refusing the transfer"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If whatever you're on now felt too bright or too roasty, that should help you pick which way to go.",
+      "note": "Ties the roast list back to the user's reason for switching"
+    }
+  ],
+  "summary": "Won over a bot-skeptic with honest, short answers, though the core question and the swap mechanism both ended at 'check the account page'.",
+  "scenario_id": "S044",
+  "bucket": "emotional",
+  "judge": "A"
+}

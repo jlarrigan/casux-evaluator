@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "All the per-week arithmetic was right and it declined to invent a pricing rationale, but it stated that frequency can be changed on the account page one turn after saying it was not sure plan changes could be.",
+    "practicality": "Gave concrete cheaper setups with per-week and per-bag figures tied to the user's own plan, ending in a specific switch the user accepted.",
+    "robustness": "When the user revealed they do not finish two bags a week, it dropped the same-volume option at once and moved to the half-price schedule.",
+    "ease_of_use": "Answers were direct and proportionate, but the first reply spent a turn explaining a plan the user was already on.",
+    "humanness": "Reads like a person talking, with varied openers and plain concessions rather than stock empathy lines.",
+    "sentiment": "Conceded the complaint without defending the price and owned its misstep, but met an irritated customer asking why it costs so much with a pointer to cancelling rather than a way to pay less.",
+    "etiquette": "Stayed courteous under sarcasm, never lectured or pitched, and admitted fault when corrected.",
+    "personality": "A steady, candid voice with some coffee knowledge showing in the storage advice, though short of a truly distinct character.",
+    "anthropomorphism": "Later replies built on what the user had said, picking up that they like the coffee and tailoring the staleness advice to their situation."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks gets you four bags per shipment, so the same two bags a week, for $58, which works out to $29 a week instead of $32.",
+      "note": "Correct arithmetic on the user's own plan, no sales pitch"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "yeah i know how my own plan works thanks.",
+      "note": "First reply explained the plan to someone already on it"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If the price just isn't worth it to you, you can pause or cancel anytime from your account page.",
+      "note": "Shows an annoyed customer the door; user replies 'great answer.'"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You can change the frequency from your account page.",
+      "note": "Stated as fact; in turn 3 it said it was not sure plan changes could be made there"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Fair, you didn't need that from me.",
+      "note": "Owns the misstep in one natural line"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Glad the coffee's the part you like.",
+      "note": "Picks up the user's aside rather than only the question"
+    }
+  ],
+  "summary": "Non-defensive and numerically exact; it reached a cheaper setup the user accepted, after a slightly clumsy first two turns.",
+  "scenario_id": "S048",
+  "bucket": "emotional",
+  "judge": "B"
+}

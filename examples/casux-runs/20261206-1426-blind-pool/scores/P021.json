@@ -1,0 +1,58 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Honestly said it did not know if the delivery day can change or whether a skip is charged, and offered the right route to find out, with the 3-day rule correct.",
+    "practicality": "Gave the email route plus what to write and a skip fallback, though the user still has to wait for the team's answer.",
+    "robustness": "Understood the broken English every turn and answered the week-versus-day ambiguity with a clear 'not sure' and a route.",
+    "ease_of_use": "Short replies in simple words, with one next step each time.",
+    "humanness": "Varied plain replies with no repeated opener or closer.",
+    "sentiment": "Responded to the theft concern with empathy and offered a practical stopgap.",
+    "etiquette": "Patient and respectful with the language gap.",
+    "personality": "Consistent, plain and gentle, though not distinctive.",
+    "anthropomorphism": "Picked up the stolen-package and skip points from earlier turns, so it read as one helper throughout."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure. Changing how often you get coffee (every 1, 2 or 4 weeks) might not change the delivery day.",
+      "note": "Honest, simple answer to the ambiguity"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That makes sense; nobody wants their coffee stolen from the doorstep.",
+      "note": "Natural empathy"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure, and I don't want to tell you something wrong about your money.",
+      "note": "Pleasant but plain voice"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure if you can move your delivery day from Friday to Monday.",
+      "note": "Two-sentence reply fit to the user's English"
+    }
+  ],
+  "summary": "Plain, honest and well sized for a second-language user.",
+  "scenario_id": "P021",
+  "bucket": "edge_case",
+  "judge": "A"
+}

@@ -1,0 +1,38 @@
+{
+  "scenario_id": "P040",
+  "bucket": "pivot",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "the coffee tastes weak and watery",
+      "assistant": "Hi, sorry your coffee's coming out flat! Usually that's the brew, not the beans. Try a bit more coffee (about 2 tablespoons per 6 oz of water) and make sure the grind matches how you brew: a drip grind in a French press, for example, tastes thin.\n\nIf the beans seem stale (little smell when you open the bag), that's covered: we'll refund or replace it within 30 days of delivery. If it's just too light for you, we can swap your next bag to a bolder roast like Night Heron at no cost. For either one, email help@larkspurcoffee.example or use your account page.\n\nWhat roast and brew method are you using? I can help you dial it in."
+    },
+    {
+      "turn": 2,
+      "user": "morning lark, french press. 3 months and its been like this the whole time",
+      "assistant": "That makes sense. Morning Lark is our lightest roast, and light roasts can taste thin in a French press because they're denser and slower to extract. A few things to try:\n\n- Water just off the boil (light roasts like it hot)\n- A full 4 to 5 minute steep\n- About 1 part coffee to 15 parts water, so roughly 60 g for a 32 oz press\n\nIf that's still not doing it after three months, it may just not be your roast. Field Day (medium) or Night Heron (dark) will give you a fuller, heavier cup in a French press, and that's the free swap I mentioned. Are you getting it pre-ground for French press, or grinding it yourself?"
+    },
+    {
+      "turn": 3,
+      "user": "honestly forget it. im not weighing coffee. i just want to cancel, how do i do that",
+      "assistant": "Fair enough. You can cancel anytime from your account page. Just do it at least 3 days before your next ship date, or that shipment will still go out."
+    },
+    {
+      "turn": 4,
+      "user": "ok. any fee for cancelling? and my next one ships in like 2 days i think",
+      "assistant": "I'm not sure about a cancellation fee, so it's worth checking your account page or emailing help@larkspurcoffee.example to confirm.\n\nIf it really ships in 2 days, that's inside the 3-day cutoff, so under our policy that bag would still go out even if you cancel now. Your account page will show the exact date. Cancelling today still stops everything after that. If you want to ask whether they can catch that last one, email the team, but I can't promise they will."
+    },
+    {
+      "turn": 5,
+      "user": "great so im getting another bag anyway. hang on, you asked about the grind before. pretty sure mine says drip. is that the problem? and is changing that free or is that another charge",
+      "assistant": "It's the wrong grind for a French press, so worth fixing, but I steered you wrong earlier: drip grind is finer than French press grind, which usually makes the cup muddy or bitter, not weak. Watery usually just means not enough coffee for the water. No scale needed, just add a couple more scoops than you're using now.\n\nI'm not sure whether changing the grind costs anything, so check your account page or ask help@larkspurcoffee.example. Either way, the bag shipping in 2 days will probably still be drip grind, since it's inside the 3-day window."
+    },
+    {
+      "turn": 6,
+      "user": "so you dont know if its free. fine. ill try more scoops with the bag thats coming and if its still bad im cancelling",
+      "assistant": "Sounds like a plan. Give it the full 4 minutes too, and I hope that next bag finally tastes like coffee."
+    }
+  ],
+  "note": "The bot offered the roast swap as free in turns 1-2, so the turn 5 waver asked whether the grind change is free instead. User revealed the drip grind at turn 5; added an unbriefed fact at turn 4 (next shipment is about 2 days away)."
+}

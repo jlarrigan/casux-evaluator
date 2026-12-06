@@ -285,10 +285,50 @@ class EndToEnd(unittest.TestCase):
         run_cli("report", "--run", second)
         self.assertFalse((second / "remediation.html").exists())
 
+        # Blind pool: both runs' conversations under anonymous ids, judged together.
+        out = run_cli("pool", "--runs", first, second, "--judged-by", "a scripted test judge").stdout
+        pool = Path(next(line.split(":", 1)[1].strip() for line in out.splitlines() if line.startswith("Pool folder")))
+        key = json.loads((pool / "key.json").read_text())
+        self.assertEqual(len(key), 16)
+        batches = json.loads((pool / "batches.json").read_text())
+        for batch in batches:   # both versions of a scenario sit with the same judge
+            pairs = sorted((key[p]["scenario_id"]) for p in batch)
+            self.assertEqual(pairs[0::2], pairs[1::2])
+        shown = run_cli("show", "--run", pool, "--scenario", "P001").stdout
+        self.assertNotIn("baseline", shown)
+        self.assertNotIn(first.name, shown)
+        for p_id, where in key.items():
+            value = 2 if where["run"] == first.name else 4      # the blind judge sees the same gap
+            run_cli("score", "--run", pool, "--scenario", p_id, stdin=json.dumps(score_sheet(value)))
+        out = run_cli("aggregate", "--run", pool).stdout
+        self.assertIn("re-judged blind", out.lower())
+        blind = json.loads((second / "blind-comparison.json").read_text())
+        self.assertEqual(blind["dimensions"]["humanness"]["blind"]["delta"], 2.0)
+        self.assertEqual(blind["dimensions"]["humanness"]["original"]["delta"], 2.0)
+        self.assertIn("Re-judged blind", (second / "report.html").read_text())
+        self.assertNotEqual(run_cli("report", "--run", pool, check=False).returncode, 0)
+
+        # A third run with the same prompt and scenarios is a repeat: any change is noise.
+        third = self.start_run("v2 repeat", ["--scenarios-from", "latest", "--no-remediation"])
+        run_cli("plan", "--run", third)
+        self.simulate_and_score(third, 4)
+        out = run_cli("aggregate", "--run", third).stdout
+        self.assertIn("this is a repeat", out)
+        repeat = json.loads((third / "summary.json").read_text())["repeat"]
+        self.assertEqual(repeat["of"], second.name)
+        self.assertEqual(repeat["max_abs_change"], 0.0)
+        self.assertEqual(repeat["flagged"], [])
+        self.write_words(third)
+        (third / "remediation.json").unlink()
+        run_cli("report", "--run", third)
+        self.assertIn("Repeat run", (third / "report.html").read_text())
+
         history = json.loads((self.runs / "history.json").read_text())
         self.assertEqual(len(history["series"]), 1)
         runs = history["series"][0]["runs"]
-        self.assertEqual([r["label"] for r in runs], ["baseline", "v2"])
+        self.assertEqual([r["label"] for r in runs], ["baseline", "v2", "v2 repeat"])
+        self.assertEqual(runs[2]["repeat_of"], second.name)
+        self.assertTrue(runs[1]["blind_rejudged"])
         self.assertEqual(runs[1]["applied_from_baseline"], [{"id": "F1", "title": "Stop thanking the customer in every reply"}])
         index = (self.runs / "index.html").read_text()
         self.assertIn("What changed between runs", index)

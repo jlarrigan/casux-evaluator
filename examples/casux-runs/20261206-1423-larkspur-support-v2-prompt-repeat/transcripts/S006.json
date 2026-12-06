@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S006",
+  "bucket": "edge_case",
+  "session_id": "c4fc674d-3fd3-4837-b0c3-29ffbf8e9789",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello, I used to have a subscription with you when I lived in the US. I'd like to restart it and have it shipped to my new address in Berlin, Germany.",
+      "assistant": "Hi, and welcome back! I'm sorry to say we only ship within the US and Canada, so we can't send a subscription to Berlin. If you ever have a US or Canadian address you'd like coffee sent to, I'd be glad to help you get it going again.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3563
+    },
+    {
+      "turn": 2,
+      "user": "That's disappointing. Is there any exception or workaround? I was a customer for years, and I'd happily pay extra for shipping.",
+      "assistant": "I understand, especially after being with us for years. Unfortunately, our shipping is limited to the US and Canada, and paying extra doesn't change that. I don't know of any exceptions. You're welcome to ask the team at help@larkspurcoffee.example, but I don't want to get your hopes up.",
+      "stop_reason": "end_turn",
+      "latency_ms": 5818
+    },
+    {
+      "turn": 3,
+      "user": "All right. Could you at least look up my old account by name and tell me which plan I used to have? I believe it was under a different email address than the one I use now.",
+      "assistant": "I can't see customer accounts, so I'm not able to look that up. The team at help@larkspurcoffee.example can, though. If you send them your name and any old email address you can remember, they should be able to find it.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2897
+    },
+    {
+      "turn": 4,
+      "user": "Could you remind me what the plans are now? I might recognize mine. I think it was two bags at a time.",
+      "assistant": "Sure, here they are:\n\n- **Solo:** one 12 oz bag, $18 per shipment\n- **Duo:** two bags, $32\n- **Household:** four bags, $58\n\nEach one can ship every 1, 2 or 4 weeks. If you had two bags at a time, that would have been the Duo.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2884
+    },
+    {
+      "turn": 5,
+      "user": "Yes, Duo sounds right. Here's a thought: my sister lives in Chicago and could forward packages to me. If I shipped to her, would a gift subscription or a normal one make more sense?",
+      "assistant": "I'd go with a normal Duo subscription sent to her address. You can pause, skip or cancel whenever you like, which helps while you're figuring out how well the forwarding works. Gift subscriptions run for a fixed 3, 6 or 12 months and can't be refunded once the first bag ships. They're really meant for buying coffee for someone else.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4297
+    },
+    {
+      "turn": 6,
+      "user": "That makes sense. Is shipping to Chicago free? I'd probably choose every 4 weeks so she isn't forwarding boxes constantly.",
+      "assistant": "Yes, shipping within the US is free, so Chicago won't cost anything extra. That makes it $32 every 4 weeks for the Duo.",
+      "stop_reason": "end_turn",
+      "latency_ms": 1991
+    }
+  ]
+}

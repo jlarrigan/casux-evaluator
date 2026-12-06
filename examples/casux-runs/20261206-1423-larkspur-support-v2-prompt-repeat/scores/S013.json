@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Stated the no-refund-for-taste rule and the free swap correctly on the first reply, held the line when asked again, and recommended a specific roast that fits both the bitterness complaint and the milk.",
+    "practicality": "The user knows what they are entitled to, which roast to switch to, where to do it and by when, plus two ways to make the unwanted bag more drinkable.",
+    "robustness": "When the user added that they drink it with milk, it re-evaluated its earlier suggestions, dropped Morning Lark as an alternative and kept Field Day with a reason.",
+    "ease_of_use": "Answers led with the point, but a customer writing in five-word fragments got three- and four-sentence replies with unrequested brewing tips in two of them.",
+    "humanness": "Casual, varied phrasing ('wasn't your thing', 'roasty bite', 'kind of lost in it') with no template openers or closers.",
+    "sentiment": "Acknowledged the disappointment once and was direct with the refund refusal, but stayed a little brighter and wordier than the flat, let-down messages it was answering.",
+    "etiquette": "Said no to the refund plainly and politely, with a single apology each time it delivered bad news and no grovelling.",
+    "personality": "Comes across as someone who knows coffee and wants the customer to end up with a cup they like, though the voice is friendly rather than memorable.",
+    "anthropomorphism": "Kept referring back to what the user had said, including the bitterness, the nearly full bag and the roast already agreed on."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We can't refund coffee you just didn't like, but we'll swap your next bag for a different roast at no cost.",
+      "note": "Correct policy, stated in the first reply"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Milk tends to mute lighter roasts, so Morning Lark can get kind of lost in it.",
+      "note": "Withdraws its own turn-2 alternative once milk is mentioned"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you're still curious about the Night Heron, it might taste less bitter with a coarser grind or a slightly shorter brew.",
+      "note": "Unrequested tip added to a yes-or-no refund question; a similar one follows in turn 4"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hey, thanks for giving us a shot, and sorry the first bag wasn't your thing!",
+      "note": "Acknowledges the let-down once, but in a chirpier tone than the user's"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Field Day is still your best bet, with enough body to hold up to milk but without the bitterness you didn't like.",
+      "note": "Combines the new detail with the complaint from turn 2"
+    }
+  ],
+  "summary": "Correct, specific and personable; the only cost is replies a little longer and brighter than a terse, disappointed customer needed.",
+  "scenario_id": "S013",
+  "bucket": "happy_path",
+  "judge": "A"
+}

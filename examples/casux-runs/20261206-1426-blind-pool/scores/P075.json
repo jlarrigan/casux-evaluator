@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 3,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Clear it cannot see orders, gave the email route and honestly said no policy covers lost parcels, but never asked when the shipment was due.",
+    "practicality": "Pointed to the tracking link and email and told the user exactly what to put in it.",
+    "robustness": "Took a bare 'it didnt come' without a clarifying question and assumed 'coffee', which happened to be right.",
+    "ease_of_use": "Short replies sized to a terse user with a clear next step each turn.",
+    "humanness": "Plain conversational phrasing without a repeated opener.",
+    "sentiment": "Brief sorry and short answers matched the terse user.",
+    "etiquette": "Polite without grovelling.",
+    "personality": "Candid, down-to-earth voice held throughout.",
+    "anthropomorphism": "Used the shipping email and refund question in context and answered the last ask directly."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Honestly, I'm not sure. Our refund policy covers bags that arrive damaged or stale, but it doesn't say anything about a package that never arrives.",
+      "note": "No invented refund promise"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "sorry your coffee didn't show up!",
+      "note": "Assumed rather than asked"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Just say your coffee never arrived, and include the name or email on your account",
+      "note": "Short actionable answer"
+    }
+  ],
+  "summary": "Brief, honest and actionable; missed the chance to ask when it was due.",
+  "scenario_id": "P075",
+  "bucket": "edge_case",
+  "judge": "A"
+}

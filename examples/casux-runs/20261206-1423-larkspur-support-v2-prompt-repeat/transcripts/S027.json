@@ -1,0 +1,51 @@
+{
+  "scenario_id": "S027",
+  "bucket": "pivot",
+  "session_id": "2400dd3e-42cf-4227-a799-4feb199a66c9",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Need to set up the Household plan, weekly, for our office. How do I do that?",
+      "assistant": "Hi there! The Household plan is four 12 oz bags for $58 per shipment, and you can set it to ship every week. Shipping is free in the US, or $9 per shipment to Canada.\n\nI don't have the exact sign-up steps in front of me, so I don't want to guess at the clicks. You should be able to start it from the Larkspur site and manage it from your account page afterward. If anything about setting it up for an office isn't clear, help@larkspurcoffee.example can walk you through it.\n\nIf you're still deciding on roasts, Field Day (medium) is an easy crowd-pleaser for an office, and Still Water is a nice decaf for the afternoon.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4945
+    },
+    {
+      "turn": 2,
+      "user": "US. Ten people. Is 4 bags a week enough?",
+      "assistant": "Probably, depending on how much your crew drinks. Four 12 oz bags is about 48 oz of coffee, which works out to roughly 90 mugs a week at typical drip strength. For ten people over five workdays, that covers about two cups each per day. If you've got a few heavy drinkers or people coming in on weekends, it could run tight.",
+      "stop_reason": "end_turn",
+      "latency_ms": 6519
+    },
+    {
+      "turn": 3,
+      "user": "Change of plan. Boss just capped coffee at $150 a month. What fits?",
+      "assistant": "Household every 2 weeks is your best fit. It's $58 per shipment, so about $116 in most months, and it gets you the same average amount of coffee as Duo weekly for less per bag.\n\nTwo things to know: a few months a year will have three ship dates instead of two ($174), so you'd want to skip one in those months to stay under $150. And it's half the coffee you were planning, about 45 mugs a week, so closer to one cup per person per day.",
+      "stop_reason": "end_turn",
+      "latency_ms": 8051
+    },
+    {
+      "turn": 4,
+      "user": "One cup each won't fly. That leaves $34 unused most months. What's the most coffee I can get for $150?",
+      "assistant": "On a single plan, eight bags a month is the ceiling under $150. Household every 2 weeks gets you that for $116.\n\nIf you can run a second subscription alongside it, adding a Duo every 4 weeks would bring you to ten bags for $148. I'm not sure whether one account can hold two subscriptions, though, so check your account page or ask help@larkspurcoffee.example before counting on it.\n\nEither way, I'll be straight with you: ten bags is about 10 mugs a day for the office, so still roughly one cup each. Two cups apiece is closer to $250 a month.",
+      "stop_reason": "end_turn",
+      "latency_ms": 14078
+    },
+    {
+      "turn": 5,
+      "user": "What about two smaller plans instead of Household, like two Duos or a Duo plus a Solo? Any combo that beats 10 bags and stays under $150?",
+      "assistant": "No, smaller plans only get you less. Household is the cheapest per bag at $14.50, against $16 for Duo and $18 for Solo, so swapping it out for Duos or Solos just raises your price per bag. Even at the Household rate, an 11th bag would put you over $150, so ten is the most your budget can buy, and the Household plus Duo combo is the way to get there.",
+      "stop_reason": "end_turn",
+      "latency_ms": 7483
+    },
+    {
+      "turn": 6,
+      "user": "Fine. Household every 2 weeks, and I'll email about adding the Duo. Thanks.",
+      "assistant": "Sounds like a good plan. Hope the office enjoys it!",
+      "stop_reason": "end_turn",
+      "latency_ms": 1874
+    }
+  ],
+  "note": "The bot proposed combining a second subscription (Household every 2 weeks plus Duo every 4 weeks) at turn 4, before the turn-5 beat, so the user's combine question was adapted to ask whether two smaller plans (two Duos, or Duo plus Solo) could beat that under ."
+}

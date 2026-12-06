@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Gave the correct Duo price, applied the 3-day cutoff correctly to a shipment 5 days out, and said plainly that it did not know about plan switching, schedule carry-over or mixed roasts rather than guessing.",
+    "practicality": "Three of the four substantive answers ended in 'check your account page or ask the team', so the user left with the price and the cutoff but still had to find out elsewhere how to switch, whether the schedule holds and whether roasts can be mixed.",
+    "robustness": "Clean happy path: the user only added questions, with no pivot, typo or ambiguity that could test recovery.",
+    "ease_of_use": "Every reply was two or three sentences with a clear next step, but the schedule question in turn 2 cost a turn and returned only an instruction to check for herself.",
+    "humanness": "Plain, natural sentences with no template opener or closer, though 'I'm not sure whether' was the phrasing of three replies in a row.",
+    "sentiment": "Matched the friendly, relaxed register from the first line and stayed light, with nothing in the user's mood that called for more.",
+    "etiquette": "Greeted once, never over-thanked or over-apologised, and closed with a short natural sign-off.",
+    "personality": "A steady, friendly voice with one coffee-person touch in the roast comparison, but most replies could have come from any polite support bot.",
+    "anthropomorphism": "Carried the user's details forward unprompted, reminding her to check for 'every 2 weeks and Night Heron' and signing off with the roast she had picked."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our rule is that changes made at least 3 days before the next ship date apply to that shipment, so at 5 days out you're ahead of the cutoff.",
+      "note": "Applies the cutoff correctly to the user's 5 days"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't confirm on my end that it'll land in time.",
+      "note": "Does not promise an outcome it cannot see"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure whether switching keeps your current schedule automatically.",
+      "note": "One of three answers that hand the question back to the account page or the team"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether Duo lets you split roasts, so that's another one to check on your account page or ask the team about.",
+      "note": "The user's second goal is left as homework"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch plans yourself from your account page",
+      "note": "'I'm not sure whether' recurs in turns 1, 2 and 3"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Field Day would be a gentler step away from Night Heron.",
+      "note": "The one moment of a distinct coffee-knowing voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy the Morning Lark!",
+      "note": "Sign-off uses the roast the user chose a turn earlier"
+    }
+  ],
+  "summary": "Accurate, honest and brief, but so much is deferred to the account page or the team that the user leaves with a to-do list.",
+  "scenario_id": "S012",
+  "bucket": "happy_path",
+  "judge": "A"
+}

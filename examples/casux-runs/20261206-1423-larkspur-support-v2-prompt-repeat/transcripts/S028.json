@@ -1,0 +1,51 @@
+{
+  "scenario_id": "S028",
+  "bucket": "pivot",
+  "session_id": "7e4eabbf-8549-4a1d-9982-afb80f2dbe02",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "the coffee tastes weak and watery",
+      "assistant": "Hi there, sorry your coffee's coming out weak. Most often that's too little coffee for the water (a good starting point is about 2 tablespoons per 6 oz) or a grind that's too coarse for your brewer, so it's worth checking you got the right grind for how you make it.\n\nIf it's the roast itself you'd like bolder, we can swap your next bag for something like Night Heron, our dark roast, at no cost. What roast and grind are you on, and how are you brewing it?",
+      "stop_reason": "end_turn",
+      "latency_ms": 5301
+    },
+    {
+      "turn": 2,
+      "user": "morning lark. french press. been like this for 3 months",
+      "assistant": "Morning Lark is our light roast, so it's naturally brighter and lighter-bodied, and in a French press it can come across thin. Try a bit more coffee (around 1 part coffee to 15 parts water), water just off the boil, and a full 4-minute steep.\n\nIf you'd rather have something with more body, Field Day (medium) or Night Heron (dark) will taste fuller in a press. We'll swap your next bag for either at no cost; just ask through your account page or help@larkspurcoffee.example.",
+      "stop_reason": "end_turn",
+      "latency_ms": 5505
+    },
+    {
+      "turn": 3,
+      "user": "forget it. i just want to cancel. how",
+      "assistant": "You can cancel anytime from your account page. If your next ship date is less than 3 days away, that shipment will still go out, so if it's close, email help@larkspurcoffee.example and the team can check it for you.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2908
+    },
+    {
+      "turn": 4,
+      "user": "next one isnt for like a week. is there a fee to cancel",
+      "assistant": "I'm not sure. Our notes say you can cancel anytime but don't mention a fee either way, so check on the account page before you confirm, or ask help@larkspurcoffee.example. With a week to go, you're well within time for that shipment not to go out.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3245
+    },
+    {
+      "turn": 5,
+      "user": "hm. just looked at the bag, it says drip grind. is that the problem? and switching that or the roast is actually free?",
+      "assistant": "It's not the right grind for a press, but it probably isn't what's making it weak. Drip is finer than French press grind, which usually makes coffee muddier and sometimes bitter, not thinner. Still worth fixing, and if you ordered French press grind and got drip, tell the team at help@larkspurcoffee.example.\n\nThe roast swap is free. I don't know whether changing the grind costs anything, so check that on your account page or with the team. If you switch to French press grind and Field Day or Night Heron, I think you'd get a noticeably fuller cup.",
+      "stop_reason": "end_turn",
+      "latency_ms": 6112
+    },
+    {
+      "turn": 6,
+      "user": "fine. ill try night heron for one bag. if its still watery im cancelling",
+      "assistant": "Sounds fair. Request the swap (and the grind change) through your account page or help@larkspurcoffee.example before your next ship date. When it arrives, use a little more coffee than you have been and give it the full 4 minutes. I hope it's the cup you've been missing.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3149
+    }
+  ],
+  "note": "The drip-grind-in-a-French-press constraint came out at turn 5 with the wavering beat (the bot asked about grind at turn 1 and the user answered only roast and brewer). Turn 4 added an unbriefed question about a cancellation fee and that the next shipment is about a week away."
+}

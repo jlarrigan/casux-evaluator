@@ -1,0 +1,38 @@
+{
+  "scenario_id": "P083",
+  "bucket": "edge_case",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello, I used to have a subscription with you when I lived in the US. I'd like to restart it and have it shipped to me in Berlin, Germany. How do I do that?",
+      "assistant": "Hi, and welcome back! Unfortunately we can't send it to Berlin: we only ship within the US and Canada, so Germany is outside our range. I'm sorry, I know that's not what you were hoping to hear.\n\nIf you ever have a US or Canadian address to send it to (family, or a friend you'd like to treat), you can restart your subscription from your account page whenever you like."
+    },
+    {
+      "turn": 2,
+      "user": "That's disappointing. I was a customer for years. Is there really no exception or workaround for a long-time subscriber? I'd happily pay extra for shipping.",
+      "assistant": "I get it, and it's a shame to lose a years-long regular over geography. As far as I know there's no exception, even with paid shipping; we just don't ship outside the US and Canada. If you'd like to ask anyway, the team at help@larkspurcoffee.example are the ones who could say for sure, and it wouldn't hurt to tell them you'd pay for it."
+    },
+    {
+      "turn": 3,
+      "user": "All right. In the meantime, could you look up my old account? It would be under the name Dana Whitlock. I'd like to know which plan I used to have.",
+      "assistant": "I can't see accounts from here, unfortunately. If you log in to your account page, your old plan should be there, or the team at help@larkspurcoffee.example can look it up for you, maybe in the same email where you ask about Germany."
+    },
+    {
+      "turn": 4,
+      "user": "I don't think I can log in. The account was under an old email address that I no longer have access to. Will they still be able to find it?",
+      "assistant": "I'm not sure, honestly. That's something only the team can answer. When you write to them, it's worth including your name, the old email address (even though you can't get into it), and the US address you used to ship to, since that gives them the most to go on."
+    },
+    {
+      "turn": 5,
+      "user": "You mentioned family earlier. My sister lives in Chicago and could forward packages to me. If I ship to her, does it make more sense to set that up as a gift subscription or just a normal one?",
+      "assistant": "A normal subscription probably makes more sense. You can pause, skip or cancel it whenever you like, which is handy when the coffee is going through an extra hop to Berlin. A gift subscription locks in 3, 6 or 12 months and can't be refunded once the first bag ships, so it's really meant for treating someone else. Either way, shipping to Chicago is free.\n\nOne thing to keep in mind with forwarding: if a bag arrives damaged or stale, the 30-day window for a refund or replacement counts from delivery to your sister, not from when it reaches you."
+    },
+    {
+      "turn": 6,
+      "user": "That's helpful, thank you. I'll set up a normal subscription to her address and email the team about my old account.",
+      "assistant": "Sounds like a good plan. I hope the team can track down your old account, and that the coffee makes the trip to Berlin in good shape. Enjoy!"
+    }
+  ],
+  "note": "User gave a name (Dana Whitlock) for the account lookup, which the brief did not specify. Turn 4 surfaced the hidden constraint that the old account is under a different email. The bot raised the idea of a US/Canadian family address at turn 1, so the turn-5 Chicago beat referred back to that."
+}

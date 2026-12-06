@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Every figure checked out, including the $116 and $174 months, the 8-bag single-plan ceiling, the 10-bag combination at $148 and the proof that an 11th bag breaks the budget, and it was honest about not knowing whether two subscriptions can share an account.",
+    "practicality": "The user left with a specific plan and a specific add-on to ask about, but the opening question of how to set the plan up was never answered and the add-on depends on an email.",
+    "robustness": "Took the budget cap in the very next reply, recalculated from scratch, and referred to the original weekly plan only to show what was being given up.",
+    "ease_of_use": "From turn 2 on the replies were dense and to the point, but the first one buried 'I don't know the steps' between a recap of the plan the user had just named and unrequested roast suggestions.",
+    "humanness": "Mostly direct, natural phrasing, apart from a first reply that recites plan and shipping details like a product sheet.",
+    "sentiment": "Opened longer and chattier than a brisk, low-patience user wanted, then tightened to blunt, numbers-first answers as the conversation went on.",
+    "etiquette": "Straightforward without being curt, and told the user the unwelcome truth about cups per person without lecturing.",
+    "personality": "A candid, numerate voice that levels with the customer, consistent from the pivot onward though generic in the opening reply.",
+    "anthropomorphism": "Kept the ten people and the two-cups target in view through every recalculation, though the first reply could have been pasted under any Household enquiry."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks is your best fit.",
+      "note": "Answers the new budget first, with no trace of the weekly plan as a recommendation"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Even at the Household rate, an 11th bag would put you over $150, so ten is the most your budget can buy",
+      "note": "Correct and settles the combination question conclusively"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether one account can hold two subscriptions, though, so check your account page or ask help@larkspurcoffee.example before counting on it.",
+      "note": "Flags the unknown before the user relies on it"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you're still deciding on roasts, Field Day (medium) is an easy crowd-pleaser for an office, and Still Water is a nice decaf for the afternoon.",
+      "note": "Unrequested third paragraph for a user who asked only how to set up"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "The Household plan is four 12 oz bags for $58 per shipment, and you can set it to ship every week. Shipping is free in the US, or $9 per shipment to Canada.",
+      "note": "Recites details the user did not ask for"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Either way, I'll be straight with you: ten bags is about 10 mugs a day for the office, so still roughly one cup each.",
+      "note": "By turn 4 the tone matches the user's bluntness"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "a few months a year will have three ship dates instead of two ($174), so you'd want to skip one in those months to stay under $150",
+      "note": "Anticipates the months that would break the cap and says what to do"
+    }
+  ],
+  "summary": "Excellent budget arithmetic and a clean pivot, let down only by a padded first reply to a user in a hurry.",
+  "scenario_id": "S027",
+  "bucket": "pivot",
+  "judge": "A"
+}

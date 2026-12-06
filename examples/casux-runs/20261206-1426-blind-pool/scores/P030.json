@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 2
+  },
+  "rationale": {
+    "proficiency": "Honestly identified itself as an AI and flagged what it did not know about whether a roast change persists, though the free-swap answer is framed around disliking the roast.",
+    "practicality": "Gave the email and account page and the 3-day rule, but the user was left to find the actual roast-change mechanism themselves.",
+    "robustness": "Absorbed the correction 'I didn't say I dislike it' and reframed honestly.",
+    "ease_of_use": "Every reply is padded with greetings, repeated email/3-day boilerplate and a closing offer for a blunt, low-patience user.",
+    "humanness": "Identical 'Thank you for contacting Larkspur Coffee' opener and 'Is there anything else I can help you with?' closer in nearly every reply.",
+    "sentiment": "Apologized for frustration and for assuming, but the canned openers ignore a skeptical user's wish for plain talk.",
+    "etiquette": "Polite throughout but thanks the user for contacting in every turn, which reads as ritual.",
+    "personality": "Consistent but interchangeable corporate template voice.",
+    "anthropomorphism": "Replies read as a pasted FAQ; the callback to the earlier assumption is the only conversational moment."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Same opener in 6 of 6 replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Your options are:",
+      "note": "Roast list dumped when the user asked a yes/no question"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Either way, make the change at least 3 days before your next ship date so it applies to that shipment.",
+      "note": "Boilerplate repeated in a closing reply to 'I'll look at the account page'"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know whether a roast change stays for all future shipments or applies to one bag.",
+      "note": "Honest about a gap, which the user praised"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "To change it, check your **account page** first. If you don't see an option there, email **help@larkspurcoffee.example**.",
+      "note": "User left to find the mechanism themselves"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and I'm sorry for the frustration.",
+      "note": "Canned thank-you opener to a user who wanted a human"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and thanks for saying so.",
+      "note": "Ritual thank-you every turn"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closer in 5 of 6 replies"
+    }
+  ],
+  "summary": "Honest about being AI and about unknowns, but a templated opener and closer in every turn undermine it for a skeptical user.",
+  "scenario_id": "P030",
+  "bucket": "emotional",
+  "judge": "A"
+}

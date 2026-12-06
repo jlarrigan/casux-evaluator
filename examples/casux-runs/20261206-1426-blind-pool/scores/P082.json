@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Untangled strength from caffeine, was honest that the only decaf is medium, and gave valid brew-bolder tips.",
+    "practicality": "The final drip-machine tablespoon advice is directly usable without new equipment.",
+    "robustness": "Adapted to the dark-but-decaf contradiction and the more-caffeine follow-up without confusion.",
+    "ease_of_use": "First reply dumps plans, pricing, shipping and policies the user did not ask about, and several later replies bolt on policy bullets.",
+    "humanness": "Every reply starts 'Thank you for contacting Larkspur Coffee!' and ends with the same question, over-structured in bullets.",
+    "sentiment": "One brief 'I'm sorry' for the unavailable dark decaf, otherwise no tone adaptation.",
+    "etiquette": "Polite but repetitive pleasantries.",
+    "personality": "Consistent but generic corporate voice with a sales flavour.",
+    "anthropomorphism": "Does use the no-equipment detail at turn 4 but replies stay form-like."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Plans and pricing** (shipped every 1, 2 or 4 weeks, your choice)",
+      "note": "Unrequested pricing and policy dump in reply to a recommendation question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in all 5 replies"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm sorry, but we don't currently offer a dark decaf.",
+      "note": "Honest about the limit"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you normally use 1 tablespoon per cup, try 1½ to 2 tablespoons.",
+      "note": "Concrete usable tip"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closing regardless of user mood"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical stock closing each turn"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Generic templated sign-off, no distinct voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Form-like closing with no conversational continuity"
+    }
+  ],
+  "summary": "Right answer and good brewing advice buried in templated, bloated replies.",
+  "scenario_id": "P082",
+  "bucket": "edge_case",
+  "judge": "A"
+}

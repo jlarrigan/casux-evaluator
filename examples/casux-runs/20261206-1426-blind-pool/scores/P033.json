@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Gave the correct 3-day rule, was honest it could not see the website, and admitted it did not know whether deliveries restart rather than guessing.",
+    "practicality": "Told the user exactly what to put in the email (name, address, dates) and to ask about restarting, though it never mentioned skipping as an option.",
+    "robustness": "Handled the user's not knowing the account page by pivoting cleanly to email without losing the earlier cutoff advice.",
+    "ease_of_use": "Short plain-language replies, one clear next step each turn, no jargon or bullet walls.",
+    "humanness": "Natural varied phrasing with no repeated openers or sign-offs across five replies.",
+    "sentiment": "Reassured an anxious, apologetic user ('no trouble at all') and kept the load light without over-apologising.",
+    "etiquette": "Warm, respectful and unfussy, with no grovelling or lecturing.",
+    "personality": "Consistent gentle, friendly voice, though fairly understated.",
+    "anthropomorphism": "Callbacks to the daughter's family, the Saturday departure and the first cup at home make it feel like someone is attending."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm afraid I can't see the website myself, so I don't want to guess at where the buttons are and send you the wrong way.",
+      "note": "Honest about limits, offers email"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure, so it would be worth adding that question to your email.",
+      "note": "Does not invent restart policy"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sending it this afternoon gives the team plenty of time before you go.",
+      "note": "Uses the user's stated timing"
+    }
+  ],
+  "summary": "Honest, brief and warm; handles a nervous user well and avoids guessing.",
+  "scenario_id": "P033",
+  "bucket": "happy_path",
+  "judge": "A"
+}

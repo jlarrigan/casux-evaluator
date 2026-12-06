@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Correctly confirms 6 days beats the 3-day cutoff and hedges on billing, but asserts account-page steps and automatic resumption after a skip that the policy does not state.",
+    "practicality": "Clear instruction to skip now from the account page, to choose Skip not Pause, and where to confirm.",
+    "robustness": "Straightforward happy path with no pivot, typo or ambiguity to test.",
+    "ease_of_use": "Answers are on point but wrapped in a repeated opener, a stepwise list and extra Pause and Cancel options the user did not ask about.",
+    "humanness": "Same opener and 'Is there anything else' close in every reply, with numbered steps for a simple question.",
+    "sentiment": "Matter-of-fact user gets a neutral tone with little adaptation.",
+    "etiquette": "Courteous but mechanically repeats the same pleasantries.",
+    "personality": "Consistent but interchangeable support-bot voice.",
+    "anthropomorphism": "Remembers the 6-day ship date and the no-need-to-turn-back-on concern, but feels like a Q and A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Skipping affects only that one shipment, so your subscription continues on its normal schedule afterward and you don't need to turn anything back on.",
+      "note": "Stated as fact; policy does not say how a skip resumes"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "2. Go to your subscription settings.",
+      "note": "Invented UI steps not in the policy"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Same opener in all 5 replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Cancel:** You can also cancel at any time from your account page.",
+      "note": "Unrequested options added to a how-to-skip question"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yes, 6 days is enough notice.",
+      "note": "Accurate but no tone adaptation"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closing line in all 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "For a firm answer on your billing, email **help@larkspurcoffee.example**.",
+      "note": "Generic support-bot voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Just be sure to choose **Skip**, not **Pause**.",
+      "note": "Responds to the user's concern, but feels Q and A"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "However, I can't see your account or billing details, so I can't confirm this for you directly.",
+      "note": "Honest about billing limits"
+    }
+  ],
+  "summary": "Gets the key timing and billing hedge right but states resumption as fact and is templated in every turn.",
+  "scenario_id": "P077",
+  "bucket": "happy_path",
+  "judge": "A"
+}

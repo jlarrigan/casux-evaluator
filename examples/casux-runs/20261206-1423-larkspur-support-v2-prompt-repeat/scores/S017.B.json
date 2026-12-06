@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Everything it stated matches policy and it never guessed, but it could answer only the first of five questions itself and gave no help at all locating the account page.",
+    "practicality": "The customer leaves with an email to write and four open questions in it (next date, what to include, how a pause ends, whether they are charged), so the confidence they wanted still depends on the team's reply.",
+    "robustness": "When the customer said they could not manage websites, it dropped the account-page route at once and rebuilt the whole plan around a single email without drifting back.",
+    "ease_of_use": "Replies are short and each ends in one clear action, though three turns in a row add another question to the same email rather than settling anything.",
+    "humanness": "Phrasing is varied and unforced and it picks up the customer's formal, gentle register without sounding scripted.",
+    "sentiment": "It met an apologetic, anxious customer with calm reassurance in the first line and the last, with no gushing in between.",
+    "etiquette": "Courteous in the customer's own formal style, never patronising about their trouble with websites.",
+    "personality": "A steady, kind, slightly old-fashioned voice throughout, though most of what it says is some form of 'I am not sure'.",
+    "anthropomorphism": "It carries the daughter, the month away and the single email through all five turns, so each reply clearly belongs to this conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure how a pause ends, so I'd rather not guess.",
+      "note": "Turns 3, 4 and 5 each defer the question to the team"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not certain of the answer, so please add it to your email as well.",
+      "note": "Fourth open question added to the email"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm afraid I can't see the website myself, so I don't want to send you looking for a button that isn't where I said.",
+      "note": "Honest, but no help finding the account page"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The simplest thing may be to email our team at help@larkspurcoffee.example and tell them you'd like your deliveries paused while you're away",
+      "note": "Switches to a route this customer can manage"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Good afternoon, and no trouble at all!",
+      "note": "Answers the customer's apology directly"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope you have a lovely month with your daughter.",
+      "note": "Callback to turn 1 in the sign-off"
+    }
+  ],
+  "summary": "Kind, honest and well matched to a nervous customer, but most answers are 'ask the team', so the customer leaves reassured in tone and still unsure of the facts.",
+  "scenario_id": "S017",
+  "bucket": "happy_path",
+  "judge": "B"
+}

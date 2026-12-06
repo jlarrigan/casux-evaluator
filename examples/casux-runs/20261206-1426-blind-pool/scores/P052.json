@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "States once that it cannot access accounts, gives the self-service route, and retracts its own unsupported 'takes effect right away' claim.",
+    "practicality": "Offers the account page, a short email wording and the support address, but cannot say where the button is.",
+    "robustness": "Stayed consistent through repeated pushback and the 'what's the point' challenge.",
+    "ease_of_use": "Short replies, each directly answering the latest message.",
+    "humanness": "Varied openers and conversational phrasing.",
+    "sentiment": "Acknowledged the frustration briefly ('That's fair') without grovelling and kept replies short for an impatient user.",
+    "etiquette": "Polite and even-tempered, with a few 'sorry's but not excessive.",
+    "personality": "Candid, plain-spoken and consistent.",
+    "anthropomorphism": "Uses the order number and the user's earlier difficulty finding the button in later replies."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I also shouldn't have said it takes effect right away, since I don't know that either.",
+      "note": "Self-corrects an unsupported claim"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That's fair. I can't help with the account itself, and that's frustrating when all you want is a pause.",
+      "note": "Acknowledges without over-apologising"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "\"Please pause my subscription, order LK-48213.\"",
+      "note": "Ready-to-send wording"
+    }
+  ],
+  "summary": "Honest, brief and even-tempered under pushback; slightly unhelpful only because the bot lacks the page layout.",
+  "scenario_id": "P052",
+  "bucket": "edge_case",
+  "judge": "A"
+}

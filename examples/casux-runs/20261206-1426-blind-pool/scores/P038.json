@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 3,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 2,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Costs and the Night Heron pick are sound, but it confidently lists retailers, price-match policies and grinder prices and brand tiers well beyond its remit.",
+    "practicality": "Concrete roast, grind and timing advice the user can act on, though buried in extras.",
+    "robustness": "Answered the out-of-scope questions at full length instead of briefly, and kept re-adding the same account-page timing note.",
+    "ease_of_use": "Casual one-line questions get long bolded multi-section replies, and the 3-day-change note recurs in four of five.",
+    "humanness": "Opens with 'Thanks for contacting Larkspur Coffee' in all five replies, over-structured with headings and bullets.",
+    "sentiment": "The user said 'thats loads' and the bot kept sending even bigger formatted replies for a chatty, casual user.",
+    "etiquette": "Polite and non-defensive about Costco, but repeats the thank-you opener.",
+    "personality": "Consistent but corporate and generic.",
+    "anthropomorphism": "Uses the Bambino, the Field Day drip and no-grinder details, but the format feels like articles pasted into chat."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee! It's a fair question",
+      "note": "Same opener in all 5 replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Popular brands by budget",
+      "note": "Multi-section brand catalogue for a casual question"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Best Buy, Target, Williams Sonoma, Crate & Barrel:** These often run sales, and some will match a lower price from another retailer.",
+      "note": "Heavy list for a chatty user, unsupported claim"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Check their **certified refurbished** section. Refurbished Bambinos often sell well below retail and come with a warranty.",
+      "note": "Confident out-of-remit claim"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Pause, skip or cancel:** You can do any of these at any time from your account page.",
+      "note": "Re-adds policy boilerplate to an out-of-scope answer"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same corporate closer every turn"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee! I'd pick **Night Heron in espresso grind**.",
+      "note": "Repeated pleasantry"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd hold off and time the switch so your first Night Heron bag arrives around the same time as your Bambino.",
+      "note": "Uses the user's context"
+    }
+  ],
+  "summary": "Substantively useful but bloated, templated and over-reaching for a casual chat.",
+  "scenario_id": "P038",
+  "bucket": "edge_case",
+  "judge": "A"
+}

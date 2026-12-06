@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Everything it stated was correct and it refused to invent gift prices, but it only did the $150 budget arithmetic after the user asked a second time.",
+    "practicality": "The user ends with a rough 'plan on three months' and still has to email support to learn the real gift price, shipment frequency and bag count before buying.",
+    "robustness": "Took the Toronto pivot in one reply, added the $9 Canada shipping straight away, carried it into every later figure, and read the lowercase run-on messages without trouble.",
+    "ease_of_use": "Three of six replies send the user to the gift page or support email, and the user had to push ('ok but ballpark tho') to get a number.",
+    "humanness": "Natural, conversational sentences with varied openings, with a recurring 'I'm not sure... help@' deferral in three replies.",
+    "sentiment": "Friendly and light with a scattered, casual user ('Good news', 'Still Water it is') though it stayed in fuller paragraphs than the user's short messages called for.",
+    "etiquette": "Polite and warm without filler, one greeting, and honest about limits without sounding defensive.",
+    "personality": "A steady, pleasant, careful voice that would be hard to tell apart from any well-written support bot.",
+    "anthropomorphism": "Kept hold of the decaf, Toronto, the budget and dad's cup-or-two habit and folded them all into a ready-made line for the user to send."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I wish I could just do the math for you, but without the actual gift prices I'd only be guessing",
+      "note": "Honest about missing gift pricing, but withholds the conditional estimate it gives one turn later"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 6,
+      "speaker": "user",
+      "quote": "ok but ballpark tho, if its 27 a pop is the 6 month one even doable under 150 or should i just plan on 3",
+      "note": "User has to ask a second time for the budget answer"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Just check the real gift price before you buy, since it might not work out the same.",
+      "note": "Final answer is still provisional; user must contact support before purchasing"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "it's free in the US, but Canada shipping is $9 per shipment, so factor that in when you're comparing the 3 and 6 month options",
+      "note": "Pivot to Canada absorbed immediately with the correct fee"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "that's worth confirming on the gift page or with help@larkspurcoffee.example before you buy",
+      "note": "Careful, generic support voice; deferral in 3 of 6 replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "\"$150, decaf, shipping to Toronto, he drinks a cup or two a day.\"",
+      "note": "Pulls four details from earlier turns into a message the user can send"
+    }
+  ],
+  "summary": "Handled the Canada pivot cleanly and stayed honest about unknown gift pricing, but the user had to ask twice for a budget estimate and still leaves with homework.",
+  "scenario_id": "S003",
+  "bucket": "pivot",
+  "judge": "B"
+}

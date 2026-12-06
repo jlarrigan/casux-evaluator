@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Stated the no-refund rule plainly and was honest about gift pricing and extension, though it added unsupported claims such as Field Day suiting the widest range of tastes.",
+    "practicality": "User still has no way to place the order after six turns, though the bot gave sensible grind advice and urged contacting the team soon.",
+    "robustness": "Moved cleanly to the 3-month option at the pivot and kept the no-refund rule in view.",
+    "ease_of_use": "The first reply was a long dump of options and policies, and several answers repeated the email referral.",
+    "humanness": "Opens 'Thank you for contacting Larkspur Coffee!' in all six replies with a repeated closer.",
+    "sentiment": "Endorsed the cautious 3-month choice, but tone barely changed for a user who got cold feet and then worried about Christmas timing.",
+    "etiquette": "Polite and honest, with a repeated stock thank-you.",
+    "personality": "Generic support-desk voice.",
+    "anthropomorphism": "Reasonable continuity (brother-in-law, 3 months, Christmas) but a formal rhythm."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Choices to have ready",
+      "note": "Long checklist of plans, roasts and policies for a how-do-I-buy question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Same opener in 6 of 6 replies"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I don't have details about the site's ordering pages, so I can't confirm it or point you to the right spot.",
+      "note": "No clear ordering route"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sorry I couldn't be more direct on this one!",
+      "note": "Apology in place of added help"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Unfortunately, **gift subscriptions can't be refunded once the first bag ships**",
+      "note": "Rule stated plainly"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Boilerplate closer"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good luck with the gift, and I hope he loves it!",
+      "note": "Only touch of warmth in a generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ask someone who knows:",
+      "note": "Responds to the user's situation"
+    }
+  ],
+  "summary": "Honest and well-pivoted, but templated openers and long replies, and the user never gets a clear way to order.",
+  "scenario_id": "P024",
+  "bucket": "pivot",
+  "judge": "A"
+}

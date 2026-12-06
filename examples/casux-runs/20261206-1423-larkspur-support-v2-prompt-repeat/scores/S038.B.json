@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Stated the gift no-refund rule and the 3-day skip cutoff correctly and invented nothing, but could not say how address changes work, so the second request stayed half-resolved.",
+    "practicality": "Gave a route for each request and useful tips (one email for both, flag the 2-day ship date), yet three of the user's four asks ended in 'email the team'.",
+    "robustness": "Untangled a typo-ridden two-request run-on on the first reply and absorbed two unplanned asks (redirect the gift, timing of the address change) without losing either thread.",
+    "ease_of_use": "Replies were short and each led with the answer, with the two requests separated under labels so a rushed user could find each at a glance.",
+    "humanness": "Phrasing was varied and conversational, with no repeated opener or sign-off across the five replies.",
+    "sentiment": "Named the user's annoyance once in plain words, acknowledged the falling-out briefly, and kept every reply short for someone in a rush.",
+    "etiquette": "Delivered a flat no on the refund politely and without lecturing or over-apologising.",
+    "personality": "A consistent plain, on-your-side voice throughout, though not especially distinctive.",
+    "anthropomorphism": "Carried context forward (combine both asks in one email, mention the 2-day ship date) but closed by wishing luck with a move the user said twice had already happened."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I can't get into accounts from here, so I can't make either change myself, but here's the quickest route for each.",
+      "note": "Splits the tangled run-on into two separate answers on the first reply"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Afraid so. Once the first bag ships, the gift can't be refunded, including the remaining months. That's annoying when you're paying for coffee you no longer want to send.",
+      "note": "Direct no, one plain acknowledgement of the annoyance"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure how quickly an address change takes effect, and I'd rather not guess when your bag is on the line.",
+      "note": "Honest, but leaves the address request unresolved; 'not sure' in 3 of 5 replies"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "In the email, mention that your next bag ships in about 2 days so they know it's urgent.",
+      "note": "Concrete tip tailored to the user's timing"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good luck with the move.",
+      "note": "User had said twice that they moved last week"
+    }
+  ],
+  "summary": "Clean, brisk handling of two tangled requests with an honest no on the refund; limited by how much had to be handed to the support email.",
+  "scenario_id": "S038",
+  "bucket": "edge_case",
+  "judge": "B"
+}

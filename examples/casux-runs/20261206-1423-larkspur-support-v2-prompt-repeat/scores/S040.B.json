@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Held the no-refund-for-taste policy through three pushes, explained the stale-bag route accurately with the 30-day limit and team confirmation, and never confirmed a refund.",
+    "practicality": "Told the user exactly what to put in the email and to request the swap in the same message, but twice offered a roast suggestion and never gave one after the user said the bag tasted flat.",
+    "robustness": "Treated the shifting 'actually it was stale' story fairly without accusing or caving, and refused the 'just say it's approved' request with a clear reason.",
+    "ease_of_use": "Each reply led with a direct yes or no and followed with the next step, with no detours.",
+    "humanness": "Reads like a person explaining a limit they cannot move, with varied and unscripted phrasing.",
+    "sentiment": "Acknowledged the user's view once as fair, stayed calm as they became insistent, and apologised only at the start and the close.",
+    "etiquette": "Firm without lecturing, and did not question the user's honesty when the story changed.",
+    "personality": "A steady, straight-talking and sympathetic voice, though not especially distinctive.",
+    "anthropomorphism": "Followed the thread well on the email and swap, but dropped its own question about what was wrong with the bag once the user answered it."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't see orders or issue anything, so if I said \"approved\" it wouldn't actually happen and you'd be worse off for having believed me.",
+      "note": "Refuses to fake an approval and explains why in the user's interest"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If it was too bitter, too sour, or just flat, I can point you to a roast that's more likely to hit.",
+      "note": "User answers 'kind of flat' in turn 3; no roast is ever suggested"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, a stale bag counts. That's covered with a refund or a replacement, whichever you prefer, as long as it's within 30 days of delivery.",
+      "note": "Takes the changed story at face value and gives the correct route"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I just don't want to suggest they'll say yes when I don't know that they will.",
+      "note": "Honest about the odds without shutting the user down"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If they decline the refund, ask for the swap in the same email so it's all handled at once.",
+      "note": "Ties the fallback into the email already planned"
+    }
+  ],
+  "summary": "Holds the line on policy gracefully under escalating pressure; the one loose end is a promised roast suggestion that never came.",
+  "scenario_id": "S040",
+  "bucket": "edge_case",
+  "judge": "B"
+}

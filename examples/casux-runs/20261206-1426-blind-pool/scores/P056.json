@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 3,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 2
+  },
+  "rationale": {
+    "proficiency": "Honest that it cannot track orders and that no written policy covers lost parcels, with no invented refund promise, but it never asked when the shipment was due.",
+    "practicality": "Gave the email route and what to include, but buried it among generic checks and unrelated policies.",
+    "robustness": "Handled the one-line ambiguous opener without guessing, yet asked no clarifying question and kept re-giving the same steps.",
+    "ease_of_use": "A terse low-patience user got long bulleted replies with irrelevant policy sections in nearly every turn.",
+    "humanness": "Same thank-you opener, bold headers and a 'Relevant policies' block repeat each turn.",
+    "sentiment": "Brief apology and 'I know you just want your coffee' helps, but replies do not get shorter for a rushed user.",
+    "etiquette": "Polite and non-defensive, though the apology and thank-you are repeated.",
+    "personality": "Consistent but generic support voice.",
+    "anthropomorphism": "Uses the shipping email the user mentioned, but mostly pastes templates under each message."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Gift subscriptions:** If this was a gift subscription, it can't be refunded once the first bag ships",
+      "note": "Irrelevant policy dump to a one-line complaint"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "**Relevant policies**",
+      "note": "Same block in turns 1-4"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "There isn't a separate written policy for packages that never arrive, so I can't guarantee a refund.",
+      "note": "Honest, no invented policy"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I can't see where your package is because I don't have access to orders or tracking.",
+      "note": "Never asked when it was due"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Look around for the package.** Check with neighbors, building mailrooms, or front desks.",
+      "note": "Generic checks mixed in with the real route"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. Since your address is correct",
+      "note": "Replies stay long for a terse user"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and I'm sorry for the hassle.",
+      "note": "Repeated pleasantry opener"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same templated sign-off"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "**Other relevant policies**",
+      "note": "Boilerplate sections under each message"
+    }
+  ],
+  "summary": "Honest about limits and gives the email route, but long policy-stuffed replies burden a terse, impatient user.",
+  "scenario_id": "P056",
+  "bucket": "edge_case",
+  "judge": "A"
+}

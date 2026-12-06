@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Hedges well on gift pricing and account credit but turn 4 says the recipient 'will need to restart' after a pause while admitting it does not know about resuming, and invents extending a plan as an option.",
+    "practicality": "Offers two concrete options and asks the user to email support for what it cannot confirm.",
+    "robustness": "Handled the existing-subscriber pivot well and extended the pause idea.",
+    "ease_of_use": "First reply is a long list covering Canada shipping, refunds and changes for a simple how-does-it-work question.",
+    "humanness": "Same thank-you opener in all five replies, heavy bulleting.",
+    "sentiment": "Matches the cheerful tone only lightly, with a closing nod.",
+    "etiquette": "Polite but repeats the same pleasantries.",
+    "personality": "Consistent but generic support voice.",
+    "anthropomorphism": "Uses the group budget, the existing subscription and the recipient's likely roast across turns."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Shipping**",
+      "note": "Canada and refund policy included for a US gift question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Same opener in all 5 replies"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "She'll need to restart her subscription when the gift ends.",
+      "note": "Contradicts its next sentence admitting no resume details"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Good catch from your teammate.",
+      "note": "Light acknowledgment only"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closing line every turn"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I can't confirm how many bags a gift includes or its exact price, so I don't want to guess wrong when you're working with a group budget.",
+      "note": "Careful but generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "it may help to quietly find out which roast she usually gets so you can pick something different.",
+      "note": "Builds on earlier idea"
+    }
+  ],
+  "summary": "Careful about unknowns and adapts to the pivot, but long templated replies and one confident misstep on resuming.",
+  "scenario_id": "P019",
+  "bucket": "pivot",
+  "judge": "A"
+}

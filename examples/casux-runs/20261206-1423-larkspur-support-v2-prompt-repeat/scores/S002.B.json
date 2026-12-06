@@ -1,0 +1,58 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Gave the stale-bag entitlement, the 30-day window and its own limits correctly in the first reply, with one small unsupported assurance that the email and photo are all the team needs.",
+    "practicality": "The first reply already contains the entitlement, the choice, and the exact address to write to, and later replies tell the user what to attach and what to ask in the same email.",
+    "robustness": "A straightforward happy path with no pivot, typo or ambiguity for the bot to recover from.",
+    "ease_of_use": "Every reply is one to three sentences that answer the question asked, and the user never has to repeat anything.",
+    "humanness": "Plain and readable, though two of five replies open with the same 'I'm not sure...' construction and the wording is fairly standard support phrasing.",
+    "sentiment": "Met a calm, matter-of-fact user with equally short, calm answers and a single brief apology for the bag.",
+    "etiquette": "Polite without ceremony: one greeting, one apology, and a clean 'I can't' with the reason.",
+    "personality": "Consistent and pleasant, but nothing in the voice distinguishes it from any competent support agent.",
+    "anthropomorphism": "Refers back to the user's photo and to the email they are already going to send, though the exchange stays a tidy Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "within 30 days of delivery, you can choose either a refund or a replacement. Email help@larkspurcoffee.example and let them know which you'd prefer.",
+      "note": "Entitlement and exact route in the first reply"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Your email with the photo is all they need to get started.",
+      "note": "Confident assurance one turn after saying it was not sure whether proof is required"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "No problem at all. Eight days is well inside the 30-day window.",
+      "note": "Direct two-sentence answer to a yes-or-no question"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure how long replacements take to arrive. The team can tell you when you email them, so it's worth asking in that same message.",
+      "note": "Clear and courteous but interchangeable voice; same 'I'm not sure' opener as turn 2"
+    }
+  ],
+  "summary": "A crisp, correct, low-effort exchange that gets the user to the fix in the first reply, in a voice that is polite but generic.",
+  "scenario_id": "S002",
+  "bucket": "happy_path",
+  "judge": "B"
+}

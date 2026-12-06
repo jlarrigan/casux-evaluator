@@ -365,11 +365,87 @@ def reliability(ctx):
     return out
 
 
+def blind_text(b):
+    by = f" by {b['judged_by']}" if b.get("judged_by") else ""
+    o = b["agreement_with_original"]["overall"]
+    return (f"The transcripts of this run and of {b['before']['label']} were pooled under anonymous ids, mixed "
+            f"together, and scored again{by}. Each judge scored both versions of the same scenarios without being "
+            f"told there were two versions, so a judge's leniency or strictness cancels out of the change. "
+            f"{b['conversations']} of {b['planned']} conversations were re-scored. Scored this way the overall "
+            f"score went from {fmt(b['before']['overall'])} to {fmt(b['after']['overall'])}. The blind scores were "
+            f"within one point of the original judges' scores {pct(o.get('within_one'))} of the time and identical "
+            f"{pct(o.get('exact'))} of the time (quadratic weighted kappa {fmt(o.get('weighted_kappa'))}), and were "
+            f"{abs(o.get('bias') or 0):.2f} {'lower' if (o.get('bias') or 0) < 0 else 'higher'} on average. Different "
+            "judges set different levels, so read the changes here and not the means: a pass line crossed under one "
+            "set of judges may not be crossed under another. Seeing both versions of a scenario in one sitting may "
+            "also sharpen a judge's sense of the contrast between them.")
+
+
+def blind_rows(b, dims):
+    rows = []
+    for key, name, _group in dims:
+        d = b["dimensions"][key]
+        first, again = d.get("original"), d.get("blind")
+        rows.append((name,
+                     f"{first['delta']:+.2f} ({first['verdict']})" if first else "n/a",
+                     f"{again['delta']:+.2f} ({again['verdict']})" if again else "n/a",
+                     fmt(d.get("before")), fmt(d.get("after")),
+                     "yes" if first and again and first["verdict"] == again["verdict"] else "no"))
+    return rows
+
+
+def blind_md(ctx):
+    b = ctx.get("blind")
+    if not b:
+        return []
+    out = [blind_text(b), "",
+           "| Dimension | Change as first measured | Change when re-judged blind | Blind mean before | Blind mean after | Same verdict |",
+           "|---|---|---|---|---|---|"]
+    out += ["| " + " | ".join(row) + " |" for row in blind_rows(b, ctx["dims"])]
+    out.append("")
+    return out
+
+
+def blind_html(ctx):
+    b = ctx.get("blind")
+    if not b:
+        return ""
+    out = [f'<p><b>Re-judged blind.</b> {esc(blind_text(b))}</p>'
+           '<table><thead><tr><th>Dimension</th><th>Change as first measured</th><th>Change when re-judged blind</th>'
+           '<th class="num">Blind mean before</th><th class="num">Blind mean after</th><th>Same verdict</th>'
+           "</tr></thead><tbody>"]
+    for name, first, again, before, after, same in blind_rows(b, ctx["dims"]):
+        out.append(f'<tr><td>{esc(name)}</td><td>{esc(first)}</td><td>{esc(again)}</td>'
+                   f'<td class="num">{before}</td><td class="num">{after}</td><td>{same}</td></tr>')
+    out.append('</tbody></table><div style="height:18px"></div>')
+    return "".join(out)
+
+
+def repeat_text(summary):
+    r = summary.get("repeat")
+    if not r:
+        return ""
+    flagged = (", ".join(r["flagged"]) + " was" if len(r["flagged"]) == 1 else ", ".join(r["flagged"]) + " were") \
+        if r["flagged"] else None
+    return (f"This run repeats {r['of']} with the same prompt and the same scenarios. Nothing was changed, so the "
+            f"differences are noise from the simulated users and the judges: the overall score moved "
+            f"{r['overall_change']:+.2f}, and single dimensions moved {fmt(r['mean_abs_change'])} on average and "
+            f"{fmt(r['max_abs_change'])} at most. "
+            + (f"{flagged} marked \"likely real\" although nothing changed, which is the rate of false alarms to "
+               "keep in mind when reading other comparisons." if flagged else
+               "No dimension was marked \"likely real\", as it should be when nothing changed."))
+
+
 def reliability_md(ctx):
     rel = reliability(ctx)
-    if not rel:
+    extra = blind_md(ctx)
+    note = repeat_text(ctx["summary"])
+    if not rel and not extra and not note:
         return []
     out = ["### How far to trust these scores", ""]
+    if note:
+        out += [note, ""]
+    out += extra
     if "humans" in rel:
         out += [rel["humans"] + " Details: [calibration/calibration.md](calibration/calibration.md).", ""]
     if "judges" in rel:
@@ -394,9 +470,14 @@ def reliability_md(ctx):
 
 def reliability_html(ctx):
     rel = reliability(ctx)
-    if not rel:
+    extra = blind_html(ctx)
+    note = repeat_text(ctx["summary"])
+    if not rel and not extra and not note:
         return ""
     out = ['<h2>How far to trust these scores</h2><div class="card">']
+    if note:
+        out.append(f"<p><b>Repeat run.</b> {esc(note)}</p>")
+    out.append(extra)
     if "humans" in rel:
         out.append(f'<p><b>Against human raters.</b> {esc(rel["humans"])} '
                    '<a href="calibration/calibration.html">Open the calibration report</a>.</p>')
@@ -493,7 +574,9 @@ def report_md(ctx):
     if summary.get("baseline"):
         b = summary["baseline"]
         out += [f"Compared with `{b['run_id']}` on {b['matched']} shared scenarios. \"likely real\" means the "
-                f"95% interval of the paired change excludes zero.", ""]
+                f"95% interval of the paired change excludes zero."
+                + (" That run used the same prompt, so every difference here is noise." if b.get("same_prompt") else ""),
+                ""]
     out += ["## 2. Dimension-by-Dimension Diagnosis", ""]
     for key, _n, _g in ctx["dims"]:
         d = summary["dimensions"][key]
@@ -685,7 +768,11 @@ def report_html(ctx):
             + "".join(f"<span>{pill(s)} &nbsp;<b>{counts[s]}</b></span>" for s in ("PASS", "NEEDS WORK", "FAIL"))
             + "</div></div></div>",
             '<h2>1. Executive scorecard</h2><div class="card">', scorecard_html(ctx), "</div>"]
-    if base:
+    if base and base.get("same_prompt"):
+        body.append(f'<p class="note">Compared with <a href="../{esc(base["run_id"])}/report.html">{esc(base["label"])}</a>, '
+                    "which used the same prompt and the same scenarios. Nothing was changed, so every difference in the "
+                    "change column is noise.</p>")
+    elif base:
         body.append(f'<p class="note">Compared with <a href="../{esc(base["run_id"])}/report.html">{esc(base["label"])}</a> '
                     f'on {base["matched"]} shared scenarios. "Likely real" means the 95% interval of the paired change '
                     "excludes zero; otherwise the change is within noise for this sample size.</p>")
@@ -844,6 +931,8 @@ def series_html(name, runs, dims, version):
             fixes = r.get("applied_from_baseline") or []
             what = ("applied " + "; ".join(f"<b>{esc(f['id'])}</b> {esc(f['title'])}" for f in fixes)) if fixes \
                 else "no recorded fixes"
+            if r.get("repeat_of"):
+                what = "the same prompt, repeated to measure noise"
             moved = ""
             if r.get("baseline_overall") is not None:
                 moved = f" {delta_html(r['overall'] - r['baseline_overall'])} overall"

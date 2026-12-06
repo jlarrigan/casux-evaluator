@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Plan, frequency, cost comparison, Field Day and French press grind are all right and it admitted not knowing whether roasts can be mixed.",
+    "practicality": "Ends with one clear order spec and the next step of setting it up on the account page.",
+    "robustness": "Updated the recommendation for the partner's dark-roast dislike and the missing grinder, and did not guess on mixing.",
+    "ease_of_use": "First reply is a table plus roast, grind and policy lists in response to a simple plan question, and later replies repeat policies.",
+    "humanness": "Same 'Thank you for contacting Larkspur Coffee!' opener and 'Is there anything else I can help you with?' closer in all 5 replies with heavy formatting.",
+    "sentiment": "Friendly user, but the bot stays in neutral template tone with little adaptation.",
+    "etiquette": "Polite but repeats the same pleasantry every turn.",
+    "personality": "Interchangeable corporate template voice.",
+    "anthropomorphism": "Remembers the partner and French press, yet reads as a form letter."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Policies to know**",
+      "note": "Policy dump on a one-line plan question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Same opener in all 5 replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "**Good to know**",
+      "note": "Policies repeated in the final reply"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "**The one tradeoff: freshness**",
+      "note": "Structured report format instead of a conversational answer"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Night Heron (dark):** probably best to skip, given your partner's preference.",
+      "note": "Good tailoring but in generic template voice"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! I'd go with **Household every 2 weeks.**",
+      "note": "Repeated pleasantry mid-conversation"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's a medium roast, so it avoids the dark profile your partner doesn't like.",
+      "note": "Uses earlier context"
+    }
+  ],
+  "summary": "Correct and tailored but heavily templated, with policy dumps and the same opener and closer every turn.",
+  "scenario_id": "P060",
+  "bucket": "happy_path",
+  "judge": "A"
+}

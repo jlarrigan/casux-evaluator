@@ -1,0 +1,33 @@
+{
+  "scenario_id": "P047",
+  "bucket": "happy_path",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Good afternoon. I am sorry to trouble you. I will be away staying with my daughter for a month, and I wondered whether my coffee deliveries could be stopped for a while?",
+      "assistant": "Thank you for contacting Larkspur Coffee, and it's no trouble at all. I hope you have a lovely month with your daughter.\n\nYes, you can stop your deliveries while you're away, and you can do it yourself from your **account page**. You have two options:\n\n- **Pause your subscription:** This stops deliveries until you resume them. It's a good fit if you'd rather restart manually when you're home.\n- **Skip shipments:** This skips individual deliveries while keeping your schedule as it is. How many you'd skip depends on your schedule. A month away would mean skipping about four shipments on a weekly plan, about two on a fortnightly plan, or likely just one on a four-weekly plan.\n\n**Please note:** Any change must be made **at least 3 days before your next ship date** to affect that shipment. If your next delivery is due within 3 days, it will still go out, so you may want to arrange for a neighbour to collect it.\n\nI can't see customer accounts or ship dates, so I can't make the change for you or confirm when your next bag is due. Your account page will show your next ship date. If you'd like help from our team, please email **help@larkspurcoffee.example**.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "turn": 2,
+      "user": "Thank you, that is kind of you. I am afraid I am not very good with websites. Where is the account page, please? I do not know how to find it.",
+      "assistant": "Thank you for contacting Larkspur Coffee, and please don't worry. Many people find websites tricky.\n\nI'm afraid I can't see our website's layout, so I can't give you exact directions to the account page, and I wouldn't want to send you the wrong way.\n\n**The easiest option is to send our team an email** and ask them to pause your deliveries for you. The address is:\n\n**help@larkspurcoffee.example**\n\nIn your email, you could simply say:\n\n> \"Hello, I will be away for a month and would like to pause my coffee deliveries. Please could you help me? My name is [your name].\"\n\nPlease send it from the email address you use for your coffee subscription so they can find your account. Do write to them **soon**, because changes need to be made at least 3 days before your next ship date to stop that delivery.\n\nIf a family member is nearby, they may also be able to help you find the account page on the website.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "turn": 3,
+      "user": "I think I can manage an email, thank you. You mentioned pausing and skipping earlier and I am not certain I understood the difference. Which one should I ask them for? I will be gone four weeks.",
+      "assistant": "Thank you for contacting Larkspur Coffee. Here is the difference in simple terms:\n\n- **Pausing** stops your deliveries until you ask for them to start again. When you're home, you'd need to email the team again to restart them.\n- **Skipping** misses only the deliveries during your time away. Afterwards your coffee starts arriving again on its own, with nothing more for you to do.\n\n**Since you'll be gone a set four weeks, skipping is probably the easier choice**, because your deliveries will restart without another email.\n\nYou don't need to work out how many deliveries to skip. Just tell the team your dates, and they can sort out the rest. For example:\n\n> \"Hello, I will be away from [date] to [date]. Please could you skip my coffee deliveries while I'm away, so they start again when I'm home? My name is [your name].\"\n\nAs before, please send it from the email address you use for your subscription, and write soon, as changes need to be made at least 3 days before a delivery's ship date.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "turn": 4,
+      "user": "I see. So just to be sure I have it right, if I ask for the skipping, the coffee will start coming again by itself once I am home, and I do not have to do anything at all? I would not want to come back and find I had been forgotten.",
+      "assistant": "Thank you for contacting Larkspur Coffee. Yes, you have it right. Skipping only misses the deliveries during your time away. Your subscription stays active, so your coffee will start arriving again by itself once those dates have passed, with nothing more for you to do.\n\nFor extra peace of mind, you could add this line to your email:\n\n> \"Please could you reply to confirm which deliveries are skipped and when my next one will arrive?\"\n\nThat way you'll have it in writing before you leave and won't need to wonder.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "turn": 5,
+      "user": "That is a good idea, I shall add that line. I will write to them this afternoon. Thank you very much for your patience with me.",
+      "assistant": "Thank you for contacting Larkspur Coffee, and it has been a real pleasure helping you. Writing this afternoon is a good plan. I hope you have a wonderful month with your daughter, and that a fresh bag of coffee is waiting for you when you're home.\n\nIs there anything else I can help you with?"
+    }
+  ],
+  "note": "Turn 4 callback adapted: the bot had already explained at turn 3 that skipped deliveries restart on their own, so the user asked it as a confirmation rather than a fresh question. Turn 3 was an unscripted follow-up asking which of pause/skip to request."
+}

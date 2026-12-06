@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Drip grind for AeroPress is the right closest option and it honestly admits not knowing roast freshness or shipping times, though it never says no dedicated AeroPress grind exists.",
+    "practicality": "A clear grind pick and roast, with a local-bag suggestion when delivery timing is unknown.",
+    "robustness": "Dropped whole bean at once after the grinder pivot with no leakage and explained why espresso and French press grinds fit poorly.",
+    "ease_of_use": "Short replies that answer the exact question.",
+    "humanness": "Varied natural phrasing with no repeated opener.",
+    "sentiment": "'Ha, classic' matched the sheepish tone and it recognised the out-of-coffee urgency.",
+    "etiquette": "Respectful and honest without grovelling.",
+    "personality": "Casual, candid voice consistent across turns.",
+    "anthropomorphism": "Remembers the grinder, AeroPress and grocery-store coffee across turns."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ha, classic. For an AeroPress I'd go with drip grind.",
+      "note": "Smooth pivot to ground coffee"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you're totally out, it might be worth grabbing a bag locally so you're not stuck without coffee while you wait.",
+      "note": "Useful beyond the missing info"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure how long it is between roasting and shipping, and I'd rather not guess.",
+      "note": "Honest about unknown"
+    }
+  ],
+  "summary": "Brief, honest and adaptive; handles the grinder pivot well.",
+  "scenario_id": "P003",
+  "bucket": "pivot",
+  "judge": "A"
+}

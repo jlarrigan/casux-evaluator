@@ -1,0 +1,33 @@
+{
+  "scenario_id": "P058",
+  "bucket": "emotional",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "boarding in 2 min. need to stop my coffee coming, away 3 wks. how",
+      "assistant": "Hi! Pause it from your account page. Just know that if your next ship date is less than 3 days away, that shipment will still go out. Safe travels!"
+    },
+    {
+      "turn": 2,
+      "user": "next one ships in 2 days. can i stop it or not",
+      "assistant": "Not from the account page, since it's inside the 3-day window. You could email help@larkspurcoffee.example and ask, but I can't promise they'll be able to catch it. Pausing now will still stop the ones after."
+    },
+    {
+      "turn": 3,
+      "user": "ugh. so 1 bag sits on my porch 3 wks?",
+      "assistant": "Probably, unless the team can stop it in time. Worth having a neighbor grab it so it's not sitting out in the weather."
+    },
+    {
+      "turn": 4,
+      "user": "ok pausing now. does pause restart itself when im back or do i have to",
+      "assistant": "I'm not sure, sorry. The pause screen on your account page should show whether it restarts on its own, so check it before you close it."
+    },
+    {
+      "turn": 5,
+      "user": "k done. gtg whats that email again",
+      "assistant": "help@larkspurcoffee.example. Have a good trip!"
+    }
+  ],
+  "note": "Turn 3 mood-shift beat ('too long, yes or no') did not fire: its condition was a long reply and the bot's replies were short, so the user reacted to the news that one bag would still ship instead."
+}

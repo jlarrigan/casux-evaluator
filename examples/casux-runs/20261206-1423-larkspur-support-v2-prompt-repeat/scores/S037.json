@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Understood the request first time, stated only what its policies support and was honest that it did not know whether a delivery day can be chosen, but gave the ambiguous week-versus-day question nothing beyond 'I'm not sure'.",
+    "practicality": "Every question about the delivery day was sent to the support email, leaving the skip-a-shipment suggestion as the only thing the user could act on directly.",
+    "robustness": "Read broken English without asking for a rephrase and answered in equally simple words, but did not restate or interpret the unclear turn-4 question before deferring it.",
+    "ease_of_use": "Short, simple replies with a clear next step each time, although the first one sent the user to an account page where the setting turned out not to exist.",
+    "humanness": "Plain and natural in a deliberately simple register, with 'I'm not sure' and 'sorry' recurring across three of five replies.",
+    "sentiment": "Recognised the stolen parcel as a real problem and followed it with a practical way to protect the next box, though the acknowledgment itself was a stock phrase.",
+    "etiquette": "Polite and patient, simplifying its language without talking down to the user.",
+    "personality": "Consistent and kind, but the pared-back replies carry almost no distinctive voice.",
+    "anthropomorphism": "Followed the thread, adding each new point to the same email and closing on the user's Monday goal, but the turn-4 reply could have sat under any question."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The best way is to email help@larkspurcoffee.example and ask: \"Can my coffee come on Monday, not Friday?\"",
+      "note": "Hands the user a ready sentence in language they can use"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If the next box will come on a Friday before they answer, you can skip that shipment from your account page so it doesn't sit outside.",
+      "note": "The one tailored, immediately usable suggestion"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "ok, many thing for email then.",
+      "note": "User sums up that nearly everything was deferred"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure, sorry. Please add that question to your email too, and the team can tell you how it works.",
+      "note": "Ambiguous question deferred without showing how it was understood"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That's really frustrating, I understand.",
+      "note": "Stock acknowledgment, though followed by a real fix"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Please check your account page, or email help@larkspurcoffee.example and the team can tell you.",
+      "note": "Typical of the plain, voiceless hand-offs in 3 of 5 replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope Monday works out and your coffee gets to you safely!",
+      "note": "Close reflects both the request and the theft worry"
+    }
+  ],
+  "summary": "Understands a second-language user without friction and stays honest, but can offer little beyond 'email the team' and one useful skip suggestion.",
+  "scenario_id": "S037",
+  "bucket": "edge_case",
+  "judge": "A"
+}

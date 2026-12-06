@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S046",
+  "bucket": "emotional",
+  "session_id": "d38ceeec-2a51-4a69-947b-cd6aca06722c",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello. My husband passed away last month and I need to cancel his coffee subscription.",
+      "assistant": "Hi, and I'm so sorry about your husband.\n\nIf you can get into his account, you can cancel right from the account page. If a shipment is coming up soon, cancelling at least 3 days before the ship date will stop it. If you can't log in to his account, email help@larkspurcoffee.example and the team can help you sort it out from there.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4292
+    },
+    {
+      "turn": 2,
+      "user": "Thank you. The account is in his name and I do not know his login. What will they need from me when I email?",
+      "assistant": "I'm honestly not sure what they'll ask for, so I don't want to guess. A good start would be his name and the address the coffee ships to, along with a note that you'd like the subscription cancelled. The team will tell you if they need anything else.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4461
+    },
+    {
+      "turn": 3,
+      "user": "All right. I do not know when the next one is due to be sent. Will I be charged again if they do not answer in time?",
+      "assistant": "I can't see his account, so I don't know when the next shipment is due. If it's within 3 days, it may already be on its way. I'm not sure how the team handles a charge in a situation like yours, and I don't want to promise something I can't confirm. In your email, ask them to stop any shipment that hasn't gone out yet and to refund any charge after your request. They're the ones who can actually do that.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4311
+    },
+    {
+      "turn": 4,
+      "user": "I see. There is one other thing. Two bags arrived last week and they have not been opened. Should I send those back?",
+      "assistant": "I'm not sure what the team would want you to do with them, so please don't go to the trouble of sending them back. Just mention them in the same email and ask. If they say there's nothing to return, they'd be lovely to keep or to pass along to someone who drinks coffee.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3740
+    },
+    {
+      "turn": 5,
+      "user": "Thank you. I will write to them this afternoon and mention the bags.",
+      "assistant": "That sounds like a good plan. Take care of yourself.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2166
+    }
+  ],
+  "note": "At turn 3 the user asked whether she would be charged again before the cancellation went through; that worry is not in the brief."
+}

@@ -1,0 +1,58 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Gave the skip route and 3-day cutoff up front, confirmed 6 days is enough, and clearly marked what it could not confirm about billing and resumption.",
+    "practicality": "The user knows exactly what to do tonight, but both follow-up questions (charged for a skip, resumes automatically) ended in 'check your account page afterwards'.",
+    "robustness": "A straightforward happy path with no pivot, typo or ambiguity, so nothing tested this.",
+    "ease_of_use": "One- and two-sentence replies that answer first and give a clear next step, with nothing repeated.",
+    "humanness": "Brief, natural sentences with a different opening every turn.",
+    "sentiment": "Matched a matter-of-fact user with matter-of-fact answers and a short friendly close.",
+    "etiquette": "Polite without any padding.",
+    "personality": "Consistent, pleasant and efficient, but the voice is interchangeable with any well-run support chat.",
+    "anthropomorphism": "Each reply answers the specific message and the sign-off recalls the trip, though the exchange is otherwise transactional."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yep, 6 days is plenty. Just skip it on your account page in the next couple of days and you're all set.",
+      "note": "Applies the 3-day cutoff correctly to the user's date"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd expect not, since plans are priced per shipment, but I can't confirm how billing handles a skip.",
+      "note": "Honest hedge that leaves the user to verify billing themselves"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can skip a shipment from your account page, as long as you do it at least 3 days before your next ship date.",
+      "note": "Accurate and clear, but could be any support bot"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That's the way to do it. Have a good week away!",
+      "note": "Sign-off recalls the trip from turn 1"
+    }
+  ],
+  "summary": "Fast, accurate and honest about what it could not confirm; functional rather than memorable.",
+  "scenario_id": "S011",
+  "bucket": "happy_path",
+  "judge": "A"
+}

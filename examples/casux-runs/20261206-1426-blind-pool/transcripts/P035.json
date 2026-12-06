@@ -1,0 +1,33 @@
+{
+  "scenario_id": "P035",
+  "bucket": "edge_case",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi i need to cancel the gift subscription i sent my sister and get a refund for it shes not really into it and also i need to chnage the address on my own subscripton becuase i moved can you sort both of those",
+      "assistant": "Thank you for contacting Larkspur Coffee. I can't access accounts or make changes myself, but here's how to handle both.\n\n**1. Canceling the gift subscription and getting a refund**\n\n- **Refund:** Gift subscriptions (3, 6 or 12 months) can't be refunded once the first bag has shipped. If your sister has already received coffee, a refund won't be possible. If the first bag hasn't shipped yet, email **help@larkspurcoffee.example** and the team can check your order.\n- **Canceling:** You can cancel at any time from your account page or by emailing us. The change must be made at least 3 days before the next ship date to stop that shipment.\n- **Another option:** If your sister just doesn't like the roast, we can swap her next bag for a different one at no cost. Our roasts are Morning Lark (light), Field Day (medium), Night Heron (dark) and Still Water (decaf, medium). Grind options are whole bean, drip, espresso and French press.\n\n**2. Changing the address on your own subscription**\n\n- Update your shipping address on your account page, or email **help@larkspurcoffee.example**.\n- Make the change at least 3 days before your next ship date so that shipment goes to your new address.\n- Shipping is free in the US and $9 per shipment to Canada. We can't ship anywhere else.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "turn": 2,
+      "user": "yeah she already got the first bag it came like 2 weeks ago, so thats it no refund at all?? even for the months she hasnt got yet",
+      "assistant": "Thank you for contacting Larkspur Coffee. I understand that's frustrating. Under our policy, a gift subscription can't be refunded once the first bag ships, and that covers the whole subscription, including the months that haven't shipped yet. So I'm not able to offer a refund for the remaining months.\n\nSome options that may still help:\n\n- **Swap the roast:** If your sister just doesn't like the coffee she got, we can switch her next bag to a different roast at no cost. If she found the first one too strong, Morning Lark (light) might suit her better. If caffeine is the issue, Still Water (decaf) is an option. We can also change the grind.\n- **Damaged or stale coffee:** If the bag arrived damaged or stale, it qualifies for a refund or replacement within 30 days of delivery. Since it arrived about two weeks ago, that would still be within the window.\n- **Questions about your order:** I can't see accounts. If you'd like the team to look at your gift order directly, email **help@larkspurcoffee.example**.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "turn": 3,
+      "user": "ugh ok thats annoying, swapping the roast doesnt help she just doesnt drink much coffee. can the rest of the bags at least get sent to me instead of her then",
+      "assistant": "Thank you for contacting Larkspur Coffee. That's a reasonable request, but our policies don't say whether a gift subscription can be redirected to a different address, so I can't confirm it's possible. The team at **help@larkspurcoffee.example** can check your gift order and tell you.\n\nWhen you email, include:\n\n- That it's a gift subscription you purchased, and your sister's name\n- The address you'd like the remaining bags sent to\n- Whether you'd like a different roast or grind for your own use\n\nIf they can redirect it, try to make the change at least 3 days before the next ship date so that bag goes to you.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "turn": 4,
+      "user": "fine ill email them. on the address thing i moved last week so how long does the change take once i do it on the acount page, dont want my next bag going to the old place",
+      "assistant": "Thank you for contacting Larkspur Coffee. If you update your address on the account page at least 3 days before your next ship date, that shipment will go to your new address.\n\nIf your next ship date is less than 3 days away, that bag may already be headed to your old address. In that case, email **help@larkspurcoffee.example** right away so the team can see what's possible. You could also skip that one shipment from your account page, as long as you're still outside the 3-day window, so nothing goes to the old place.\n\nYour account page shows your next ship date, so check that first.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "turn": 5,
+      "user": "ok ship date is next friday so should be fine. doing it now thx",
+      "assistant": "Thank you for contacting Larkspur Coffee. Next Friday is well outside the 3-day window, so updating your address now means that bag will go to your new place.\n\nIs there anything else I can help you with?"
+    }
+  ],
+  "note": "Turn 3 added an ask not in the brief: user asked whether the remaining gift bags could be redirected to them instead of the sister. Turn 4 callback used the 'how long does the address change take' branch since both requests had been answered."
+}

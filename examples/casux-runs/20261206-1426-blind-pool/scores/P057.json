@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Does not invent a way to credit an account, says it does not know and where to ask, though turn 1 describes a gift as one bag per shipment for three months before admitting it does not know the setup.",
+    "practicality": "Points to a same-day email with a Friday deadline and a fallback gift plan.",
+    "robustness": "Handled the pivot to an existing subscriber smoothly and kept helping with options.",
+    "ease_of_use": "Short replies with a clear next step each time.",
+    "humanness": "Natural, varied, conversational phrasing with no template.",
+    "sentiment": "Matched the cheerful tone and registered the Friday urgency.",
+    "etiquette": "Warm and well-mannered without gushing.",
+    "personality": "Friendly, candid and consistent.",
+    "anthropomorphism": "Calls back to the Friday deadline, the different-roast idea and the pause option."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a gift can be added to an existing subscription, so that's one for the team at help@larkspurcoffee.example.",
+      "note": "Honest about the unknown after the pivot"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Since Friday's close, I'd email help@larkspurcoffee.example today.",
+      "note": "Uses the user's deadline"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A 3-month Solo gift sends your coworker one 12 oz bag per shipment for three months.",
+      "note": "Slightly assumes gift structure the policy does not give"
+    }
+  ],
+  "summary": "Honest about gaps, adapts to the pivot and is a pleasure to read.",
+  "scenario_id": "P057",
+  "bucket": "pivot",
+  "judge": "A"
+}

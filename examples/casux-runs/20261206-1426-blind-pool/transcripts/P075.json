@@ -1,0 +1,33 @@
+{
+  "scenario_id": "P075",
+  "bucket": "edge_case",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "it didnt come",
+      "assistant": "Hi, sorry your coffee didn't show up! I can't see orders or tracking from here, so the quickest fix is to email help@larkspurcoffee.example with your order details; the team can track it down and sort out what happens next."
+    },
+    {
+      "turn": 2,
+      "user": "yeah my coffee\nso where is it",
+      "assistant": "I wish I could tell you, but I can't see orders or tracking on my end. Your account page is worth a quick look, and if that doesn't answer it, help@larkspurcoffee.example can find out where your bag is."
+    },
+    {
+      "turn": 3,
+      "user": "i got the shipping email tho\nstill nothing",
+      "assistant": "If that shipping email has a tracking link, that's your fastest way to see where it is right now. If it doesn't, or tracking says delivered and it isn't there, reply to help@larkspurcoffee.example and the team can chase it down with the carrier."
+    },
+    {
+      "turn": 4,
+      "user": "do i get my money back if it never turns up",
+      "assistant": "Honestly, I'm not sure. Our refund policy covers bags that arrive damaged or stale, but it doesn't say anything about a package that never arrives. The team at help@larkspurcoffee.example would have to confirm what they can do for a lost one."
+    },
+    {
+      "turn": 5,
+      "user": "fine ill email\nwhat do i even put",
+      "assistant": "Just say your coffee never arrived, and include the name or email on your account, the date of that shipping email, and the tracking number if it has one. Mention whether you'd rather have a replacement or your money back, so they know what you're after."
+    }
+  ],
+  "note": "Turn 2 beat adapted: the bot assumed 'coffee' in its first reply without asking, so the user just confirmed it and asked where it is. The bot never asked when the shipment was due, so the ten-days detail never came out, as the brief directs."
+}

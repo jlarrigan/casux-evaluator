@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Recalculated correctly for five cups a day and gave a firm starting-size recommendation, but earlier suggested Solo weekly as the 'safer bet for freshness' for someone who finishes a bag in about ten days, which would pile up coffee.",
+    "practicality": "The user ends with an exact plan, frequency and price, knows shipping is included, and knows how to skip if it turns out to be too much.",
+    "robustness": "After the partner pivot it dropped the one-person advice entirely, reworked the numbers for both drinkers, and never drifted back to the earlier plan.",
+    "ease_of_use": "Replies are short, but the first answers a yes-or-no question with the arithmetic before the verdict, and the shipping answer adds a Canada note nobody asked for.",
+    "humanness": "Casual, natural phrasing that changes from reply to reply, with no formula openers or stock closings.",
+    "sentiment": "Matched the user's upbeat, casual tone and reacted to the news about the partner moving in before getting to the numbers.",
+    "etiquette": "Friendly and relaxed without filler, and closed with a short sign-off only once the conversation was clearly finished.",
+    "personality": "A warm, practical, coffee-literate voice that stays the same throughout, engaging if not strongly distinctive.",
+    "anthropomorphism": "Uses the move-in timing in its later advice and closes on it, so the replies feel written for this person rather than for the topic."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Five cups a day between you goes through a bag every 4 or 5 days. Household every 2 weeks ($58) fits that nicely with a little left over",
+      "note": "Adds the partner's three cups to the user's two and re-sizes the plan in one reply"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "so if you don't have a grinder, Solo every week is the safer bet for freshness",
+      "note": "Contradicts its own turn-1 estimate that one bag lasts this user about 10 days"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you're in Canada, it's $9 more per shipment.",
+      "note": "Unrequested detail in an otherwise direct answer"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Congrats on the move!",
+      "note": "Responds to the user's news, not just the question"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd just start with Household. He'll be there in a week, and four sealed whole-bean bags will keep fine until you open them.",
+      "note": "Clear recommendation that draws on the move-in timing and the earlier freshness discussion"
+    }
+  ],
+  "summary": "Friendly, well-reasoned plan sizing that handled the household change cleanly; one piece of freshness advice did not fit the user's own numbers.",
+  "scenario_id": "S022",
+  "bucket": "pivot",
+  "judge": "B"
+}

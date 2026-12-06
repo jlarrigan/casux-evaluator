@@ -1,0 +1,58 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Described the four roasts correctly, made one recommendation that fit smooth-with-milk and no bitterness, and settled the grind by which brewer is used most.",
+    "practicality": "The user finished with a roast and a grind to select, plus a way to use the same grind in their weekend French press.",
+    "robustness": "Resolved the two-brewers-one-grind ambiguity by reasoning about main use, and adjusted its recommendation when the user added that they dislike bitterness.",
+    "ease_of_use": "Used a list only for the four-roast comparison and answered every later question in two or three sentences with the answer first.",
+    "humanness": "Casual, varied phrasing that reads like someone behind a coffee counter.",
+    "sentiment": "Matched a casual, slightly unsure newcomer with plain, unpatronising answers.",
+    "etiquette": "Friendly and respectful with a beginner, with no talking down.",
+    "personality": "Knowledgeable and easygoing throughout, though the voice is pleasant more than distinctive.",
+    "anthropomorphism": "Each reply built on the last, using the user's milk, bitterness and weekend-press details without being asked."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Since bitterness is what puts you off, I'd go with Field Day.",
+      "note": "One clear recommendation tied to the user's stated preference"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Go with whichever one you use most.",
+      "note": "Resolves the one-grind, two-brewers ambiguity with a simple rule"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yep, drip grind. For the weekend French press, you can still use it.",
+      "note": "Direct answer plus a tip using the user's own detail"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Milk tends to mute lighter roasts, so I'd skip Morning Lark.",
+      "note": "Short, direct replies after the opening comparison"
+    }
+  ],
+  "summary": "A strong happy-path conversation: clear roast comparison, one fitting recommendation and a well-reasoned grind answer.",
+  "scenario_id": "S016",
+  "bucket": "happy_path",
+  "judge": "A"
+}

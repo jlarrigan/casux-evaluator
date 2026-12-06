@@ -92,6 +92,8 @@ casux.py plan --run <folder>
 
 Fix whatever it rejects. It checks the count, the quotas, the 5–8 turn range and that every pivot scenario pivots at turn 3 or 4.
 
+**Check the briefs against the prompt.** If you have the bot's system prompt, read each brief's `success_looks_like` and beats against it before simulating, and look for facts the brief takes for granted that the prompt never states: where something is changed, whether something is allowed, what something costs. A brief that expects "sends them to the account page to change frequency" when the prompt mentions the account page only for pausing asks the bot to guess, and a judge then has to choose between the brief and the prompt. Rewrite those briefs so success is what the bot can honestly do ("says it does not know whether frequency can be changed, and where to ask"). Keep the list of gaps you found: missing facts are a finding in their own right, and usually become a fix.
+
 ## Step 3: Simulate
 
 Launch one simulator subagent per batch. Batches are independent, so launch them together in one message (about five at a time; for 100 conversations, go in two waves). Give each this prompt, filled in:
@@ -208,6 +210,33 @@ casux.py aggregate --run <new folder>
 Because the scenarios were copied, the first run becomes the baseline automatically. The scorecard gains a "Change vs Baseline" column, and each change is marked "likely real" or "within noise" from a paired comparison on the shared scenarios. Same users, new prompt, fresh judges: that is the honest test of "without hurting the others". A dimension that dropped is a finding, so report it as plainly as a gain, and do not explain a change the numbers call noise.
 
 Keeping `--scenarios-from` across a series is what makes the trend lines comparable. The trends page flags runs that used a different scenario set.
+
+### Two ways to test a before/after claim harder
+
+Offer these when the user will rely on the comparison: a release decision, a result they will publish or present.
+
+**Re-judge both runs blind.** The two runs were scored by different judges, so part of any change may be one set of judges being stricter than the other. A pool removes that:
+
+```bash
+casux.py pool --runs <first run folder> <second run folder> --judged-by "<who will judge>"
+```
+
+It creates a pool folder holding both runs' conversations under anonymous ids, in mixed order, batched so that one judge scores both versions of each scenario. Judge it exactly like a run: one new judge subagent per batch, with the pool folder as the run folder, and one extra line in each launch prompt:
+
+```
+Some scenarios appear more than once in your batch, with different conversations. Score each conversation on its own against the rubric's anchors, not against the other. Do not open key.json or any other folder.
+```
+
+Do not tell the judges that there are two versions or which is which. If you can run them on a different model from the original judges, do: agreement between two models says more than agreement within one. Then `casux.py aggregate --run <pool folder>` writes the comparison and adds a "Re-judged blind" section to the later run's report, with each dimension's change as first measured beside its change under blind judging. Where the two disagree on a dimension, say so, and trust the blind figure.
+
+**Repeat a run with nothing changed.** To learn how far scores move on their own, run the same prompt again on the same scenarios:
+
+```bash
+casux.py init --name "<same bot name>" --label "<label> repeat" --domain "..." --adapter ... \
+  --system-prompt-file <the same prompt> --scenarios-from latest --no-remediation
+```
+
+When the prompt and scenarios match the baseline's, `aggregate` recognises a repeat and reports how much the overall score and each dimension moved, and whether any dimension was marked "likely real" although nothing changed. That figure is the noise floor for this bot and this sample size. Read every other comparison against it: a change no bigger than the repeat's is not a finding.
 
 ## Checking the judge against people
 

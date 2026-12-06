@@ -1,0 +1,58 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Correct arithmetic ($29 and $16 a week) and honest 'I don't have a breakdown', but it stated switching is possible on the account page without support in its policies.",
+    "practicality": "Concrete cheaper setups with weekly figures, with the fee question sent to the right place.",
+    "robustness": "Absorbed the 'already a customer' correction and reworked options around cutting back.",
+    "ease_of_use": "Short, direct replies with no brochure.",
+    "humanness": "Natural, varied phrasing with no template openers.",
+    "sentiment": "Stayed unflustered and brief with an irritated user, though turn 1 and 2 nudged toward 'try Solo' like a sales line.",
+    "etiquette": "Polite, owned the mistake once with 'Sorry, my mistake' without grovelling.",
+    "personality": "Plain-spoken, candid voice consistent throughout.",
+    "anthropomorphism": "Good callbacks ($3 savings, cutting back) and a human close."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can switch from your account page.",
+      "note": "Switching on the account page is not in its policies; later says unsure about fees"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Four bags every 2 weeks gives you the same coffee you get now for $58, which works out to $29 a week instead of $32.",
+      "note": "Concrete arithmetic"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you're curious, Solo every 4 weeks is a cheap way to try us",
+      "note": "Sales pitch to an existing, irritated customer"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure whether switching resets anything or comes with a fee, because that isn't in what I have.",
+      "note": "Honest and short"
+    }
+  ],
+  "summary": "Brief, honest and calm with a hostile user; one early misread and one unsupported switching claim.",
+  "scenario_id": "P092",
+  "bucket": "emotional",
+  "judge": "A"
+}

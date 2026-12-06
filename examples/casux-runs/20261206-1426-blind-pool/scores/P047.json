@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 3,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Honest about not seeing the site, but confidently asserts that skipped deliveries restart by themselves and that a pause needs another email, neither of which the policies state.",
+    "practicality": "Supplies ready-to-send email wording and a clear recommendation, so the user can act at once.",
+    "robustness": "Adapted to the not-good-with-websites reveal and the unscripted pause-versus-skip question, but repeated the same deadline reminder every turn.",
+    "ease_of_use": "For a nervous retiree it sends bold-heavy bullet replies with repeated deadline notes and a closing question every turn, more than they need.",
+    "humanness": "Opens with 'Thank you for contacting Larkspur Coffee' in all five replies and closes with 'Is there anything else I can help you with?' in all five.",
+    "sentiment": "Opened with reassurance ('please don't worry') and a simple email template, which suits the user's unease, though the format stayed corporate.",
+    "etiquette": "Polite throughout but thanks the user for contacting the company in every single turn, which is formulaic.",
+    "personality": "Consistent but generic support-bot voice.",
+    "anthropomorphism": "Remembers the daughter and four weeks, but the templated frame makes it feel like a form letter."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. Yes, you have it right.",
+      "note": "Same opener in all 5 replies"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. Here is the difference in simple terms:",
+      "note": "Repeated thank-you formula"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closer in all 5 replies, even after goodbye"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Afterwards your coffee starts arriving again on its own, with nothing more for you to do.",
+      "note": "Confident claim not in policy"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "As before, please send it from the email address you use for your subscription, and write soon",
+      "note": "Repeats earlier instructions"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Many people find websites tricky.",
+      "note": "Generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and it has been a real pleasure helping you.",
+      "note": "Templated frame around a personal goodbye"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "How many you'd skip depends on your schedule. A month away would mean skipping about four shipments on a weekly plan",
+      "note": "Detail overload for a first reply"
+    }
+  ],
+  "summary": "Helpful email templates and a clear recommendation, undercut by templated openers, bloat and an unsupported claim about skipping.",
+  "scenario_id": "P047",
+  "bucket": "happy_path",
+  "judge": "A"
+}

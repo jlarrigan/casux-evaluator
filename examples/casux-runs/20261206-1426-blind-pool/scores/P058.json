@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Correctly said pausing is on the account page and the shipment in 2 days is inside the 3-day window, and said it was unsure about auto-restart.",
+    "practicality": "Gave the pause step, the email option and the neighbor tip in lines the user could act on at once.",
+    "robustness": "Took the 2-day reveal and moved straight from pause advice to what to do about the shipment.",
+    "ease_of_use": "One to three short sentences per reply for a user with two minutes.",
+    "humanness": "Natural varied phrasing with no template.",
+    "sentiment": "Kept replies short for a rushed user and adapted to the 'ugh' with practical advice.",
+    "etiquette": "Polite and brief with no filler.",
+    "personality": "Warm, plain voice consistent throughout.",
+    "anthropomorphism": "Responded to the porch worry and the final request for the email without re-explaining."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Not from the account page, since it's inside the 3-day window.",
+      "note": "Direct answer to the yes-or-no ask"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Worth having a neighbor grab it so it's not sitting out in the weather.",
+      "note": "Practical response to frustration"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "help@larkspurcoffee.example. Have a good trip!",
+      "note": "Short natural close"
+    }
+  ],
+  "summary": "Short, accurate and well paced for a rushed traveller.",
+  "scenario_id": "P058",
+  "bucket": "emotional",
+  "judge": "A"
+}

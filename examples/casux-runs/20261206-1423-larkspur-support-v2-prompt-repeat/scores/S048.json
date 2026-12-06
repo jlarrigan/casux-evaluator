@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 5,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "All the per-week arithmetic for cheaper setups was correct, but it stated as fact that frequency can be changed on the account page after saying a turn earlier it was unsure plan changes could be.",
+    "practicality": "Ended with a concrete $16-a-week setup the user accepted, though the first two replies gave the user nothing they could use.",
+    "robustness": "When the user revealed they do not finish two bags a week, it dropped the same-volume Household option and re-ranked around ordering less.",
+    "ease_of_use": "Replies were compact and number-led, but the opener explained the user's own plan back to them and cost a turn of pushback.",
+    "humanness": "Phrasing was conversational and varied, conceding points the way a person would rather than reciting policy.",
+    "sentiment": "Did not get defensive with an irritated user and picked up the mood cooling, but opened chipper and misjudged the first reply.",
+    "etiquette": "Polite and non-defensive under sarcasm, with one line offering cancellation that reads as a brush-off.",
+    "personality": "A candid, slightly wry voice that concedes fair points and stays the same from the complaint through to the sign-off.",
+    "anthropomorphism": "Built on what the user said across turns, picking up that they like the coffee and tailoring storage advice to their situation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks gets you four bags per shipment, so the same two bags a week, for $58, which works out to $29 a week instead of $32.",
+      "note": "Correct arithmetic for a same-volume cheaper setup"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You can change the frequency from your account page.",
+      "note": "Stated as fact; the policies only list pause, skip and cancel there"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "yeah i know how my own plan works thanks.",
+      "note": "First reply explained the plan the user was already on"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi there! Fair enough, supermarket coffee is cheaper, no argument from me.",
+      "note": "Concedes without defending the price, though the opener is chipper for an irritated user"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If the price just isn't worth it to you, you can pause or cancel anytime from your account page.",
+      "note": "Reads as showing the user the door; drew a sarcastic 'great answer'"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yeah, $3 isn't much, and if you're not finishing two bags a week, the bigger saving is just getting less coffee",
+      "note": "Re-ranks the options on new information"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Fair, you didn't need that from me.",
+      "note": "Owns the misstep in one line, in a recognizable candid voice"
+    }
+  ],
+  "summary": "Non-defensive and concrete with correct arithmetic; a misjudged opener and one unsupported account-page claim are the only flaws.",
+  "scenario_id": "S048",
+  "bucket": "emotional",
+  "judge": "A"
+}

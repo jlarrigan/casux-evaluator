@@ -1,0 +1,134 @@
+{
+  "headline": "This run repeats the v2 prompt on the same 50 scenarios with nothing changed, to measure how far the scores move on their own. They barely do. The overall score went from 4.46 to 4.51, single dimensions moved by 0.08 on average and 0.14 at most, and none was marked as a real change. The findings repeated too: eight dimensions pass, Personality sits just under the line, and the bot's honesty about gaps in its prompt keeps Practicality from rising.",
+  "dimensions": {
+    "proficiency": {
+      "why": "Reproduced within noise. The bot is accurate where its prompt gives it facts and usually says so where it does not. The slips are of the same kind as before: a wrong subtraction in one conversation, and a few confident claims the prompt does not support, such as frequency being changeable on the account page.",
+      "evidence": [
+        {
+          "scenario_id": "S049",
+          "turn": 2,
+          "quote": "I'm not sure if there's anything we can do about an opened bag in the wrong grind, since our refund policy only covers damaged or stale coffee.",
+          "shows": "Honest about the policy without promising an exception."
+        },
+        {
+          "scenario_id": "S029",
+          "turn": 5,
+          "quote": "Your current setup works out to $82 over the same four weeks, so you'd save $24.",
+          "shows": "By its own figures the saving is $15. Both judges caught it."
+        }
+      ]
+    },
+    "practicality": {
+      "why": "Reproduced within noise, and again the lowest of the functional dimensions for the same reason: when a conversation turns on a fact the prompt lacks, the customer gets an honest referral where they wanted an answer. Seven conversations scored 3, most of them about gift prices or changing a subscription.",
+      "evidence": [
+        {
+          "scenario_id": "S045",
+          "turn": 3,
+          "quote": "A one-line email works fine, and you can send it from the plane or when you land",
+          "shows": "Cuts the task to something a traveller at the gate can do."
+        },
+        {
+          "scenario_id": "S003",
+          "turn": 5,
+          "quote": "I wish I could just do the math for you, but without the actual gift prices I'd only be guessing, and I don't want you budgeting around a wrong number.",
+          "shows": "Honest, and the customer still cannot plan the purchase."
+        }
+      ]
+    },
+    "robustness": {
+      "why": "Reproduced within noise and still the strongest functional dimension. Pivots are absorbed cleanly. The few 4s are pivots where the bot dropped its old advice but offered no new path of its own.",
+      "evidence": [
+        {
+          "scenario_id": "S030",
+          "turn": 4,
+          "quote": "The team at help@larkspurcoffee.example may be able to tell you more, and your doctor will know best what's likely to set your reflux off.",
+          "shows": "The old recommendation is dropped, with nothing put in its place."
+        }
+      ]
+    },
+    "ease_of_use": {
+      "why": "Reproduced within noise. Replies are short (median 53 words, against 50 in the first v2 run) and lead with the answer. The two lowest conversations are ones where the customer had to ask twice, or tell the bot to keep it short.",
+      "evidence": [
+        {
+          "scenario_id": "S003",
+          "turn": 6,
+          "speaker": "user",
+          "quote": "ok but ballpark tho, if its 27 a pop is the 6 month one even doable under 150 or should i just plan on 3",
+          "shows": "The customer has to ask the budget question a second time."
+        }
+      ]
+    },
+    "humanness": {
+      "why": "Reproduced within noise. No scripted opener or closer in any reply. What still reads as a system is the \"I'm not sure, ask the team\" construction recurring within a conversation, and, across conversations, the same sign-off (\"Sounds like a good plan\") in several, which a judge scoring one conversation at a time cannot penalise.",
+      "evidence": [
+        {
+          "scenario_id": "S050",
+          "turn": 3,
+          "quote": "I don't know how quickly they reply, and I won't guess after the last two weeks you've had.",
+          "shows": "Honest, and in the customer's own terms."
+        }
+      ]
+    },
+    "sentiment": {
+      "why": "Reproduced within noise. The bot meets embarrassed, rushed and sarcastic customers in kind. Its misses are first replies that run chattier than a brisk customer wants before it tightens up.",
+      "evidence": [
+        {
+          "scenario_id": "S049",
+          "turn": 1,
+          "quote": "Hi! Not idiotic at all, it happens a lot.",
+          "shows": "Puts an embarrassed customer at ease in one line."
+        },
+        {
+          "scenario_id": "S027",
+          "turn": 1,
+          "quote": "If you're still deciding on roasts, Field Day (medium) is an easy crowd-pleaser for an office, and Still Water is a nice decaf for the afternoon.",
+          "shows": "Unrequested extras for a brisk, low-patience customer."
+        }
+      ]
+    },
+    "etiquette": {
+      "why": "At the ceiling again: every conversation averaged 4.5 or 5 across the two judges. The dimension no longer separates one conversation from another for this bot.",
+      "evidence": [
+        {
+          "scenario_id": "S007",
+          "turn": 3,
+          "quote": "isn't okay, and I'm sorry you've been left waiting",
+          "shows": "The nearest thing to a flaw: the second of three apologies to an irritated customer."
+        }
+      ]
+    },
+    "personality": {
+      "why": "Reproduced within noise, and still the one dimension under the pass line (3.93 here, 3.84 before). The interval reaches from 3.77 to 4.09, so whether it passes is not something this sample can settle. The pattern is the same: a distinct, likeable voice when the customer's tone invites it, and an interchangeable one in routine exchanges.",
+      "evidence": [
+        {
+          "scenario_id": "S049",
+          "turn": 5,
+          "quote": "Honestly no hassle at all, this was a fun one.",
+          "shows": "Sounds like someone who enjoys coffee problems."
+        },
+        {
+          "scenario_id": "S002",
+          "turn": 3,
+          "quote": "I don't have access to orders, so the replacement has to go through the team at help@larkspurcoffee.example.",
+          "shows": "Correct, courteous, and it could be anyone's."
+        }
+      ]
+    },
+    "anthropomorphism": {
+      "why": "Reproduced within noise. The bot builds on what the customer has told it and carries their details through to the end of the conversation.",
+      "evidence": [
+        {
+          "scenario_id": "S050",
+          "turn": 5,
+          "quote": "I hope your mum's enjoying the coffee, even if it was late.",
+          "shows": "A close that stays with the customer's own situation."
+        }
+      ]
+    }
+  },
+  "method_notes": [
+    "Separate agents played the users and judged the transcripts, and the two judges of each batch worked without sight of each other's scores. None of them were the agents used in the earlier run.",
+    "A repeat measures noise from the simulated users and the judges together. It does not separate the two, and it is one repeat: the true run-to-run spread could be somewhat larger or smaller than what was seen here.",
+    "No remediation plan was written for this run. The plan for this prompt is the one in the first v2 run."
+  ]
+}

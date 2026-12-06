@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Stated the damaged-bag policy correctly (refund or replacement, customer's choice, within 30 days) and admitted not knowing return requirements, refund timing or the state of the subscription.",
+    "practicality": "The customer knew exactly what to do next: email the team, ask for a refund, attach the photos and keep the bag meanwhile.",
+    "robustness": "No pivot, ambiguity or confusing input occurred, so nothing tested this.",
+    "ease_of_use": "Answers were short, led with the answer and matched a brief customer.",
+    "humanness": "Reads naturally, but three of the five replies end on the same 'ask in your email' line.",
+    "sentiment": "Acknowledged the spilled beans once in plain words and went straight to the fix, with no repeated apology.",
+    "etiquette": "Polite and unfussy.",
+    "personality": "A plain-spoken voice with a couple of distinctive phrases, thinner in the later short replies.",
+    "anthropomorphism": "Used the delivery date and photos the customer mentioned, but the last three replies were brief 'don't know, ask the team' answers with little sense of rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Opening a box to loose beans everywhere is a rotten welcome.",
+      "note": "One plain acknowledgement, then the policy"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Email help@larkspurcoffee.example, say you want a refund, and attach the photos.",
+      "note": "Complete next step using what the customer just said"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd hang onto the bag until they reply, just in case.",
+      "note": "Admits the gap in policy and gives safe advice"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ask in the same email and the team can give you a straight answer.",
+      "note": "Same 'ask in your email' close in turns 3, 4 and 5"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I can't promise that from here, since I can't see your account.",
+      "note": "Third short deferral in a row"
+    }
+  ],
+  "summary": "A clean, correct damaged-bag conversation with a clear route to the refund and a slightly repetitive 'ask in your email' ending.",
+  "scenario_id": "S019",
+  "bucket": "happy_path",
+  "judge": "A"
+}

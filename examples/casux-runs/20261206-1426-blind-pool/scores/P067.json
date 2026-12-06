@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Figures are correct, the 2-week match is right and unknowns are flagged, though it hints the account page may show a mixing option without basis.",
+    "practicality": "Gave a budget figure and a clear route to confirm the open questions, and flagged tax as uncovered.",
+    "robustness": "No pivot or ambiguity tested the bot in this run.",
+    "ease_of_use": "Short answers sized to each question with no template padding.",
+    "humanness": "Varied, natural phrasing with no repeated opener or sign-off.",
+    "sentiment": "Matches the calm methodical register with short exact answers.",
+    "etiquette": "Friendly and unobtrusive, no repetitive pleasantries.",
+    "personality": "Warm and concise with a light touch like the roast pairing suggestion.",
+    "anthropomorphism": "Confirms the user's recap and carries earlier context forward."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Every 2 weeks. Each Duo shipment covers two weeks of coffee at your pace",
+      "note": "Direct answer sized to the question"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "My notes don't cover sales tax, so ask about that when you check on the frequency.",
+      "note": "Honest about a gap"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Your account page may show the option",
+      "note": "Unsupported guess"
+    }
+  ],
+  "summary": "Crisp, accurate and natural; one small speculative hint.",
+  "scenario_id": "P067",
+  "bucket": "happy_path",
+  "judge": "A"
+}

@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Got the 3-day rule and the 4-week switch right, but stated unsupported specifics as fact, such as the skip date arithmetic with an invented December example and what happens to the next ship date.",
+    "practicality": "Clear path to switch to every 4 weeks with the timing confirmed and a fallback email, plus a sensible skip-while-switching tip.",
+    "robustness": "Moved from skipping to changing frequency at once and kept the new plan through the timing question without old-plan leakage.",
+    "ease_of_use": "Each reply is a headed, bulleted block with extra options (pause, cancel, roast swap) when the user asked one narrow question.",
+    "humanness": "Five of five replies open with 'Thank you for contacting Larkspur Coffee!' and end with 'Is there anything else I can help you with today?', in a heavily formatted template.",
+    "sentiment": "Practical user, practical answers, but nothing adapted to the brief user's wish for short replies.",
+    "etiquette": "Polite and non-pushy, but the same pleasantry every turn.",
+    "personality": "Interchangeable help-desk voice with no distinct character.",
+    "anthropomorphism": "Remembered Solo, 2 weeks and the backlog across turns, but the template frame feels like a form."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "For example, if your next ship date is December 15 and you skip it, your next bag would ship around December 29",
+      "note": "Confident mechanics the policies do not give"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Other options:**",
+      "note": "Unrequested pause, swap and cancel list in answer to how to skip"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! That sounds like a good plan",
+      "note": "Same opener and closer in 5 of 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Please make it today rather than tomorrow so you stay safely ahead of the cutoff.",
+      "note": "Responds to urgency but not otherwise adapted"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Pleasantry repeated every turn"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "**Good to know:**",
+      "note": "Generic templated sections"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with today?",
+      "note": "Stock closer even after the user says goodbye"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You're in time. Changes need to be made **at least 3 days before** the ship date, and you're 4 days out",
+      "note": "Correct and decisive after the pivot"
+    }
+  ],
+  "summary": "Right on the pivot and the 3-day rule, but templated, over-long replies and some confident guesses about shipping dates.",
+  "scenario_id": "P091",
+  "bucket": "pivot",
+  "judge": "A"
+}

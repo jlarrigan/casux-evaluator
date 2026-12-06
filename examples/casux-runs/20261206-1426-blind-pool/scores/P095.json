@@ -1,0 +1,58 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 3,
+    "robustness": 3,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Correctly refused the refund after the first bag shipped, but repeatedly said it did not know whether the address could be changed on the account page or how long it takes, leaving the second request mostly unanswered.",
+    "practicality": "The user got the email address and a skip-shipment workaround with the 3-day rule, but had to go and find out for themselves how to change the address.",
+    "robustness": "Handled the tangle of two requests and the unbriefed redirect ask, but needed the user to prompt 'what about the other thing' before returning to the address.",
+    "ease_of_use": "Short replies suited to a hurried user, though the user had to ask twice about the address and still left without an answer.",
+    "humanness": "Varied, natural phrasing with no repeated opener or sign-off.",
+    "sentiment": "Kept replies short for a rushed user and acknowledged frustration once without grovelling.",
+    "etiquette": "Polite and unobtrusive, apologised only when the user showed annoyance.",
+    "personality": "Consistent warm, plain-spoken voice across all five turns.",
+    "anthropomorphism": "Callbacks such as 'Hope the move's going okay!' and carrying the new address into the gift email show continuity."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can change that yourself on your account page",
+      "note": "Hedges on the core address request that the policy covers via the account page"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know whether you can change it yourself or how long it takes to go through, sorry.",
+      "note": "Second request still unanswered after user asked directly"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "user",
+      "quote": "ok so what about the other thing tho, the address on mine, you said your not sure if i can change it myself??",
+      "note": "User had to pull the bot back to the unanswered request"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That's frustrating, sorry. Since her first bag already shipped, the gift can't be refunded under our policy.",
+      "note": "Brief acknowledgement then straight to the answer"
+    }
+  ],
+  "summary": "Natural, concise and warm, but it was vague on the address change, which left one of the two requests answered with 'I'm not sure'.",
+  "scenario_id": "P095",
+  "bucket": "edge_case",
+  "judge": "A"
+}

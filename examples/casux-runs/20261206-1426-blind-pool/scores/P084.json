@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Facts match the policy and the 4-week frequency for an occasional evening mug is sensible, though the 20-mugs figure is the bot's own estimate.",
+    "practicality": "The final turn recaps plan, roast, grind, frequency and price and says where to sign up, so the user can act immediately.",
+    "robustness": "Absorbed the user's restated, lighter usage and revised from every 2 weeks to every 4 weeks.",
+    "ease_of_use": "The first reply answers a two-part question with the full catalog, shipping, refund and gift policy, and every reply ends with the same offer.",
+    "humanness": "Identical 'Thank you for contacting Larkspur Coffee!' opener and closing question in all five replies, plus heavy bold-and-bullet formatting.",
+    "sentiment": "Relaxed user got a matching but unremarkable tone with only a closing 'Enjoy your evening coffee!' as adaptation.",
+    "etiquette": "Polite throughout but the thanks-for-contacting and 'anything else' pleasantries repeat mechanically.",
+    "personality": "Consistent but generic corporate support voice with no distinguishing character.",
+    "anthropomorphism": "Recommends Still Water 'if you'd like to avoid caffeine' after the user said decaf was the whole point in turn 1, a missed callback."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**If something goes wrong:**",
+      "note": "Refund, gift and shipping policy dumped in answer to a decaf and how-it-works question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Same opener in all 5 replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Still Water**, our decaf, could be a good choice if you'd like to avoid caffeine before bed.",
+      "note": "User asked about decaf in turn 1; bot treats it as news"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical sign-off every turn"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Scripted thanks repeated each turn of a continuing chat"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy your evening coffee!",
+      "note": "Only light tone adaptation to a relaxed user"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That means every 2 weeks would likely be too much and bags would pile up.",
+      "note": "Adjusted advice correctly to new usage"
+    }
+  ],
+  "summary": "Correct and ends with a clean recap, but templated opener, catalog dump and repeated sign-off make it heavy for a casual user.",
+  "scenario_id": "P084",
+  "bucket": "happy_path",
+  "judge": "A"
+}

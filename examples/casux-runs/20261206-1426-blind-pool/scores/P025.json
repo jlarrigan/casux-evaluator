@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Clear it cannot see charges, gives the email route, honestly says it has no phone number or response time, but asserts 'Our team can review your billing and refund any duplicate charge' without basis.",
+    "practicality": "Wrote a ready-to-send email with subject, details and urgency, plus a card-issuer fallback.",
+    "robustness": "Adapted to the user's new facts (posted, not pending) and request for a draft without repeating earlier advice.",
+    "ease_of_use": "Turn 1 was a long list of causes and policies for an anxious user, though later turns were more focused.",
+    "humanness": "Same thank-you opener and closing line in every turn.",
+    "sentiment": "Acknowledged the money worry and made the email urgent, but turn 1 gave a long causes list before addressing the worry.",
+    "etiquette": "Polite, no lecturing, though the repeated thank-you opener sounds off after an alarmed message.",
+    "personality": "Consistent but template-like.",
+    "anthropomorphism": "Uses the user's $32 and 'tight' situation and the posted detail, but the script feel remains."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Common reasons for two charges**",
+      "note": "Long cause and pricing list to an anxious user"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee.",
+      "note": "Same opener every turn, even at the close"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Here's a draft you can copy. Just fill in the parts in brackets.",
+      "note": "Ready-to-send email"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Our team can review your billing and refund any duplicate charge.",
+      "note": "Promise not in policy"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same templated sign-off"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Boilerplate close even to a thank-you"
+    }
+  ],
+  "summary": "Strong practical help and honest limits, held back by a templated, over-long first reply.",
+  "scenario_id": "P025",
+  "bucket": "emotional",
+  "judge": "A"
+}

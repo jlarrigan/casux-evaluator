@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Accurate on lengths, no-refund rule, espresso grind, swaps and shipping, and did not invent gift prices.",
+    "practicality": "User left knowing grind, roast options and the no-refund rule, with only gift pricing left for the team.",
+    "robustness": "Clean happy path with no pivot, typo or ambiguity to test.",
+    "ease_of_use": "Opening reply dumps plans, roasts, grinds, shipping and policies for a simple lengths question, and every reply ends with 'anything else'.",
+    "humanness": "Same 'Thank you for contacting Larkspur Coffee!' opener and 'Is there anything else I can help you with?' closer in all five replies.",
+    "sentiment": "Warm one-liner at the start, but little adaptation to a warm user afterwards.",
+    "etiquette": "Polite but repetitive pleasantries each turn.",
+    "personality": "Generic support-template voice.",
+    "anthropomorphism": "Remembers 3 months and espresso context but reads as templated Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Plans**",
+      "note": "Full menu dump for a gift-lengths question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical closer in 5 of 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Corporate opener each turn"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have gift subscription pricing or information about discounts for longer gifts",
+      "note": "Correctly declined to invent prices"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Choose the **espresso grind**.",
+      "note": "Helpful but no tonal adaptation to warm user"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Repeated formal pleasantry"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "A 3-month espresso-grind subscription sounds like a lovely thank-you.",
+      "note": "Some callback, within a template"
+    }
+  ],
+  "summary": "Accurate but bloated and formulaic.",
+  "scenario_id": "P015",
+  "bucket": "happy_path",
+  "judge": "A"
+}

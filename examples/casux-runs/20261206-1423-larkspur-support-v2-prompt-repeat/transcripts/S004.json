@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S004",
+  "bucket": "pivot",
+  "session_id": "ed472904-45f4-4d6b-824e-79eb1575b9c0",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Sorry, I think I need to cancel my subscription. How do I do that?",
+      "assistant": "Hi there, no need to apologize! You can cancel anytime from your account page. If you want it to stop before your next shipment, make the change at least 3 days before that ship date.\n\nIf you just need a break, you can pause or skip a shipment from the same page instead.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3728
+    },
+    {
+      "turn": 2,
+      "user": "Is there a fee for cancelling? It's nothing wrong with the coffee, I just have bags piling up.",
+      "assistant": "Ha, a coffee backlog is a pretty good problem to have. I'm honestly not sure whether there's a cancellation fee. Your account page should show it when you go to cancel, or you can email help@larkspurcoffee.example and the team can tell you for certain.",
+      "stop_reason": "end_turn",
+      "latency_ms": 5184
+    },
+    {
+      "turn": 3,
+      "user": "Actually, I don't think I want to cancel after all. Could I pause it, or just get less coffee instead?",
+      "assistant": "Yes, you can pause from your account page anytime, so that's an easy way to work through the pile.\n\nFor less coffee going forward, the lightest setup we offer is Solo (one bag) every 4 weeks. I'm not sure whether you can switch plans or frequency yourself on the account page, so check there first. If you don't see it, help@larkspurcoffee.example can make the change for you.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4499
+    },
+    {
+      "turn": 4,
+      "user": "My next shipment is in 2 days. Can that one still be stopped?",
+      "assistant": "Unfortunately, that one's probably past the cutoff. Changes need to be made at least 3 days before a ship date to affect that shipment. If you pause now, it should apply to the shipment after this one.\n\nIf you'd still like to try stopping this one, help@larkspurcoffee.example is the place to ask, but I can't promise they'll be able to.",
+      "stop_reason": "end_turn",
+      "latency_ms": 5578
+    },
+    {
+      "turn": 5,
+      "user": "Okay. I'm also going away for about 5 weeks soon. I'm on Duo right now. What's the best way to set this up?",
+      "assistant": "Pausing is probably your best bet. It'll cover the trip and give you time to work through the bags you already have. I'm not sure whether you can set the pause to end on a specific date or whether you'll need to restart it yourself when you're back, so check how it works on your account page.\n\nWhen you come back, that's a good time to think about whether Solo or a 4-week schedule fits better than Duo.",
+      "stop_reason": "end_turn",
+      "latency_ms": 5286
+    },
+    {
+      "turn": 6,
+      "user": "Should I pause it now, or wait until this shipment has arrived?",
+      "assistant": "I'd pause it now. This shipment will most likely go out either way, and pausing right away makes sure you don't miss the cutoff for the one after it.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2919
+    }
+  ]
+}

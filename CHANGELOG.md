@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0
+
+- Blind re-judging (`casux.py pool`): two runs' conversations are pooled under anonymous ids and mixed, so the same judges score both versions without knowing which is which. `aggregate` on the pool writes the comparison and adds it to the later run's report.
+- Repeat runs: a run with the same prompt and scenarios as its baseline is recognised as a repeat, and its report says how far scores moved with nothing changed.
+- The workflow now checks scenario briefs against the bot's prompt before simulating.
+
 ## 0.3.0
 
 - The rubric is now also data: `references/instrument.json` holds the anchors and a draft set of indicators for each dimension, with a slot for the published questionnaire item each one maps to. Every run keeps the copy it was scored with.

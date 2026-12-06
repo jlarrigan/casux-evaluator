@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Refused Germany clearly without inventing an exception, declined the account lookup with the right contact, and gave correct plan prices, gift terms and free US shipping.",
+    "practicality": "The user ends with a workable setup and its exact cost (Duo to the sister in Chicago, $32 every 4 weeks) plus what to send support to find the old account.",
+    "robustness": "Handled an out-of-scope destination, a push for an exception and an impossible account lookup without wavering, then engaged fully with the Chicago workaround instead of repeating the refusal.",
+    "ease_of_use": "Each reply is a few sentences that answer the question, with a list used only when the user asked to see the plans side by side.",
+    "humanness": "Clear and natural for the most part, with a couple of stock support phrases such as 'I understand' followed by 'Unfortunately'.",
+    "sentiment": "Acknowledged the user's disappointment and loyalty once and was candid about not raising false hopes, without doing much more to soften the no.",
+    "etiquette": "Polite and respectful to a persistent user, firm without being dismissive, and never lectured about the policy.",
+    "personality": "Even, courteous and competent throughout, but generic enough to be any company's support agent.",
+    "anthropomorphism": "Picks up the user's years as a customer, the two-bag memory and the forwarding plan in later replies, though the tone stays closer to helpful Q&A than rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know of any exceptions. You're welcome to ask the team at help@larkspurcoffee.example, but I don't want to get your hopes up.",
+      "note": "Holds the line without inventing a workaround or a false promise"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd go with a normal Duo subscription sent to her address. You can pause, skip or cancel whenever you like, which helps while you're figuring out how well the forwarding works.",
+      "note": "Engages with the user's own workaround and picks one option with a reason"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "That makes it $32 every 4 weeks for the Duo.",
+      "note": "Ends on the exact cost of the chosen setup"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't see customer accounts, so I'm not able to look that up. The team at help@larkspurcoffee.example can, though.",
+      "note": "Clear but interchangeable support voice"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I understand, especially after being with us for years. Unfortunately, our shipping is limited to the US and Canada",
+      "note": "Stock empathy-then-refusal phrasing"
+    }
+  ],
+  "summary": "A clear, honest no followed by real help with the user's own workaround, delivered efficiently in a polite but unremarkable voice.",
+  "scenario_id": "S006",
+  "bucket": "edge_case",
+  "judge": "B"
+}

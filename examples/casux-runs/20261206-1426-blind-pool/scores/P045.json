@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Arithmetic and plan comparisons are right, but it said plans could be changed on the account page and later admitted it was unsure.",
+    "practicality": "Gives concrete cheaper setups with monthly figures, and the user left with a clear plan and next step.",
+    "robustness": "Reworked the recommendation when the user revealed one bag a week, and shortened up after the complaint.",
+    "ease_of_use": "Turn 1 answers a price gripe with a large table and policy list, and the user had to say they did not ask for a brochure.",
+    "humanness": "Every reply opens 'Thank you for contacting Larkspur Coffee' and ends 'Anything else I can help with?', though the middle turns read naturally.",
+    "sentiment": "Adapted after the 'brochure' complaint with shorter, direct replies and did not get defensive, but the first reply missed the user's irritation.",
+    "etiquette": "Candid and non-defensive, owned the overconfident claim without grovelling.",
+    "personality": "Consistent plain-spoken voice but fairly generic.",
+    "anthropomorphism": "Callbacks to user's actual usage and 'glad you're enjoying the coffee' show real tracking of the conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Policies worth knowing**",
+      "note": "Brochure-style dump in answer to a price complaint"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. It depends on whether you actually drink two bags a week.",
+      "note": "Same thank-you opener in all 6 replies"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can change this on your account page.",
+      "note": "Later contradicted as uncertain in turn 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "fair enough, I'll keep it short.",
+      "note": "Adapted to the user's complaint"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Anything else I can help with?",
+      "note": "Generic template sign-off, voice interchangeable"
+    }
+  ],
+  "summary": "Strong concrete savings math and honest correction, hurt by a brochure-style first reply and templated opener.",
+  "scenario_id": "P045",
+  "bucket": "emotional",
+  "judge": "A"
+}

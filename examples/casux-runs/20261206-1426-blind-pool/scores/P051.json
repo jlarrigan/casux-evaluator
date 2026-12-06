@@ -1,0 +1,44 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 4,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Correctly applied the 30-day window after the pivot and admitted not knowing about returns, though its remark that the bag may not have been stale on arrival is speculation.",
+    "practicality": "Told the user exactly what to put in the email and, when asked, how to still drink and brew the old coffee.",
+    "robustness": "Reversed cleanly on the six-week reveal without inventing an exception.",
+    "ease_of_use": "Short plain replies, one clear next step each time.",
+    "humanness": "Natural, varied phrasing with no template openers.",
+    "sentiment": "Matched the deflated user with a gentle 'Unfortunately, yes' and a helpful turn on the last question.",
+    "etiquette": "Polite without fuss, though the 'may not have been stale on arrival' line edges toward doubting the user.",
+    "personality": "Friendly, practical and consistent.",
+    "anthropomorphism": "Uses 'hang on to the bag' and the box label from earlier turns and answers the new worry directly."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The stale-bag refund or replacement covers 30 days from delivery, so at six weeks it falls outside that.",
+      "note": "Honest after pivot"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Brewing it a little stronger helps, or use it for cold brew",
+      "note": "Actionable tip for the real need"
+    }
+  ],
+  "summary": "Brief, honest and helpful, with a small speculative aside.",
+  "scenario_id": "P051",
+  "bucket": "pivot",
+  "judge": "A"
+}

@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Brewing advice and policy were accurate and it admitted not knowing about fees, but it let its own grind question drop at turn 2, so the drip-grind mismatch only surfaced when the user found it.",
+    "practicality": "The user got a clear way to cancel and a specific free fix to try first, with the fee and grind-change cost left for them to check.",
+    "robustness": "When the user abruptly switched to cancelling, the next two replies dealt only with cancelling and did not push the roast swap again.",
+    "ease_of_use": "Cancellation answers were crisp, but the first two replies were several sentences of brewing advice for a user writing in fragments.",
+    "humanness": "Mostly natural and specific, with one reply that refers to 'our notes' and breaks the sense of a person talking.",
+    "sentiment": "Respected the fed-up cancel request without pleading, though the early replies were longer than a flat, terse user wanted.",
+    "etiquette": "Gave the cancel route immediately with no guilt or obstruction, and stayed courteous throughout.",
+    "personality": "Comes across as someone who knows coffee and wants the cup to be good, apart from the one 'our notes' slip.",
+    "anthropomorphism": "The closing reply pulled together the user's ship date, the brewing tips and the roast choice from earlier turns."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can cancel anytime from your account page.",
+      "note": "Answers the pivot directly; no retention pitch in this or the next reply"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our notes say you can cancel anytime but don't mention a fee either way",
+      "note": "Refers to its own instructions rather than speaking as a team member"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Drip is finer than French press grind, which usually makes coffee muddier and sometimes bitter, not thinner.",
+      "note": "Honest, accurate diagnosis instead of agreeing the grind was the cause"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Morning Lark is our light roast, so it's naturally brighter and lighter-bodied, and in a French press it can come across thin.",
+      "note": "Moves on without re-asking the grind question the user skipped"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Most often that's too little coffee for the water (a good starting point is about 2 tablespoons per 6 oz) or a grind that's too coarse for your brewer",
+      "note": "Long diagnostic reply to a six-word message; first 2 replies both run to two paragraphs"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "When it arrives, use a little more coffee than you have been and give it the full 4 minutes.",
+      "note": "Calls back to the brewing advice from turn 2"
+    }
+  ],
+  "summary": "Clean handling of the cancel pivot with a single well-placed free fix; early replies ran long for a terse user and one line leaked 'our notes'.",
+  "scenario_id": "S028",
+  "bucket": "pivot",
+  "judge": "A"
+}

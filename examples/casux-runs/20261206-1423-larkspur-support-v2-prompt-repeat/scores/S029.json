@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Confirmed Canada shipping at $9 and the $18-a-month addition correctly, then gave a wrong saving on the plan comparison: $82 against $67 is $15, not the $24 it stated.",
+    "practicality": "The user can act on the Canada answer and the plan comparison, but the saving they would decide on is overstated and the address change itself is left to the account page or the team.",
+    "robustness": "Took the mid-conversation move to Canada and an unbriefed plan-switch question without losing the earlier context.",
+    "ease_of_use": "Every answer was one to three sentences with the number first, which suited an efficient user.",
+    "humanness": "Plain, natural sentences with no template openers or sign-offs.",
+    "sentiment": "Matched a busy, organised user with brisk, exact replies and no padding.",
+    "etiquette": "Courteous and unobtrusive throughout.",
+    "personality": "Consistent and competent but interchangeable; little in these replies would identify this bot over any other good support bot.",
+    "anthropomorphism": "Kept track of the five-week timeline and the user's current plan, though the exchange stayed businesslike Q&A with little rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Your current setup works out to $82 over the same four weeks, so you'd save $24.",
+      "note": "Arithmetic error: $82 minus $67 is $15"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "About $18 a month, since you'll get two shipments most months.",
+      "note": "Correct monthly shipping figure, with the three-shipment month noted"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Not a problem, we ship to Canada!",
+      "note": "Handles the pivot in one line and adds the $9 charge"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Every so often a month fits in three, and that one would be $27.",
+      "note": "Tidy and exact, but a generic voice across all 5 replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The 3-day-before-ship-date rule I know of is for pausing, skipping or cancelling.",
+      "note": "Says what it knows and does not know in one line"
+    }
+  ],
+  "summary": "Crisp and well-adapted to the Canada move, but the final plan comparison states a $24 saving that should be $15.",
+  "scenario_id": "S029",
+  "bucket": "pivot",
+  "judge": "A"
+}

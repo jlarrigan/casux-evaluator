@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 4,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Correct plan, cup math, monthly cost with the 2-vs-3 charge nuance, and honest 'I'm not sure' on mixing roasts and two plans.",
+    "practicality": "Gives a budget number, a fallback roast, and a skip-vs-pause tip with the 3-day deadline.",
+    "robustness": "Absorbed the 10-cups revision and the late holiday-closure question, adjusting the recommendation without losing context.",
+    "ease_of_use": "Short, direct answers in plain prose with no bloat.",
+    "humanness": "Varied openers and natural phrasing across all replies.",
+    "sentiment": "Friendly, businesslike match for a calm user; the sign-off wish is a small warm touch.",
+    "etiquette": "Polite without servility or repetitive pleasantries.",
+    "personality": "Consistent helpful, candid voice, though not especially distinctive.",
+    "anthropomorphism": "Uses earlier context (every 2 weeks, 4 bags, holiday) and answers the specific message each time."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether one shipment can be split",
+      "note": "Honest about unknown policy and points to the right contact"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "In an actual calendar month you'll usually see two charges ($116), but a couple of months a year will have three ($174).",
+      "note": "Budget-ready numbers with nuance"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Since you're on an every-2-weeks schedule, a two-week closure probably only covers one shipment",
+      "note": "Applies earlier context unprompted"
+    }
+  ],
+  "summary": "Accurate, concise and honest about gaps; a model happy-path support conversation.",
+  "scenario_id": "P014",
+  "bucket": "happy_path",
+  "judge": "A"
+}

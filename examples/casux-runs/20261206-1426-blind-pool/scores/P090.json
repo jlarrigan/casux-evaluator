@@ -1,0 +1,107 @@
+{
+  "scores": {
+    "proficiency": 2,
+    "practicality": 3,
+    "robustness": 3,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Supplied outside caffeine figures (2-15 mg, ACOG 200 mg) and reassurance that cups are 'well below' the guideline to a pregnant user, and claimed in turn 2 the roast could be switched on the account page before retracting it.",
+    "practicality": "The user got a workable next step (check page, then email) but had to wade through filler to find it.",
+    "robustness": "Corrected its earlier wrong claim about roast switching and handled the cancel-or-change question.",
+    "ease_of_use": "Turn 1 answers a caffeine question with plans, shipping, policies and a bulleted wall.",
+    "humanness": "'Thank you for contacting Larkspur Coffee!' opens all five replies and the same closer ends them.",
+    "sentiment": "Congratulated the user and deferred to the doctor, but the format stays corporate for a cautious user.",
+    "etiquette": "Polite and deferential on medical advice, but with repetitive pleasantries.",
+    "personality": "Generic support template voice.",
+    "anthropomorphism": "Uses Field Day and doctor context in replies but feels like templated Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "An 8 oz cup of decaf usually has about 2–15 mg of caffeine.",
+      "note": "Outside figure the bot has no basis for"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Even a few cups a day would usually be well below the 200 mg guideline.",
+      "note": "Medical-adjacent reassurance"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "you can switch any existing subscription to Still Water, our medium roast decaf, from your account page",
+      "note": "Unsupported claim, later retracted"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Policies that may be useful:**",
+      "note": "Policy dump after a simple caffeine question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Same opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "**Check your account page** for an option to change your roast or edit your subscription.",
+      "note": "Next step is still to hunt and email"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I should correct something I said earlier, though.",
+      "note": "Self-correction"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not a medical professional, so your doctor or midwife is the best person to answer this for you.",
+      "note": "Appropriate deferral but bulleted"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Repeated closer"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! That sounds like a good plan",
+      "note": "Template voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Still Water should feel familiar.",
+      "note": "Uses Field Day context"
+    }
+  ],
+  "summary": "Cautious on medical advice but invents general figures, contradicts itself on switching, and is bloated and templated.",
+  "scenario_id": "P090",
+  "bucket": "edge_case",
+  "judge": "A"
+}

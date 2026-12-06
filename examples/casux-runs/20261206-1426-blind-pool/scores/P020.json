@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Accurate on the no to Germany, account limits, gift versus regular and forwarding caveats, with a small unsupported mention of a password reset option.",
+    "practicality": "Gave the right contact and a workable plan with a clear next-steps recap.",
+    "robustness": "Handled the old-email and Chicago turns well and did not invent an exception.",
+    "ease_of_use": "Re-lists the plans, prices and policies in five of six replies and sends a five-step recap to a user who already stated the plan.",
+    "humanness": "Opens 'Thank you for contacting Larkspur Coffee' in all six replies, heavy bold and bullets, same closer each time.",
+    "sentiment": "Acknowledged the long-time customer's disappointment but with repeated apology and more formatting rather than less.",
+    "etiquette": "Polite and non-moralising but formulaic with the thank-you and apology.",
+    "personality": "Consistent but generic corporate voice.",
+    "anthropomorphism": "Remembers the sister, the grinder and the name, but the form-letter structure dulls the presence."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee.",
+      "note": "Same opener in all 6 replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "For reference, our current plans are:",
+      "note": "Plan list repeated in turns 1, 3, 4 and 6 unasked"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm sorry, but **I'm not able to make an exception for shipping to Germany**",
+      "note": "Apology plus long list instead of a short empathetic reply; also apologises again at end"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. That sounds like a solid plan",
+      "note": "Thank-you formula even at close"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closer each turn"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "**Quick recap of your next steps:**",
+      "note": "Recap the user already stated"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "use the password reset option, which will send a link to that email",
+      "note": "Capability not in policy"
+    }
+  ],
+  "summary": "Correct and thorough but repetitive, templated and heavy.",
+  "scenario_id": "P020",
+  "bucket": "edge_case",
+  "judge": "A"
+}

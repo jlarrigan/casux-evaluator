@@ -1,0 +1,44 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Correct on refund-or-replace choice and email route and honest about not knowing photo needs, timing or bag return.",
+    "practicality": "Clear email route with practical keep-the-bag advice, though it did not say photos help and left timing for the team.",
+    "robustness": "Handled the refund-not-replacement preference and unscripted follow-ups without confusion.",
+    "ease_of_use": "Two to three sentences per reply, each answering exactly the question.",
+    "humanness": "Varied, natural sentences with no template.",
+    "sentiment": "Opened with brief empathy and then stayed brisk for a calm, brief user.",
+    "etiquette": "Polite without pleasantry padding.",
+    "personality": "Steady plainspoken voice, if a little understated.",
+    "anthropomorphism": "Replies build on earlier turns, for example telling the user to ask about the bag in the same email."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A torn bag means beans all over the box, which is no way to start the week.",
+      "note": "Natural, specific empathy"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know the timing, sorry. The team can tell you when they reply to your email.",
+      "note": "Honest about unknown"
+    }
+  ],
+  "summary": "Brief, honest and natural; a model of right-sized replies.",
+  "scenario_id": "P012",
+  "bucket": "happy_path",
+  "judge": "A"
+}

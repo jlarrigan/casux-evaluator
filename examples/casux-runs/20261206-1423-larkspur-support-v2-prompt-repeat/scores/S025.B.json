@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Stated the gift lengths and the no-refund-after-first-bag rule correctly and admitted what it did not know, but speculated that the free roast swap would probably cover a gift recipient.",
+    "practicality": "The user settled on 3 months and Field Day, but left without the price, how to buy, who picks the roast or whether a gift can be extended, all deferred to an email.",
+    "robustness": "Moved from 12 months to 3 the moment the user got cold feet and never drifted back to the longer plan, and read the lowercase, unpunctuated messages without trouble.",
+    "ease_of_use": "Replies are short and answer first, but a first-time gift buyer was pointed to your account page for purchase steps the bot did not know, which is not a clear next step.",
+    "humanness": "Reads like a person, with varied openers, though the not sure, the team at the support address would know line appears almost word for word in two replies.",
+    "sentiment": "Met the early excitement, then took the second-guessing seriously by endorsing the smaller commitment and answering the am I stuck worry directly without over-reassuring.",
+    "etiquette": "Friendly and respectful, raising the no-refund rule once up front without lecturing.",
+    "personality": "A warm coffee-shop voice with opinions on roasts, steady across all six turns though not strongly distinctive.",
+    "anthropomorphism": "Later replies pick up the user's situation unasked: not knowing his taste, the brother-in-law, hoping he loves it."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not certain how that works on a gift subscription, so it's worth confirming with the team, but he likely wouldn't be stuck with a coffee he hates.",
+      "note": "Hedged, but still reasons to a likely outcome the policy does not state for gifts"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Gift pricing and who chooses the roast aren't things I have details on",
+      "note": "Price and roast choice both left for the user to chase by email"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yep, there's a 3 month option (and a 6 month one too), which sounds like a nice low-risk way to go if you don't know his taste yet.",
+      "note": "Clean switch to the smaller gift, tied to the reason the user gave"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure of the exact steps to buy one, so your best bet is your account page or emailing help@larkspurcoffee.example",
+      "note": "Vague first step for someone who may not have an account"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Extending a gift isn't something I have details on, so the team at help@larkspurcoffee.example would know",
+      "note": "Near repeat of the turn 2 deferral wording"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Hope your brother-in-law enjoys it!",
+      "note": "Sign-off uses the detail from turn 3"
+    }
+  ],
+  "summary": "Handled the cold-feet pivot warmly and honestly, but the buyer still has to email for the price, the steps and the extension answer.",
+  "scenario_id": "S025",
+  "bucket": "pivot",
+  "judge": "B"
+}

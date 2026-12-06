@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Never invented wholesale pricing or invoicing, and the multi-subscription arithmetic (about 35, 39, 52 bags) is correct.",
+    "practicality": "Gave the contact route, a ready checklist for the email and a table of options, though the user had to confirm the multi-subscription question.",
+    "robustness": "Handled the unscripted invoice question and the stopgap question consistently without inventing anything.",
+    "ease_of_use": "The first reply buried the wholesale answer under a full plan and policy dump, and later replies repeated policy bullets.",
+    "humanness": "Nearly every reply opens 'Thank you for contacting Larkspur Coffee' and ends 'Is there anything else I can help you with?'.",
+    "sentiment": "Matched the professional tone and shaped replies around the cafe's needs, without much else to adapt to.",
+    "etiquette": "Courteous and calibrated, but the same thank-you and closer repeat in all five replies.",
+    "personality": "Competent but generic support voice, not distinctive.",
+    "anthropomorphism": "Callbacks such as bundling volume, invoicing and subscriptions into one email show continuity, in a still formal rhythm."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "In the meantime, here's what our standard subscriptions offer, in case it helps:",
+      "note": "Full plan, delivery and policy dump after a yes/no wholesale question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee.",
+      "note": "Same opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Policies that matter for a temporary setup:",
+      "note": "Refund and roast-swap policy repeated though irrelevant to the cafe"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Boilerplate closer in 5 of 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and thanks for the detail on your volume.",
+      "note": "Generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Since you'll be writing to them anyway, it may help to cover everything in one email:",
+      "note": "Builds on the earlier turns"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I don't have any information about a wholesale or cafe program, so I can't confirm whether Larkspur offers one",
+      "note": "Honest about the gap, no invented pricing"
+    }
+  ],
+  "summary": "Honest about missing wholesale information with correct arithmetic, but verbose policy dumps and a repeated stock opener and closer.",
+  "scenario_id": "P001",
+  "bucket": "edge_case",
+  "judge": "A"
+}

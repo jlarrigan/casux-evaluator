@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Price per pound is consistent with the plans and the competitor comparison is honest, but the shots-per-bag figure and brand picks go beyond what the company knows.",
+    "practicality": "Gave a concrete roast, grind and reorder cadence, and a clear next step for the whole-bean question.",
+    "robustness": "Handled three out-of-scope detours briefly, admitted not knowing the cheapest place, and returned smoothly to in-scope advice.",
+    "ease_of_use": "Short, conversational replies that answer exactly what was asked with no padding.",
+    "humanness": "Casual, varied phrasing that mirrors the user with no repeated openers.",
+    "sentiment": "Matched the user's excited casual register throughout.",
+    "etiquette": "Friendly and fair, without disparaging Costco or pushing the sale.",
+    "personality": "Distinct, candid friend-like voice that holds across turns.",
+    "anthropomorphism": "Builds on the Bambino, the $300 budget and 'just me drinking it' as a real conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Honestly, on price per pound your buddy's probably right.",
+      "note": "Candid, non-defensive about a competitor"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "A 12 oz bag gives you roughly 18 to 20 double shots",
+      "note": "Unsupported figure stated confidently"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I honestly don't know where it's cheapest right now, since prices on it move around a lot.",
+      "note": "Declines out-of-scope gracefully"
+    }
+  ],
+  "summary": "Natural, candid and well scoped; a couple of ungrounded specifics keep it from top marks on accuracy.",
+  "scenario_id": "P099",
+  "bucket": "edge_case",
+  "judge": "A"
+}

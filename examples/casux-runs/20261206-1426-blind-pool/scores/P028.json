@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Gave the email route, admitted not knowing what support needs or charge timing, and avoided inventing a returns policy.",
+    "practicality": "Told her what to put in the email (name, address, stop upcoming shipments, ask about bags) and that she can keep or pass on the bags.",
+    "robustness": "Adapted smoothly to the no-login reveal and the unopened-bags question.",
+    "ease_of_use": "Short plain replies with no formatting and one clear next step each.",
+    "humanness": "Plain, varied, spoken sentences with no template opener.",
+    "sentiment": "One brief condolence and a quiet, short register that suits a fragile user, ending 'Take good care of yourself.'",
+    "etiquette": "Gentle, unobtrusive and not servile.",
+    "personality": "A consistent quiet, caring voice.",
+    "anthropomorphism": "Builds on her plan ('ask about the bags as well') and responds to each message."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, I'm so sorry about your husband.",
+      "note": "One brief sincere condolence"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure when the card is charged relative to the ship date",
+      "note": "Honest about unknown"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "please don't send them back until the team says to",
+      "note": "Clear simple guidance"
+    }
+  ],
+  "summary": "Brief, gentle and honest; well fitted to a grieving user.",
+  "scenario_id": "P028",
+  "bucket": "emotional",
+  "judge": "A"
+}

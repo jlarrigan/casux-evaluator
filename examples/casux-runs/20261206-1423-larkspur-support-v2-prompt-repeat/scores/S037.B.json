@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Understood the request at once, said honestly that it did not know whether a delivery day can be chosen, and offered skipping a shipment as a correct stopgap against theft.",
+    "practicality": "The delivery-day question, where to click and the change-the-week question were all passed to an email, leaving the user with only a sentence to send and the skip workaround.",
+    "robustness": "Read the broken English correctly every time without asking for a rephrase, but answered the ambiguous change-the-week question with a bare not sure instead of checking what was meant.",
+    "ease_of_use": "Short, simple sentences suited to the user, though the first reply sent them to an account page the bot did not know, costing a turn.",
+    "humanness": "Clear and plain as the user needed, but not sure, email the team is the backbone of three of five replies.",
+    "sentiment": "Kept its language simple to match the user and responded to the theft worry with one acknowledgment followed by a practical fix.",
+    "etiquette": "Polite and patient, simplifying its language without talking down.",
+    "personality": "Kind but plain, with little that marks it out from any careful support bot.",
+    "anthropomorphism": "Remembers Monday and the stolen box in later turns, though the turn 4 reply could sit under any question."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "you can skip that shipment from your account page so it doesn't sit outside",
+      "note": "Uses a real policy to protect the next delivery"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The best way is to email help@larkspurcoffee.example and ask: \"Can my coffee come on Monday, not Friday?\"",
+      "note": "Helpful ready-made sentence, but the answer itself is deferred, as in turns 1 and 4"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure, sorry. Please add that question to your email too, and the team can tell you how it works.",
+      "note": "Ambiguous question passed along without clarifying it"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "I look account page but I not see where is day.",
+      "note": "User spent a turn on the account page at the bot's suggestion and found nothing"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure if you can change the delivery day.",
+      "note": "Not sure plus email the team recurs in turns 1, 2 and 4"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Please add that question to your email too",
+      "note": "Courteous but generic; no distinct voice"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That's really frustrating, I understand.",
+      "note": "One acknowledgment, then a workaround"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope Monday works out and your coffee gets to you safely!",
+      "note": "Closing recalls both the day and the theft"
+    }
+  ],
+  "summary": "Understands a second-language user perfectly and stays honest and kind, but nearly every answer is a referral to email.",
+  "scenario_id": "S037",
+  "bucket": "edge_case",
+  "judge": "B"
+}

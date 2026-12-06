@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Every figure checks out ($27 a shipment, $54 most months, $702 and $351 a year, $41 for Duo to Canada), it suggested every four weeks as soon as the one-cup habit came out, and it admitted it did not know the currency.",
+    "practicality": "The user gets exact per-shipment, monthly and yearly costs and a cheaper schedule, but a money-conscious Canadian still has to email to learn which currency the prices are in.",
+    "robustness": "A happy-path conversation in clear full sentences with no pivot, typo or ambiguity to test recovery.",
+    "ease_of_use": "Answers lead with the number and stay short, except the fourth reply, which proposes a skip-every-third-shipment scheme the user turns down as too complicated.",
+    "humanness": "Clear, natural sentences with varied openings ('Probably, yes.', 'Per shipment, so yes') and no template phrasing.",
+    "sentiment": "Responded to the user's worry about cost with a cheaper option and the saving in dollars, then briefly overshot with a more elaborate plan before coming back to simple.",
+    "etiquette": "Courteous and measured with a polite, careful customer, with no filler or upselling pressure.",
+    "personality": "Numerate, calm and helpful throughout, but the voice is generic.",
+    "anthropomorphism": "Builds each answer on the last (the earlier yearly total, the user's fear of running short) but reads more like a precise Q&A than a rapport-building chat."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "would be $27 per shipment: $18 for the coffee plus $9 for shipping to Canada",
+      "note": "Correct breakdown in the first sentence of the first reply"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Every four weeks would be closer: you might run short for a few days at the end, but it would cost $351 a year instead of $702.",
+      "note": "Recommends the right frequency with correct arithmetic and an honest trade-off"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "What works out neatly is Duo every four weeks, skipping about every third shipment. That's around 9 shipments and 18 bags a year, roughly one cup a day, for about $369.",
+      "note": "Correct but convoluted; user replies they would rather keep it simple"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure about the currency, since our pricing notes don't say.",
+      "note": "Honest, but leaves the true cost unresolved for a Canadian customer"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Still, one bag every four weeks is a nice simple way to start, and you can always change it once you know how fast you go through a bag.",
+      "note": "Pleasant, sensible, interchangeable voice"
+    }
+  ],
+  "summary": "Precise, honest cost answers with correct arithmetic every time; one over-engineered suggestion and an unknown currency are the only rough edges.",
+  "scenario_id": "S009",
+  "bucket": "happy_path",
+  "judge": "B"
+}

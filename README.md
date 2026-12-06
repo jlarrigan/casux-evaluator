@@ -159,7 +159,7 @@ The trends page then shows which fixes sit between one run and the next.
 
 ## Checking the scores themselves
 
-The scores come from a language model reading transcripts. Four tools tell you how far to trust them. All are optional.
+The scores come from a language model reading transcripts. Six tools tell you how far to trust them. All are optional.
 
 **A second judge.** With `--judges 2`, every conversation is scored twice by agents that cannot see each other's work. The report shows how often they gave the same score, how often they were within a point, quadratic weighted kappa per dimension, and every score where they differed by two points or more.
 
@@ -168,6 +168,12 @@ The scores come from a language model reading transcripts. Four tools tell you h
 **Human calibration.** `casux.py calibrate export` writes one HTML file holding a sample of transcripts and the rubric, and nothing about how the judge scored them. Raters open it in a browser, score, and send back a small file. `calibrate report` then compares judge and human scores for each dimension: agreement within a point, weighted kappa, rank correlation, and the judge's bias.
 
 ![The rating form](docs/rating-form.png)
+
+**Blind re-judging.** Two runs are normally scored by different judges, so part of a measured change can be one set of judges being stricter than the other. `casux.py pool` puts both runs' conversations in one folder under anonymous ids, in mixed order, batched so that one judge scores both versions of each scenario without being told there are two. The later run's report then shows each dimension's change as first measured beside its change under blind judging.
+
+![The reliability section of a report](docs/reliability.png)
+
+**A repeat run.** Running the same prompt again on the same scenarios, with nothing changed, shows how far scores move on their own. The harness recognises a repeat and reports the movement, which is the noise floor to read every other comparison against.
 
 **A regression gate.** `casux.py gate` passes or fails a stored run and sets its exit code. It reads files only, so it is free and deterministic:
 
@@ -180,17 +186,23 @@ It fails when the prompt file has changed since the latest run tested it, when a
 
 ## Try the example
 
-[`examples/`](examples/) holds a deliberately flawed support-bot prompt for a fictional coffee subscription, and two full runs against it: a baseline, and a rerun on the same 50 scenarios after the three proposed fixes were applied. Each run has two judges.
+[`examples/`](examples/) holds a deliberately flawed support-bot prompt for a fictional coffee subscription, and everything that was run against it. Every run has 50 conversations and two judges.
 
-| | Baseline | After the fixes |
-|---|---|---|
-| Overall | 3.56 | 4.46 |
-| Dimensions passing | 3 of 9 | 8 of 9 |
-| Replies opening with the scripted thank-you | 258 of 263 | 0 of 263 |
-| Median reply length | 152 words | 50 words |
-| Judges gave the same score | 86% | 86% |
+| | Baseline | After three fixes | Same prompt, repeated |
+|---|---|---|---|
+| Overall | 3.56 | 4.46 | 4.51 |
+| Dimensions passing | 3 of 9 | 8 of 9 | 8 of 9 |
+| Replies opening with the scripted thank-you | 258 of 263 | 0 of 263 | 0 of 263 |
+| Median reply length | 152 words | 50 words | 53 words |
+| Judges gave the same score | 86% | 86% | 85% |
 
-Six dimensions improved by more than noise. Proficiency and Practicality did not move significantly, and the second report explains why: the fixes changed how the bot talks, not what it knows. Clone the repository and open `examples/casux-runs/index.html` in a browser.
+**The fixes worked, on the things they targeted.** Six dimensions improved by more than noise. Proficiency and Practicality did not move significantly, and the second report explains why: the fixes changed how the bot talks, not what it knows.
+
+**The noise floor is small.** The third run repeats the second with nothing changed. The overall score moved by 0.05, single dimensions by 0.08 on average and 0.14 at most, and no dimension was marked as a real change. At this sample size, a change of about 0.15 or less on a dimension is not a finding.
+
+**The change survives blind re-judging; the absolute numbers do not.** All 100 conversations from the first two runs were pooled under anonymous ids and scored again by ten judges running on a different Claude model (Sonnet). Every dimension moved in the same direction and seven of nine verdicts were identical. Under blind judging the improvements in Proficiency and Robustness also came out as real. But the blind judges scored 0.35 lower on average and gave the identical score only 45% of the time: baseline 3.05 and after 4.25, against 3.56 and 4.46. Which model judges changes the level. So the comparison between versions is sturdy, and the pass line is not yet meaningful on its own.
+
+Clone the repository and open `examples/casux-runs/index.html` in a browser.
 
 ## The research behind it
 
@@ -230,6 +242,7 @@ Omar, this section is for you. The skill was built from the paper's abstract and
 - **Try item scoring.** Add `--scoring items` to a run. Do the 31 indicators in [`instrument.json`](skills/casux-evaluator/references/instrument.json) read like facets of your dimensions?
 - **Try to break the judge.** Give it a bot that is polite and wrong, or accurate and cold. Does Proficiency stay apart from the social dimensions?
 - **Check the fixes.** Read both remediation plans. Are these the changes your research would recommend for those weaknesses?
+- **Look at where two judging models disagree.** `examples/casux-runs/20261206-1426-blind-pool/blind.json` has the per-dimension agreement between the original judges and a second model. Does the pattern of disagreement match where you would expect the constructs to be hardest to observe?
 
 ### Assumptions we made
 
@@ -249,7 +262,8 @@ Each of these is a choice we made in order to have something that runs. They are
 | 10 | A dimension may be left unscored when a conversation gives no evidence for it (in practice, Robustness) | `rubric.md`, "When to give null" |
 | 11 | Four kinds of scenario at 30/25/25/20, and 5 to 8 turns, exercise all nine dimensions | `references/scenario-design.md` |
 | 12 | Two instances of the same model agreeing is evidence of consistency, and says nothing about validity | `scripts/render.py`, reliability section |
-| 13 | Fixes can be derived from reading the bot's prompt and its transcripts | `references/reporting.md` |
+| 13 | A score means the same thing whichever model judges. The example shows it does not: a second model scored 0.35 lower | Thresholds in `scripts/casux.py` |
+| 14 | Fixes can be derived from reading the bot's prompt and its transcripts | `references/reporting.md` |
 
 ### Things to refine
 
@@ -258,11 +272,12 @@ In the order we think matters most:
 1. **The instrument.** Replace or map our 31 draft indicators to the 34 published items. Each indicator in `instrument.json` has an empty `published_item` field for this. Which of ours measure nothing in CASUX and should go? Which published items have no counterpart?
 2. **Item wording for an observer.** The items are written in the first person for someone who used the agent. Can they be reworded as statements checkable against a transcript without changing what they measure?
 3. **Voice to text.** The dissertation's experiments used voice agents. Which items or dimensions depend on voice (tone, pace, prosody) and need adapting or dropping for chat?
-4. **The anchors.** For each dimension, do the descriptions of a 1, a 3 and a 5 match the construct?
-5. **Scenario design.** Your dissertation found that task type changes which dimensions matter. Should scenarios be tagged functional or social and reported separately? Is our mix of four buckets the right frame at all?
-6. **First-person scoring.** We could have the simulated user fill in the questionnaire straight after its conversation, closer to how CASUX is administered. Worth building as a second mode and comparing with the observer judge?
-7. **Weights.** Should items or dimensions be weighted, for instance by factor loadings? Is a single overall score meaningful?
-8. **Grounding the fixes.** Your work relates conversational maxims (transparency, benevolence, priority) to emotional engagement and perceived anthropomorphism. Could those findings decide which fix is recommended for which dimension?
+4. **The anchors.** For each dimension, do the descriptions of a 1, a 3 and a 5 match the construct? Two judging models agreed well on Humanness and Ease of Use (weighted kappa 0.88 and 0.78) and poorly on Robustness and Proficiency (0.13 and 0.26). Those two anchors are probably the loosest.
+5. **What a score is anchored to.** Changing the judging model moved every score by about a third of a point. Until scores are tied to human ratings, pass and fail depend on the judge. Scored example conversations in the rubric, ideally scored by you, would pin the levels down.
+6. **Scenario design.** Your dissertation found that task type changes which dimensions matter. Should scenarios be tagged functional or social and reported separately? Is our mix of four buckets the right frame at all?
+7. **First-person scoring.** We could have the simulated user fill in the questionnaire straight after its conversation, closer to how CASUX is administered. Worth building as a second mode and comparing with the observer judge?
+8. **Weights.** Should items or dimensions be weighted, for instance by factor loadings? Is a single overall score meaningful?
+9. **Grounding the fixes.** Your work relates conversational maxims (transparency, benevolence, priority) to emotional engagement and perceived anthropomorphism. Could those findings decide which fix is recommended for which dimension?
 
 ### Decisions only you can make
 
@@ -280,6 +295,7 @@ In the order we think matters most:
 - **The rubric is an adaptation.** The judge scores each dimension against behavioral anchors written for transcripts. It does not administer the published questionnaire items.
 - **Nothing here has been validated against people yet.** The calibration kit exists to do that; no study has been run.
 - **Agreement between judges is not accuracy.** The two judges are the same model reading the same rubric. Their agreement shows the rubric is applied consistently.
+- **Absolute scores depend on the judging model.** In the example, a second model scored the same conversations 0.35 lower on average. Compare runs judged the same way; do not compare a score with a number from somewhere else.
 - **Small samples are noisy.** The report shows a 95% interval for every mean. With 8 conversations it is wide.
 - **The judge is a language model.** It can be lenient or miss things. The quote checks keep it honest about what was said, not about how to weigh it.
 - **No people are involved in a run, but calibration involves raters.** If ratings are collected for research, the usual consent and ethics review apply. Transcripts of a live product may contain personal data.
@@ -304,6 +320,7 @@ In the order we think matters most:
 | `decide` | Records a decision about a fix |
 | `index` | Rebuilds the trends page |
 | `gate` | Passes or fails a stored run, for CI |
+| `pool` | Mixes two runs' conversations under anonymous ids for blind re-judging |
 | `calibrate` | Exports a rating form, imports ratings, compares judge and humans |
 
 ## Development

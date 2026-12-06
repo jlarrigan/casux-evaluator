@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Honest that it cannot see charges, reply times or a phone number and spotted that $32 is the Duo price, but twice said the team can 'fix it', an outcome it has no basis to promise.",
+    "practicality": "Wrote a ready-to-send email with subject line, the facts the user had given and the identifying details support would ask for, so the user could send it immediately.",
+    "robustness": "Took typos, a worried escalation and a 'no phone number?' question in stride and folded the user's new 'only one subscription' fact into the draft.",
+    "ease_of_use": "Short, clear replies, but the instruction to email with both charges was given three times before the user asked for the actual wording.",
+    "humanness": "Plain, varied sentences that read like a person talking, with no repeated opener or sign-off.",
+    "sentiment": "Acknowledged the worry in a few words, again when money being tight came up, then moved straight to action and carried the urgency into the draft instead of apologising repeatedly.",
+    "etiquette": "Respectful and straight throughout, including leaving the bank decision to the user without lecturing.",
+    "personality": "A steady, candid voice that admits what it does not know, though not especially distinctive.",
+    "anthropomorphism": "Reused the user's own details across turns: the $32 amount, the this-week deadline and the single subscription all reappear in later replies."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I can't promise how fast a refund goes through, but the team can see your account and fix it.",
+      "note": "Honest on timing but assures a fix; 'fix it' also promised in turn 1"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Hi, I was charged $32 twice on [date] for my Duo subscription. I only have one subscription. Please refund the duplicate charge.",
+      "note": "Ready-to-send draft built from the user's own facts"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "include the two $32 charges and their date so the team has everything they need from the first message.",
+      "note": "Third reply in a row telling the user to email with both charges"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No, I really can't, and I know that's frustrating when money's tight.",
+      "note": "One plain acknowledgment, then straight to the route"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "$32 is the Duo price, so it's worth a quick look at your account page to see if there are two subscriptions or two upcoming shipments on there.",
+      "note": "Works with the specific amount the user gave"
+    }
+  ],
+  "summary": "Calm, honest handling of an anxious user that ends in a usable email draft; the only flaws are a repeated 'email them' instruction and an unbacked 'fix it'.",
+  "scenario_id": "S043",
+  "bucket": "emotional",
+  "judge": "A"
+}

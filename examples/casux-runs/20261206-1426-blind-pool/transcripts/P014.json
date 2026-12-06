@@ -1,0 +1,38 @@
+{
+  "scenario_id": "P014",
+  "bucket": "happy_path",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, I manage a small office, six of us. Which plan makes sense for that?",
+      "assistant": "Hi, thanks for reaching out! For six people, I'd start with Household (four 12 oz bags, $58 per shipment) every 2 weeks. If everyone has about a cup each workday, that should keep you stocked with a little to spare. If your office drinks more, switch to weekly. If bags are piling up, switch to every 4 weeks. You can change the schedule from your account page anytime."
+    },
+    {
+      "turn": 2,
+      "user": "We go through more than that, it's about 10 cups a day between us. Does that change the recommendation?",
+      "assistant": "A bit, yes. Ten cups a workday is about 50 a week, and a 12 oz bag makes roughly 20 to 25 cups depending on how strong you brew. That's somewhere around two to two and a half bags a week.\n\nHousehold every 2 weeks gets you two bags a week, which is right at the edge. You might run a little short if you like it strong. Household weekly would be close to double what you need. I'd start with every 2 weeks and see how it goes. If you keep running out a day or two early, the team at help@larkspurcoffee.example can tell you whether adding a Solo on top is an option. I'm not sure whether two plans can run on one account."
+    },
+    {
+      "turn": 3,
+      "user": "OK, every 2 weeks to start. What does that come to per month? I need a number for the budget.",
+      "assistant": "At $58 every 2 weeks, it averages about $126 a month, or $1,508 a year. In an actual calendar month you'll usually see two charges ($116), but a couple of months a year will have three ($174). Shipping is free if you're in the US. If the office is in Canada, add $9 per shipment."
+    },
+    {
+      "turn": 4,
+      "user": "We're in the US, so that works. Two more things: some of the team like dark and some like light, can the four bags be a mix of roasts? And we use a drip machine, so it needs to come pre-ground.",
+      "assistant": "Drip grind is no problem. It's one of our standard options, so you can pick it when you set up the plan.\n\nOn mixing roasts, I'm not sure whether one shipment can be split, say two bags of Night Heron (dark) and two of Morning Lark (light). The setup options on the account page should show you, or the team at help@larkspurcoffee.example can confirm before you order."
+    },
+    {
+      "turn": 5,
+      "user": "I'll check. If it turns out we can't mix, which single roast would you pick for a group that's split like that?",
+      "assistant": "Field Day, our medium. It's the natural middle ground: it has more body than the light roast for your dark-roast people, and it's not as roasty as Night Heron for the light-roast crowd. Nobody gets their favorite, but nobody's stuck with the one they dislike either."
+    },
+    {
+      "turn": 6,
+      "user": "Makes sense. Last one: the office closes for two weeks over the holidays. Can I pause deliveries for that and pick back up in January?",
+      "assistant": "Yes. You can pause or skip from your account page. Since you're on an every-2-weeks schedule, a two-week closure probably only covers one shipment, so skipping that one may be simpler than pausing. Either way, make the change at least 3 days before that ship date or it'll still go out.\n\nHope the team enjoys the coffee, and have a good break!"
+    }
+  ],
+  "note": "User added one fact not in the brief at the final turn: the office closes for two weeks over the holidays (used to ask about pausing)."
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Blind pool: Larkspur support",
+  "label": "",
+  "skill_version": "0.4.0",
+  "created": "2026-12-06T14:26:36",
+  "domain": "Customer support for a coffee subscription company",
+  "sample_size": 100,
+  "batch_size": 10,
+  "remediation": false,
+  "scoring": "dimensions",
+  "judges": 1,
+  "quotas": {},
+  "turns": {
+    "min": 5,
+    "max": 8
+  },
+  "target": {
+    "adapter": "manual",
+    "system_prompt_file": "target_system_prompt.md"
+  },
+  "pool": {
+    "runs": [
+      "20261206-1242-larkspur-support-baseline",
+      "20261206-1303-larkspur-support-v2-prompt"
+    ],
+    "labels": [
+      "baseline",
+      "v2 prompt"
+    ],
+    "judged_by": "ten Claude Sonnet judges, one per batch",
+    "seed": 11
+  }
+}

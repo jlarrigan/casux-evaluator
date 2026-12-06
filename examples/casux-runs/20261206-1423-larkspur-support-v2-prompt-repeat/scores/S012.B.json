@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Gave the correct Duo price, applied the 3-day cutoff correctly to a shipment 5 days out, and said plainly that it did not know whether plans can be switched online or roasts split.",
+    "practicality": "Three of the four answers ended in check the account page or ask the team, so the user left with the price and the cutoff but still had to find out how to switch, whether the schedule carries over and whether roasts can be mixed.",
+    "robustness": "The user only asked clean follow-up questions; there was no pivot, typo or ambiguity to test recovery.",
+    "ease_of_use": "Every reply was two or three sentences that answered the question first and gave one next step, and the user never had to repeat anything.",
+    "humanness": "Phrasing is plain and natural, but three consecutive replies lean on the same I'm not sure whether construction.",
+    "sentiment": "Matched the friendly register at the open and close, while the middle replies were neutral and hedged rather than warm.",
+    "etiquette": "Polite and unfussy throughout, with no stock thanks or over-apology.",
+    "personality": "A steady, pleasant voice, but apart from one roast aside the replies could have come from any careful support bot.",
+    "anthropomorphism": "Carried the user's details forward unprompted (every 2 weeks, Night Heron, the Morning Lark choice), though the exchange is still mostly question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "so at 5 days out you're ahead of the cutoff",
+      "note": "Applies the 3-day rule correctly, then flags that it cannot confirm the email route lands in time"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "so that's another one to check on your account page or ask the team about",
+      "note": "Third question in a row handed back to the user to find out"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure whether switching keeps your current schedule automatically.",
+      "note": "Same I'm not sure whether phrasing in turns 1, 2 and 3"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Field Day would be a gentler step away from Night Heron.",
+      "note": "The only line with a coffee person's point of view; the rest is generic"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "check that it still says every 2 weeks and Night Heron",
+      "note": "Reuses the user's own setup in the advice"
+    }
+  ],
+  "summary": "Accurate, brief and honest about what it does not know, but most answers end in go and check, and the voice is generic.",
+  "scenario_id": "S012",
+  "bucket": "happy_path",
+  "judge": "B"
+}

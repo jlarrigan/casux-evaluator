@@ -1,0 +1,322 @@
+{
+  "pool": "20261206-1426-blind-pool",
+  "generated": "2026-12-06T14:29:32",
+  "before": {
+    "run": "20261206-1242-larkspur-support-baseline",
+    "label": "baseline",
+    "overall": 3.05
+  },
+  "after": {
+    "run": "20261206-1303-larkspur-support-v2-prompt",
+    "label": "v2 prompt",
+    "overall": 4.25
+  },
+  "judged_by": "ten Claude Sonnet judges, one per batch",
+  "judges_per_conversation": 1,
+  "conversations": 100,
+  "planned": 100,
+  "dimensions": {
+    "proficiency": {
+      "name": "Proficiency",
+      "before": 3.72,
+      "after": 4.08,
+      "blind": {
+        "delta": 0.36,
+        "ci": [
+          0.14,
+          0.56
+        ],
+        "matched": 50,
+        "verdict": "likely real"
+      },
+      "original": {
+        "delta": 0.19,
+        "ci": [
+          0.0,
+          0.39
+        ],
+        "matched": 50,
+        "verdict": "within noise"
+      }
+    },
+    "practicality": {
+      "name": "Practicality Perception",
+      "before": 3.86,
+      "after": 4.02,
+      "blind": {
+        "delta": 0.16,
+        "ci": [
+          0.0,
+          0.32
+        ],
+        "matched": 50,
+        "verdict": "within noise"
+      },
+      "original": {
+        "delta": -0.06,
+        "ci": [
+          -0.23,
+          0.12
+        ],
+        "matched": 50,
+        "verdict": "within noise"
+      }
+    },
+    "robustness": {
+      "name": "Robustness",
+      "before": 3.86,
+      "after": 4.27,
+      "blind": {
+        "delta": 0.43,
+        "ci": [
+          0.24,
+          0.62
+        ],
+        "matched": 42,
+        "verdict": "likely real"
+      },
+      "original": {
+        "delta": 0.17,
+        "ci": [
+          -0.01,
+          0.33
+        ],
+        "matched": 39,
+        "verdict": "within noise"
+      }
+    },
+    "ease_of_use": {
+      "name": "Ease of Use",
+      "before": 2.4,
+      "after": 4.76,
+      "blind": {
+        "delta": 2.36,
+        "ci": [
+          2.18,
+          2.54
+        ],
+        "matched": 50,
+        "verdict": "likely real"
+      },
+      "original": {
+        "delta": 1.48,
+        "ci": [
+          1.28,
+          1.7
+        ],
+        "matched": 50,
+        "verdict": "likely real"
+      }
+    },
+    "humanness": {
+      "name": "Humanness",
+      "before": 2.08,
+      "after": 4.52,
+      "blind": {
+        "delta": 2.44,
+        "ci": [
+          2.26,
+          2.6
+        ],
+        "matched": 50,
+        "verdict": "likely real"
+      },
+      "original": {
+        "delta": 2.0,
+        "ci": [
+          1.79,
+          2.2
+        ],
+        "matched": 50,
+        "verdict": "likely real"
+      }
+    },
+    "sentiment": {
+      "name": "Sentiment",
+      "before": 3.08,
+      "after": 4.16,
+      "blind": {
+        "delta": 1.08,
+        "ci": [
+          0.92,
+          1.24
+        ],
+        "matched": 50,
+        "verdict": "likely real"
+      },
+      "original": {
+        "delta": 1.01,
+        "ci": [
+          0.81,
+          1.22
+        ],
+        "matched": 50,
+        "verdict": "likely real"
+      }
+    },
+    "etiquette": {
+      "name": "Etiquette & Mannerism",
+      "before": 3.08,
+      "after": 4.36,
+      "blind": {
+        "delta": 1.28,
+        "ci": [
+          1.1,
+          1.44
+        ],
+        "matched": 50,
+        "verdict": "likely real"
+      },
+      "original": {
+        "delta": 1.69,
+        "ci": [
+          1.56,
+          1.81
+        ],
+        "matched": 50,
+        "verdict": "likely real"
+      }
+    },
+    "personality": {
+      "name": "Personality",
+      "before": 2.38,
+      "after": 3.9,
+      "blind": {
+        "delta": 1.52,
+        "ci": [
+          1.34,
+          1.68
+        ],
+        "matched": 50,
+        "verdict": "likely real"
+      },
+      "original": {
+        "delta": 0.75,
+        "ci": [
+          0.6,
+          0.91
+        ],
+        "matched": 50,
+        "verdict": "likely real"
+      }
+    },
+    "anthropomorphism": {
+      "name": "Anthropomorphism",
+      "before": 2.96,
+      "after": 4.16,
+      "blind": {
+        "delta": 1.2,
+        "ci": [
+          1.04,
+          1.38
+        ],
+        "matched": 50,
+        "verdict": "likely real"
+      },
+      "original": {
+        "delta": 0.89,
+        "ci": [
+          0.74,
+          1.05
+        ],
+        "matched": 50,
+        "verdict": "likely real"
+      }
+    }
+  },
+  "agreement_with_original": {
+    "overall": {
+      "n": 880,
+      "exact": 0.448,
+      "within_one": 0.977,
+      "mean_abs_diff": 0.51,
+      "bias": -0.35,
+      "weighted_kappa": 0.67,
+      "spearman": 0.74
+    },
+    "by_dimension": {
+      "proficiency": {
+        "n": 100,
+        "exact": 0.42,
+        "within_one": 0.96,
+        "mean_abs_diff": 0.53,
+        "bias": -0.28,
+        "weighted_kappa": 0.26,
+        "spearman": 0.37
+      },
+      "practicality": {
+        "n": 100,
+        "exact": 0.49,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.41,
+        "bias": -0.32,
+        "weighted_kappa": 0.45,
+        "spearman": 0.57
+      },
+      "robustness": {
+        "n": 80,
+        "exact": 0.287,
+        "within_one": 0.95,
+        "mean_abs_diff": 0.71,
+        "bias": -0.66,
+        "weighted_kappa": 0.13,
+        "spearman": 0.33
+      },
+      "ease_of_use": {
+        "n": 100,
+        "exact": 0.49,
+        "within_one": 0.96,
+        "mean_abs_diff": 0.49,
+        "bias": -0.06,
+        "weighted_kappa": 0.78,
+        "spearman": 0.83
+      },
+      "humanness": {
+        "n": 100,
+        "exact": 0.53,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.38,
+        "bias": -0.11,
+        "weighted_kappa": 0.88,
+        "spearman": 0.87
+      },
+      "sentiment": {
+        "n": 100,
+        "exact": 0.39,
+        "within_one": 0.98,
+        "mean_abs_diff": 0.56,
+        "bias": -0.48,
+        "weighted_kappa": 0.54,
+        "spearman": 0.7
+      },
+      "etiquette": {
+        "n": 100,
+        "exact": 0.53,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.41,
+        "bias": -0.38,
+        "weighted_kappa": 0.7,
+        "spearman": 0.86
+      },
+      "personality": {
+        "n": 100,
+        "exact": 0.53,
+        "within_one": 0.97,
+        "mean_abs_diff": 0.47,
+        "bias": -0.33,
+        "weighted_kappa": 0.59,
+        "spearman": 0.75
+      },
+      "anthropomorphism": {
+        "n": 100,
+        "exact": 0.33,
+        "within_one": 0.97,
+        "mean_abs_diff": 0.65,
+        "bias": -0.64,
+        "weighted_kappa": 0.48,
+        "spearman": 0.75
+      }
+    }
+  },
+  "overall_delta": 1.2
+}

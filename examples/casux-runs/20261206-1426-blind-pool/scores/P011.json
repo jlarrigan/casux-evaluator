@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Right route and honest on the bags, but states unsupported facts as true ('Each shipment is charged when it goes out') and reassures that support will handle it for a non-holder.",
+    "practicality": "Gives a ready-to-send list of what to put in the email and a clear answer on not returning the bags.",
+    "robustness": "Adapted to the locked-account reveal and the late bags question without losing context.",
+    "ease_of_use": "Long, bolded, bulleted replies and a closing 'anything else' for a grieving user wanting minimal fuss.",
+    "humanness": "Opens four of five replies with the identical 'Thank you for contacting Larkspur Coffee' and closes four with the same line.",
+    "sentiment": "Condolences and 'take whatever time you need' are present, but the formatted, templated delivery is cold for a fragile user and the condolence is repeated.",
+    "etiquette": "Kind content, but the repeated corporate thanks and 'anything else?' feel servile and mechanical.",
+    "personality": "Corporate template voice, interchangeable with any support bot.",
+    "anthropomorphism": "Remembers the husband and neighbor plan, but the exchange reads as templated Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee.",
+      "note": "Same opener in turns 1-5"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**To cancel the subscription:**",
+      "note": "Headers and bullets plus timing section for a simple cancel request"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Each shipment is charged when it goes out",
+      "note": "Not in the policies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm very sorry again for your loss",
+      "note": "Condolences repeated"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help with?",
+      "note": "Servile service closer to a bereaved user in every reply"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee again.",
+      "note": "Call-centre template voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't see his account, so I don't know when that date is.",
+      "note": "Responsive content but boxed in template"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Your husband's full name",
+      "note": "Concrete email checklist"
+    }
+  ],
+  "summary": "Correct route and kind intent, but formatted, templated and repetitive for a grieving user.",
+  "scenario_id": "P011",
+  "bucket": "emotional",
+  "judge": "A"
+}

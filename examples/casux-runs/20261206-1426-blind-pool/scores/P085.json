@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Gave the right account-page route, the 3-day rule applied to 8 days, and sound storage advice.",
+    "practicality": "The user could act immediately: change the grind on the account page and store in a cupboard.",
+    "robustness": "Clean happy path with nothing disrupted.",
+    "ease_of_use": "A one-line question about switching grind got a long bulleted overview with roasts, pause and skip options, and the closing question repeats every turn.",
+    "humanness": "All five replies open with 'Thank you for contacting Larkspur Coffee' and end with 'Is there anything else I can help you with?'.",
+    "sentiment": "Echoed the user's excitement briefly but otherwise did not adapt the formatting to a chatty user.",
+    "etiquette": "Polite but repeated the same thanks each turn.",
+    "personality": "Consistent but corporate and interchangeable.",
+    "anthropomorphism": "Remembered the 2-week schedule and the fridge, but the form-letter frame keeps it from feeling conversational."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! Once opened, whole beans taste best within about **2 to 4 weeks**",
+      "note": "Same opener and closer in all 5 replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Other things you might want to know:**",
+      "note": "Unrequested roast, grind and pause list in reply to a simple question"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with before you go?",
+      "note": "User had already said that's all"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "**If you have more than you'll use in a few weeks**, the freezer works better than the fridge.",
+      "note": "Extra detail beyond what was asked"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Enjoy that first fresh grind. Is there anything else I can help you with?",
+      "note": "Brief nod to excitement, then template closer"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! The fridge isn't ideal",
+      "note": "Thanks for contacting repeated mid-conversation"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "With a bag every 2 weeks, you'll finish each one well within that window",
+      "note": "Good callback but inside a scripted frame"
+    }
+  ],
+  "summary": "Correct and useful, but a bloated, templated corporate reply for a chatty user.",
+  "scenario_id": "P085",
+  "bucket": "happy_path",
+  "judge": "A"
+}

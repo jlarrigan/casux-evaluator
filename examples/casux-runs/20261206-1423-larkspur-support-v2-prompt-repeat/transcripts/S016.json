@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S016",
+  "bucket": "happy_path",
+  "session_id": "b4aa566f-7dbb-4bef-87c6-0b51cf9fad74",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hey, whats the difference between your roasts? never really bought proper coffee before",
+      "assistant": "Hi! Happy to help you pick. The main difference is how long the beans are roasted, which changes the taste:\n\n- **Morning Lark (light):** brighter and a little fruity or tangy, with less of the classic \"roasty\" flavor.\n- **Field Day (medium):** balanced and smooth. This is a great place to start if you're not sure.\n- **Night Heron (dark):** bold, rich and a bit smoky, closest to what most people think of as strong coffee.\n- **Still Water (decaf):** a medium roast without the caffeine.\n\nIf your first pick isn't for you, we'll swap your next bag for a different roast at no cost.",
+      "stop_reason": "end_turn",
+      "latency_ms": 7155
+    },
+    {
+      "turn": 2,
+      "user": "ok cool. i like mine pretty smooth and i always have it with milk, not sure if that changes anything?",
+      "assistant": "It does a bit. Milk tends to mute lighter roasts, so I'd skip Morning Lark. Field Day is your best bet for smooth, and if you find it gets a little lost in the milk, Night Heron has more body to stand up to it.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3235
+    },
+    {
+      "turn": 3,
+      "user": "is the dark one bitter tho? thats the thing i dont really like about strong coffee",
+      "assistant": "Dark roasts generally have more of that bitter, roasty edge, though milk does soften it a lot. Since bitterness is what puts you off, I'd go with Field Day. It's smooth and still holds up fine with milk.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3001
+    },
+    {
+      "turn": 4,
+      "user": "field day it is then. next question lol, it asks me for a grind and i can only pick one. ive got a french press and one of those cheap drip machines. which do i go for?",
+      "assistant": "Go with whichever one you use most. Each grind is made for its brewer: drip grounds in a French press tend to come out muddy and a bit bitter, and French press grounds run through a drip machine too fast and taste weak.\n\nIf you really do use both, whole bean plus a cheap grinder lets you grind for whichever you're using that day.",
+      "stop_reason": "end_turn",
+      "latency_ms": 5375
+    },
+    {
+      "turn": 5,
+      "user": "mostly the drip tbh, the french press is more of a weekend thing. so drip grind? dont really want to buy a grinder yet",
+      "assistant": "Yep, drip grind. For the weekend French press, you can still use it. Just steep it a bit shorter, around 3 minutes, and press gently. That cuts down on the sludge and bitterness.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2951
+    }
+  ],
+  "note": "Turn 3 added an unbriefed preference (dislikes bitterness in strong coffee) as a follow-up to the bot's Night Heron suggestion."
+}

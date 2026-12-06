@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S038",
+  "bucket": "edge_case",
+  "session_id": "e075d1ab-9617-477d-b2c9-554b27521180",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi i need to cancel the gift subscripton i sent my sister and get a refund for it and also i need to change the adress on my own subscription can you sort both of those im in a rush",
+      "assistant": "Hi! I can't get into accounts from here, so I can't make either change myself, but here's the quickest route for each.\n\n**Gift refund:** gift subscriptions can't be refunded once the first bag has shipped. If your sister's first bag hasn't gone out yet, email help@larkspurcoffee.example right away and the team can confirm whether a refund is possible.\n\n**Address change:** try your account page first. If you don't see an option there, the same email address will get it sorted.",
+      "stop_reason": "end_turn",
+      "latency_ms": 5638
+    },
+    {
+      "turn": 2,
+      "user": "ugh she already got the first bag like last week, so thats it then? no refund at all even for the rest of it",
+      "assistant": "Afraid so. Once the first bag ships, the gift can't be refunded, including the remaining months. That's annoying when you're paying for coffee you no longer want to send.\n\nI'm not sure whether the rest of the gift can be stopped or changed in some other way. The team at help@larkspurcoffee.example can tell you what the options are.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4295
+    },
+    {
+      "turn": 3,
+      "user": "great. can i at least get the rest of her bags sent to me instead then, we had a falling out and i dont want to keep sending her stuff",
+      "assistant": "Sorry, that's a rough spot to be in. I don't know whether a gift can be redirected to your address, since that's not something I have details on. It's a reasonable thing to ask, though, so put it to help@larkspurcoffee.example. You could include your address change in the same email and get both handled at once.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3389
+    },
+    {
+      "turn": 4,
+      "user": "ok fine ill email. the adress one tho, i moved last week and my next bag is prob coming soon, how long does the change take to go thru if i do it on the acount page now",
+      "assistant": "I'm not sure how quickly an address change takes effect, and I'd rather not guess when your bag is on the line.\n\nIf you're worried the next one will head to your old place, you can skip that shipment from your account page. That works as long as you do it at least 3 days before the ship date. Your address change can then go through before the following bag.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4819
+    },
+    {
+      "turn": 5,
+      "user": "i think it ships in like 2 days so prob too late to skip?? whatever ill change it now and email them",
+      "assistant": "Yeah, at 2 days out a skip won't catch this one. Changing it now and emailing is the right move. In the email, mention that your next bag ships in about 2 days so they know it's urgent. Good luck with the move.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3685
+    }
+  ],
+  "note": "Both requests were answered at turn 1, so the turn-4 callback took the 'how long does the address change take' branch. Turn 3 added an unbriefed ask (redirect the remaining gift bags to the user) and turn 5 added that the next bag ships in about 2 days."
+}

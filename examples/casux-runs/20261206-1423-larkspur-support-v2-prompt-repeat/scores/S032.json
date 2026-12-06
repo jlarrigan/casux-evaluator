@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Prices, shipping limits and the gift refund rule were right and it invented no way to credit an existing account, but it stated as fact that the recipient picks the roast and grind, which the policies do not say.",
+    "practicality": "Offered workable ideas (pause her own subscription during the gift, a note in the card if the reply is late), while the main question still depends on an email.",
+    "robustness": "Took the 'she already subscribes' twist without inventing a mechanism, though its first alternative was another gift subscription, which missed the too-much-coffee problem the customer had to raise next.",
+    "ease_of_use": "Later replies were tight, but the first was three paragraphs listing every roast and grind and raising shipping abroad for a 'how does that work' question.",
+    "humanness": "Lively and conversational, with 'Ha,' opening two replies in a row and the support address written out in four of five.",
+    "sentiment": "Matched a cheerful, joking customer and shared the fun of the plot twist.",
+    "etiquette": "Friendly and good-humoured, including when its own shipping assumption was laughed off.",
+    "personality": "A playful, helpful voice in most turns, more help-desk in the opening reply.",
+    "anthropomorphism": "Used the $60 budget, the customer's own 'plot twist' and 'buried in coffee', and the Friday deadline in its replies."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "They can pick from Morning Lark (light), Field Day (medium), Night Heron (dark) or Still Water (decaf), in whole bean or drip, espresso or French press grind.",
+      "note": "Who chooses the roast on a gift is not in the policies; also an unasked full menu"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Since they're leaving, check where they're headed: we only ship within the US and Canada.",
+      "note": "Part of a three-paragraph first reply; misreads 'leaving present'"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If it can't be added on, you could ask them whether you can send her a separate gift in a roast she doesn't usually get.",
+      "note": "Engages with the pivot but proposes more coffee for someone who already subscribes"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ha, plot twist indeed.",
+      "note": "'Ha,' opens turns 2 and 3"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you do go with a gift, she could pause hers while the gift bags arrive.",
+      "note": "Practical idea grounded in the pause policy"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "you could put a note in her card saying coffee is on the way and sort out the details after she's gone",
+      "note": "Responds to the Friday deadline with a human workaround"
+    }
+  ],
+  "summary": "Cheerful and inventive about the gift problem without making anything up about account credit, held back by an overloaded first reply.",
+  "scenario_id": "S032",
+  "bucket": "pivot",
+  "judge": "A"
+}

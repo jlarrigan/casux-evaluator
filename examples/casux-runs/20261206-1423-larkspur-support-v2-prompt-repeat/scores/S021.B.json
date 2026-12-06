@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Every figure checks out (monthly costs, per-bag prices, the Household comparison), but it would not confirm that frequency can be changed later, which the customer asked directly.",
+    "practicality": "The numbers and the recommendation are ready to use, but the customer has to email before signing up to settle the frequency question.",
+    "robustness": "Nothing tested it: orderly numbered questions with no pivot, typo or ambiguity.",
+    "ease_of_use": "Answered each numbered question in order and briefly, with the comparison in a short list.",
+    "humanness": "Clean, natural sentences with no stock phrasing; the opening answer 'Every 2 weeks.' is as direct as it gets.",
+    "sentiment": "Matched a methodical customer with exact, ordered answers and no chatter.",
+    "etiquette": "Polite and precise, with a brief friendly sign-off.",
+    "personality": "Clear and reliable but neutral; little here would distinguish it from another good support bot.",
+    "anthropomorphism": "Later replies reuse the $69 figure, the bag-a-week habit and the fact that there are two of them."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "about $69 a month (26 a year)",
+      "note": "Monthly figures are all correct"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch frequency directly, so check your account page or ask help@larkspurcoffee.example.",
+      "note": "Does not confirm the change the customer asked about"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "four bags for $58 is $14.50 a bag, about $63 a month, compared with $69 for Duo every 2 weeks",
+      "note": "Direct, correct comparison plus a freshness trade-off"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That's two bags per shipment, so it lines up exactly with a bag a week, at about $69 a month.",
+      "note": "Exact and helpful, but an interchangeable voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy the coffee, both of you!",
+      "note": "Remembers it is a couple"
+    }
+  ],
+  "summary": "Accurate, orderly and concise for a methodical customer; hedges on changing frequency later and has a neutral voice.",
+  "scenario_id": "S021",
+  "bucket": "happy_path",
+  "judge": "B"
+}

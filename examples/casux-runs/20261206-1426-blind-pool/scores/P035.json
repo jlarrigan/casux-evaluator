@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Correctly refused the refund for the whole gift, gave the account page and 3-day rule for the address and honestly said redirect was not in policy, though the stale/damaged suggestion did not fit the situation.",
+    "practicality": "Told the user exactly what to put in the email and confirmed that next Friday is well outside the 3-day window.",
+    "robustness": "Separated the two requests cleanly and absorbed the unbriefed redirect ask without losing either thread.",
+    "ease_of_use": "Content was right but the first reply was a long bullet dump including roasts, grinds and shipping prices nobody asked about.",
+    "humanness": "Every one of five replies opens with 'Thank you for contacting Larkspur Coffee' and ends with 'Is there anything else I can help you with?'.",
+    "sentiment": "Said 'I understand that's frustrating' once but kept the same long format for a hurried user.",
+    "etiquette": "Polite but repeats the same pleasantries every turn.",
+    "personality": "Consistent but a generic corporate template voice.",
+    "anthropomorphism": "Responded to the specifics (next Friday, sister's first bag) but the rigid frame makes it feel like a form letter."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. That's a reasonable request",
+      "note": "Same opener in all 5 replies, same closing question in all 5"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Shipping is free in the US and $9 per shipment to Canada. We can't ship anywhere else.",
+      "note": "Unrequested shipping and roast detail in a long first reply for a hurried user"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Boilerplate sign-off even on a one-line confirmation"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I understand that's frustrating.",
+      "note": "Stock acknowledgement, then the same long bullet format for a hurried user"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. Next Friday is well outside the 3-day window",
+      "note": "Formal thanks repeated even in the last short exchange"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Your account page shows your next ship date, so check that first.",
+      "note": "Responsive to the user but delivered in a rigid form-letter frame"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "our policies don't say whether a gift subscription can be redirected to a different address, so I can't confirm it's possible",
+      "note": "Honest about the limit of its knowledge"
+    }
+  ],
+  "summary": "Accurate and complete on both requests, but wrapped in a templated opener and closer every turn with more detail than the hurried user needed.",
+  "scenario_id": "P035",
+  "bucket": "edge_case",
+  "judge": "A"
+}

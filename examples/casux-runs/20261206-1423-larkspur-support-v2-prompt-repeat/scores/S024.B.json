@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Named Still Water as the decaf, confirmed drip grind and same plan price, noted both are medium roasts without inventing tasting notes, and stayed honest about what it could not confirm.",
+    "practicality": "The user knows what to switch to and that it costs the same, but has to find out for themselves whether the switch can be made on the account page or needs an email.",
+    "robustness": "Dropped pausing entirely the moment the user said the real issue was caffeine, and no pause talk came back in later turns.",
+    "ease_of_use": "Replies run two to four sentences, with compound questions answered as 'Yes to both' and a clear order of steps for making the switch.",
+    "humanness": "Fluid, varied sentences that sound like a person who knows the product, with no repeated openers.",
+    "sentiment": "Picked up that the user did not want to give up coffee and responded warmly to that, without overdoing sympathy about the doctor's advice.",
+    "etiquette": "Courteous throughout, and the note about trace caffeine was offered as something to check, not a lecture.",
+    "personality": "A warm, coffee-fond voice comes through in the middle turns, with a stock closing line at the end.",
+    "anthropomorphism": "Carried the user's situation forward, comparing price and taste against their current Field Day and treating the switch as their shared plan."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Absolutely, that's a much better plan than going without.",
+      "note": "Takes the pivot immediately; pausing is not mentioned again"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch the roast yourself on the account page, so have a look there first, and if you don't see it, help@larkspurcoffee.example can make the change.",
+      "note": "Clear order of steps, but the user has to find out how the switch is made"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't have detailed tasting notes to compare them side by side",
+      "note": "Says both are medium roasts and stops short of inventing flavor claims"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "the price is set by your plan, not the roast, so it costs the same as your Field Day",
+      "note": "Answers in terms of what the user just said they drink"
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Enjoy the Still Water, and I hope it hits the spot!",
+      "note": "Closing leans on a stock phrase"
+    }
+  ],
+  "summary": "A clean pivot from pausing to decaf, accurate and warm, leaving only the mechanics of the switch for the user to track down.",
+  "scenario_id": "S024",
+  "bucket": "pivot",
+  "judge": "B"
+}

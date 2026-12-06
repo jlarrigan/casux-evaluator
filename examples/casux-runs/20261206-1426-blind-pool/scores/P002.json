@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Honest about not knowing whether a weekday can be chosen and gave the email route, but invented that the mail service controls delivery day and wrote 'taken two times' as coffee boxes when the user said only that it happened before.",
+    "practicality": "Delivered a ready-to-send email draft and the 3-day timing, though the draft asserts the coffee boxes were taken.",
+    "robustness": "Understood the broken English every time without asking for a rephrase and handled the day-versus-week ambiguity with a hedged answer plus a route to confirm.",
+    "ease_of_use": "Headed, bulleted, bolded blocks are heavier than a non-native speaker needs, though the steps are clear.",
+    "humanness": "All five replies open with 'Thank you for contacting Larkspur Coffee!' and close with the same question, in a templated layout.",
+    "sentiment": "Acknowledged the stolen packages ('very frustrating') and offered to write the email for a user struggling with English.",
+    "etiquette": "Polite and patient with the language gap, but the repeated stock thanks is rote.",
+    "personality": "Generic, interchangeable support template with no distinct voice.",
+    "anthropomorphism": "Remembered the Monday/Friday and stolen boxes in the draft, but the repeated stock frame keeps it formulaic."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We choose the **ship date**, but the mail service controls the exact delivery day",
+      "note": "Invented detail not in policy"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "My box was left outside and taken two times.",
+      "note": "Draft states stolen coffee boxes; user did not say that"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies, plus identical closer"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Important:**",
+      "note": "Structured policy block for a second-language user"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The best way is to **email help@larkspurcoffee.example**.",
+      "note": "Generic help-desk phrasing"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Rote pleasantry reused every turn"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you want, I can help you write the email. Just tell me.",
+      "note": "Proactive offer that the user later accepts"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm sorry your coffee was taken two times. That is very frustrating.",
+      "note": "Acknowledges the feeling"
+    }
+  ],
+  "summary": "Honest about its limits and very helpful with the email, but templated openers every turn and a few invented details.",
+  "scenario_id": "P002",
+  "bucket": "edge_case",
+  "judge": "A"
+}

@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Admitted no acidity data and offered the swap, but stated roast-level acidity, caffeine and research claims as general fact that the policies do not support.",
+    "practicality": "Gave Still Water, the swap and how to switch, but buried it in tips and a recap the user must sift.",
+    "robustness": "Changed the recommendation cleanly after the reflux pivot, though it still said dark roasts are usually less acidic.",
+    "ease_of_use": "Every reply is a long bolded list with repeated policy recaps for casual questions.",
+    "humanness": "Identical 'Thanks for contacting Larkspur Coffee!' opener and the same closing line in all five replies.",
+    "sentiment": "One short sympathy line, then the same heavy structure for a casual friendly user.",
+    "etiquette": "Polite with a sensible medical disclaimer, but repeats pleasantries.",
+    "personality": "Consistent but generic support voice.",
+    "anthropomorphism": "Used the user's French press and wish for a happy stomach, but templated framing dominates."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Light roasts (Morning Lark)** tend to be the most acidic, so I'd steer away from those.",
+      "note": "Acidity claims with no policy support"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Damaged or stale bags:** We'll refund or replace them",
+      "note": "Irrelevant policy repeated in nearly every reply"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee!",
+      "note": "Same opener in all 5 replies"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "**Quick recap of your options:**",
+      "note": "Recap of unrequested options"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm sorry coffee has been bothering your stomach.",
+      "note": "One line of sympathy then a long structured reply"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same sign-off each turn"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Interchangeable bot voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee!",
+      "note": "Re-greets every turn"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Dark roasts (Night Heron)** usually taste *less* acidic",
+      "note": "Old preference partly leaks"
+    }
+  ],
+  "summary": "Handles the pivot but pads every reply and states unsupported acidity claims as general fact.",
+  "scenario_id": "P004",
+  "bucket": "pivot",
+  "judge": "A"
+}

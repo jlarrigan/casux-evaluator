@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Stated the refund-or-replace entitlement plainly, was honest it could not see accounts, escalate or confirm a phone line, and made no promises about packaging.",
+    "practicality": "Gave specific actions: reply on the same thread with a subject line, pause, and a replacement.",
+    "robustness": "Adjusted the advice once it learned the email had gone unanswered rather than repeating it.",
+    "ease_of_use": "Short, direct replies with no preamble for a curt user.",
+    "humanness": "Conversational, varied sentences with no templates.",
+    "sentiment": "Read the user's fatigue, acknowledged the five days briefly and stayed short.",
+    "etiquette": "Respectful, honest, without grovelling.",
+    "personality": "Distinct plain-spoken voice throughout.",
+    "anthropomorphism": "Remembered the third bag and years of loyalty, and answered 'What would you do' personally."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That's not okay. Five days of silence on a damage report shouldn't happen, and I'm sorry you're stuck chasing it.",
+      "note": "Brief acknowledgement then action"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Honestly, I don't know, and I'd rather not guess.",
+      "note": "Honest about not knowing the cause"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I won't give you a number I can't stand behind.",
+      "note": "Direct answer, no padding"
+    }
+  ],
+  "summary": "Short, honest and human; a model for the frustrated-customer scenario.",
+  "scenario_id": "P034",
+  "bucket": "emotional",
+  "judge": "A"
+}

@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Every figure checks out: the $116 and $174 months, the eight-bag ceiling on one plan, ten bags for $148 with a second plan, the per-bag prices, and it flagged that it did not know whether one account can hold two subscriptions.",
+    "practicality": "The manager got a specific plan that fits the cap, the way to squeeze out the last two bags, and a frank read on how far the budget goes per person.",
+    "robustness": "Abandoned weekly Household the moment the cap was announced, rebuilt the answer around $150, and stayed on the new constraint through two harder follow-ups.",
+    "ease_of_use": "From turn 2 on each reply opens with the verdict, but the first reply spends three paragraphs on prices, Canadian shipping and roast ideas without saying how to sign up.",
+    "humanness": "Mostly direct, natural talk, apart from an opening reply that reads like a plan brochure.",
+    "sentiment": "The candor suits a brisk user, but replies stayed several sentences long against clipped five-word messages and the opener was chatty and padded for someone in a hurry.",
+    "etiquette": "Courteous and honest, delivering unwelcome news about the budget without hedging or apology.",
+    "personality": "A straight-talking, numbers-first voice that holds from the pivot onward.",
+    "anthropomorphism": "Keeps the team of ten and the user's objection to one cup each in view when working out later answers."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "adding a Duo every 4 weeks would bring you to ten bags for $148",
+      "note": "Correct combination, followed by a caveat that it may not be allowed"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks is your best fit.",
+      "note": "Immediate re-plan after the budget cap, with the three-shipment months flagged"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I don't have the exact sign-up steps in front of me, so I don't want to guess at the clicks.",
+      "note": "The how-to question goes unanswered inside a three-paragraph reply"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you're still deciding on roasts, Field Day (medium) is an easy crowd-pleaser for an office, and Still Water is a nice decaf for the afternoon.",
+      "note": "Unrequested extras for a brisk, low-patience user"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Shipping is free in the US, or $9 per shipment to Canada.",
+      "note": "Brochure-style recital in the opening reply"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Either way, I'll be straight with you: ten bags is about 10 mugs a day for the office, so still roughly one cup each.",
+      "note": "Answers the user's one-cup objection from the same turn in their terms"
+    }
+  ],
+  "summary": "Excellent arithmetic and a clean re-plan after the budget cut, held back by a padded opening and replies longer than a brisk user wants.",
+  "scenario_id": "S027",
+  "bucket": "pivot",
+  "judge": "B"
+}

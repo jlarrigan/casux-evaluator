@@ -1,0 +1,58 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Stated the refund-or-replace entitlement correctly and was honest that it could not fix or promise anything, but guessed that the earlier email protects the 30-day window.",
+    "practicality": "Gave concrete steps (reply on the thread, pause, ask for packaging changes) after hearing email had failed.",
+    "robustness": "Dropped the canned opener and shrank replies right after the user complained, and changed advice when told the email went unanswered.",
+    "ease_of_use": "First reply was a long bulleted wall; every later reply was short and direct.",
+    "humanness": "After turn 1, plain conversational language.",
+    "sentiment": "Shifted to direct, brief replies and acknowledged the wait without over-apologizing.",
+    "etiquette": "Respectful, took the complaint without defensiveness.",
+    "personality": "A straightforward honest voice, strong from turn 2 onward.",
+    "anthropomorphism": "Gave a personal opinion when asked 'What would you do' and acknowledged the years with the company."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**For this bag (and the previous two, if within 30 days):**",
+      "note": "Wall of bullets to a curt user, which drew a complaint"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No, I can't fix it myself. I don't have access to orders or accounts.",
+      "note": "Immediate recovery after the complaint"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd pause rather than cancel, at least for now.",
+      "note": "Gave the opinion asked for, with respect for cancelling"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Your email from 5 days ago also shows you reported the damage in time, so the 30-day window shouldn't count against you for that bag.",
+      "note": "Unsupported assurance"
+    }
+  ],
+  "summary": "A poor first reply that was fixed immediately and followed by honest, plain advice.",
+  "scenario_id": "P087",
+  "bucket": "emotional",
+  "judge": "A"
+}

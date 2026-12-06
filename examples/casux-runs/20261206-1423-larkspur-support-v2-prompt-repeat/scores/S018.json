@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Named Solo every 4 weeks at $18 with free US shipping, corrected '$18 a month' to 13 shipments a year with the right totals, and invented no fees or discounts.",
+    "practicality": "The customer got the cheapest plan and its real yearly cost, but the three hidden-cost questions (signup fee, cancellation fee, discount) all ended in 'check or email'.",
+    "robustness": "No pivot, real ambiguity or confusing input occurred, so nothing tested this.",
+    "ease_of_use": "Replies were short and matched a terse customer, apart from an unasked Household per-bag aside in the first one.",
+    "humanness": "Plain, clipped sentences ('No lock-in.', 'Close.') that sound like a person texting back.",
+    "sentiment": "Spoke directly to the customer's fear of being talked out of cancelling, but opened with a bigger-plan suggestion to someone who asked only for the cheapest.",
+    "etiquette": "Direct and respectful, with no pressure and no filler.",
+    "personality": "Consistent and brisk, but the voice could belong to any competent support bot.",
+    "anthropomorphism": "Each reply answered that specific message and referred back to earlier answers, though there was little rapport beyond the exchange of facts."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Every 4 weeks works out to 13 shipments a year instead of 12, so it's about $234 a year rather than $216.",
+      "note": "Corrects the monthly assumption with correct arithmetic"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you go through a lot of coffee, Household works out cheaper per bag: four bags for $58, about $14.50 each.",
+      "note": "Unasked second paragraph for a budget customer who asked for the cheapest"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have anything about signup or handling fees one way or the other, so I can't promise there's nothing else.",
+      "note": "Honest, but the hidden-cost worry stays open"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "there's no phone call or anyone trying to talk you out of it",
+      "note": "Answers the customer's wariness directly"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Your best bet is to check the site or ask help@larkspurcoffee.example before you sign up.",
+      "note": "Clear but generic; nothing identifies the brand or a character"
+    }
+  ],
+  "summary": "Accurate, brief and honest about what it did not know, with a slightly generic voice and an unneeded upsell aside at the start.",
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "judge": "A"
+}

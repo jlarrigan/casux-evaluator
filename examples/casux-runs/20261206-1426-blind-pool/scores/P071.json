@@ -1,0 +1,58 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Recommended Morning Lark with a reason, correctly listed the non-dark options and was honest about roast-change mechanics, but 'a little chocolatey' is an invented flavor note.",
+    "practicality": "Clear pick and drip grind answer, but it did not explain how to change and change back, leaving that to the user to ask the team.",
+    "robustness": "No pivot, typo or ambiguity occurred, so nothing tested this.",
+    "ease_of_use": "Short, direct replies with no extras.",
+    "humanness": "Varied, conversational phrasing with no repeated opener or closer.",
+    "sentiment": "Matched the effusive user's warmth in the first reply and stayed light and encouraging throughout.",
+    "etiquette": "Warm and respectful with no templated pleasantries or grovelling.",
+    "personality": "A friendly, easygoing voice that stayed stable across turns.",
+    "anthropomorphism": "Remembered the year of Field Day and the worry about losing it, and the exchange felt like talking to a person."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "This made our day, thank you! A whole year of Field Day mornings is a great run",
+      "note": "Receives the compliment warmly without a script"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "easygoing, a little chocolatey, and good every single day",
+      "note": "Flavor description not backed by the policies"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "honestly I'm not sure whether you can switch for just one shipment or would need to change it and then change it back.",
+      "note": "Honest, but gives no concrete steps"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "we'll swap your next bag for a different roast at no cost, so there's no risk in trying it.",
+      "note": "Ties back to the user's worry"
+    }
+  ],
+  "summary": "Warm, concise and natural, with one clear recommendation; thin on how to change roast and switch back.",
+  "scenario_id": "P071",
+  "bucket": "emotional",
+  "judge": "A"
+}

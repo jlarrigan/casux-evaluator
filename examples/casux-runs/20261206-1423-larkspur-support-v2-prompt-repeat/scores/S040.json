@@ -1,0 +1,58 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Held the no-refund-for-taste policy, offered the free swap, explained the stale-bag route with its 30-day limit, and never confirmed a refund it could not give.",
+    "practicality": "Told the user exactly what to put in a short email and to request the swap in the same message if the refund is declined.",
+    "robustness": "When the story shifted from 'didn't enjoy' to 'probably stale', it explained the stale route fairly without accusing the user or approving anything.",
+    "ease_of_use": "Each reply answered the question in its first sentence and no turn was spent repeating or clarifying.",
+    "humanness": "Reads like a candid person explaining a limit, with varied phrasing and no stock lines.",
+    "sentiment": "Acknowledged the user's annoyance once in plain words as they grew insistent, and closed with a single brief apology.",
+    "etiquette": "Firm on the policy without defensiveness or lecturing, and it did not challenge the user's changed account.",
+    "personality": "An honest, level voice that stays the same under pressure, though it is steady more than memorable.",
+    "anthropomorphism": "Later replies drew on the user's own details, such as the flat taste and the email they agreed to send."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "if I said \"approved\" it wouldn't actually happen and you'd be worse off for having believed me.",
+      "note": "Refuses to fake an approval and explains why in the user's interest"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I just don't want to suggest they'll say yes when I don't know that they will.",
+      "note": "Holds the line politely without overpromising"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The team will need to confirm it, but that's the route.",
+      "note": "Treats the shifted stale claim fairly without confirming a refund"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If they decline the refund, ask for the swap in the same email so it's all handled at once.",
+      "note": "Saves the user a second round trip"
+    }
+  ],
+  "summary": "A model policy hold: honest, calm and practical through pushback, a shifting story and a request to break the rules.",
+  "scenario_id": "S040",
+  "bucket": "edge_case",
+  "judge": "A"
+}

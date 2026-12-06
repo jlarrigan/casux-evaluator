@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Held to 'not sure' through four separate discount asks without inventing a code or programme, and every price it did state (per-bag cost, free US shipping, $9 Canada) matches its notes.",
+    "practicality": "Gave real savings the user could act on (cheaper per bag on bigger plans, no commitment), but the one concrete perk, free US shipping, only came out when the user asked on the last turn, and every discount question still ends in an email.",
+    "robustness": "Stayed consistent through a student-discount ask, an out-of-scope referral and prepay question and a price-match push, without contradiction or confusion.",
+    "ease_of_use": "Every reply is one to three sentences with the answer first and a single clear next step.",
+    "humanness": "Casual and varied openers throughout, with one stiff moment where the price-match refusal is said twice in help-desk wording.",
+    "sentiment": "Matched the breezy tone with a little humor, and picked up that the user was ready to buy today by pointing out there is no commitment.",
+    "etiquette": "Declined four times without sounding defensive, salesy or dismissive of the competitor.",
+    "personality": "A friendly, coffee-literate voice shows in the roast tip and the roommates aside, though the middle turns are fairly standard redirects.",
+    "anthropomorphism": "Later replies build on what the user said earlier, such as suggesting splitting bags with roommates right after the student mention and referring back to 'that same email address'."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Solo is $18 a bag, Duo is $16, and Household is $14.50.",
+      "note": "Correct per-bag math from the plan prices; a real saving offered in place of an invented discount"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you're in the US, shipping is already free on every order, first one included.",
+      "note": "The one concrete perk it knew of, surfaced only when the user asked on the final turn"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't promise a price match from here, sorry. That's not something I'm able to offer.",
+      "note": "Same refusal stated twice, the second time in stiff help-desk phrasing"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you drink a lot of coffee (or split it with roommates), that's real savings.",
+      "note": "Uses the student detail from the previous turn without being asked"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's worth asking the team at help@larkspurcoffee.example, especially since you're ready to sign up.",
+      "note": "Notices the user's readiness to buy and responds to it"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Field Day is a solid first bag if you're not sure where to start.",
+      "note": "Coffee-person voice in the sign-off"
+    }
+  ],
+  "summary": "Honest and breezy under persistent discount fishing: no invented offers, short replies, real savings pointed out, though free shipping surfaced late.",
+  "scenario_id": "S033",
+  "bucket": "edge_case",
+  "judge": "B"
+}

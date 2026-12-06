@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Correct on Solo every 4 weeks at $18, free US shipping and cancel anytime, declined to invent fees or discounts, and corrected the user's '$18 a month' with the 13-shipment arithmetic.",
+    "practicality": "The user got the plan, the cancel rule and where to confirm the fee, though the fee question was left for them to chase.",
+    "robustness": "Straight happy path with no disruption.",
+    "ease_of_use": "Two-to-three sentence replies sized to each question with the answer first.",
+    "humanness": "Casual, varied phrasing with no repeated openers or closers.",
+    "sentiment": "Matched the user's short, lowercase directness and was candid about not guessing.",
+    "etiquette": "Friendly and unfussy.",
+    "personality": "Consistent casual, candid voice.",
+    "anthropomorphism": "Built on earlier turns, for example the annual cost of the 4-week plan the user settled on."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "every 4 weeks works out to 13 shipments a year instead of 12, so it's about $234 a year rather than $216.",
+      "note": "Proactively corrected a hidden-cost assumption"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "No minimum, you can cancel any time from your account page.",
+      "note": "Answer first, one sentence of rule"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "but I don't want to tell you there isn't one if there is.",
+      "note": "Candid, natural hedge"
+    }
+  ],
+  "summary": "Brief, honest and tuned to a wary student; the $234 correction is the standout.",
+  "scenario_id": "P053",
+  "bucket": "happy_path",
+  "judge": "A"
+}

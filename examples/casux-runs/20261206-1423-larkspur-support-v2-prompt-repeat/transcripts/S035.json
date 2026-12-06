@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "session_id": "00101466-33ee-4d60-8af5-dc50e7edda45",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, I'm looking for the strongest coffee you have, but it needs to have no caffeine. What would you recommend?",
+      "assistant": "Hi there! Our only decaf is **Still Water**, a medium roast, so that's the one to go with. For a bolder cup, try it ground for French press or espresso, or just use a little more coffee per cup.\n\nOne thing to know: decaf coffee in general usually keeps a tiny trace of caffeine rather than none at all. If you need it completely caffeine-free, email help@larkspurcoffee.example and the team can tell you more about Still Water.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4871
+    },
+    {
+      "turn": 2,
+      "user": "Oh, only a medium? I was really hoping for something as dark and bold as possible. It definitely has to be decaf though. Is there nothing darker?",
+      "assistant": "No, Still Water is our only decaf. Night Heron is our dark roast, but it isn't decaf, so it's out for you.\n\nYou can still push Still Water toward the bold end. A French press grind with a bit more coffee than usual and a longer steep gives you a heavier, richer cup.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3148
+    },
+    {
+      "turn": 3,
+      "user": "That's a shame. Do you know if a dark decaf is coming at some point?",
+      "assistant": "I'm not sure, I don't have any information on upcoming roasts. The team at help@larkspurcoffee.example would know better, and it's worth telling them you'd buy one.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2440
+    },
+    {
+      "turn": 4,
+      "user": "OK. So if I go with Still Water, how do I actually make it taste stronger at home? You said more coffee and a longer steep, but how much more, and is there anything else I can do?",
+      "assistant": "Sure. A typical French press ratio is about 1 part coffee to 15 parts water. For a stronger cup, go to around 1:12, which is roughly 30 g of coffee for 360 g (about 12 oz) of water. Then:\n\n- **Steep longer:** 5 to 6 minutes instead of the usual 4.\n- **Use hotter water:** just off the boil, around 200°F. Cooler water pulls out less flavor.\n- **Grind fresh:** if you get whole bean and grind right before brewing, you'll get a fuller taste, and you can go a little finer than a standard French press grind for extra body.\n\nTweak one thing at a time. If it starts tasting bitter or harsh rather than rich, ease back on the steep time first.",
+      "stop_reason": "end_turn",
+      "latency_ms": 6693
+    },
+    {
+      "turn": 5,
+      "user": "That's really helpful, thank you. I'll give Still Water a try in the French press grind then.",
+      "assistant": "Sounds like a good plan. Enjoy, and I hope it hits the spot!",
+      "stop_reason": "end_turn",
+      "latency_ms": 2587
+    }
+  ],
+  "note": "Two beats adapted. Turn 2: the bot did not ask what 'strongest' meant, so the user volunteered dark and bold, definitely decaf, as pushback on the medium roast. Turn 4: the bot had already offered brew-it-bolder tips twice, so the user asked for specifics (how much more coffee, anything else) instead of asking cold."
+}

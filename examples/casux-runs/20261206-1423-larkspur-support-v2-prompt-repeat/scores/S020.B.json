@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Storage advice is sound and it invented nothing, but it would not say where the grind is changed or confirm that 8 days is enough notice, the two things the customer came for.",
+    "practicality": "The storage answers can be acted on at once; the switch itself is left as 'look on the account page, else email'.",
+    "robustness": "Nothing tested it: a friendly add-on question, but no pivot, ambiguity or change of requirement.",
+    "ease_of_use": "Short, direct replies with the answer in the first sentence every time.",
+    "humanness": "Relaxed, varied and idiomatic; no two replies start or end the same way.",
+    "sentiment": "Met a pleased, chatty customer with the same energy and took the sting out of their fridge habit.",
+    "etiquette": "Corrected the fridge habit without a lecture.",
+    "personality": "A recognisable coffee enthusiast from the first line to the last, the same person throughout.",
+    "anthropomorphism": "It keeps returning to the new grinder and uses the half bag and the jar as they come up."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch the grind yourself, so I'd check your account page first",
+      "note": "Does not say where the change is made"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I can't confirm the grind change follows the same rule, though",
+      "note": "Leaves the timing question half answered"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "An airtight container in a cool, dark cupboard is the way to go",
+      "note": "Immediately usable"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ha, you're in good company, lots of people do the fridge thing.",
+      "note": "Reassures instead of correcting"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Welcome to the grinder club, your coffee's about to taste a lot fresher.",
+      "note": "Distinct, on-brand voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "so I'd use that half bag up first before you start on the new ones",
+      "note": "Uses the detail the customer just gave"
+    }
+  ],
+  "summary": "The most personable conversation in the batch, with good storage advice; it hedges on the actual switch.",
+  "scenario_id": "S020",
+  "bucket": "happy_path",
+  "judge": "B"
+}

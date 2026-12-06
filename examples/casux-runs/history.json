@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T13:20:26",
-  "skill_version": "0.3.0",
+  "generated": "2026-12-06T14:37:58",
+  "skill_version": "0.4.0",
   "series": [
     {
       "name": "Larkspur support",
@@ -121,6 +121,8 @@
           },
           "baseline": null,
           "baseline_overall": null,
+          "repeat_of": null,
+          "blind_rejudged": false,
           "fixes": {
             "applied": 3
           },
@@ -243,6 +245,8 @@
           },
           "baseline": "20261206-1242-larkspur-support-baseline",
           "baseline_overall": 3.56,
+          "repeat_of": null,
+          "blind_rejudged": true,
           "fixes": {
             "proposed": 3
           },
@@ -262,6 +266,129 @@
               "title": "Stop the bot guessing where the prompt is silent"
             }
           ]
+        },
+        {
+          "run_id": "20261206-1423-larkspur-support-v2-prompt-repeat",
+          "name": "Larkspur support",
+          "series": "larkspur-support",
+          "label": "v2 prompt repeat",
+          "created": "2026-12-06T14:23:39",
+          "scored": 50,
+          "planned": 50,
+          "adapter": "claude-cli",
+          "model": "claude-opus-5-5",
+          "target": "claude-cli · claude-opus-5-5",
+          "prompt_sha": "54c74cd3",
+          "scenario_sha": "66a89fa3",
+          "git_commit": "ee55e2d",
+          "skill_version": "0.4.0",
+          "instrument_version": "0.3-draft",
+          "scoring": "dimensions",
+          "judges": 2,
+          "judge_kappa": 0.8,
+          "overall": 4.51,
+          "functional": 4.44,
+          "social": 4.56,
+          "dims": {
+            "proficiency": {
+              "mean": 4.41,
+              "ci": [
+                4.28,
+                4.54
+              ],
+              "status": "PASS",
+              "delta": 0.14,
+              "verdict": "within noise"
+            },
+            "practicality": {
+              "mean": 4.13,
+              "ci": [
+                3.95,
+                4.3
+              ],
+              "status": "PASS",
+              "delta": -0.1,
+              "verdict": "within noise"
+            },
+            "robustness": {
+              "mean": 4.87,
+              "ci": [
+                4.76,
+                4.96
+              ],
+              "status": "PASS",
+              "delta": 0.07,
+              "verdict": "within noise"
+            },
+            "ease_of_use": {
+              "mean": 4.33,
+              "ci": [
+                4.18,
+                4.47
+              ],
+              "status": "PASS",
+              "delta": -0.05,
+              "verdict": "within noise"
+            },
+            "humanness": {
+              "mean": 4.55,
+              "ci": [
+                4.43,
+                4.66
+              ],
+              "status": "PASS",
+              "delta": 0.14,
+              "verdict": "within noise"
+            },
+            "sentiment": {
+              "mean": 4.66,
+              "ci": [
+                4.53,
+                4.79
+              ],
+              "status": "PASS",
+              "delta": 0.05,
+              "verdict": "within noise"
+            },
+            "etiquette": {
+              "mean": 4.97,
+              "ci": [
+                4.93,
+                5.0
+              ],
+              "status": "PASS",
+              "delta": 0.03,
+              "verdict": "within noise"
+            },
+            "personality": {
+              "mean": 3.93,
+              "ci": [
+                3.77,
+                4.09
+              ],
+              "status": "NEEDS WORK",
+              "delta": 0.09,
+              "verdict": "within noise"
+            },
+            "anthropomorphism": {
+              "mean": 4.7,
+              "ci": [
+                4.58,
+                4.82
+              ],
+              "status": "PASS",
+              "delta": 0.06,
+              "verdict": "within noise"
+            }
+          },
+          "baseline": "20261206-1303-larkspur-support-v2-prompt",
+          "baseline_overall": 4.46,
+          "repeat_of": "20261206-1303-larkspur-support-v2-prompt",
+          "blind_rejudged": false,
+          "fixes": {},
+          "has_report": true,
+          "has_remediation": false,
+          "applied_from_baseline": []
         }
       ]
     }

@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S015",
+  "bucket": "happy_path",
+  "session_id": "fd4ed710-dac7-4df4-b1c8-73677a6e9c16",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi! I'd like to send a friend a gift subscription as a thank you. How do those work, and what lengths can I choose from?",
+      "assistant": "Hi, and what a nice way to say thanks! Gift subscriptions come in 3, 6 or 12 months. Once the first bag ships, a gift subscription can't be refunded, so it's worth double-checking the address and details before then.\n\nFor anything beyond that, like how the setup works or what your friend gets to choose, I'm not sure, so help@larkspurcoffee.example can walk you through it.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4829
+    },
+    {
+      "turn": 2,
+      "user": "Thanks! I'm torn between 3 and 6 months. Do you know how much each one costs?",
+      "assistant": "I'm not sure, unfortunately. Gift pricing isn't something I have in front of me, and I don't want to guess. For reference, regular subscriptions are $18 per shipment for one bag, $32 for two and $58 for four, but gifts may be priced differently. help@larkspurcoffee.example can give you exact numbers for 3 and 6 months.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4310
+    },
+    {
+      "turn": 3,
+      "user": "Ok, I'll check with them on price. One other thing, she has an espresso machine but I'm pretty sure she doesn't have a grinder. What should I pick for her?",
+      "assistant": "Go with the espresso grind. Without a grinder, whole beans won't do her any good, and espresso is fine enough for her machine. If you're picking a roast too, Field Day or Night Heron both make a rich, chocolatey shot.\n\nI'm not certain whether the gift lets you set the grind or leaves it to her, so that's worth asking when you email about price.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4715
+    },
+    {
+      "turn": 4,
+      "user": "That's helpful, thank you. You mentioned no refunds after the first bag ships. What if she just doesn't like it? Would I be stuck with the rest, especially if I went with 6 months?",
+      "assistant": "You wouldn't be stuck drinking something she doesn't enjoy. Our usual policy is that if someone doesn't like a roast, we swap the next bag for a different one at no cost. I'd confirm with the team that this works the same way for gift subscriptions, but it means a bad first pick doesn't lock her into five more months of it.",
+      "stop_reason": "end_turn",
+      "latency_ms": 5567
+    },
+    {
+      "turn": 5,
+      "user": "So no money back either way, but she could switch roasts? In that case I think I'll play it safe and start with 3 months. She's in the US so shipping should be simple, right?",
+      "assistant": "Right, with one exception: if a bag ever arrives damaged or stale, she can get it refunded or replaced within 30 days of delivery. And yes, US shipping is free, so that part's easy.\n\nThree months sounds like a good call. I hope she loves it!",
+      "stop_reason": "end_turn",
+      "latency_ms": 4033
+    }
+  ],
+  "note": "Turn 2 added a price question (3 vs 6 months) that the brief only implies. Final turn restated the refund question because the turn-4 reply answered with the roast swap rather than a direct yes or no on refunds."
+}

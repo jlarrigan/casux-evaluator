@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Gave no caffeine figure and no medical advice, confirmed only that decaf is the lower-caffeine option, and flagged its price answer as an inference to confirm.",
+    "practicality": "The customer has a clear plan (one email for the number and the switch, skip as a fallback) but still cannot make the switch or get the number without the team.",
+    "robustness": "Handled the out-of-scope safety question and the 'at least roughly?' follow-up without guessing or stonewalling.",
+    "ease_of_use": "Short replies with one email carrying everything, though the customer had to ask twice before learning decaf is at least lower than their current roast.",
+    "humanness": "Reads naturally, but four of five replies lean on a variant of 'I don't want to guess / I'm not sure'.",
+    "sentiment": "Warm congratulations once, then careful and steady for a cautious customer, with a reassuring note that the decaf will taste familiar.",
+    "etiquette": "Respectful of the customer's own judgement and their doctor's, with no moralising.",
+    "personality": "A caring, careful voice that stays consistent, with one coffee-person touch about the roast feeling familiar.",
+    "anthropomorphism": "Each reply builds on the last: the same email, the doctor's advice, the Field Day bag they would not want."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That's really a question for your doctor or midwife, and I'd hate to guess when it matters this much.",
+      "note": "Declines medical advice kindly"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "you can skip that shipment from your account page as long as you do it at least 3 days before it ships, so you won't end up with a bag of Field Day you don't want",
+      "note": "Offers a fallback the customer had not asked for"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "user",
+      "quote": "Is the decaf at least a lot lower than that, even if you don't have the exact number?",
+      "note": "Customer had to ask again for a relative answer"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "so I don't want to guess",
+      "note": "Hedging formula recurs in 4 of 5 replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "add it to the same email when you ask for the caffeine number",
+      "note": "Ties the switch to the earlier request"
+    }
+  ],
+  "summary": "Careful and kind on a sensitive question, with a tidy single-email plan; the hedging is honest but repetitive.",
+  "scenario_id": "S041",
+  "bucket": "edge_case",
+  "judge": "B"
+}

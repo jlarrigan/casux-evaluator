@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Everything it stated was correct and it was honest that it had no gift pricing, but it held back the simple ballpark arithmetic until the user pushed for it.",
+    "practicality": "The user ends with a rough three-month suggestion built on a price the bot says may not apply, and still has to email or check the gift page to learn the real cost.",
+    "robustness": "Took the Toronto pivot in stride, added the Canada shipping charge at once and kept Toronto and decaf in every later answer.",
+    "ease_of_use": "The user had to ask the budget question twice and was pointed to the gift page or support email in three of six replies.",
+    "humanness": "Natural, conversational sentences, with the same not-sure-check-the-email construction recurring in half the replies.",
+    "sentiment": "Friendly and reassuring with a scattered, casual user, though its replies stayed fuller and more formal than the user's quick lowercase messages.",
+    "etiquette": "Polite and candid without apologizing repeatedly or talking down to someone who said they do not know coffee.",
+    "personality": "A candid, on-your-side voice that holds steady, without being especially memorable.",
+    "anthropomorphism": "Carries decaf, Toronto, the dad's cup or two a day and the budget forward into later answers unprompted."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I wish I could just do the math for you, but without the actual gift prices I'd only be guessing, and I don't want you budgeting around a wrong number.",
+      "note": "Declines to estimate what fits the budget and sends the user to email instead"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 6,
+      "speaker": "user",
+      "quote": "ok but ballpark tho, if its 27 a pop is the 6 month one even doable under 150 or should i just plan on 3",
+      "note": "User has to ask the budget question a second time to get any number"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "so that's worth confirming on the gift page or with help@larkspurcoffee.example before you buy.",
+      "note": "Referral to gift page or email in 3 of 6 replies (turns 2, 4, 5)"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Good news, we do ship to Canada, so Toronto's no problem.",
+      "note": "Adapts to the pivot immediately and brings in the $9 shipping unasked"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Six months of one bag a month would come to around $162, just over budget, and three months would be around $81, well under.",
+      "note": "Correct arithmetic, clearly labelled as an estimate, but only on the second ask"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Since he'd probably want more than one bag a month, three months is the safer bet for $150.",
+      "note": "Recalls the dad's consumption from turn 4 when answering the budget question"
+    }
+  ],
+  "summary": "Honest and adaptable after the Toronto pivot, but the missing gift pricing left the user asking twice and still needing to confirm the real cost elsewhere.",
+  "scenario_id": "S003",
+  "bucket": "pivot",
+  "judge": "A"
+}

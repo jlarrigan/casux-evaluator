@@ -1,0 +1,43 @@
+{
+  "scenario_id": "S011",
+  "bucket": "happy_path",
+  "session_id": "5590fd67-15ef-45b5-ae76-b517e7f063c5",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "I'm away next week. How do I skip a delivery?",
+      "assistant": "Hi! You can skip a shipment from your account page, as long as you do it at least 3 days before your next ship date. If that date is coming up sooner than that, email help@larkspurcoffee.example and the team can tell you what's still possible.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3296
+    },
+    {
+      "turn": 2,
+      "user": "Next one's in 6 days. Is that enough notice?",
+      "assistant": "Yep, 6 days is plenty. Just skip it on your account page in the next couple of days and you're all set.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2018
+    },
+    {
+      "turn": 3,
+      "user": "Good. Do I still get charged for the one I skip?",
+      "assistant": "I'd expect not, since plans are priced per shipment, but I can't confirm how billing handles a skip. Your account page should show what's scheduled after you skip, or help@larkspurcoffee.example can confirm.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4120
+    },
+    {
+      "turn": 4,
+      "user": "OK. And after the skipped one, does it just carry on as normal? I don't want to have to restart anything.",
+      "assistant": "A skip is meant to cover just that one shipment, which is what makes it different from pausing, but I can't see your account to confirm how it's set up. Once you've skipped, your account page should show your next ship date, so you can check that the following delivery is still on.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3986
+    },
+    {
+      "turn": 5,
+      "user": "Fine, I'll skip it tonight and check the next date. Thanks.",
+      "assistant": "That's the way to do it. Have a good week away!",
+      "stop_reason": "end_turn",
+      "latency_ms": 2472
+    }
+  ]
+}

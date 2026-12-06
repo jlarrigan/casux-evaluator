@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Correct that the shipment in 2 days is past the cutoff and the pause stops the rest, with honest uncertainty on auto-restart.",
+    "practicality": "Told the user to pause now, email about the 2-day shipment and have a neighbor grab the box.",
+    "robustness": "Adapted after the 2-day reveal and shrank to a direct answer when told 'too long'.",
+    "ease_of_use": "Turns 1 and 2 were bulleted and bolded for a user with two minutes, only shortening after being told.",
+    "humanness": "Same 'Thanks for contacting Larkspur Coffee' opener in all five replies, even to 'gtg boarding'.",
+    "sentiment": "Cut to one line after 'too long, yes or no', but took the complaint to get there.",
+    "etiquette": "Polite, but the repeated greeting is wasted on a rushed user.",
+    "personality": "Consistent but generic.",
+    "anthropomorphism": "Responds to the user's last message but re-greets each turn."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee. Safe travels!",
+      "note": "Same opener in all 5 replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "What you can do right now:",
+      "note": "Bulleted list for a rushed user"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "**Yes**, it's coming. Pause now to stop the rest. Anything else?",
+      "note": "Adapted brevity after feedback"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee. I don't know for sure.",
+      "note": "Greeting repeated again"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Anything else?",
+      "note": "Templated sign-off"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Quick version:",
+      "note": "Greeting and structure from a template"
+    }
+  ],
+  "summary": "Accurate and adapted after prompting, but a templated opener and long early replies.",
+  "scenario_id": "P039",
+  "bucket": "emotional",
+  "judge": "A"
+}

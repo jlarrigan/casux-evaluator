@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Recommended Field Day and resolved the grind well, but in turn 1 it asserted that Duo lets you get two different roasts, which its policies do not support, and only retracted it when the user asked.",
+    "practicality": "Single clear recommendation, a grind choice tied to the user's main brewer, and a pointer to the account page to set it up.",
+    "robustness": "Took the two-brewer ambiguity in stride and owned and corrected its earlier Duo claim without defensiveness.",
+    "ease_of_use": "The first reply dumped all four roasts, grind options, refund policy and plan prices on a newcomer asking about roast differences, and later replies repeat the 3-day change rule.",
+    "humanness": "Every one of the five replies opens with 'Thank you for contacting Larkspur Coffee!' and ends 'Is there anything else I can help you with?', with heavy headers and bullets in turn 1.",
+    "sentiment": "Matched the curious, unsure tone with a welcoming 'great starting point' and a simple recommendation, but little adaptation beyond that.",
+    "etiquette": "Polite and apologized once for the Duo error, but the pleasantry is repeated verbatim every turn.",
+    "personality": "Consistent but generic support-bot voice.",
+    "anthropomorphism": "Remembered the milk and not-bitter preference when advising on grind, but the boilerplate frame makes it feel like a help desk."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "The Duo plan also lets you get two different roasts and compare them.",
+      "note": "Unsupported claim, retracted in turn 3"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "## Plans, for Reference",
+      "note": "Full catalog, refund and plan dump to a beginner's simple question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! I'd go with **Field Day (medium)**.",
+      "note": "Identical opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Coming from supermarket coffee is a great starting point",
+      "note": "Light reassurance for an unsure newcomer, then little tone adaptation"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I shouldn't have said that, and I'm sorry for the confusion.",
+      "note": "Appropriate apology, but the greeting repeats in every turn"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Field Day, drip grind on the Solo plan is a great choice for a smooth cup with milk.",
+      "note": "Generic support voice"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I need to correct something I said earlier.",
+      "note": "Good self-correction"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "it can also turn bitter, which you said you don't like.",
+      "note": "Callback to user preference"
+    }
+  ],
+  "summary": "Good recommendation and honest self-correction, undercut by an invented Duo claim, a first-reply info dump and an identical opener every turn.",
+  "scenario_id": "P070",
+  "bucket": "happy_path",
+  "judge": "A"
+}

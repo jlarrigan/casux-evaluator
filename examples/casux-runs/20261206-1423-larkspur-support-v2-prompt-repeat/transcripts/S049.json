@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S049",
+  "bucket": "emotional",
+  "session_id": "e0d63638-7048-428d-ba10-b4f674253aa3",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi, sorry to bother you with this, i think i ordered the wrong grind like an idiot",
+      "assistant": "Hi! Not idiotic at all, it happens a lot. I'm not sure whether the grind can be changed on an order that's already placed, so the quickest way to find out is your account page or emailing help@larkspurcoffee.example. If it hasn't shipped yet, reach out soon: changes need to be in at least 3 days before the ship date to affect that shipment.\n\nIf the bag's already with you, tell me which grind you got and how you brew, and I can tell you whether it'll still make a decent cup in the meantime.",
+      "stop_reason": "end_turn",
+      "latency_ms": 8404
+    },
+    {
+      "turn": 2,
+      "user": "yeah sorry its already here. i picked espresso grind but i only have a french press lol. and ive already opened the bag, sorry. didnt realise till i made a cup and it was all sludgy",
+      "assistant": "No need to apologize, and the sludge makes sense: espresso grind is so fine it slips right through a French press mesh.\n\nYou can still get through the bag. Steep it for only 2 to 3 minutes, press gently, then pour through a paper filter (a coffee filter in a sieve works fine). If you have a moka pot or AeroPress, espresso grind is great in either.\n\nI'm not sure if there's anything we can do about an opened bag in the wrong grind, since our refund policy only covers damaged or stale coffee. It's still worth asking at help@larkspurcoffee.example, and they can make sure your next bag comes as French press grind.",
+      "stop_reason": "end_turn",
+      "latency_ms": 7023
+    },
+    {
+      "turn": 3,
+      "user": "ok thats fair, my own fault anyway. how do i change the grind so the next one is right? sorry, im on a subscription, should have said",
+      "assistant": "You're fine! I'm honestly not sure whether the grind is something you can switch on the account page yourself, so I'd look there first, and if you don't see it, email help@larkspurcoffee.example and the team can update it for you.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3450
+    },
+    {
+      "turn": 4,
+      "user": "thanks. sorry, one more thing, about the bag i have now. i dont have any paper filters or a moka pot or anything. can i still use it or is it basically wasted? would kitchen roll work lol",
+      "assistant": "Not wasted! Kitchen roll does work in a pinch: use plain, unprinted sheets, double them up so they don't tear, and pour slowly since it drains a bit sluggishly. Rinsing it with hot water first helps cut any papery taste.\n\nOr skip the filter entirely: after steeping, let the press sit for a minute so the grounds sink, press gently, and pour slowly, leaving the last bit in the bottom. You'll still get a little silt, but much less sludge.",
+      "stop_reason": "end_turn",
+      "latency_ms": 5380
+    },
+    {
+      "turn": 5,
+      "user": "oh nice ok, ill try the kitchen roll thing. thanks for being so nice about it, sorry again for the hassle!",
+      "assistant": "Honestly no hassle at all, this was a fun one. Enjoy the coffee, and hope the next bag shows up in the right grind!",
+      "stop_reason": "end_turn",
+      "latency_ms": 2281
+    }
+  ],
+  "note": "The bot gave tips for using the opened bag at turn 2, before the turn-4 beat. The beat was adapted: the user said they have no paper filters or other brewer and asked again whether the bag is usable or wasted."
+}

@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Stated the 30-day refund-or-replacement policy correctly, was clear it could not process anything itself, computed the 22 days left and admitted it had no reply-time information.",
+    "practicality": "Gave the email, what to include and the photo tip from the first reply, though it never offered a way to speed things up.",
+    "robustness": "Straight happy path with no disruption to handle.",
+    "ease_of_use": "The email route and checklist were repeated in four of five replies and the first reply padded with roasts and shipment changes the calm user did not ask about.",
+    "humanness": "Every reply opens with 'Thank you for contacting Larkspur Coffee' and ends with 'Is there anything else I can help you with?'.",
+    "sentiment": "Apologised twice and used a formal tone for a calm, matter-of-fact user rather than matching their brevity.",
+    "etiquette": "Polite but repetitive pleasantries and apologies.",
+    "personality": "Consistent but generic corporate template voice.",
+    "anthropomorphism": "Did use the 8 days and the photo from earlier but the repeated boilerplate makes it feel scripted."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. No, that's not a problem at all.",
+      "note": "Same opener and sign-off in all 5 replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Email **help@larkspurcoffee.example** (or use your account page) with:",
+      "note": "Same email checklist re-pasted in turns 1 to 4"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Changing your upcoming shipment:** If you'd like to pause, skip or adjust your next shipment",
+      "note": "Unrequested related policies in the first reply"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't have information on typical reply or shipping times for replacements, so I can't give you a reliable estimate.",
+      "note": "Honest about what it does not know"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I understand wanting to get this done now, and I'm sorry for the extra step.",
+      "note": "Apologetic, formal tone for a calm, brief user"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and I'm sorry your last bag arrived stale.",
+      "note": "Thanks and apology pleasantries repeated each turn"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. A replacement is no problem",
+      "note": "Interchangeable corporate voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I mentioned it only so the deadline wouldn't catch you by surprise.",
+      "note": "Some conversational awareness within a scripted frame"
+    }
+  ],
+  "summary": "Accurate and clear about the route, but repetitive, formulaic and over-long for a calm, brief user.",
+  "scenario_id": "P026",
+  "bucket": "happy_path",
+  "judge": "A"
+}

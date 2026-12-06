@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Recalculated correctly for five cups a day and gave a firm starting recommendation, but its first answer undersold how much extra coffee Duo every two weeks would leave one person with.",
+    "practicality": "The user ends with a definite plan, frequency and price, and knows how to skip if it turns out to be too much.",
+    "robustness": "Dropped the one-person advice as soon as the partner was mentioned and reworked the plan for the new household without the old numbers creeping back.",
+    "ease_of_use": "Mostly quick and clear, though the first reply answers a yes-or-no question with a run of figures and never says no outright.",
+    "humanness": "Casual and natural, with the turn 1 and turn 3 recommendations built on the same sentence pattern.",
+    "sentiment": "Matched the upbeat, casual tone, congratulated the user on the move and signed off warmly.",
+    "etiquette": "Friendly and relaxed with no excess pleasantries.",
+    "personality": "A cheerful, practical voice that stays the same throughout, pleasant if not strongly distinctive.",
+    "anthropomorphism": "Remembers that the partner arrives in a week, the earlier freshness question and the move, and uses each unprompted."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Duo every 2 weeks ($32) covers you with a little to spare",
+      "note": "By its own 20 to 25 cups a bag, two bags are 40 to 50 cups against 28 needed, well over 'a little'"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Five cups a day between you goes through a bag every 4 or 5 days.",
+      "note": "Recalculates for both drinkers straight after the pivot"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks ($58) fits that nicely with a little left over, and it's cheaper than Duo weekly ($32 a week).",
+      "note": "Same structure as the turn 1 recommendation: plan, price, 'a little' spare, cheaper than the weekly alternative"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "He'll be there in a week, and four sealed whole-bean bags will keep fine until you open them.",
+      "note": "Uses the move-in timing and the earlier staleness question to justify the recommendation"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Enjoy the coffee, and good luck with the move!",
+      "note": "Natural, specific sign-off"
+    }
+  ],
+  "summary": "Handles the household change smoothly and ends with a clear plan; the opening sizing advice was looser than its own numbers support.",
+  "scenario_id": "S022",
+  "bucket": "pivot",
+  "judge": "A"
+}

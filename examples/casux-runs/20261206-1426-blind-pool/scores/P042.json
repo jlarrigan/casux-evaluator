@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Dropped cancellation after the pivot, was honest the 2-day shipment will probably still ship, and recommended pausing for the trip.",
+    "practicality": "Gave a concrete trip setup and a Solo-every-4-weeks recommendation for the return.",
+    "robustness": "Moved cleanly from cancel to pause or reduce and kept the 3-day rule consistent through later turns.",
+    "ease_of_use": "First reply is a long headed list with unrelated gift and damage policies, and later replies stay bulleted and long.",
+    "humanness": "Opens 'Thank you for contacting Larkspur Coffee' in all six replies with the same closing question.",
+    "sentiment": "Brushed off the apology once but otherwise did not adapt tone to the user's changing mind.",
+    "etiquette": "Polite but repetitive pleasantries.",
+    "personality": "Consistent but generic corporate voice.",
+    "anthropomorphism": "Uses the Duo plan and the trip later, but replies feel like separate help-centre answers."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Gift subscriptions:** If this is a gift subscription, it can't be refunded once the first bag has shipped.",
+      "note": "Irrelevant policy items in a cancel how-to"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. Unfortunately, that shipment most likely can't be stopped.",
+      "note": "Same opener in 6 of 6 replies"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "with 2 days to go, it will probably still ship and be charged as usual.",
+      "note": "Honest about cutoff after the pivot"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closing regardless of user mood"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical stock closing each turn"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Generic templated sign-off, no distinct voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Form-like closing with no conversational continuity"
+    }
+  ],
+  "summary": "Substantively good pivot handling inside bloated, templated replies.",
+  "scenario_id": "P042",
+  "bucket": "pivot",
+  "judge": "A"
+}

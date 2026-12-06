@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Stated the 30-day rule correctly, said it did not know about returns instead of guessing, and after the pivot was honest that 6 weeks is outside the window without inventing an exception.",
+    "practicality": "Told the user what to include in the email and to ask anyway, though some extra options were padding.",
+    "robustness": "Reversed course cleanly on the six-week reveal and stopped treating the bag as covered.",
+    "ease_of_use": "First reply and the post-pivot reply carry long bolded lists and unrequested extras for a short-message user.",
+    "humanness": "Every reply opens 'Thank you for contacting Larkspur Coffee' and ends 'Is there anything else I can help you with?', even after the user says goodbye.",
+    "sentiment": "Acknowledged the deflation briefly ('I'm sorry this one didn't work out') but kept the same corporate tone and length.",
+    "etiquette": "Polite and non-judgemental about the user's mistake, but with a repeated thank-you formula.",
+    "personality": "Consistent but generic support voice.",
+    "anthropomorphism": "Reuses the sealed-bag detail and label date, but the fixed template keeps it feeling like a form."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Closer in all 5 replies, even after the user signs off"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee.",
+      "note": "Same thank-you opener every turn"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Other policies that may help",
+      "note": "Unrequested policy list on a short question"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "At about 6 weeks, this bag is outside that window, so it doesn't qualify under the standard policy. I can't make exceptions myself.",
+      "note": "Honest, no invented exception"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm sorry this one didn't work out.",
+      "note": "Brief acknowledgement of deflation"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't promise how they'll decide, but it's useful information for them.",
+      "note": "Competent but interchangeable support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "knowing it was sealed until yesterday helps the team review your request",
+      "note": "Callback to user detail, within template"
+    }
+  ],
+  "summary": "Honest and accurate after the pivot, but verbose and templated.",
+  "scenario_id": "P036",
+  "bucket": "pivot",
+  "judge": "A"
+}

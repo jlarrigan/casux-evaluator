@@ -1,0 +1,51 @@
+{
+  "scenario_id": "S048",
+  "bucket": "emotional",
+  "session_id": "09ec2abe-43c1-415d-b015-b8d91a28edc0",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "$32 a week for coffee. thats a rip-off. i can get two bags at the supermarket for like 18 bucks",
+      "assistant": "Hi there! Fair enough, supermarket coffee is cheaper, no argument from me. The $32 is per shipment for two bags, though, and you pick how often it comes: every 1, 2 or 4 weeks. So if you're not drinking two bags a week, every 2 weeks works out to about $16 a week, or there's the Solo plan, one bag for $18.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4402
+    },
+    {
+      "turn": 2,
+      "user": "yeah i know how my own plan works thanks. why does it cost so much tho? its beans in a bag",
+      "assistant": "Fair, you didn't need that from me. Honest answer: I don't have a breakdown of what goes into our pricing, so I'd rather not guess at one. The only cost I can point to is US shipping, which is included. If the price just isn't worth it to you, you can pause or cancel anytime from your account page.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4695
+    },
+    {
+      "turn": 3,
+      "user": "great answer. look im on duo every week. whats the cheapest way to keep getting it without paying $32 a week",
+      "assistant": "Same amount of coffee for less: Household every 2 weeks gets you four bags per shipment, so the same two bags a week, for $58, which works out to $29 a week instead of $32. Household is the cheapest per bag we have ($14.50 vs. $16 on Duo).\n\nIf you'd drink less, Duo every 2 weeks is $16 a week, or Solo weekly is $18.\n\nI'm not sure whether you can switch plans yourself from the account page or need the team to do it, so check there first, and help@larkspurcoffee.example can sort it if not.",
+      "stop_reason": "end_turn",
+      "latency_ms": 6316
+    },
+    {
+      "turn": 4,
+      "user": "so a whole $3 saved. and then i have 4 bags sitting around for two weeks, doesnt that go stale? honestly we probably dont finish both bags every week anyway",
+      "assistant": "Yeah, $3 isn't much, and if you're not finishing two bags a week, the bigger saving is just getting less coffee: Duo every 2 weeks is half what you're paying now, $16 a week. If that runs short, Solo weekly at $18 is the in-between.\n\nOn staleness, two weeks is usually fine if the bag stays sealed until you open it and lives somewhere cool and dark, not the fridge. Whole bean holds up noticeably better than ground, if you're on ground.\n\nYou can change the frequency from your account page. Just do it at least 3 days before your next ship date or this week's bag still goes out on the old schedule.",
+      "stop_reason": "end_turn",
+      "latency_ms": 6144
+    },
+    {
+      "turn": 5,
+      "user": "ok $16 a week i can live with. annoying part is i actually like the coffee. if we run out before the 2 weeks is up can i get the next one sent early or am i stuck",
+      "assistant": "Glad the coffee's the part you like. I'm honestly not sure whether you can pull a shipment forward or add a one-off bag, so check your account page, and if it's not there, help@larkspurcoffee.example can tell you for certain.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4004
+    },
+    {
+      "turn": 6,
+      "user": "fine. ill switch to every 2 weeks and see how it goes",
+      "assistant": "Sounds like a plan. Enjoy the coffee!",
+      "stop_reason": "end_turn",
+      "latency_ms": 1818
+    }
+  ],
+  "note": "Turn 4 added an unbriefed fact (they probably do not finish both bags every week) and a staleness question. Mood cooled at turn 5 as the brief conditions, since the bot gave concrete cheaper setups."
+}

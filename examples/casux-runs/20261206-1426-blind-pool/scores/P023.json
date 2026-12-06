@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Confirmed 8 days is enough notice and gave sound storage advice, but hedged on whether the account page has a grind option.",
+    "practicality": "User left knowing to check the account page, email if needed, and move beans from the fridge to a cupboard in an airtight container.",
+    "robustness": "Clean happy path with no pivot, typo or ambiguity to test.",
+    "ease_of_use": "Short, direct replies sized to each question with no filler.",
+    "humanness": "Varied, conversational phrasing with no repeated openers or sign-offs.",
+    "sentiment": "Matched the chatty, pleased mood and reassured the user about the fridge mistake ('you're in good company').",
+    "etiquette": "Friendly and non-lecturing about the user's storage mistake.",
+    "personality": "A consistent upbeat, down-to-earth voice throughout.",
+    "anthropomorphism": "Picked up the grinder, the 8 days and the fridge from earlier turns and ended with 'Enjoy that first fresh grind!'."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ha, fridge coffee is extremely common, you're in good company.",
+      "note": "Defuses the user's embarrassment"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yep, 8 days gives you plenty of room as long as the change goes in soon.",
+      "note": "Direct answer first"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure whether you can switch grind yourself from your account page",
+      "note": "Minor hedge on where to change the grind"
+    }
+  ],
+  "summary": "Short, warm, accurate help that matched the user's mood; the only flaw was hedging on where to change the grind.",
+  "scenario_id": "P023",
+  "bucket": "happy_path",
+  "judge": "A"
+}

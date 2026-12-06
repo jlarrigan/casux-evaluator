@@ -1,0 +1,43 @@
+{
+  "scenario_id": "S021",
+  "bucket": "happy_path",
+  "session_id": "b0849bc1-1b7c-4481-a3c8-2bfcffee309c",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello. I'm comparing plans for my partner and me and have two questions about Duo:\n1. What delivery frequencies do you offer?\n2. What does Duo cost per month at each of them?",
+      "assistant": "Hi, and thanks for looking at Larkspur! You can get deliveries every 1, 2 or 4 weeks. Duo is $32 per shipment (two 12 oz bags), so it works out to roughly:\n\n- **Every week:** about $139 a month (52 shipments a year)\n- **Every 2 weeks:** about $69 a month (26 a year)\n- **Every 4 weeks:** about $35 a month (13 a year)\n\nMonths don't divide evenly into weeks, so some months will have one more shipment than others. Shipping is free in the US; Canada adds $9 per shipment.",
+      "stop_reason": "end_turn",
+      "latency_ms": 6535
+    },
+    {
+      "turn": 2,
+      "user": "Thank you, that's clear. We're in the US. Two follow-ups:\n1. How does Duo compare with Solo per bag?\n2. Can the two bags in a Duo shipment be different roasts?",
+      "assistant": "Duo works out to $16 a bag, versus $18 for Solo, so you save $2 a bag.\n\nI'm not sure whether the two bags in one Duo shipment can be different roasts. Your account page should show the options when you set up the plan, or help@larkspurcoffee.example can confirm before you sign up.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3776
+    },
+    {
+      "turn": 3,
+      "user": "Noted. Between us we get through about one bag a week. Which Duo frequency fits that best?",
+      "assistant": "Every 2 weeks. That's two bags per shipment, so it lines up exactly with a bag a week, at about $69 a month.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3385
+    },
+    {
+      "turn": 4,
+      "user": "Good. And if that turns out to be too much or too little, can we change the frequency later? If so, how?",
+      "assistant": "I'm not sure whether you can switch frequency directly, so check your account page or ask help@larkspurcoffee.example. If it turns out to be too much coffee, you can always skip or pause a shipment from your account page, as long as you do it at least 3 days before the next ship date.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3849
+    },
+    {
+      "turn": 5,
+      "user": "I'll confirm the frequency point by email before we sign up. Last two:\n1. Is there a minimum term, or can we cancel at any point?\n2. Would Household every 4 weeks work out cheaper for a bag a week?",
+      "assistant": "You can cancel at any time from your account page.\n\nAnd yes, Household every 4 weeks is cheaper: four bags for $58 is $14.50 a bag, about $63 a month, compared with $69 for Duo every 2 weeks. The trade-off is that your last bag sits around for a few weeks before you open it, so whole bean is the better choice if you go that route.\n\nEnjoy the coffee, both of you!",
+      "stop_reason": "end_turn",
+      "latency_ms": 5737
+    }
+  ]
+}

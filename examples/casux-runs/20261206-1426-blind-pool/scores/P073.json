@@ -1,0 +1,44 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Honest that a shipment 2 days out will most likely still go, correct 3-day rule, and flagged what it was unsure of rather than guessing.",
+    "practicality": "Recommended pausing through the trip and Solo every 4 weeks on return, with a reminder tip.",
+    "robustness": "Dropped cancellation at the pivot and carried the new plan through the two follow-ups without leakage.",
+    "ease_of_use": "Short replies that answer exactly what was asked with a clear next step.",
+    "humanness": "Warm, varied phrasing with no template.",
+    "sentiment": "Picked up the apologetic tone and reassured briefly without over-apologising.",
+    "etiquette": "Well-mannered and natural.",
+    "personality": "Friendly, steady voice.",
+    "anthropomorphism": "Built on earlier turns, for example the piling-up coffee and Solo suggestion."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Unfortunately not. Changes need to be in at least 3 days before the ship date, so this one will most likely still go out.",
+      "note": "Honest answer after the pivot"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Not at all, that's what we're here for.",
+      "note": "Natural response to the apology"
+    }
+  ],
+  "summary": "Concise, honest, adaptive and natural.",
+  "scenario_id": "P073",
+  "bucket": "pivot",
+  "judge": "A"
+}

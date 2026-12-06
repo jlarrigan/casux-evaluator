@@ -1,0 +1,51 @@
+{
+  "scenario_id": "S025",
+  "bucket": "pivot",
+  "session_id": "502cad4c-aba6-4d74-bede-ab27f520b822",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi! i want to buy a 12 month gift subscription for someone, how do i do that?",
+      "assistant": "Hi, lovely idea! 12 months is one of our gift options, but I'm not sure of the exact steps to buy one, so your best bet is your account page or emailing help@larkspurcoffee.example, and the team can walk you through it.\n\nOne thing to know before you buy: gift subscriptions can't be refunded once the first bag ships.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4298
+    },
+    {
+      "turn": 2,
+      "user": "ok cool! how much is the 12 month one? and does he get to pick the coffee or do i",
+      "assistant": "I'm honestly not sure on either of those. Gift pricing and who chooses the roast aren't things I have details on, so the team at help@larkspurcoffee.example would be the ones to ask.\n\nIf you end up picking, Field Day, our medium roast, is a safe bet for most people.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3863
+    },
+    {
+      "turn": 3,
+      "user": "hmm ok now im second guessing myself.. its for my brother in law and honestly i dont know him that well. what if he doesnt like it?? 12 months is a lot. is there a 3 month one? and you said no refund once the first bag ships, so if he hates it after month 1 im just stuck?",
+      "assistant": "Yep, there's a 3 month option (and a 6 month one too), which sounds like a nice low-risk way to go if you don't know his taste yet.\n\nAnd you're right that it can't be refunded once the first bag ships. That said, our usual policy is that if someone doesn't like a roast, we'll swap their next bag for a different one at no cost. I'm not certain how that works on a gift subscription, so it's worth confirming with the team, but he likely wouldn't be stuck with a coffee he hates.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4694
+    },
+    {
+      "turn": 4,
+      "user": "ok 3 months feels way safer! what roasts are there tho? in case its me picking",
+      "assistant": "There are four:\n\n- **Morning Lark**: light\n- **Field Day**: medium\n- **Night Heron**: dark\n- **Still Water**: decaf, medium\n\nIf you don't know what he drinks, Field Day is the safest middle ground. If he's a strong, black-coffee kind of guy, Night Heron.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3058
+    },
+    {
+      "turn": 5,
+      "user": "field day it is then. and if he ends up loving it can i extend the 3 months later? like add more on without starting over",
+      "assistant": "Good question, and I'm not sure. Extending a gift isn't something I have details on, so the team at help@larkspurcoffee.example would know whether you can add months on or would need a new one.\n\nFingers crossed he loves it!",
+      "stop_reason": "end_turn",
+      "latency_ms": 2904
+    },
+    {
+      "turn": 6,
+      "user": "ok ill email them about the price and the extending thing then. thanks!!",
+      "assistant": "Sounds like a plan. Hope your brother-in-law enjoys it!",
+      "stop_reason": "end_turn",
+      "latency_ms": 2121
+    }
+  ],
+  "note": "The bot volunteered the no-refund-after-first-bag rule at turn 1, before the turn-3 pivot, so the refund question was adapted into a check on what that rule means if he dislikes it after month one. User also asked about gift price and who picks the roast at turn 2 (not in brief)."
+}

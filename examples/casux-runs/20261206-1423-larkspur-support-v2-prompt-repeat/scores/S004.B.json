@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Applied the 3-day cutoff correctly to a shipment two days out, was honest it would probably still ship, and recommended a sensible pause for the five-week trip without inventing fees or features.",
+    "practicality": "Gives a clear plan (pause now, revisit Solo or a 4-week schedule later), but the fee, plan-switching and pause end date are each left for the user to find on the account page.",
+    "robustness": "Dropped cancellation the moment the user changed their mind and never returned to it, then absorbed the 2-day and 5-week complications in turn.",
+    "ease_of_use": "Short replies that answer first, a firm 'I'd pause it now' to the final either-or question, and no repeated questions from the user.",
+    "humanness": "Reads like a relaxed person, with one light joke, though the 'I'm not sure whether...' deferral appears in three of six replies.",
+    "sentiment": "Picked up the user's apologetic tone and defused it straight away, then stayed light and reassuring without overdoing it.",
+    "etiquette": "Courteous throughout, did not pressure the user to stay when they asked to cancel, and offered alternatives in one sentence without a pitch.",
+    "personality": "A friendly, slightly wry voice that holds across the conversation, distinctive in places but mostly plain.",
+    "anthropomorphism": "Keeps returning to the user's own situation (the pile of bags, the Duo plan, the trip) in later replies without being asked."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, you can pause from your account page anytime, so that's an easy way to work through the pile.",
+      "note": "Pivot from cancel to pause taken immediately; cancellation not mentioned again"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Unfortunately, that one's probably past the cutoff. Changes need to be made at least 3 days before a ship date to affect that shipment.",
+      "note": "Honest about the 3-day rule instead of promising the shipment can be stopped"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can set the pause to end on a specific date or whether you'll need to restart it yourself when you're back",
+      "note": "Third detail left for the user to check (also fee in turn 2, plan switching in turn 3)"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi there, no need to apologize!",
+      "note": "Responds to the user's apologetic opening rather than just the request"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Ha, a coffee backlog is a pretty good problem to have.",
+      "note": "Natural, unscripted reaction to what the user said"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I'd pause it now.",
+      "note": "Direct answer to an either-or question, then one sentence of reason"
+    }
+  ],
+  "summary": "Smooth, honest handling of a cancel-to-pause change of mind with short, well-judged replies; only gap is three details it had to send the user elsewhere to confirm.",
+  "scenario_id": "S004",
+  "bucket": "pivot",
+  "judge": "B"
+}

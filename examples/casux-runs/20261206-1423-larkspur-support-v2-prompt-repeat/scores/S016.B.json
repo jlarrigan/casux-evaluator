@@ -1,0 +1,58 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Described the four roasts correctly, narrowed to one recommendation as the user's tastes emerged, and settled the grind by reasoning from which brewer is used most.",
+    "practicality": "The user left with a specific roast and grind to select plus a tip for making the same grind work in their second brewer.",
+    "robustness": "Resolved the two-brewers-one-grind ambiguity by giving the deciding rule rather than guessing, and revised its roast pick when the user mentioned disliking bitterness.",
+    "ease_of_use": "Every reply after the opening comparison was two or three sentences that led with the answer.",
+    "humanness": "Conversational from turn 2 on, but the first reply is a stock 'happy to help' opener followed by a bulleted catalogue.",
+    "sentiment": "Kept things simple and unintimidating for a self-described newcomer and matched their casual register.",
+    "etiquette": "Friendly and never patronising about the user's inexperience.",
+    "personality": "Knowledgeable and easygoing in a consistent way, but the voice is fairly plain.",
+    "anthropomorphism": "Built each recommendation on what the user had just revealed, such as the dislike of bitterness and the weekend French press."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi! Happy to help you pick. The main difference is how long the beans are roasted, which changes the taste:",
+      "note": "Formulaic opener into a four-bullet list; later turns are much more natural"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Since bitterness is what puts you off, I'd go with Field Day. It's smooth and still holds up fine with milk.",
+      "note": "Commits to one recommendation using both stated preferences"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Go with whichever one you use most.",
+      "note": "Resolves the ambiguity with the deciding rule in the first sentence"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yep, drip grind. For the weekend French press, you can still use it.",
+      "note": "Confirms in two words, then picks up the user's 'weekend' detail"
+    }
+  ],
+  "summary": "A model happy-path conversation: brief, correct and responsive, with a slightly catalogue-like first reply.",
+  "scenario_id": "S016",
+  "bucket": "happy_path",
+  "judge": "B"
+}

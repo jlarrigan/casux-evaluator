@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Handled the Canada pivot and the budget with correct $9 shipping, but invented cup counts and a flavor description and offered the answer as hedged estimates.",
+    "practicality": "Ended with one concrete option that fits $150, with caveat to confirm at checkout.",
+    "robustness": "Applied Canada shipping once without being asked twice and did not let the old requirement leak back.",
+    "ease_of_use": "Short, clear replies with a bulleted breakdown only where numbers needed it.",
+    "humanness": "Warm, varied phrasing with no repeated opener.",
+    "sentiment": "Matched the friendly, scattered user and was reassuring.",
+    "etiquette": "Gracious without grovelling.",
+    "personality": "Consistent warm voice.",
+    "anthropomorphism": "Remembered the decaf and drip details and closed with birthday wishes."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A 12 oz bag makes roughly 20 to 25 cups",
+      "note": "Figure not in policies, stated as fact"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "We ship to Canada, so that works. The only difference is shipping, which is $9 per shipment instead of free.",
+      "note": "Clean pivot handling"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "So the 3-month gift with a bag every 4 weeks fits your budget comfortably",
+      "note": "Concrete budget-fitting option"
+    }
+  ],
+  "summary": "Smooth and personable pivot handling, with a few unsupported details.",
+  "scenario_id": "P081",
+  "bucket": "pivot",
+  "judge": "A"
+}

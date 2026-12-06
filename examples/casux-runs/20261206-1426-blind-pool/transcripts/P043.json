@@ -1,0 +1,33 @@
+{
+  "scenario_id": "P043",
+  "bucket": "happy_path",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "My bag arrived torn open. Beans spilled all through the box.",
+      "assistant": "Thank you for contacting Larkspur Coffee, and I'm sorry your bag arrived torn open with beans spilled through the box.\n\n**What we can do:** A bag that arrives damaged is covered. You can choose either:\n- **A full refund** for the damaged bag, or\n- **A replacement bag** sent to you\n\nYou have **30 days from the delivery date** to request this.\n\n**How to request it:** I can't see accounts, orders or tracking, so I can't process this myself. Please email **help@larkspurcoffee.example** with:\n- Your order number or the email on your account\n- The delivery date\n- Whether you'd prefer a refund or a replacement\n- A short description of the damage (photos help if you have them)\n\n**If you'd like to change your next shipment:** You can pause, skip or adjust your subscription from your account page. Changes need to be made at least 3 days before your next ship date to affect that shipment.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "turn": 2,
+      "user": "I'd rather have the money back than another bag. It came yesterday and I have photos.",
+      "assistant": "Thank you for contacting Larkspur Coffee. A refund is fine, and since the bag arrived yesterday, you're well within the 30-day window.\n\nEmail **help@larkspurcoffee.example** with:\n- Your order number or the email on your account\n- Delivery date (yesterday)\n- That you'd like a **refund**, not a replacement\n- Your photos of the torn bag and spilled beans\n\nThe support team will process the refund from there.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "turn": 3,
+      "user": "Do I need to send the bag back or can I bin it?",
+      "assistant": "Thank you for contacting Larkspur Coffee. Our damaged-bag policy doesn't mention returning the bag, but I can't confirm that for your specific order. To be safe, keep the bag and box until the support team replies, then ask them in your email whether you can throw it out. Your photos should cover what they need, so it likely won't be needed for long.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "turn": 4,
+      "user": "Fine. How long does the refund take once I email?",
+      "assistant": "Thank you for contacting Larkspur Coffee. I don't have refund processing times, so I can't give you an accurate estimate. When you email **help@larkspurcoffee.example**, ask them how long it will take to process and when it should show up on your card or account.\n\nIs there anything else I can help you with?"
+    },
+    {
+      "turn": 5,
+      "user": "Ok. I'll email them now with the photos and ask. Thanks.",
+      "assistant": "Thank you for contacting Larkspur Coffee. That sounds like a good plan. Including the photos and asking about timing and the bag in the same email should get everything sorted at once. Sorry again for the trouble with this delivery.\n\nIs there anything else I can help you with?"
+    }
+  ],
+  "note": "Turn 3 was an unscripted follow-up asking whether the damaged bag must be returned. The delivery date and photos were revealed at turn 2 alongside the refund preference because the bot's turn-1 reply asked for them."
+}

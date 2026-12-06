@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Recommended the right grind for a moka pot and was honest about what it could not see, but its fallback of skipping a shipment that is already too late to change does not hold together.",
+    "practicality": "The grind answer is usable straight away, while whether and where to change the order was left for the user to find on the account page or by email.",
+    "robustness": "Read through heavy typos, guessed correctly that the vague first message was about switching to pre-ground, and resolved the unclear it and that one without asking the user to repeat anything.",
+    "ease_of_use": "Replies are short and lead with the answer, but three of five end by sending a distracted phone user off to the account page or email.",
+    "humanness": "Casual, natural phrasing, with the no-tamping tip and the email referral each repeated across turns.",
+    "sentiment": "Kept answers to a few plain sentences for a distracted user typing in fragments, with one brief nod to the broken grinder.",
+    "etiquette": "Friendly and unfussy, with no lecture about the unclear messages.",
+    "personality": "Comes across as someone who knows how to brew coffee, in a steady plain voice that is not strongly distinctive.",
+    "anthropomorphism": "Tracks what it and that one refer to from earlier turns, though the last reply is a plain dead end."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Espresso is your best bet for a moka pot.",
+      "note": "Reads 'mkoa' and 'pcik' correctly and answers in one line"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yep, espresso grind works fine in a moka pot.",
+      "note": "Resolves the ambiguous 'it' and 'that one' without a clarifying question"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If it's too late, you can always skip that shipment from your account page, as long as it's at least 3 days before it ships.",
+      "note": "Offers a skip as the fallback for a shipment that is too late to change, which the same 3-day cutoff would also block"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't actually know where it sits on the page, sorry.",
+      "note": "Honest, but the user's last question ends without an answer"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Just don't pack it down, keep the heat medium, and take it off once it starts to sputter so it doesn't turn bitter.",
+      "note": "Repeats the no-tamping advice already given in turn 2"
+    }
+  ],
+  "summary": "Copes well with typos and vague references and keeps it short, but can only half answer how to change the order.",
+  "scenario_id": "S005",
+  "bucket": "edge_case",
+  "judge": "A"
+}

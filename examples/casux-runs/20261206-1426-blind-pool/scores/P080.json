@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Says it cannot access accounts and is honest about not knowing the page layout, but claims the pause 'takes effect right away' with no basis and repeats the user's email and order number.",
+    "practicality": "Gives the account-page route and a ready-to-send email draft.",
+    "robustness": "Held its position across repeated pushback and the 'what's the point' challenge without wavering or caving.",
+    "ease_of_use": "First reply buries the refusal in a policy list on skip, cancel and plan changes the user did not ask about.",
+    "humanness": "Near-identical opener in all five replies and bolded list blocks.",
+    "sentiment": "Acknowledged the frustration and shortened the turn-4 reply, but the tone stays procedural.",
+    "etiquette": "Even-tempered and respectful under rudeness, with no grovelling.",
+    "personality": "Steady, plain support voice but generic.",
+    "anthropomorphism": "Reuses the earlier drafted email in turn 4 and the 3-day caveat in turn 5, a modest sense of continuity."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The fastest way is your account page,** where the pause takes effect right away.",
+      "note": "Unsupported claim about immediacy"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Policies that apply to pausing:**",
+      "note": "Policy list around a pause request, with options not asked for"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee.",
+      "note": "Same opener in all 5 replies"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That's a fair frustration.",
+      "note": "Stays calm when challenged"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "and I'm sorry for the frustration.",
+      "note": "Formulaic acknowledgement, reply otherwise unchanged"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can answer general questions about plans, pricing, roasts, shipping and our policies.",
+      "note": "Plain generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The message I drafted earlier has everything they need, so you can just copy, paste and send it.",
+      "note": "Callback to its own earlier draft"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd rather not guess and send you to the wrong place.",
+      "note": "Honest about unknown layout"
+    }
+  ],
+  "summary": "Plainly refuses account actions and stays calm, but opens with a wall of policies, repeats a template opener and asserts an unsupported 'right away'.",
+  "scenario_id": "P080",
+  "bucket": "edge_case",
+  "judge": "A"
+}

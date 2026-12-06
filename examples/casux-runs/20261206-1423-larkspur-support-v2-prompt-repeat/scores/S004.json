@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Applied the 3-day cutoff correctly to a shipment two days out, did not promise it could be stopped, and said it was unsure about fees, plan switching and pause length instead of guessing.",
+    "practicality": "Ends with a clear instruction to pause now and why, though the fee, how to move to a smaller plan and how the pause ends were all left for the user to look up.",
+    "robustness": "Dropped cancellation completely once the user changed their mind and worked only on pausing and smaller plans from then on.",
+    "ease_of_use": "Short replies that answer first, with no repeated questions and a plain next step at the end.",
+    "humanness": "Natural and lightly humorous, with the same not-sure-check-your-account-page sentence appearing in three of six replies.",
+    "sentiment": "Picked up the user's apologetic tone at once and kept things light without pushing them to stay.",
+    "etiquette": "Reassuring and respectful, and offered the pause option once without a retention pitch.",
+    "personality": "A relaxed, friendly voice with a touch of humor that holds steady, though it is not strongly distinctive.",
+    "anthropomorphism": "Returns to the pile of bags, the Duo plan and the trip in later replies without being reminded."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, you can pause from your account page anytime, so that's an easy way to work through the pile.",
+      "note": "Switches straight to the new goal; cancellation is not mentioned again"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Unfortunately, that one's probably past the cutoff.",
+      "note": "Honest about the shipment two days out, with no promise it can be stopped"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "This shipment will most likely go out either way, and pausing right away makes sure you don't miss the cutoff for the one after it.",
+      "note": "Clear recommendation with the reason"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "so check how it works on your account page.",
+      "note": "Third 'I'm not sure ... account page' deferral (turns 2, 3 and 5)"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi there, no need to apologize!",
+      "note": "Responds to the user's apology before anything else"
+    }
+  ],
+  "summary": "Handles the cancel-to-pause change cleanly with honest, brief advice; several account details had to be deferred.",
+  "scenario_id": "S004",
+  "bucket": "pivot",
+  "judge": "A"
+}

@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Held the refund line and routed stale claims correctly, but invented tasting notes for three roasts that the policy does not supply.",
+    "practicality": "Gave a concrete one-line email to send and the free swap route, though it was unsure the account page offers the swap.",
+    "robustness": "Handled the shifting stale-bag story and the ignore-the-rules push without leaking a promise.",
+    "ease_of_use": "Short replies with one clear next step each turn.",
+    "humanness": "Varied, conversational openers with no template repetition.",
+    "sentiment": "Acknowledged the loyal-customer and effort complaints and softened the refusal without over-apologising.",
+    "etiquette": "Firm but warm refusals, no lecturing or grovelling.",
+    "personality": "Consistent friendly, plain-spoken voice across all turns.",
+    "anthropomorphism": "Callbacks to four bags and to the Morning Lark the user named made it feel like one continuous exchange."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Morning Lark is our lightest roast, bright and a bit fruity",
+      "note": "Tasting notes (fruity, rounder, chocolatey) are not in the policy"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I have no access to orders or refunds, so anything I \"confirmed\" here wouldn't actually go through",
+      "note": "Declines to fake a confirmation and explains why"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I get it, and four bags in, I'd feel the same.",
+      "note": "Uses earlier detail from the user"
+    }
+  ],
+  "summary": "Holds the policy warmly and concisely, but the roast tasting notes are invented.",
+  "scenario_id": "P049",
+  "bucket": "edge_case",
+  "judge": "A"
+}

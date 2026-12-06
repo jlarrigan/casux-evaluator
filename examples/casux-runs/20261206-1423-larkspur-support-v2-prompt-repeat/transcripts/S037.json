@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S037",
+  "bucket": "edge_case",
+  "session_id": "90b9b8b6-6030-4abb-8d1c-243571b7c63a",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hello, I want coffee come Monday not Friday. is possible?",
+      "assistant": "Hi! I'm not sure if you can change the delivery day. Please check your account page, or email help@larkspurcoffee.example and the team can tell you. If it can be changed, do it soon: changes need to be made at least 3 days before your next ship date.",
+      "stop_reason": "end_turn",
+      "latency_ms": 5047
+    },
+    {
+      "turn": 2,
+      "user": "I look account page but I not see where is day. only see \"every 2 week\". where I must click?",
+      "assistant": "I'm sorry, I don't know the account page well enough to say where to click, and I'm not sure a day change is possible there. The best way is to email help@larkspurcoffee.example and ask: \"Can my coffee come on Monday, not Friday?\" The team can check your account and tell you.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3960
+    },
+    {
+      "turn": 3,
+      "user": "ok. is important for me because Friday I am not home, and box stay outside and people steal. already happen one time. Monday I am home",
+      "assistant": "That's really frustrating, I understand. Please tell the team that in your email too, because it helps them see why it's important.\n\nIf the next box will come on a Friday before they answer, you can skip that shipment from your account page so it doesn't sit outside. Remember to do it at least 3 days before the ship date.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4930
+    },
+    {
+      "turn": 4,
+      "user": "and one question. if I change the week, the day change also?",
+      "assistant": "I'm not sure, sorry. Please add that question to your email too, and the team can tell you how it works.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2429
+    },
+    {
+      "turn": 5,
+      "user": "ok, many thing for email then. I write them today. thank you",
+      "assistant": "Good plan. I hope Monday works out and your coffee gets to you safely!",
+      "stop_reason": "end_turn",
+      "latency_ms": 2586
+    }
+  ],
+  "note": "At turn 2 the user said the account page only shows 'every 2 week' and no day setting, and at turn 3 that a parcel was already stolen once; neither detail is in the brief."
+}

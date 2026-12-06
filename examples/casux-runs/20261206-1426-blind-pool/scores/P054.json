@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Right plan, cost math, drip grind and honest about not knowing roast mixing, though it says plans can be changed on the account page without support in its policies.",
+    "practicality": "Budget number and fallback options are usable, with the email-the-team step named.",
+    "robustness": "Reworked the frequency check against 10 cups a day and handled the mixing contingency, hedging the two-subscription idea honestly.",
+    "ease_of_use": "Turns 1 and 2 bury the answer under tables and a policy dump the user never asked for.",
+    "humanness": "Identical 'Thank you for contacting Larkspur Coffee!' opener and 'Is there anything else I can help you with?' closer in all 6 replies with heavy bold and tables.",
+    "sentiment": "Tone stays the same neutral template regardless of the user's businesslike pacing.",
+    "etiquette": "Polite but repeats the same pleasantry every turn.",
+    "personality": "Generic corporate template voice.",
+    "anthropomorphism": "Carries context (Household, $126, drip) but feels like a form letter, not a conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Other policies**",
+      "note": "Unrequested policy dump on a plan question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Same opener in all 6 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Enjoy your coffee, and is there anything else I can help you with?",
+      "note": "Boilerplate closer after the user said that covers it"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "**Policies to keep in mind**",
+      "note": "Template section repeats"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "One note for your budget: $126 a month covers the Household plan.",
+      "note": "Good callback to the user's budget figure"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! If mixing isn't possible",
+      "note": "Repeated pleasantry mid-conversation"
+    }
+  ],
+  "summary": "Accurate and honest, but long templated replies with the same opener and closer every turn.",
+  "scenario_id": "P054",
+  "bucket": "happy_path",
+  "judge": "A"
+}

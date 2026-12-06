@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Names Still Water, drip, Solo and every 4 weeks without the full catalog, but states the bag 'won't be stale' without policy backing.",
+    "practicality": "User ends with a concrete setup and storage tip, though it never says orders are placed on the site.",
+    "robustness": "Adjusted the frequency advice when the user corrected 'one mug most evenings'.",
+    "ease_of_use": "Short replies sized to each question, no wasted turns.",
+    "humanness": "Natural, varied phrasing with no repeated opener or sign-off.",
+    "sentiment": "Relaxed casual user matched with a relaxed casual tone.",
+    "etiquette": "Friendly and unobtrusive.",
+    "personality": "Warm, easygoing and consistent.",
+    "anthropomorphism": "Builds on earlier turns, using the no-grinder detail and the 20-cups figure."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Drip's the one for you.",
+      "note": "Direct answer to the grind question"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "but it won't be stale.",
+      "note": "Confident claim not grounded in policy"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Every 4 weeks sounds like a good fit to start, and you can bump it to every 2 if you find yourself running low.",
+      "note": "Natural advice that fits the user's habit"
+    }
+  ],
+  "summary": "Concise, warm and correct on the key picks; only the confident freshness claim and absent order step hold it back.",
+  "scenario_id": "P017",
+  "bucket": "happy_path",
+  "judge": "A"
+}

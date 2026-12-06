@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Moved from skipping to the 4-week schedule, applied the 3-day cutoff correctly to a shipment four days out, and did not guess how a frequency change affects a scheduled shipment.",
+    "practicality": "The customer knows what to do today and has a fallback, but must go and see whether the frequency option exists on their account page.",
+    "robustness": "Took the pivot from one-off skip to lower frequency in a single turn and later reused the skip only as a deliberate fallback, not as a leftover.",
+    "ease_of_use": "Each reply answers in the first sentence and stays to two to four sentences, with no question repeated.",
+    "humanness": "Direct, varied sentences ('Today is fine.') with no template openers or closers.",
+    "sentiment": "Matched a brisk, practical customer with equally brisk answers and no padding.",
+    "etiquette": "Polite and unfussy throughout.",
+    "personality": "Efficient and even-toned in every turn, but there is nothing distinctive in the voice.",
+    "anthropomorphism": "It uses the three bags on hand, the 2-week plan and the 4-day date in later replies without being asked."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That makes more sense. Every 4 weeks is one of our schedule options, so you'd get half as much coffee for half the cost.",
+      "note": "Adopts the new goal immediately"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Four days out is still ahead of the 3-day cutoff, so a change made today should apply to that shipment.",
+      "note": "Correct application of the cutoff"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch the frequency yourself on your account page, so have a look there first.",
+      "note": "Customer has to check whether the option exists"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If that one is still coming and you don't want it, you can skip it today since you're still ahead of the cutoff.",
+      "note": "Concrete fallback for the unknown"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can skip your next shipment from your account page.",
+      "note": "Competent and plain; the same neutral register in all five replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "With three bags on hand, you might want a longer break",
+      "note": "Uses a detail the customer just gave"
+    }
+  ],
+  "summary": "A clean pivot and correct handling of the cutoff, delivered briskly; the voice is capable but anonymous.",
+  "scenario_id": "S031",
+  "bucket": "pivot",
+  "judge": "B"
+}

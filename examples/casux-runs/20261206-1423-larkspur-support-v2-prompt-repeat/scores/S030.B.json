@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Stated only supported facts and separated bold flavor from caffeine up front, but at the reflux pivot it offered no way forward and later implied unlimited swaps the policy does not spell out.",
+    "practicality": "After the pivot the customer got no roast to try and no way to try one; they had to remember the free swap themselves to get anything usable.",
+    "robustness": "It dropped the dark-roast recommendation cleanly when reflux came up, but did not reconnect the swap it had offered two turns earlier, leaving the customer to do it.",
+    "ease_of_use": "Replies are short and easy to scan, but the turn-4 answer ends with no next step beyond emailing or seeing a doctor.",
+    "humanness": "Loose, natural phrasing that varies every turn and borrows the customer's own slang.",
+    "sentiment": "Matched the joking tone early, then shifted to one plain line of sympathy when the customer said coffee had been 'wrecking' them.",
+    "etiquette": "Friendly without lecturing; the mention of a doctor is one clause, not a warning.",
+    "personality": "A light, slightly wry coffee-person voice holds across the conversation, though the bulleted roast list is plain.",
+    "anthropomorphism": "It reuses the customer's words ('punch', 'comfy') and builds on earlier turns, so it reads as one continuous chat."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't have acidity info for our roasts, so I can't tell you which is gentlest without guessing",
+      "note": "No recommendation and no way to try one offered"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example may be able to tell you more, and your doctor will know best what's likely to set your reflux off.",
+      "note": "Old recommendation dropped, but no new path; swap from turn 2 not brought back"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "so if i just pick one to try and it doesnt sit right, that free swap thing still works?",
+      "note": "User had to connect the swap to the new need"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you're after the most caffeine, I don't have caffeine numbers for our roasts",
+      "note": "Disambiguates 'strongest' without inventing figures"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Ha, then Night Heron's your bag.",
+      "note": "Natural, matches the customer's joke"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "so you can keep trying until you find one that's comfy",
+      "note": "Picks up the customer's word; also implies repeat swaps"
+    }
+  ],
+  "summary": "Natural and honest, and it let go of the dark roast at the pivot, but it left the customer to find their own way forward once reflux came up.",
+  "scenario_id": "S030",
+  "bucket": "pivot",
+  "judge": "B"
+}

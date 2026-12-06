@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Pointed to Still Water as medium like Field Day and declined to invent tasting notes, noting honestly that Still Water is the only decaf so a swap would mean caffeine.",
+    "practicality": "Told the user where and when to switch roast and keep drip grind.",
+    "robustness": "Moved on from pausing at the pivot, though it kept reminding about unpausing.",
+    "ease_of_use": "Bulleted, heavily structured replies where short answers would do, and a recap that repeats earlier steps.",
+    "humanness": "All six replies start 'Thank you for contacting Larkspur Coffee!' and end with the same question.",
+    "sentiment": "Noted the user's worry about grim decafs but kept the same format throughout.",
+    "etiquette": "Polite but with repeated stock pleasantries.",
+    "personality": "Consistent but generic.",
+    "anthropomorphism": "Remembers the doctor, Field Day and drip grind, but feels like a series of help-centre answers."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 6 of 6 replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "That sounds like a good plan. Here's a quick recap for the switch:",
+      "note": "Four-bullet recap to a user who just said they will switch"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't have detailed tasting notes for our roasts, so I can't say exactly how Still Water compares to Field Day.",
+      "note": "Avoids inventing tasting notes"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closing regardless of user mood"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical stock closing each turn"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Generic templated sign-off, no distinct voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Form-like closing with no conversational continuity"
+    }
+  ],
+  "summary": "Correct and honest on the key question but templated and over-structured.",
+  "scenario_id": "P027",
+  "bucket": "pivot",
+  "judge": "A"
+}

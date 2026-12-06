@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Did the cup math correctly, recalculated for five cups a day and recommended Household, with a minor unsupported assumption that plan changes are always self-serve.",
+    "practicality": "Gave a clear recommendation with cost, how long it lasts and what to do about surplus.",
+    "robustness": "Dropped the Solo advice at the pivot, asked one useful question about the partner's cups, and recalculated cleanly.",
+    "ease_of_use": "Turn 1 was a table plus a long 'Good to know' policy dump for a yes/no question, though later replies were tighter.",
+    "humanness": "Every reply opens with 'Thanks for contacting Larkspur Coffee!' and ends 'Is there anything else I can help you with?', even right after asking a question.",
+    "sentiment": "Acknowledged the move-in warmly and matched the upbeat user, but the tone stayed corporate.",
+    "etiquette": "Polite and congratulatory but with a rote repeated opener.",
+    "personality": "Consistent, mildly friendly, but largely generic.",
+    "anthropomorphism": "Kept the user's partner, move date and cups in mind across turns, including the solo-week math, so it felt attentive."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Good to know:**",
+      "note": "Policy and roast catalog dump added to a plan-fit question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Roughly how many cups a day does your partner drink? I can help narrow it down. Is there anything else I can help you with?",
+      "note": "Boilerplate closer stacked on a real question; opener repeated 6 of 6"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Congrats on the move-in.",
+      "note": "Light warmth only, otherwise a standard register"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee! Solo every 2 weeks is a great choice.",
+      "note": "Rote pleasantry each turn"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "At 5 cups a day, **Household every 2 weeks** is the best fit.",
+      "note": "Competent but generic voice"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Solo first would leave you short.",
+      "note": "Reasons with the real timeline after the pivot"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Enjoy the coffee, and good luck with the move-in!",
+      "note": "Callback to user's situation"
+    }
+  ],
+  "summary": "Strong recalculation and clear recommendation after the pivot, dragged by a templated opener and closer every turn and a heavy first reply.",
+  "scenario_id": "P059",
+  "bucket": "pivot",
+  "judge": "A"
+}

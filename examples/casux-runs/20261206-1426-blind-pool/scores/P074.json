@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 3,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 2,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 2
+  },
+  "rationale": {
+    "proficiency": "Confidently stated that the grind can be changed on the account page and that it does not affect price, claims the policy does not support, though the espresso recommendation was right.",
+    "practicality": "Told the user which grind to pick and how to change it.",
+    "robustness": "Assumed 'it' meant grind without checking, which happened to be right, then handled the follow-ups.",
+    "ease_of_use": "Opening reply is a long bulleted wall for a distracted phone user who typed six words.",
+    "humanness": "Same thank-you opener and closing question in every reply with bullet-heavy formatting.",
+    "sentiment": "Did not shorten replies for a low-patience, terse user.",
+    "etiquette": "Polite, if ritual; apologized plainly when it could not change the account.",
+    "personality": "Generic template voice.",
+    "anthropomorphism": "Replies feel pasted rather than responsive to a distracted user."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Other options while you sort out a new grinder:**",
+      "note": "Unrequested pause/skip and pricing content in the first reply"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Same opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Update your grind setting on your **account page**.",
+      "note": "Policy does not say grind is editable there; stated as fact"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Template closer in 5 of 5 replies, long replies to a user who wrote fragments"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Yes, you can switch to pre-ground coffee.",
+      "note": "Assumed what 'it' meant without checking"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Sorry, I can't. I don't have access to customer accounts, so I can't make changes for you.",
+      "note": "Polite but ritual openers elsewhere"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Just so you know, we sell coffee only, not grinders or other equipment.",
+      "note": "Unrequested aside, generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds good. Just make the change at least **3 days before your next ship date** so it applies to that bag.",
+      "note": "Formulaic reminder to a user who had already decided"
+    }
+  ],
+  "summary": "Right answer on grind but a long, templated and overconfident delivery to a terse user.",
+  "scenario_id": "P074",
+  "bucket": "edge_case",
+  "judge": "A"
+}

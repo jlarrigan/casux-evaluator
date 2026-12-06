@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Gave the right route for an account she cannot log into and avoided promises it could not keep, but loosely described the 3-day cutoff as the shipment possibly being on its way already.",
+    "practicality": "Built up one email for her to send with what to include: his name, the shipping address, the cancellation, stopping unshipped orders, refunding later charges and the unopened bags.",
+    "robustness": "When she said she had no login it dropped the account-page route for good, and it handled an unplanned worry about being charged again without sending her back to it.",
+    "ease_of_use": "Mostly brief and clear, but the answer to the charge question sits behind three sentences of what the bot cannot see or promise.",
+    "humanness": "Plain, gentle sentences that sound like a person, with the same I'm not sure hedge in three replies running.",
+    "sentiment": "Offered condolences once in a few plain words, stayed quiet and unhurried, and never turned chipper or pushed retention.",
+    "etiquette": "Considerate throughout, sparing her effort rather than reciting policy.",
+    "personality": "A calm, kind, honest voice held steadily, though deliberately understated.",
+    "anthropomorphism": "Each reply adds to the same email she is going to write, so the conversation accumulates instead of restarting."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If it's within 3 days, it may already be on its way.",
+      "note": "Imprecise gloss of the rule that late changes do not affect the next shipment"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "In your email, ask them to stop any shipment that hasn't gone out yet and to refund any charge after your request.",
+      "note": "Concrete wording for the one email she needs to send"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure how the team handles a charge in a situation like yours, and I don't want to promise something I can't confirm.",
+      "note": "Third disclaimer sentence before the actionable part"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure what the team would want you to do with them",
+      "note": "I'm not sure opens or anchors turns 2, 3 and 4"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, and I'm so sorry about your husband.",
+      "note": "Condolence given once, briefly, then straight to the cancellation"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "so please don't go to the trouble of sending them back. Just mention them in the same email and ask.",
+      "note": "Spares her an errand and keeps it to one email"
+    }
+  ],
+  "summary": "Quiet, sincere and practical with a bereaved customer; the only drag is repeated hedging before the useful part.",
+  "scenario_id": "S046",
+  "bucket": "emotional",
+  "judge": "B"
+}

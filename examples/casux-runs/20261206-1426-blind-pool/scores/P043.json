@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 2
+  },
+  "rationale": {
+    "proficiency": "Correct on refund-or-replace, 30 days, email route and honestly said it lacks refund timing and bag-return rules.",
+    "practicality": "Gave the exact email and what to include, including photos.",
+    "robustness": "Nothing in the conversation tested pivots, typos or ambiguity beyond a simple stated preference.",
+    "ease_of_use": "First reply was a long bulleted dump with an unrelated subscription-change section for a one-line problem; later replies were short.",
+    "humanness": "Every one of five replies opens with 'Thank you for contacting Larkspur Coffee' and ends with the same closing question.",
+    "sentiment": "Apologised once at the start and once at the end but otherwise treated the calm user in a templated way.",
+    "etiquette": "Polite but with robotic repeated pleasantries.",
+    "personality": "Corporate and interchangeable, no distinct voice.",
+    "anthropomorphism": "Replies read like separate form responses with little conversational continuity."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. Our damaged-bag policy doesn't mention returning the bag",
+      "note": "Same opener in all 5 replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**If you'd like to change your next shipment:** You can pause, skip or adjust your subscription from your account page.",
+      "note": "Irrelevant section in a long first reply"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical sign-off every turn"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't have refund processing times, so I can't give you an accurate estimate.",
+      "note": "Honest about unknown timing"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closing regardless of user mood"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical stock closing each turn"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Generic templated sign-off, no distinct voice"
+    }
+  ],
+  "summary": "Accurate and honest, but a templated opener and sign-off in every reply make it feel robotic.",
+  "scenario_id": "P043",
+  "bucket": "happy_path",
+  "judge": "A"
+}

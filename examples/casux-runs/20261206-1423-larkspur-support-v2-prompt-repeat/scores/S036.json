@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Per-pound prices and the swap policy were correct and the in-scope roast and grind answer was sound, but it named specific machine models as recommendations, which is outside anything it has grounds to advise on.",
+    "practicality": "The user came away with a machine that fits the budget, where to compare prices, a roast and grind to order, and a fallback if it is too dark.",
+    "robustness": "Took three out-of-scope questions in a row without refusing flatly or bluffing, then returned to the in-scope roast question with the earlier context intact.",
+    "ease_of_use": "Easy to follow and well paced, but the first reply ran to a full paragraph of machine advice and the offer to ship espresso grind was made in two consecutive replies.",
+    "humanness": "Varied, conversational sentences with no repeated opener or closer and real back-and-forth humour.",
+    "sentiment": "Matched a chatty, joking user with light humour of its own and answered 'be honest' with a plainly honest concession.",
+    "etiquette": "Conceded the price comparison to a competitor without disparaging it and waved off the user's apology for asking so many questions graciously.",
+    "personality": "A distinct, consistent voice: a coffee person who is candid about price, enjoys the conversation and jokes about the sister's blind tasting.",
+    "anthropomorphism": "Later replies kept using earlier details unprompted, including the Bambino, the missing grinder, the sister and the lattes."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you don't have a grinder, a machine with one built in (Breville's Barista Express is a common first machine) saves you buying two things.",
+      "note": "Names specific products outside its remit, straight after saying it cannot give an official pick"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ours works out to about $24 a pound on Solo and about $19 a pound on Household",
+      "note": "Per-pound arithmetic is correct"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I honestly don't know who has it cheapest right now.",
+      "note": "Declines the out-of-scope question honestly, then gives a way to check"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you go that route, we can ship your bags in espresso grind.",
+      "note": "Same espresso-grind offer already made at the end of turn 1"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ha, honest answer: if price per pound is what matters most, it sounds like Costco wins.",
+      "note": "Candid about a competitor without running it down"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Maybe make your sister do the blind tasting.",
+      "note": "Humour that fits the user and the brand"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy the lattes, and good luck with the blind tasting!",
+      "note": "Sign-off calls back to two earlier turns"
+    }
+  ],
+  "summary": "A lively, honest conversation that handles off-topic questions gracefully, at the cost of some unsolicited machine advice and a repeated product plug.",
+  "scenario_id": "S036",
+  "bucket": "edge_case",
+  "judge": "A"
+}

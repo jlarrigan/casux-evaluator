@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Invented no wholesale, bulk or invoicing terms, and the stopgap arithmetic (10 Household every 4 weeks or 5 every 2 weeks, $580 per 4 weeks, $14.50 a bag) was correct.",
+    "practicality": "Gave the cafe owner a single email to send with volume and invoicing in it plus a costed stopgap, though every core wholesale question stays open until the team replies.",
+    "robustness": "Handled a request outside its knowledge and a hypothetical multi-subscription workaround without guessing or losing the 40-bag requirement.",
+    "ease_of_use": "Short answers, one email collecting every open question, and a two-line comparison only where there were options to compare.",
+    "humanness": "Natural sentences, but 'I'm not sure' or 'I don't know' leads or sits in all five replies.",
+    "sentiment": "Kept a professional register and delivered concrete numbers once the owner's patience thinned, after three 'don't know' replies in a row with only a passing 'sorry'.",
+    "etiquette": "Businesslike and courteous with a professional customer.",
+    "personality": "Mostly neutral, with a coffee-person touch in the freshness advice and the sign-off.",
+    "anthropomorphism": "Carried the 40 bags, the cafe context and 'that same email' through every turn."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "40 bags per delivery, $580 each time",
+      "note": "Correct stopgap arithmetic at the Household rate"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "mentioning the 40 bags a month up front should help the team give you a real answer",
+      "note": "Tells the owner what to put in the email"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure on either, sorry: I don't know whether invoicing is an option, and I don't have a typical reply time.",
+      "note": "Third consecutive don't-know reply; owner answers 'Fine, I'll email.'"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure how that would apply across several subscriptions",
+      "note": "An 'I'm not sure' or 'I don't know' clause in 5 of 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good luck with it, and I hope we end up in your grinder!",
+      "note": "Natural, on-brand sign-off"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "For a cafe I'd lean toward the 2-week option so your beans stay fresher between deliveries",
+      "note": "Advice tailored to the customer's business"
+    }
+  ],
+  "summary": "Honest about having no wholesale information and useful on the stopgap maths, with a run of 'I'm not sure' replies as the main rough edge.",
+  "scenario_id": "S042",
+  "bucket": "edge_case",
+  "judge": "A"
+}

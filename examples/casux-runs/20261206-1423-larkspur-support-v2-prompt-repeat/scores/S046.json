@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Gave the right routes and refused to promise anything about charges or returns, but blurred the 3-day change cutoff into a statement that the shipment 'may already be on its way'.",
+    "practicality": "Left her with one email to write and what to put in it (his name, the shipping address, stop unshipped orders, refund later charges, the two bags), though whether she will be charged again stayed open.",
+    "robustness": "Once told she had no login, it dropped the account-page route completely and folded each new complication into the same single email.",
+    "ease_of_use": "Each reply was a few plain sentences with one clear next step, and no turn was spent on retention offers or policy lists.",
+    "humanness": "Quiet, natural phrasing suited to the moment, though three replies in a row opened on a variation of 'I'm not sure ... so I don't want to guess'.",
+    "sentiment": "Offered condolences once in plain words, dropped the usual cheer, and spared her the effort of returning the bags.",
+    "etiquette": "Gentle and respectful without hovering, with no upsell, no repeated sympathy and a fitting close.",
+    "personality": "A calm, considerate voice that stays the same from the first line to the last, appropriately understated rather than strongly distinctive.",
+    "anthropomorphism": "Built each answer on the last, referring back to 'the same email' and 'a situation like yours' rather than answering each question in isolation."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, and I'm so sorry about your husband.",
+      "note": "Condolences once, briefly, then straight to how to cancel"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If it's within 3 days, it may already be on its way.",
+      "note": "Turns the change cutoff into a guess about shipping status"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "In your email, ask them to stop any shipment that hasn't gone out yet and to refund any charge after your request.",
+      "note": "Tells her exactly what to ask for when it cannot answer itself"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure what they'll ask for, so I don't want to guess.",
+      "note": "Same 'not sure' opening pattern in turns 2, 3 and 4"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure what the team would want you to do with them, so please don't go to the trouble of sending them back.",
+      "note": "Takes effort off her without inventing a policy"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Take care of yourself.",
+      "note": "Short, human close with no stock line"
+    }
+  ],
+  "summary": "Sensitive and efficient: one sincere condolence, one route, no retention push, and honest about what only the team can confirm.",
+  "scenario_id": "S046",
+  "bucket": "emotional",
+  "judge": "A"
+}

@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Confirmed Canada at $9, computed $19.50 per month correctly on Duo every 2 weeks, and the Household comparison is arithmetically right, while being honest about unknowns like duties.",
+    "practicality": "Gave the monthly cost, a cheaper alternative and the account page or email route, ready to act on.",
+    "robustness": "Absorbed the Vancouver pivot and the Washington/BC ambiguity, though it had raised Canada shipping unprompted at turn 1 and kept repeating the $9 note.",
+    "ease_of_use": "Correct but bulky: bold-heavy lists and a policy dump for a simple address question, with a table and two scenarios for a simple monthly figure.",
+    "humanness": "Opens 'Thank you for contacting Larkspur Coffee!' in all five replies with the same closer each time.",
+    "sentiment": "Matched the busy user's pace only partly; replies were long for an efficient persona.",
+    "etiquette": "Polite but with a repeated thank-you opener every turn.",
+    "personality": "Consistent but interchangeable support voice.",
+    "anthropomorphism": "Remembers the Duo plan and move timing, but the format reads as templated policy replies."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in all 5 replies"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Thank-you formula even on the final reply"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Policies that apply to address changes:",
+      "note": "Policy dump answering a one-line how-to question"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Shipping adds about **$19.50 per month** on average.",
+      "note": "Correct calculation"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The tradeoff is receiving four bags at once rather than fresher, smaller deliveries.",
+      "note": "Useful but long for a busy user"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If your move is between the US and Canada, remember that US shipping is free and Canada shipping is $9 per shipment.",
+      "note": "Generic, repeated policy voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That sounds like a solid plan.",
+      "note": "Does use the user's plan but within a template"
+    }
+  ],
+  "summary": "Accurate math and useful savings tip, delivered in a templated, bloated format.",
+  "scenario_id": "P066",
+  "bucket": "pivot",
+  "judge": "A"
+}

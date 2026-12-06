@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Plan choice, the $126 monthly figure, the three-box months, drip grind, skip and cancel rules were all correct and it admitted not knowing about mixed roasts, but it told the user frequency can be changed from the account page, which its policies do not say.",
+    "practicality": "The office manager got a plan, a frequency, a budget number with its peak month, the grind to choose and a fallback roast, everything needed to sign up.",
+    "robustness": "When given the real consumption figure it rechecked its earlier estimate against it, kept the recommendation with a stated margin and explained why not to go weekly.",
+    "ease_of_use": "Answers led with the recommendation or the number, but the first reply added two contingency plans before knowing usage and the budget answer included an unrequested Canada calculation.",
+    "humanness": "Clear, conversational sentences with natural turns of phrase and no recurring opener or sign-off.",
+    "sentiment": "Met a businesslike user with exact figures up front, though it was chattier than the to-the-point messages it was answering.",
+    "etiquette": "Professional and friendly, with one greeting, no filler thanks and a brief close.",
+    "personality": "A practical, numerate voice with a little dry humour that stays consistent, without being strongly distinctive.",
+    "anthropomorphism": "Carried the office's details through the conversation and closed with a joke about the split in tastes the user had mentioned."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "About $126 a month. Every-2-weeks works out to 26 shipments a year at $58 each, which is $1,508 annually.",
+      "note": "Correct arithmetic, with the number given first"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can adjust the frequency from the account page once you see how fast the bags go.",
+      "note": "Policies list pause, skip and cancel there, not frequency changes"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Fifty cups a week is about two to two and a half bags, so Household every 2 weeks is right on the line.",
+      "note": "Re-evaluates against the new figure and says how close the fit is"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If the office is in Canada, add $9 per box, which brings it to about $145 a month.",
+      "note": "Unrequested branch on a question that asked for one number"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If it's mostly a morning-cup-for-a-few-people office, Duo every 2 weeks would probably do.",
+      "note": "Third paragraph of alternatives in answer to a one-line question"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "On mixing roasts within one shipment, I honestly don't know whether the plan allows it, and I'd rather not guess.",
+      "note": "Honest about the limit of what it knows"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "good luck with the dark-versus-light debate.",
+      "note": "Callback to the turn-4 detail"
+    }
+  ],
+  "summary": "Does the sizing and budget work accurately and gives the office manager a decision, with a little more hedging and branching than a to-the-point user asked for.",
+  "scenario_id": "S014",
+  "bucket": "happy_path",
+  "judge": "A"
+}

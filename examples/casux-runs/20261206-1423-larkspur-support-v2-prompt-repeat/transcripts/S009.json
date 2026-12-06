@@ -1,0 +1,43 @@
+{
+  "scenario_id": "S009",
+  "bucket": "happy_path",
+  "session_id": "609e21a4-5a3a-4ed8-accc-fc015ce47e30",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello, could you tell me what it would cost to have one bag delivered every two weeks to Halifax, Nova Scotia?",
+      "assistant": "Hi there! A Solo plan (one 12 oz bag) shipped to Halifax every two weeks would be $27 per shipment: $18 for the coffee plus $9 for shipping to Canada.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3101
+    },
+    {
+      "turn": 2,
+      "user": "Thank you. So what does that come to per month? And is that in US or Canadian dollars?",
+      "assistant": "Most months that's two shipments, so about $54, though a few months a year will have a third shipment. Over a full year it works out to 26 shipments, or $702.\n\nI'm not sure about the currency, since our pricing notes don't say. The team at help@larkspurcoffee.example can confirm that for you.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4403
+    },
+    {
+      "turn": 3,
+      "user": "That is more than I expected over a year. I only drink one cup a day, and it's just me. Is every two weeks too often?",
+      "assistant": "Probably, yes. A 12 oz bag makes roughly 20 cups, depending on how strong you like it, so at one cup a day a bag lasts you about three weeks. Every two weeks, you'd slowly build up a backlog of beans going past their best.\n\nEvery four weeks would be closer: you might run short for a few days at the end, but it would cost $351 a year instead of $702. And if a bag runs long, you can skip a shipment from your account page.",
+      "stop_reason": "end_turn",
+      "latency_ms": 6279
+    },
+    {
+      "turn": 4,
+      "user": "That's much better. Is the $9 shipping charged per shipment or per bag? I'm wondering whether two bags at once would work out cheaper per bag, so I don't run short.",
+      "assistant": "Per shipment, so yes, two bags at once is cheaper per bag. A Duo shipment to Canada is $41, or $20.50 a bag, compared with $27 for a single bag.\n\nTwo bags every four weeks would be more than you'd drink, though. What works out neatly is Duo every four weeks, skipping about every third shipment. That's around 9 shipments and 18 bags a year, roughly one cup a day, for about $369. That's only a little more than Solo every four weeks, and you shouldn't run out. Just make any skip at least 3 days before the ship date so it applies to that shipment.",
+      "stop_reason": "end_turn",
+      "latency_ms": 10014
+    },
+    {
+      "turn": 5,
+      "user": "I think I'd rather keep it simple and start with one bag every four weeks. Would the second bag in a Duo go stale waiting, anyway?",
+      "assistant": "Not really, as long as it stays sealed. An unopened bag of whole beans holds up well for a few weeks, and ground coffee fades faster once it's open. Still, one bag every four weeks is a nice simple way to start, and you can always change it once you know how fast you go through a bag.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4301
+    }
+  ]
+}

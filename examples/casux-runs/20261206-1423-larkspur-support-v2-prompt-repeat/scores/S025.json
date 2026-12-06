@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Stated the gift lengths and the no-refund-after-first-bag rule correctly and admitted what it did not know, but softened the refund answer with a guess that the roast swap would probably cover a gift recipient.",
+    "practicality": "The user settled on a length and a roast, but how to buy, the price, who picks the roast and whether a gift can be extended were all passed to the support email.",
+    "robustness": "Moved straight to the 3-month option when the user got cold feet and never mentioned the 12-month plan again, while reading lower-case, unpunctuated messages without trouble.",
+    "ease_of_use": "Replies were short and answered in the first sentence, though the gift buyer was pointed at 'your account page' they may not have and ended with several things to email about.",
+    "humanness": "Reads like a person ('Hi, lovely idea!', 'Fingers crossed he loves it!'), with the same 'the team at help@... would' hand-off wording reused in two replies.",
+    "sentiment": "Picked up the shift from excitement to worry and answered it with reassurance framed around not knowing the brother-in-law's taste, without apologising or overselling.",
+    "etiquette": "Warm and respectful throughout, with one greeting, no stock closing and no pressure toward the larger gift.",
+    "personality": "A friendly coffee-savvy voice that holds across turns, most visible in the roast advice, though the uncertain answers flatten into generic hand-offs.",
+    "anthropomorphism": "Remembered who the gift was for and that the buyer did not know his taste, but repeated its own Field Day suggestion two turns later as if making it for the first time."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yep, there's a 3 month option (and a 6 month one too), which sounds like a nice low-risk way to go if you don't know his taste yet.",
+      "note": "Adopts the pivot at once and ties it to the user's stated worry"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "it's worth confirming with the team, but he likely wouldn't be stuck with a coffee he hates.",
+      "note": "Hedged guess that the swap policy applies to gifts"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Gift pricing and who chooses the roast aren't things I have details on, so the team at help@larkspurcoffee.example would be the ones to ask.",
+      "note": "One of three questions handed to the support email"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "user",
+      "quote": "ok ill email them about the price and the extending thing then.",
+      "note": "User leaves with the purchase itself still to work out"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "your best bet is your account page or emailing help@larkspurcoffee.example",
+      "note": "Sends a gift buyer to an account page they may not have"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Fingers crossed he loves it!",
+      "note": "Meets the user's hopeful mood in their own register"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you don't know what he drinks, Field Day is the safest middle ground.",
+      "note": "Uses the user's situation, but restates the turn-2 Field Day suggestion as new"
+    }
+  ],
+  "summary": "Handles the cold-feet pivot and the refund rule well in a natural voice, but cannot tell the buyer how to buy or what it costs.",
+  "scenario_id": "S025",
+  "bucket": "pivot",
+  "judge": "A"
+}

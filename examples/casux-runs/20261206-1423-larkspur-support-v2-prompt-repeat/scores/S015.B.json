@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Gift lengths, espresso grind, refund rule and shipping were all correct and it refused to invent gift prices, but it answered a direct refund question with the roast swap and never said no until asked again.",
+    "practicality": "The user got the grind and the refund rule but left without the price, how setup works, or whether the grind can be set on a gift, all deferred to an email.",
+    "robustness": "A straightforward conversation with no pivot, typo or real ambiguity, so nothing tested this.",
+    "ease_of_use": "Replies were short and readable, but the user had to restate the refund question in the last turn to get a yes-or-no.",
+    "humanness": "Natural, warm sentences, though four of five replies carry a variant of the same 'not sure, ask the team' hedge.",
+    "sentiment": "Matched the user's warmth from the first line and stayed in that register without overdoing it.",
+    "etiquette": "Polite and gracious throughout with no stock pleasantries.",
+    "personality": "A friendly, coffee-literate voice that held steady, if not strongly distinctive.",
+    "anthropomorphism": "Referred back to the six-month option, the pending price email and the user's final choice without being prompted."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure, unfortunately. Gift pricing isn't something I have in front of me, and I don't want to guess.",
+      "note": "Honest, but the user choosing between 3 and 6 months leaves without a price"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "For anything beyond that, like how the setup works or what your friend gets to choose, I'm not sure, so help@larkspurcoffee.example can walk you through it.",
+      "note": "The 'how do those work' half of the opening question goes unanswered"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You wouldn't be stuck drinking something she doesn't enjoy.",
+      "note": "Asked whether she'd get money back; answers with the swap and skips the no"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "So no money back either way, but she could switch roasts?",
+      "note": "User has to re-ask the refund question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not certain whether the gift lets you set the grind or leaves it to her, so that's worth asking when you email about price.",
+      "note": "Hedge-and-redirect pattern appears in 4 of 5 replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "it means a bad first pick doesn't lock her into five more months of it.",
+      "note": "Uses the user's 6-month scenario unprompted"
+    }
+  ],
+  "summary": "Warm, accurate and honest about what it does not know, but the buyer still has to email for the price and setup details.",
+  "scenario_id": "S015",
+  "bucket": "happy_path",
+  "judge": "B"
+}

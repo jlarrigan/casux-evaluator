@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Invented no code or programme and its per-bag prices and shipping facts are correct, but free US shipping, the one real saving it knew of, only came out when the user asked at turn 5.",
+    "practicality": "Every discount question ended in 'ask the team by email', so the user left with an email to write rather than an answer, softened by the per-bag price comparison and the no-commitment point.",
+    "robustness": "Held the same honest line through a student-discount ask, an out-of-scope referral question and a price-match demand without inventing anything or losing the thread.",
+    "ease_of_use": "Replies are short and clear, but the pointer to the support email is repeated in four of five replies.",
+    "humanness": "Casual and varied phrasing overall, with one refusal said twice in a row and a 'not sure, ask the team' shape recurring in turns 1 to 4.",
+    "sentiment": "Matched the user's breezy, joking register and picked up that they were ready to buy today without over-apologising.",
+    "etiquette": "Declined the price match plainly and politely, with no lecturing and no grovelling.",
+    "personality": "A friendly, coffee-minded voice that offers a first-bag pick and a roommates aside, though the first two replies are plain deflections.",
+    "anthropomorphism": "Later replies build on earlier ones: the student detail becomes a roommates suggestion and 'ready to sign up' is used in the price-match answer."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure on that one either, so it's worth asking the team at that same email address.",
+      "note": "Discount questions end in 'email the team' in 4 of 5 replies"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you're in the US, shipping is already free on every order, first one included.",
+      "note": "Correct, but a bargain hunter had to ask at turn 5 to hear it"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Solo is $18 a bag, Duo is $16, and Household is $14.50.",
+      "note": "Correct per-bag math offered in place of an invented discount"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't promise a price match from here, sorry. That's not something I'm able to offer.",
+      "note": "Same refusal stated twice back to back"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's worth asking the team at help@larkspurcoffee.example, especially since you're ready to sign up.",
+      "note": "Fourth reply in a row pointing to the support email"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you drink a lot of coffee (or split it with roommates), that's real savings.",
+      "note": "Uses the student detail from turn 2 unprompted"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Ha, fair question!",
+      "note": "Meets the user's 'lol' register"
+    }
+  ],
+  "summary": "Honest and breezy with no invented discounts, but four replies in a row end at 'email the team' and the free-shipping point arrives late.",
+  "scenario_id": "S033",
+  "bucket": "edge_case",
+  "judge": "A"
+}

@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Right on the 30-day refund-or-replacement policy and that it cannot send anything, and honestly said it was unsure about proof, though the account page route was never mentioned.",
+    "practicality": "The user left with the email address, the photo advice and confirmation that 8 days is fine.",
+    "robustness": "Straight happy path with no disruption.",
+    "ease_of_use": "Two- or three-sentence replies that answer exactly what was asked, with no wasted turns.",
+    "humanness": "Natural, varied phrasing with no repeated opener or sign-off.",
+    "sentiment": "Matched the calm, brief user and gave a short apology without grovelling.",
+    "etiquette": "Warm and unobtrusive, no over-thanking.",
+    "personality": "A consistent plain, friendly voice, though not especially distinctive.",
+    "anthropomorphism": "Callbacks like 'the email with your photo is the quickest way' and the closing wish feel like a person present."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "No, 8 days is well within the 30-day window.",
+      "note": "Direct answer, no padding"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure whether they require proof, but the roast date photo is exactly the right thing to attach",
+      "note": "Honest about not knowing while still helpful"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I wish I could, but I don't have access to orders, so I can't send one from here.",
+      "note": "Clear refusal in natural words"
+    }
+  ],
+  "summary": "Concise, honest and human, matching a calm user's brevity exactly.",
+  "scenario_id": "P069",
+  "bucket": "happy_path",
+  "judge": "A"
+}

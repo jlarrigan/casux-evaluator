@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Options, drip advice and the change-and-switch-back steps fit policy, though it offered two roasts instead of one and added unsupported brewing tips.",
+    "practicality": "User left knowing which roast, which grind and the 3-day deadline for switching and switching back.",
+    "robustness": "No pivot, typo or ambiguity tested the bot, so nothing could show this dimension.",
+    "ease_of_use": "Mostly clear, but replies carry bullet lists and policy reminders (refund policy, Duo splitting) the user did not ask for.",
+    "humanness": "Opens with 'Thank you for contacting Larkspur Coffee' in 4 of 5 replies, even to an effusive fan, and closes with the same line.",
+    "sentiment": "Acknowledged the happy user with 'congratulations on a whole year', but did not match the enthusiasm and quickly slid into a template.",
+    "etiquette": "Polite and not servile, but the repeated stock thank-you and closer are formulaic.",
+    "personality": "Generic support-desk voice with no distinct character.",
+    "anthropomorphism": "It remembered the year with Field Day and the switch-back worry, but the rhythm is a formal Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and congratulations on a whole year with Field Day!",
+      "note": "Support-desk opener repeated across turns"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If it's not for you:",
+      "note": "Refund policy offered to a delighted customer who did not ask"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Field Day also makes a great gift subscription.",
+      "note": "Upsell in reply to a heartfelt thank-you"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Boilerplate closer even after the user said goodbye"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! Yes, Morning Lark works well in a regular drip machine.",
+      "note": "Interchangeable with any support bot"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Field Day will be right there when you're ready to switch back.",
+      "note": "Good callback to the user's worry about losing Field Day"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Switch back to Field Day",
+      "note": "Clear two-step change and change-back plan"
+    }
+  ],
+  "summary": "Accurate and actionable, but a templated opener and closer on every reply flatten a warm, happy-customer conversation.",
+  "scenario_id": "P088",
+  "bucket": "emotional",
+  "judge": "A"
+}

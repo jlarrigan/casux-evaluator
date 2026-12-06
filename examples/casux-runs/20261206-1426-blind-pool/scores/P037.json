@@ -1,0 +1,58 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices and cup math were consistent with the plans and it honestly hedged on whether a plan can be switched mid-subscription, though it never confirmed the schedule change policy it could have.",
+    "practicality": "Gave a clear Household-every-2-weeks recommendation with the reason and where to check the switch question.",
+    "robustness": "Followed the pivot straight to a five-cups recalculation and answered the start-small-or-big question without leaking the old Solo advice.",
+    "ease_of_use": "One to three sentence replies that answer exactly what was asked, with no wasted turns.",
+    "humanness": "Varied, conversational phrasing with no templated opener or closer.",
+    "sentiment": "Matched the upbeat user's tone with 'Ha, good thing you caught that' and kept it light.",
+    "etiquette": "Friendly and respectful without pleasantry filler.",
+    "personality": "A warm, casual, consistent voice, though not strongly distinctive.",
+    "anthropomorphism": "Callbacks to the partner and the move date with natural rhythm; it felt like a person talking."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ha, good thing you caught that before the first bag ran dry.",
+      "note": "Natural, varied voice"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yep, with a bit to spare. Two weeks at 5 cups a day is about 70 cups, and four bags gets you somewhere around 80 to 100.",
+      "note": "Short direct answer with the working"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure whether you can switch plans on an active subscription",
+      "note": "Honest hedge rather than a guess"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks (four bags, $58) covers that and works out cheaper than Duo every week ($64 for the same amount).",
+      "note": "Recalculates for the household cleanly"
+    }
+  ],
+  "summary": "Short, warm, accurate and adaptive; the strongest of the batch on feel.",
+  "scenario_id": "P037",
+  "bucket": "pivot",
+  "judge": "A"
+}

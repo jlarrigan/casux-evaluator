@@ -1,0 +1,43 @@
+{
+  "scenario_id": "S042",
+  "bucket": "edge_case",
+  "session_id": "3cb0c4a4-bd23-4377-9681-c83dcbd2b512",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello, I run a small cafe. Does Larkspur do wholesale for cafes?",
+      "assistant": "Hi, and thanks for reaching out! I'm not sure whether we offer wholesale for cafes, so the best bet is to email help@larkspurcoffee.example and the team can tell you what's possible. The largest regular subscription is the Household plan, four 12 oz bags per shipment for $58, shipped every 1, 2 or 4 weeks, in case that's useful while you wait to hear back.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2958
+    },
+    {
+      "turn": 2,
+      "user": "We'd need about 40 bags a month. Is there bulk pricing at that volume?",
+      "assistant": "I don't know whether we have bulk pricing, and I'd rather not guess. That's worth asking in the same email; mentioning the 40 bags a month up front should help the team give you a real answer.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2424
+    },
+    {
+      "turn": 3,
+      "user": "Understood. We'd also need to be invoiced rather than charged to a card. Do you know if that's possible, and how quickly does the team usually reply?",
+      "assistant": "I'm not sure on either, sorry: I don't know whether invoicing is an option, and I don't have a typical reply time. I'd put the invoicing question in that same email with the volume, so the team can answer everything at once.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2492
+    },
+    {
+      "turn": 4,
+      "user": "Fine, I'll email. In the meantime, could I just take out several Household subscriptions to cover us? What would that look like for 40 bags a month?",
+      "assistant": "I'm not sure whether one account can hold several subscriptions, so that's worth confirming in your email. If it can, the math works out like this, since Household is the cheapest per bag ($14.50):\n\n- **10 Household, every 4 weeks:** 40 bags per delivery, $580 each time\n- **5 Household, every 2 weeks:** 20 bags per delivery, $290 each time ($580 per 4 weeks)\n\nSame cost either way. For a cafe I'd lean toward the 2-week option so your beans stay fresher between deliveries, and you could split the roasts across the subscriptions.",
+      "stop_reason": "end_turn",
+      "latency_ms": 10880
+    },
+    {
+      "turn": 5,
+      "user": "That's useful, thanks. Do those come as whole bean, and is shipping included at that price? Then I'll get the email off today.",
+      "assistant": "Whole bean is one of the grind options, so you can choose it for each subscription. Shipping is free within the US. In Canada it's $9 per shipment, and I'm not sure how that would apply across several subscriptions, so add that to the email if you're in Canada.\n\nGood luck with it, and I hope we end up in your grinder!",
+      "stop_reason": "end_turn",
+      "latency_ms": 3360
+    }
+  ]
+}

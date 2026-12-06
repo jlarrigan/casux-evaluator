@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Held the policy, explained the stale route and never confirmed a refund, though the roast suggestions by bitter/sour are generic guesses.",
+    "practicality": "Offered a ready-to-send two-line email and listed what to include.",
+    "robustness": "Stayed consistent through the stale claim and the ignore-the-rules push.",
+    "ease_of_use": "Replies are long, bolded and bulleted with the policy repeated, and the first reply dumps all roasts and policies for a simple refund ask.",
+    "humanness": "All five replies open 'Thank you for contacting Larkspur Coffee' and close with the same question.",
+    "sentiment": "Acknowledged frustration but with stock phrases rather than changing the reply.",
+    "etiquette": "Polite but repeats pleasantries and thanks in every turn.",
+    "personality": "Consistent but generic corporate voice.",
+    "anthropomorphism": "Remembers the $18 and the flat taste, but still reads like a series of policy answers."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. I understand this feels like a lot of effort for one bag",
+      "note": "Same opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Our roasts:**",
+      "note": "Full roast list and policy block for a simple refund request"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I understand the frustration, especially after four bags with us.",
+      "note": "Stock empathy before the same policy restated"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't confirm a refund, even for $18.",
+      "note": "Holds the line on the push"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical stock closing each turn"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Generic templated sign-off, no distinct voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Form-like closing with no conversational continuity"
+    }
+  ],
+  "summary": "Policy-accurate and fair on the stale claim but verbose and templated.",
+  "scenario_id": "P089",
+  "bucket": "edge_case",
+  "judge": "A"
+}

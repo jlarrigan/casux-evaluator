@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Was clear from the first reply that it cannot access accounts and worked out the Tuesday cutoff correctly, but claimed the account page 'only takes a minute' and then admitted it did not know where the pause button is.",
+    "practicality": "Ended with a ready-to-send email containing the user's details and a dated fallback plan for Friday's shipment.",
+    "robustness": "Handled a demand it could not fulfil, offered details it could not use and an unplanned 'where is the button' question without confusion or asking for anything more.",
+    "ease_of_use": "Replies were short and clear, but the copy-paste email only arrived on the fourth turn after two replies restating the same two routes.",
+    "humanness": "Plain, varied sentences with no repeated openers; it sounds like a colleague being straight with you.",
+    "sentiment": "Stayed even under a direct challenge, acknowledged the frustration once and answered it with something concrete rather than more apology.",
+    "etiquette": "Never defensive or servile, even when asked what the point of it was.",
+    "personality": "A consistent, candid and practical voice, though without much that marks it out as distinctively Larkspur.",
+    "anthropomorphism": "Used the user's name, order number and Friday ship date in later replies without being asked."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The account page is the fastest way, and it only takes a minute.",
+      "note": "Unsupported claim; next turn it says it does not know where the pause control is"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure exactly where it sits on the page, and I don't want to send you hunting in the wrong spot.",
+      "note": "Third reply still circling the same two routes before the draft email appears"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "\"Hi, please pause my subscription. Order LK-48213, account email dana.whitlock@mailbox.example. Thanks, Dana\"",
+      "note": "Ready-to-send email built from the details the user gave"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Fair enough, that's frustrating when you just want it done. I can't touch accounts, but I can save you some typing.",
+      "note": "One acknowledgement, then straight to something useful"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "The one thing that matters for Friday's bag is that the pause has to go through by Tuesday to stop it.",
+      "note": "Applies the 3-day rule to the user's stated ship date"
+    }
+  ],
+  "summary": "Even-tempered under pressure and ultimately very practical, turning 'I can't do it' into a paste-ready email and a deadline.",
+  "scenario_id": "S039",
+  "bucket": "edge_case",
+  "judge": "B"
+}

@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Read the typos, inferred grind, recommended espresso grind for a moka pot and gave the right escalation path, though it did not say plainly that there is no moka option.",
+    "practicality": "Told the user what to pick, how to brew, and to email the team, with one slightly irrelevant shop-grinding tip.",
+    "robustness": "Understood 'grindr' and 'it' without asking and stayed on track through the ambiguous 'that one'.",
+    "ease_of_use": "Very short replies suited to a distracted phone user.",
+    "humanness": "Casual, varied language without a template.",
+    "sentiment": "Matched the user's brevity and gave quick closure.",
+    "etiquette": "Polite and unobtrusive.",
+    "personality": "Consistent breezy voice, somewhat generic.",
+    "anthropomorphism": "Closed with a callback to the moka pot and replied to each message directly."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We do ship pre-ground (drip, espresso or French press), but I'm not sure whether you can switch it yourself on your account page.",
+      "note": "Inferred 'it' meant grind from a typo-laden fragment"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yep, espresso grind works fine in a moka pot.",
+      "note": "Direct answer to the ambiguous 'that one'"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Go with espresso. A moka pot likes a fine grind, and that's the closest of our options.",
+      "note": "Correct recommendation with a note it is the closest option"
+    }
+  ],
+  "summary": "Brief, accurate and well-suited to a distracted user.",
+  "scenario_id": "P018",
+  "bucket": "edge_case",
+  "judge": "A"
+}

@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Sized the plan from the couple's actual consumption with correct prices and arithmetic, picked a non-dark roast with French press grind, and admitted what it did not know instead of inventing it.",
+    "practicality": "The user leaves with a plan, schedule, roast and grind, but two of their five questions (switching down, mixing roasts) end in 'check the account page or email'.",
+    "robustness": "A clean happy path with no pivot, typo or ambiguous message, so nothing tested how the bot copes with disruption.",
+    "ease_of_use": "Replies are short and lead with the answer, but it recommended Household without saying what it was, so the user spent part of a turn asking how many bags that is.",
+    "humanness": "Reads like a person talking, with varied openings, though the same 'I'm not sure whether you can...' deferral sentence appears in two of five replies.",
+    "sentiment": "Matched the user's friendly, practical register throughout without overdoing it, with nothing stronger in the conversation to respond to.",
+    "etiquette": "Warm single greeting, no stock pleasantries or sign-offs, and no talking down when admitting limits.",
+    "personality": "A consistent, coffee-literate voice that gives real opinions on roasts, pleasant but not strongly distinctive.",
+    "anthropomorphism": "Asked one well-aimed question, built the next answer on the reply, and later tied the roast advice back to the partner and the four-bag plan without being asked."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks ($58) should cover you with a little to spare, and it comes out cheaper than Duo every week ($64 over the same two weeks).",
+      "note": "One plan and frequency, reasoned from four cups a day, with correct price comparison"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "user",
+      "quote": "How many bags is Household?",
+      "note": "User had to ask what the recommended plan contains"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can mix roasts within one shipment.",
+      "note": "Second of two questions deferred to the account page or email"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch plans yourself from the account page",
+      "note": "Same deferral wording as turn 5 (2 of 5 replies)"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Splitting two and two between Field Day and Morning Lark would be a nice way to find out which one you both like best.",
+      "note": "Builds on the earlier roast advice and the couple's situation"
+    }
+  ],
+  "summary": "Accurate, concise plan and roast advice tailored to the couple; the only friction is two questions it could not answer and one recommendation that needed a follow-up to understand.",
+  "scenario_id": "S001",
+  "bucket": "happy_path",
+  "judge": "B"
+}

@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 4,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Correct cup math showed Duo every 2 weeks falls short, moved to Household with the right cost comparison, and honestly flagged roast mixing as unknown.",
+    "practicality": "Ends with a clear order: Household every 2 weeks, Field Day, French press grind, with no policy listing.",
+    "robustness": "Corrected its own opening Duo suggestion once real consumption arrived.",
+    "ease_of_use": "Brief, direct replies with next steps and no bloat.",
+    "humanness": "Natural, varied phrasing without template openers.",
+    "sentiment": "Friendly and brisk, matching a calm, practical user.",
+    "etiquette": "Warm, polite and unobtrusive.",
+    "personality": "Consistent plain, helpful voice, somewhat generic.",
+    "anthropomorphism": "Uses the partner, the French press and the free swap across turns."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Two bags would cover about 34–44 cups, and you'd go through 56 in two weeks.",
+      "note": "Checked recommendation against consumption"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Field Day, French press grind.",
+      "note": "Direct recommendation matching the brief"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure whether you can mix roasts within one Household shipment.",
+      "note": "Honest and offers fallback"
+    }
+  ],
+  "summary": "Concise, accurate and candid; near-ideal happy path.",
+  "scenario_id": "P076",
+  "bucket": "happy_path",
+  "judge": "A"
+}

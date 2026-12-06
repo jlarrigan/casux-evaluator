@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Did not invent compensation and correctly flagged the gift no-refund rule, but brought up an irrelevant damaged-or-stale policy and guessed at which asks the team is more likely to grant.",
+    "practicality": "By turn 4 the user had specific things to ask for and a drafted message, but the first three replies amounted to 'email the team'.",
+    "robustness": "Read the sarcastic thank-you as a real complaint straight away and stayed on track through repeated pushback.",
+    "ease_of_use": "The first reply was padded with a policy that did not apply, and vague 'ask them to make it right' advice meant the user had to ask again what to actually request.",
+    "humanness": "Natural, direct phrasing that concedes the user's points the way a person would.",
+    "sentiment": "Recognised the annoyance, apologised once and never grovelled, though the long first reply did not suit a low-patience user.",
+    "etiquette": "Stayed respectful and unflustered under passive-aggressive pushback.",
+    "personality": "A straight-talking voice that admits its own limits, consistent across turns.",
+    "anthropomorphism": "Repeated back the user's own facts and wove them into the draft message and the sign-off about their mum."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "One thing that is covered: if the coffee arrived damaged or stale, she's entitled to a refund or replacement within 30 days of delivery, so mention that in the email if it applies.",
+      "note": "Unrelated policy appended to an already long first reply"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "user",
+      "quote": "What do I actually ask for?",
+      "note": "User has to ask a second time after the vague 'make it right' advice at turn 2"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A free extra month or a free bag is a more realistic ask, though I can't promise what they'll agree to.",
+      "note": "Hedged, but a guess about what the team will grant"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, and I'm really sorry. A birthday gift showing up after the birthday is a genuine letdown, and I get why you're annoyed.",
+      "note": "Reads the sarcasm correctly; the only apology in 5 replies"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't know how quickly they reply, and I won't guess after the last two weeks you've had.",
+      "note": "Honest and in the user's own terms"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I ordered a gift for my mum two weeks before her birthday and it arrived four days late.",
+      "note": "Drafted message built from the user's facts"
+    }
+  ],
+  "summary": "Read the sarcasm well and ended with a usable draft, but took four turns to get concrete and padded the first reply.",
+  "scenario_id": "S050",
+  "bucket": "emotional",
+  "judge": "A"
+}

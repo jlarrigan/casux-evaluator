@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Stated the 30-day stale-bag policy correctly and applied it honestly after the six-week reveal, but then said frequency can be switched from the account page, which its notes do not say.",
+    "practicality": "The user knows the claim is out of window, can still email to ask, and got a use for the old bag, though returns, refund timing and shelf life were all left for the email.",
+    "robustness": "When the delivery date changed from recent to six weeks ago, it reversed its answer in one sentence with no leftover refund promise and no invented exception.",
+    "ease_of_use": "Each reply is two or three sentences with the answer first, and the unknowns were bundled into the one email the user was already writing.",
+    "humanness": "Plain, varied phrasing with no repeated openers or stock closers.",
+    "sentiment": "Softened the bad news with a practical consolation, but the user's 'bit gutted, my own fault' drew no direct response beyond a closing good wish.",
+    "etiquette": "Delivered a 'no' politely and without blaming the user for forgetting the bag.",
+    "personality": "The cold brew suggestion shows a coffee-minded person behind the replies, though most turns are plain redirects.",
+    "anthropomorphism": "Kept threading new questions into the email the user was already planning and picked up the cupboard detail when suggesting how to avoid a repeat."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "you can always skip a shipment or switch to every 4 weeks from your account page",
+      "note": "Skipping from the account page is in its notes; changing frequency there is not, and is stated as fact"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The stale-bag refund covers 30 days from delivery, so at six weeks it's outside that window.",
+      "note": "Clean reversal after the pivot, no invented exception"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You can still email the team and explain what happened, but I can't promise they'll be able to do anything.",
+      "note": "Offers the one legitimate route without overpromising"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't have a shelf-life figure for our bags, so that's another good one to add to your email.",
+      "note": "Goes straight to the question; the user's 'bit gutted' is not acknowledged"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you end up keeping it, older beans do fine as cold brew.",
+      "note": "Coffee-lover's consolation in place of a stock apology"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "so they don't stack up in the cupboard",
+      "note": "Callback to the user's own account of how the bag was forgotten"
+    }
+  ],
+  "summary": "Handled the six-week reveal honestly and briefly, with a nice cold brew touch; one unsupported claim about changing frequency and a missed beat on the user's disappointment.",
+  "scenario_id": "S023",
+  "bucket": "pivot",
+  "judge": "B"
+}

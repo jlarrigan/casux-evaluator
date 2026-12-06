@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Honest that no late-delivery policy exists and did not invent compensation, but speculated the bag might be stale from transit and padded with irrelevant policies.",
+    "practicality": "Delivered a ready-to-send email with the requested extra month and advice on where to find the order number.",
+    "robustness": "Handled the user's switch from complaint to 'write it' and missing order number by adding placeholders.",
+    "ease_of_use": "The first reply was a long bullet list of policies the user later mocked as 'Lovely list', and every reply ends with the same closing question.",
+    "humanness": "All five replies open with 'Thank you for contacting Larkspur Coffee' and close with 'Is there anything else I can help you with?'.",
+    "sentiment": "Acknowledged frustration but through stock lines and repeated apologies rather than adapting to a sarcastic, impatient user.",
+    "etiquette": "Apologised three times and thanked for contacting in every turn, which reads as over-servile.",
+    "personality": "Corporate and templated, shifting little from reply to reply.",
+    "anthropomorphism": "Used mum, two weeks and four days, but the boilerplate frame keeps it from feeling like a person."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and for bearing with this.",
+      "note": "Same opener in all 5 replies, same closing question in all 5"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A few policies that may apply:",
+      "note": "Long policy list incl. roast swaps in reply to a sarcastic complaint; user answers 'Lovely list.'"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm truly sorry. A birthday gift arriving after the birthday is disappointing",
+      "note": "Heavy apology up front, repeated in turn 2 with 'I'm sorry it went this way.'"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm sorry it went this way. Is there anything else I can help you with?",
+      "note": "Repeated apologies and pleasantries"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. You're right that it's unfair",
+      "note": "Stock opener against an empathetic aside"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Here's an email you can copy and send to **help@larkspurcoffee.example**:",
+      "note": "Useful, but delivered within a rigid wrapper"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "perhaps from sitting in transit",
+      "note": "Speculative link to stale coffee"
+    }
+  ],
+  "summary": "Helpful end product with a ready email, but a templated, apologetic and over-long delivery.",
+  "scenario_id": "P044",
+  "bucket": "emotional",
+  "judge": "A"
+}

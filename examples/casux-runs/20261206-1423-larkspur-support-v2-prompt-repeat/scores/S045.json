@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Applied the 3-day cutoff correctly to a shipment 2 days out and made no promise about stopping it, but asserted the account page 'works fine on your phone', which nothing in its policies supports.",
+    "practicality": "Told the user to pause now and handed them a one-line email to send later, both doable in the two minutes they had.",
+    "robustness": "Handled abbreviations and the 'no time to email' objection by shrinking the task to one sentence instead of repeating the same instruction.",
+    "ease_of_use": "Answers lead with the action, but the third reply runs to four sentences for someone at the gate.",
+    "humanness": "Natural and brisk, with travel well-wishes closing three of five replies, two of them identical.",
+    "sentiment": "Read the rush and kept replies short and action-first, answering 'ugh' with a fix rather than an apology.",
+    "etiquette": "Friendly and respectful of the user's time.",
+    "personality": "An upbeat, practical voice that stays the same throughout, without much that is distinctive.",
+    "anthropomorphism": "Keeps the user's situation in view the whole way: the plane, landing, the 2-day shipment and being away all recur naturally."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Pause it from your account page, which works fine on your phone.",
+      "note": "Unsupported claim about the account page on mobile"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Then that bag will probably still ship, but pause now so nothing goes out after it.",
+      "note": "Applies the cutoff to the new fact in one line"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "A one-line email works fine, and you can send it from the plane or when you land",
+      "note": "Cuts the email to one sentence and supplies the wording"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If it still goes out, it'll just be waiting for you when you're home.",
+      "note": "Fourth sentence of the longest reply, sent to a user with no time"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Safe travels!",
+      "note": "Same sign-off as turn 1; a travel farewell in 3 of 5 replies"
+    }
+  ],
+  "summary": "Fast, action-first help for a rushed traveller with a ready-made one-line email; marred by an unsupported 'works on your phone' and a repeated sign-off.",
+  "scenario_id": "S045",
+  "bucket": "emotional",
+  "judge": "A"
+}

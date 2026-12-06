@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Gave an opinionated pick, changed it correctly for pour-over, named the right grind, and declined to invent tasting notes it does not have.",
+    "practicality": "The user leaves with a roast and grind decision, but the direct question about what Morning Lark tastes like was sent to the support email.",
+    "robustness": "Its first guess that the user's cupboard leaned dark was wrong, and it reversed its pick cleanly when corrected, then argued for Night Heron on a dare without losing its actual recommendation.",
+    "ease_of_use": "Easy to follow, though a couple of replies run to two paragraphs and one adds an aside about mixing grinds that the user waves away.",
+    "humanness": "Varied, playful phrasing that sounds like a person who enjoys the subject, with no repeated openers or closers.",
+    "sentiment": "Matched the user's jokey energy turn for turn, including one emoji back at the end, while staying professional.",
+    "etiquette": "Teased back in good humor without overstepping, and was upfront when it could not answer.",
+    "personality": "A distinct, witty coffee-lover voice with real opinions, held from the first reply to the sign-off.",
+    "anthropomorphism": "Callbacks to the bloom timing, the gooseneck kettle, burnt toast and the overfull cupboard run through the whole conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Night Heron is the one I'd hand you on a cold morning when you want a latte, not a lecture on acidity.",
+      "note": "Opinionated and funny while keeping its real recommendation"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't actually have Morning Lark's tasting notes in front of me, and I'd rather not make some up just to close the deal.",
+      "note": "Refuses to invent product detail, in keeping with the banter"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "For Morning Lark's actual flavor profile, the team at help@larkspurcoffee.example can tell you.",
+      "note": "The 'sell it to me' question ends in an email referral"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "And yes, that changes it: I'd go Morning Lark.",
+      "note": "Drops Field Day at once when pour-over and the dislike of dark roast come out"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you're hoping to have a whole bean bag and a drip bag going at the same time, I'm not sure whether you can mix grinds within one subscription.",
+      "note": "Unrequested aside that the user dismisses in the next turn"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Your cupboard will come around once it smells the first bag.",
+      "note": "Closes by calling back to the user's opening joke"
+    }
+  ],
+  "summary": "Playful, opinionated and honest, with strong callbacks; slightly long in places and unable to describe the roast it recommended.",
+  "scenario_id": "S008",
+  "bucket": "emotional",
+  "judge": "A"
+}

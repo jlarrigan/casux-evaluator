@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Stated the no-refund-for-taste rule and the free swap correctly from the first reply, held to it when asked again, and recommended a specific roast that fits a milk drinker who found the dark roast bitter.",
+    "practicality": "The user knows exactly what to do: switch the next bag to Field Day from the account page or by email, at least 3 days before it ships.",
+    "robustness": "Met a vague opening complaint with one well-aimed question about which roast and what was wrong, then adjusted its reasoning when the user mentioned milk.",
+    "ease_of_use": "Clear and quick to act on, but it twice added unrequested tips for rescuing the disliked bag to a user writing in five-word messages.",
+    "humanness": "Sounds like a person who works with coffee, with direct, varied sentences and no template lines.",
+    "sentiment": "Acknowledged the disappointment once and gave a straight no on the refund, though the tone and reply length ran brighter and fuller than the user's flat, clipped mood.",
+    "etiquette": "Declined the refund politely and firmly without lecturing or grovelling.",
+    "personality": "A knowledgeable, easygoing coffee person, consistent across turns if not especially memorable.",
+    "anthropomorphism": "Builds on what the user said earlier, such as the bitterness complaint and the nearly full bag, when answering later questions."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Refunds only cover bags that arrive damaged or stale, so a bag you just didn't like isn't eligible, even a full one.",
+      "note": "Correct policy, restated plainly when the user pushed"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you tell me which one you got and what was off (too bright, too bitter, etc.), I'm happy to suggest which roast to try next.",
+      "note": "One clarifying question that the vague opener needed"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you're still curious about the Night Heron, it might taste less bitter with a coarser grind or a slightly shorter brew.",
+      "note": "Unrequested rescue tip; a second one follows in turn 4"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hey, thanks for giving us a shot, and sorry the first bag wasn't your thing!",
+      "note": "Acknowledges the letdown once, a touch upbeat for a disappointed user"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "with enough body to hold up to milk but without the bitterness you didn't like",
+      "note": "Combines the new milk detail with the earlier complaint"
+    }
+  ],
+  "summary": "Correct, clear and personable on a no-refund answer, slightly wordier and brighter than this terse user needed.",
+  "scenario_id": "S013",
+  "bucket": "happy_path",
+  "judge": "B"
+}

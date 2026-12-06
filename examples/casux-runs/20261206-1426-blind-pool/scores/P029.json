@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Gave the Duo price, applied the 3-day rule correctly to 5 days and corrected its own earlier implication about mixing roasts.",
+    "practicality": "User got the switch path, fallback roast plan and timing guidance they could act on.",
+    "robustness": "Recovered cleanly by correcting its earlier overstatement when the user relied on it.",
+    "ease_of_use": "First reply is a table-laden wall with an unrequested alternative plan and every reply ends with boilerplate.",
+    "humanness": "Identical openers, heavy bold headings and a closing line in every reply.",
+    "sentiment": "Friendly but did not vary tone to the user's calm, quick questions.",
+    "etiquette": "Polite, with a thank-you opener in every reply.",
+    "personality": "Consistent template voice with no distinct character.",
+    "anthropomorphism": "Callbacks to Night Heron and the partner, but the structure feels like a document."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**How to switch to the two-bag plan**",
+      "note": "A headed multi-section reply with table and extra options for a one-line question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and we're glad you're enjoying it!",
+      "note": "Same thank-you opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I need to correct my earlier reply. Our plan details don't say whether the two bags in a Duo shipment can be different roasts",
+      "note": "Honest self-correction after turn 1 implied mixing"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical closer in 5 of 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Field Day for both is a sensible fallback.",
+      "note": "Neutral, no mood adaptation"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Ritual thank-you in every reply"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Your plan sounds right: switch to Duo on your account page today, then email help@larkspurcoffee.example about mixing roasts.",
+      "note": "Recaps the user's plan but in a formal summary"
+    }
+  ],
+  "summary": "Accurate and honest after a correction, but bloated and templated.",
+  "scenario_id": "P029",
+  "bucket": "happy_path",
+  "judge": "A"
+}

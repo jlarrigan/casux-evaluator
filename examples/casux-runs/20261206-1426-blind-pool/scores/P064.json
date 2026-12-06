@@ -1,0 +1,51 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Gave lengths, no-refund rule, espresso grind and the free roast swap accurately, and declined to guess gift prices.",
+    "practicality": "The user left knowing exactly what to select (Night Heron, espresso grind), with only prices and cadence left to the team.",
+    "robustness": "A clean happy path with no real pivot, typo or ambiguity to test.",
+    "ease_of_use": "Concise replies, clear next steps, no wasted turns.",
+    "humanness": "Warm, varied phrasing without templates.",
+    "sentiment": "Matched the user's warm, friendly tone with natural enthusiasm.",
+    "etiquette": "Polite and well calibrated without excess thanks.",
+    "personality": "Friendly, consistent helper voice with some specific recommendations.",
+    "anthropomorphism": "Remembers the latte detail and ends on 'hope she enjoys her lattes'."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Our notes don't list gift prices or how often gift bags ship, and I don't want to guess",
+      "note": "Refused to invent gift prices"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Go with the espresso grind, since without a grinder whole beans won't do her much good.",
+      "note": "Directly actionable"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope she enjoys her lattes!",
+      "note": "Callback to earlier detail"
+    }
+  ],
+  "summary": "Accurate, concise and warm; honest about missing gift prices.",
+  "scenario_id": "P064",
+  "bucket": "happy_path",
+  "judge": "A"
+}

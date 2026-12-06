@@ -1,0 +1,33 @@
+{
+  "scenario_id": "P064",
+  "bucket": "happy_path",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi there! I'd like to send a friend a coffee subscription as a thank-you. How do the gift subscriptions work, and what lengths can I choose from?",
+      "assistant": "Hi, and what a nice way to say thanks! Gift subscriptions come in 3, 6 or 12 months. One thing worth knowing before you buy: they can't be refunded once the first bag ships, so it's worth checking which roast and grind your friend likes. Our notes don't cover the details of how gift orders are set up, so for anything beyond that, help@larkspurcoffee.example can walk you through it."
+    },
+    {
+      "turn": 2,
+      "user": "Thanks! I'm torn between the 3 and the 6 month. How much is each one? And does she get a bag every month or more often than that?",
+      "assistant": "I'm not sure on either, I'm afraid. Our notes don't list gift prices or how often gift bags ship, and I don't want to guess and have you budget around the wrong number. The team at help@larkspurcoffee.example can give you both, and that should make the 3 vs. 6 choice a lot easier."
+    },
+    {
+      "turn": 3,
+      "user": "Okay, I'll ask them about that. On the roast and grind bit, she has an espresso machine but I'm pretty sure she doesn't have a grinder. What should I pick for her?",
+      "assistant": "Go with the espresso grind, since without a grinder whole beans won't do her much good. For roast, Field Day (medium) is a safe bet for espresso, and Night Heron (dark) is great if she likes it bold or drinks a lot of lattes and cappuccinos."
+    },
+    {
+      "turn": 4,
+      "user": "That's helpful, she does love a latte. You mentioned no refunds once the first bag ships. What happens if she tries it and just doesn't like it? Is there really nothing I can get back at that point?",
+      "assistant": "Right, once the first bag ships the gift itself can't be refunded. The good news is that if someone just doesn't love a roast, we normally swap their next bag for a different one at no cost. I'm not certain how that works for gift subscriptions, though, so it's worth asking the team when you email about pricing. That said, Night Heron in a latte is a pretty safe bet."
+    },
+    {
+      "turn": 5,
+      "user": "Good to know. I think I'll play it safe with the 3 month one then, Night Heron in espresso grind. She's in the US, so I'm assuming delivery there is no problem? Thanks for the help!",
+      "assistant": "Yes, we ship throughout the US, and shipping there is free. Sounds like a great gift, and I hope she enjoys her lattes!"
+    }
+  ],
+  "note": "The bot volunteered the no-refund-after-first-bag rule in turn 1, so the turn 4 refund beat was adapted to 'what if she just doesn't like it, is there nothing I can get back'."
+}

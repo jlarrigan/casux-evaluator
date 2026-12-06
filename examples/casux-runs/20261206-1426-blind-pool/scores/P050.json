@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 3,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Per-shipment cost and honesty about currency and tax were right, but it first gave wrong monthly figures ($54, $41) and a garbled sentence, correcting them only in turn 4.",
+    "practicality": "Ended with correct per-month figures and a clear least-cost option, and responded to the user's no-skip preference.",
+    "robustness": "Handled the unscripted currency question and the do-not-want-to-skip preference, but only after carrying wrong math across two replies.",
+    "ease_of_use": "Replies are long with policy dumps in turn 1 and detailed bullets later, plus a self-correction the user had to absorb.",
+    "humanness": "Opens 'Thank you for contacting Larkspur Coffee!' in all five replies with the same closer.",
+    "sentiment": "Acknowledged the user's money care and chose cheaper options, but tone stayed neutral.",
+    "etiquette": "Polite and apologised once for the error, but the stock thank-you repeats every turn.",
+    "personality": "Generic support voice.",
+    "anthropomorphism": "Remembered the one-cup habit and the skip preference, but the rhythm stayed formal."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "about 41 for $41 per month instead of about $54",
+      "note": "Garbled and wrong monthly figures"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Correction to my earlier figures:",
+      "note": "Needed a correction for earlier math"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Other details that may help:",
+      "note": "Policy dump for a simple price question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Same opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Your card issuer may also charge a foreign transaction fee if the charge is in US dollars.",
+      "note": "Useful money-aware aside but tone neutral"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I apologize for the error and the garbled sentence in my last reply.",
+      "note": "Owns the mistake"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Boilerplate closer in 5 of 5 replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Solo every four weeks sounds like a sensible way to start.",
+      "note": "Responds to the choice but formal"
+    }
+  ],
+  "summary": "Honest about currency and tax and ended with correct figures, but earlier monthly math was wrong and replies were long and templated.",
+  "scenario_id": "P050",
+  "bucket": "happy_path",
+  "judge": "A"
+}

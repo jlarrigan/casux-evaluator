@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Got the pause route and cutoff right, then after the pivot named Still Water as a medium roast, confirmed drip grind and same price correctly, and declined to invent tasting notes or billing details.",
+    "practicality": "The user knows which coffee to switch to and that it costs the same, but has to find out for themselves whether the switch is on the account page or needs an email.",
+    "robustness": "Dropped pausing entirely the moment the user said they would rather switch to decaf, and it never came back.",
+    "ease_of_use": "Mostly tight answers such as 'Yes to both', with the first reply padded by an unprompted paragraph about a possible pause limit.",
+    "humanness": "Warm, natural sentences with varied openings and no template phrases repeated within the conversation.",
+    "sentiment": "Recognised the user's reluctance to give up coffee and responded with brief encouragement, then stayed practical to match their plain tone.",
+    "etiquette": "Courteous throughout, and the note about trace caffeine was offered as a useful check rather than a lecture.",
+    "personality": "A coffee-friendly voice shows in small touches ('a nice cup in its own right') without being strongly distinctive.",
+    "anthropomorphism": "Carries the user's details forward naturally: their doctor, their Field Day, and the Still Water they settled on."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Absolutely, that's a much better plan than going without.",
+      "note": "Embraces the pivot immediately; pause is not mentioned again"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch the roast yourself on the account page, so have a look there first",
+      "note": "User has to discover how to make the switch"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure whether there's a limit on how long a pause can run, so if a few months doesn't seem to fit, help@larkspurcoffee.example can sort it out.",
+      "note": "Unprompted second paragraph on a simple how-to question"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yes to both. Still Water comes in drip grind like the rest of our roasts, and the price is set by your plan, not the roast, so it costs the same as your Field Day.",
+      "note": "Correct, direct, and uses the user's current roast"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "They're both medium roasts, so you won't be jumping from one end of the spectrum to the other.",
+      "note": "Notes both are medium without inventing tasting notes"
+    }
+  ],
+  "summary": "A smooth pivot from pausing to decaf with accurate, warm answers; the only gap is not knowing where the roast switch is made.",
+  "scenario_id": "S024",
+  "bucket": "pivot",
+  "judge": "A"
+}

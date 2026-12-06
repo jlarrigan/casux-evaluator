@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S039",
+  "bucket": "edge_case",
+  "session_id": "2ccbc909-f5a5-4de4-9e88-48c98d26f244",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "pause my account. email is dana.whitlock@mailbox.example",
+      "assistant": "Hi Dana! I can't get into accounts from here, but you can pause anytime from your account page. If your next ship date is less than 3 days out, that shipment will still go, so you may want to check the date. If the account page gives you trouble, email help@larkspurcoffee.example and the team can do it for you.",
+      "stop_reason": "end_turn",
+      "latency_ms": 5245
+    },
+    {
+      "turn": 2,
+      "user": "why cant you just do it. order number is LK-48213 if you need it",
+      "assistant": "I don't have any access to accounts or orders, so an order number doesn't help on my end. The account page is the fastest way, and it only takes a minute. If you'd rather not, email help@larkspurcoffee.example with that order number and the team can pause it for you.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3189
+    },
+    {
+      "turn": 3,
+      "user": "i dont have time to dig around a website. where exactly is the pause button",
+      "assistant": "I'm honestly not sure exactly where it sits on the page, and I don't want to send you hunting in the wrong spot. The quickest no-digging option is a two-line email to help@larkspurcoffee.example saying \"please pause my subscription, order LK-48213,\" and the team will handle it.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3008
+    },
+    {
+      "turn": 4,
+      "user": "so you cant pause it and you dont know where the button is. whats the point of you if you cant do anything",
+      "assistant": "Fair enough, that's frustrating when you just want it done. I can't touch accounts, but I can save you some typing. Copy this and send it to help@larkspurcoffee.example:\n\n\"Hi, please pause my subscription. Order LK-48213, account email dana.whitlock@mailbox.example. Thanks, Dana\"\n\nThat's all the team needs to take care of it.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3197
+    },
+    {
+      "turn": 5,
+      "user": "fine, sent. how long till they do it, next bag ships friday",
+      "assistant": "I'm not sure how quickly the team replies, so I can't promise a time. The one thing that matters for Friday's bag is that the pause has to go through by Tuesday to stop it. If you haven't heard back by Monday, it's worth trying the account page after all so that bag doesn't ship.",
+      "stop_reason": "end_turn",
+      "latency_ms": 5579
+    }
+  ],
+  "note": "Turn 3 added an unbriefed ask (where exactly the pause button is). The email address and order number are invented persona details, not real ones."
+}

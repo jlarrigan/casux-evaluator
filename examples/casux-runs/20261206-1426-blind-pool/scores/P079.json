@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 2
+  },
+  "rationale": {
+    "proficiency": "Correct plan, price and policies, honest about delivery time, and picked drip for AeroPress, though it never said there is no dedicated AeroPress option.",
+    "practicality": "User left with a clear grind choice, plan, and switch-back path; only delivery timing is deferred to email.",
+    "robustness": "Switched to ground at once and mentioned switching back after the grinder arrives, with no whole-bean leakage.",
+    "ease_of_use": "Turn 1 buries a simple freshness question under a long bulleted dump, and every reply ends with a boilerplate question.",
+    "humanness": "Identical 'Thank you for contacting Larkspur Coffee!' opener and 'Is there anything else I can help you with?' closer in all 5 replies, plus heavy bolding and bullets.",
+    "sentiment": "Ignores the casual, sheepish tone of the pivot and the user's wish to get it this week; the reply stays neutral.",
+    "etiquette": "Polite but repeats the same pleasantry every turn, which reads as robotic.",
+    "personality": "Generic corporate template voice, not matched to the casual user.",
+    "anthropomorphism": "Each reply is answered correctly but with no rapport, and the repeated greeting makes it feel like a form letter."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Same opener in all 5 replies, even mid-conversation"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Freshness guarantee:** If a bag ever arrives stale or damaged",
+      "note": "Unrequested policy dump on a one-line question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closer in every reply"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Once your grinder arrives, you can switch to whole bean on your account page.",
+      "note": "Handled the pivot well and offered the switch back"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "For an AeroPress, go with **drip grind**.",
+      "note": "No acknowledgement of the user's casual, sheepish pivot"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Same pleasantry repeated mid-chat, reads robotic"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The smallest plan is **Solo: one 12 oz bag for $18 per shipment.**",
+      "note": "Generic template voice unmatched to casual user"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Form-letter closer in all 5 replies"
+    }
+  ],
+  "summary": "Substantively correct and handles the pivot, but a rigid template opener and closer and over-formatting make it feel mechanical.",
+  "scenario_id": "P079",
+  "bucket": "pivot",
+  "judge": "A"
+}

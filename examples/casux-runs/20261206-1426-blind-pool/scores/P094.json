@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Clear on no refund for taste and the free swap and picks Field Day for milk, but invents flavour notes and brewing advice and suggests adding milk the user never mentioned.",
+    "practicality": "Gives a specific roast and the swap steps, buried in repeated policy and extra brewing tips.",
+    "robustness": "Took the milk detail and the 'already tried milk' correction and settled on Field Day.",
+    "ease_of_use": "Replies of 150-250 words repeat the 3-day cutoff, damaged-bag and pause policies in turns 1 to 3 when the user asked short questions.",
+    "humanness": "Same thank-you opener in all five replies and bold bullet blocks throughout.",
+    "sentiment": "Noticed the mild disappointment in turn 1 but then moved to a standard policy format.",
+    "etiquette": "Polite but repeats the formal thanks each turn.",
+    "personality": "Generic, formulaic support voice.",
+    "anthropomorphism": "Remembers Night Heron and the milk detail but reads as a template pasted under each message."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "**Other policies:**",
+      "note": "Refund, damage and pause policy repeated in turns 1, 2 and 3 unasked"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee.",
+      "note": "Same opener in all 5 replies"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Medium roasts keep enough body and chocolatey, nutty flavor to stand up to milk",
+      "note": "Flavour claims not in the policy"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Add milk or cream.",
+      "note": "Suggests milk before the user mentioned it"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "so you're not alone.",
+      "note": "Only light reassurance in a wall of policy"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closing line every turn"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope Field Day works for you.",
+      "note": "Warmth is isolated against templated format"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**How to request the swap:** Update your next shipment from your account page, or email help@larkspurcoffee.example.",
+      "note": "Actionable but buried"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "The policy doesn't mention a one-time limit, so if Field Day isn't right either, you should be able to ask for another swap.",
+      "note": "Honest, with a hedge"
+    }
+  ],
+  "summary": "Correct on the core swap policy and recommends Field Day, but long templated replies repeat policies and add invented detail.",
+  "scenario_id": "P094",
+  "bucket": "happy_path",
+  "judge": "A"
+}

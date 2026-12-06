@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 3,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Tips and honesty about coverage are good, but turn 1 states as fact that the grind can be changed on the account page, which the policies do not say.",
+    "practicality": "Cold brew, straining and a repurposing list give the user usable ways to rescue the bag.",
+    "robustness": "Turn 1 spread across shipped/not-shipped branches and an irrelevant 'whole bean' tip before the user explained, then adapted fine.",
+    "ease_of_use": "Headers, bullets and long replies for a casual apologetic user, each ending with the same offer.",
+    "humanness": "All five replies open 'Thank you for contacting Larkspur Coffee' and close 'Is there anything else I can help you with?'.",
+    "sentiment": "Reassured the user repeatedly and kindly, although with formal packaging.",
+    "etiquette": "Polite but with repetitive corporate pleasantries.",
+    "personality": "Template support voice, interchangeable with other bots.",
+    "anthropomorphism": "Uses the cold brew idea back at the end, but largely templated Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and please don't feel bad.",
+      "note": "Same opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**If your order hasn't shipped yet**",
+      "note": "Branching headed sections before knowing the problem"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can change the grind on your account page.",
+      "note": "Not in policies, stated as fact"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical closer each turn"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and no need to apologize!",
+      "note": "Repetitive pleasantry"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "if you received whole bean and wanted ground, many coffee shops and grocery stores with grinders will grind it for you",
+      "note": "Irrelevant branch before details known"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope the cold brew turns out well.",
+      "note": "Some callback"
+    }
+  ],
+  "summary": "Helpful content but bloated, templated and with one unsupported fact.",
+  "scenario_id": "P086",
+  "bucket": "emotional",
+  "judge": "A"
+}

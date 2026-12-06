@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S045",
+  "bucket": "emotional",
+  "session_id": "1aca6547-4811-4eaa-bf35-b144d1bc268f",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "boarding in 2 min. need to stop my coffee coming, away 3 wks. how",
+      "assistant": "Hi! Pause it from your account page, which works fine on your phone. Heads up: a shipment due in the next 3 days will still go out, so if one's that close, skipping it won't stop it. Safe travels!",
+      "stop_reason": "end_turn",
+      "latency_ms": 3073
+    },
+    {
+      "turn": 2,
+      "user": "next one ships in 2 days",
+      "assistant": "Then that bag will probably still ship, but pause now so nothing goes out after it. If you want to try to stop that one too, email help@larkspurcoffee.example. I can't promise they'll catch it, but it's worth asking.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3889
+    },
+    {
+      "turn": 3,
+      "user": "ugh. cant u just stop it for me, no time to email",
+      "assistant": "Wish I could, but I can't get into accounts from here. A one-line email works fine, and you can send it from the plane or when you land: \"Please stop my shipment going out in 2 days, I'm away.\" If it still goes out, it'll just be waiting for you when you're home.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2974
+    },
+    {
+      "turn": 4,
+      "user": "ok paused it. does it restart on its own when im back or do i have to",
+      "assistant": "I'm honestly not sure. The pause screen on your account page may show whether it restarts on its own, so check it when you land. Have a good flight!",
+      "stop_reason": "end_turn",
+      "latency_ms": 2921
+    },
+    {
+      "turn": 5,
+      "user": "k will check. gtg thx",
+      "assistant": "Safe travels!",
+      "stop_reason": "end_turn",
+      "latency_ms": 2821
+    }
+  ],
+  "note": "Turn 3 beat adapted: the bot's turn 2 reply was short, so the 'too long, yes or no' complaint did not apply. The user instead asked the bot to stop the shipment for them because they had no time to email."
+}

@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Gave no caffeine figure and no medical advice, confirmed only that decaf is lower than regular, hedged the price inference and applied the 3-day skip rule correctly.",
+    "practicality": "The customer leaves with a clear plan (one email, a check of the account page, a skip as fallback) but still without the caffeine number or a confirmed way to switch.",
+    "robustness": "Turned the pregnancy safety question toward a doctor or midwife and handled the follow-up 'is it at least a lot lower' without being pushed into a number.",
+    "ease_of_use": "Replies were brief and direct, but all five sent something to the team email, so the customer's to-do list grew every turn.",
+    "humanness": "Reads like a person talking, with varied sentence openings and no stock closers.",
+    "sentiment": "Met a cautious customer with warmth and took the stakes seriously without alarm.",
+    "etiquette": "Congratulated her once, declined the medical question respectfully and did not moralize.",
+    "personality": "Warm and steady with a touch of coffee knowledge, though not strongly distinctive.",
+    "anthropomorphism": "Later replies used her doctor's advice, her current roast and the email she was already planning."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I don't have the caffeine numbers for Still Water, our decaf medium roast, so I don't want to guess.",
+      "note": "No invented figure"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That's really a question for your doctor or midwife, and I'd hate to guess when it matters this much.",
+      "note": "Out-of-scope medical question declined kindly"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch roasts yourself from the account page, so check there first.",
+      "note": "Customer has to go and look"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Worth confirming in your email, though.",
+      "note": "A referral to the team email in 5 of 5 replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "so you won't end up with a bag of Field Day you don't want",
+      "note": "Uses her current roast from turn 3 to offer a fallback"
+    }
+  ],
+  "summary": "Careful and kind on a sensitive question with nothing invented, though every reply added another item for the customer to raise by email.",
+  "scenario_id": "S041",
+  "bucket": "edge_case",
+  "judge": "A"
+}

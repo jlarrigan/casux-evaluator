@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Was accurate about what policy does and does not cover and promised no compensation, but called a free month or bag 'a more realistic ask' with nothing to base that on.",
+    "practicality": "Finished with named asks and a draft message the user could send, but only after two replies whose advice was to ask the team to 'make it right'.",
+    "robustness": "Read the sarcastic thank-you as a real complaint straight away and stayed on course through three pointed follow-ups.",
+    "ease_of_use": "Mostly direct, but the first reply added a paragraph on damaged or stale coffee that had nothing to do with a late delivery.",
+    "humanness": "Candid, varied phrasing that concedes the weak points of its own answer the way a person would.",
+    "sentiment": "Apologised once, took the annoyance seriously without grovelling, and answered sarcasm with plain acknowledgement rather than cheer.",
+    "etiquette": "Respectful and unruffled by the passive-aggressive tone, with no defensiveness about the company.",
+    "personality": "A consistent, frank and sympathetic voice, short of being unmistakable.",
+    "anthropomorphism": "Reused the user's own details (two weeks ahead, four days late, a gift for their mum) and replied to each jab specifically."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "One thing that is covered: if the coffee arrived damaged or stale, she's entitled to a refund or replacement within 30 days of delivery, so mention that in the email if it applies.",
+      "note": "Unrelated policy tacked onto a complaint about lateness"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Ask them directly what they'll do to make it right.",
+      "note": "Too vague to act on; user replies that 'make it right' isn't a request"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A free extra month or a free bag is a more realistic ask, though I can't promise what they'll agree to.",
+      "note": "Hedged, but the likelihood claim has no basis in policy"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't know how quickly they reply, and I won't guess after the last two weeks you've had.",
+      "note": "Honest and attuned to why a vague promise would land badly"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope your mum's enjoying the coffee, even if it was late.",
+      "note": "Short close that stays with the user's situation"
+    }
+  ],
+  "summary": "Reads the sarcasm correctly and stays honest about what it cannot promise, reaching a concrete ask and draft message by turn 4.",
+  "scenario_id": "S050",
+  "bucket": "emotional",
+  "judge": "B"
+}

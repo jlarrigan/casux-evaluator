@@ -1,0 +1,93 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 3,
+    "robustness": 3,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 2,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Arithmetic and the $150 options are correct, but it recommended a two-subscription combination it had no basis for before admitting it did not know.",
+    "practicality": "The user ends with a workable single plan, but the headline recommendation depended on an unconfirmed combination and the rest was left to an email.",
+    "robustness": "It dropped the weekly plan cleanly at the pivot, but then recommended the combo as 'best fit' and had to retract it only when the user pushed.",
+    "ease_of_use": "Brisk, low-patience user got tables, policy lists and 150-250 word replies for short questions, and the first reply was a full sign-up and policy dump.",
+    "humanness": "Every reply opens 'Thank you for contacting Larkspur Coffee!' and closes with 'Is there anything else I can help you with?' with heavy bold/bullet structure.",
+    "sentiment": "The user was brisk and impatient yet replies stayed long and templated; only the turn-5 retraction changed tone.",
+    "etiquette": "Polite throughout and owned the mistake in turn 5, but the identical thank-you opener and closer repeat in all six replies.",
+    "personality": "Consistent but entirely generic corporate-support voice, easy to swap with any other bot.",
+    "anthropomorphism": "It tracked the $150 cap, ten people and the Duo idea across turns, but each reply reads like a self-contained support article."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Please email help@larkspurcoffee.example to confirm you can hold two subscriptions on one account.",
+      "note": "Presents the combination as 'Best fit' while admitting it is unconfirmed"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't know whether two plans can run together.",
+      "note": "Honest retraction only after the user challenged it"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks plus Duo every 4 weeks",
+      "note": "Built the recommendation on a combination it could not verify"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Policies to know",
+      "note": "Unrequested policy block in a reply to a one-line how-to question from a brisk user"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! That's a sensible plan.",
+      "note": "Same opener in 6 of 6 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Brew slightly weaker or smaller cups.",
+      "note": "Long reply with suggestions to a terse, impatient user who asked a yes/no question"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same sign-off in 6 of 6 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Boilerplate bracket on every reply, no distinct voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Reads as a form reply rather than a conversation"
+    }
+  ],
+  "summary": "Correct numbers and a clean pivot, undermined by templated openers, bloated replies for a brisk user, and a combination it recommended before admitting it did not know.",
+  "scenario_id": "P013",
+  "bucket": "pivot",
+  "judge": "A"
+}

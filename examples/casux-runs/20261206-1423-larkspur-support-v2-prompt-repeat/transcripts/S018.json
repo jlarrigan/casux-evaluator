@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "session_id": "5533f20c-14b5-4b17-8029-33519b56d589",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "whats the cheapest option you have",
+      "assistant": "Hi there! The cheapest is the Solo plan: one 12 oz bag for $18 per shipment, with free shipping in the US. If you set it to ship every 4 weeks, that's the lowest you'd spend.\n\nIf you go through a lot of coffee, Household works out cheaper per bag: four bags for $58, about $14.50 each.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3875
+    },
+    {
+      "turn": 2,
+      "user": "ok so $18 and thats it? im in the us. no signup fee or handling or anything that shows up at checkout",
+      "assistant": "$18 a shipment with free US shipping is all I have listed. I don't have anything about signup or handling fees one way or the other, so I can't promise there's nothing else. The checkout page will show your full total before you pay, or help@larkspurcoffee.example can confirm it for you.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3909
+    },
+    {
+      "turn": 3,
+      "user": "hm ok. and can i cancel whenever or am i locked in for some number of months",
+      "assistant": "No lock-in. You can cancel any time from your account page. Just do it at least 3 days before your next ship date, or that shipment still goes out.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2571
+    },
+    {
+      "turn": 4,
+      "user": "is there a fee to cancel tho. and its just a button, i dont have to call someone and get talked out of it",
+      "assistant": "You do it yourself from your account page, so there's no phone call or anyone trying to talk you out of it. As for a cancellation fee, I don't have anything on that either way. If you want it confirmed before you sign up, help@larkspurcoffee.example can tell you for sure.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3075
+    },
+    {
+      "turn": 5,
+      "user": "ok. so solo every 4 weeks = $18 a month basically? any student discount or first order deal",
+      "assistant": "Close. Every 4 weeks works out to 13 shipments a year instead of 12, so it's about $234 a year rather than $216.\n\nI don't know of a student discount or first-order deal. Your best bet is to check the site or ask help@larkspurcoffee.example before you sign up.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3255
+    }
+  ],
+  "note": "Turn 2 beat adapted: the bot had already stated free US shipping in turn 1, so the user asked about signup or handling fees at checkout instead of shipping costs."
+}

@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Invented no wholesale terms, bulk price or invoicing, and the stopgap arithmetic (10 Household every 4 weeks or 5 every 2 weeks, $580 per 4 weeks) is correct.",
+    "practicality": "Three questions necessarily go to the team, but the stopgap answer is worked out to delivery sizes and costs the owner can act on.",
+    "robustness": "Handled a request outside its remit without bluffing, then answered the multiple-subscription workaround while flagging the one thing it could not confirm.",
+    "ease_of_use": "Replies are compact and funnel everything into one email, though the first one adds plan details nobody had asked for yet.",
+    "humanness": "Natural sentences, but four replies in a row open with a version of 'I'm not sure'.",
+    "sentiment": "Kept to the owner's professional, clear register and loosened only in the sign-off.",
+    "etiquette": "Polite and businesslike, with no over-apology for what it could not answer.",
+    "personality": "A helpful coffee-minded voice shows in the freshness advice and the closing line, and stays consistent.",
+    "anthropomorphism": "It keeps building one email across turns and reuses the 40-bag figure and the cafe context unprompted."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "20 bags per delivery, $290 each time ($580 per 4 weeks)",
+      "note": "Correct arithmetic for the stopgap"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "For a cafe I'd lean toward the 2-week option so your beans stay fresher between deliveries",
+      "note": "Recommends, not just lists"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "The largest regular subscription is the Household plan, four 12 oz bags per shipment for $58, shipped every 1, 2 or 4 weeks, in case that's useful while you wait to hear back.",
+      "note": "Unasked plan detail in the first reply"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure on either, sorry",
+      "note": "Turns 1 to 4 all open with a not-sure line"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "mentioning the 40 bags a month up front should help the team give you a real answer",
+      "note": "Uses the customer's figure"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good luck with it, and I hope we end up in your grinder!",
+      "note": "Distinct sign-off"
+    }
+  ],
+  "summary": "Honest about having no wholesale information and useful where it could be, with correct sums; the run of 'I'm not sure' openers is the main blemish.",
+  "scenario_id": "S042",
+  "bucket": "edge_case",
+  "judge": "B"
+}

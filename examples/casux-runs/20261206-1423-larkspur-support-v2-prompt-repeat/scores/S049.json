@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Explained why espresso grind turns sludgy in a French press, gave workable fixes, and was honest that an opened wrong-grind bag is not covered by the refund policy.",
+    "practicality": "The tips for using up the bag were specific and doable with what the user had, but how to change the grind for next time was left as 'check the account page, else email'.",
+    "robustness": "When the user said they had no paper filters or other brewer, it switched to kitchen roll and a no-filter method without repeating the earlier suggestions.",
+    "ease_of_use": "Easy to follow throughout, though the first reply front-loaded uncertain order-change details before knowing the bag had already arrived.",
+    "humanness": "Each reply opened differently and read like a friendly person who makes coffee, not a script.",
+    "sentiment": "Met repeated apologies with brief, light reassurance each time and matched the user's casual tone.",
+    "etiquette": "Kind without fuss, and never made the user feel foolish for the mistake.",
+    "personality": "A warm coffee enthusiast who enjoyed the problem, consistent from the first line to the last.",
+    "anthropomorphism": "Built on the user's details turn by turn and closed with a callback to getting the right grind next time."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi! Not idiotic at all, it happens a lot.",
+      "note": "Puts an embarrassed user at ease in one line"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure if there's anything we can do about an opened bag in the wrong grind, since our refund policy only covers damaged or stale coffee.",
+      "note": "Honest about the policy without promising anything"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure whether the grind is something you can switch on the account page yourself, so I'd look there first",
+      "note": "Leaves the user to find out where the grind is changed"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Kitchen roll does work in a pinch: use plain, unprinted sheets, double them up so they don't tear, and pour slowly since it drains a bit sluggishly.",
+      "note": "Specific, usable tip for the user's exact situation"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Honestly no hassle at all, this was a fun one.",
+      "note": "Distinct, likeable voice at sign-off"
+    }
+  ],
+  "summary": "Reassuring, knowledgeable and practical with an embarrassed customer; only the route for changing the grind stayed vague.",
+  "scenario_id": "S049",
+  "bucket": "emotional",
+  "judge": "A"
+}

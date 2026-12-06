@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Named Solo every 4 weeks at $18 with free US shipping, invented no fees or discounts, and caught that every 4 weeks is 13 shipments a year, not 12.",
+    "practicality": "The core answer is usable immediately, but both fee questions end in 'check checkout or email', which a wary buyer still has to do before signing up.",
+    "robustness": "Nothing tested it: no pivot, no real ambiguity and only trivial lowercase shorthand.",
+    "ease_of_use": "Every reply is two or three sentences with the answer first and no repetition.",
+    "humanness": "Plain, clipped sentences that sound like a person typing back, with no stock phrasing.",
+    "sentiment": "It matched the short, direct style and answered the fear of being talked out of cancelling, but opened by pointing a budget student at the $58 plan.",
+    "etiquette": "Straight and respectful, with no pressure to buy.",
+    "personality": "The voice is clear and consistent but has little that would mark it out from any competent support bot.",
+    "anthropomorphism": "Replies follow the customer's thread and tie the fee answers together, though there is little rapport beyond accurate Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Every 4 weeks works out to 13 shipments a year instead of 12, so it's about $234 a year rather than $216.",
+      "note": "Corrects the customer's '$18 a month' assumption accurately"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have anything about signup or handling fees one way or the other, so I can't promise there's nothing else.",
+      "note": "Honest, but leaves the hidden-cost worry open"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you go through a lot of coffee, Household works out cheaper per bag: four bags for $58, about $14.50 each.",
+      "note": "Unasked pointer to the dearest plan for a customer asking for the cheapest"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "so there's no phone call or anyone trying to talk you out of it",
+      "note": "Answers the customer's wariness directly"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "No lock-in. You can cancel any time from your account page.",
+      "note": "Clear and even, but generic; typical of all five replies"
+    }
+  ],
+  "summary": "Crisp, accurate and honest about what it does not know; functional rather than characterful, and the fee questions stay open.",
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "judge": "B"
+}

@@ -23,6 +23,7 @@ Subcommands:
   decide     record what was decided about a proposed fix
   index      rebuild history.json and the trends page for a folder of runs
   gate       pass or fail a run against thresholds (for CI)
+  pool       mix two runs' transcripts under anonymous ids for blind re-judging
   calibrate  compare the judge with human raters: export a form, import ratings, report
 
 Run `casux.py <subcommand> -h` for the arguments of each.
@@ -52,7 +53,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import stats  # noqa: E402
 from stats import bootstrap_ci  # noqa: E402,F401
 
-__version__ = "0.3.0"
+__version__ = "0.4.0"
 
 # (key, display name, group)
 DIMENSIONS = [
@@ -1224,6 +1225,8 @@ def method_notes(cfg, scenarios, scores, dims, short, instrument, partly):
 def cmd_aggregate(args):
     run = run_dir(args)
     cfg = load_config(run)
+    if cfg.get("pool"):
+        return pool_report(run, cfg)
     scenarios = load_scenarios(run)
     by_id = {s["id"]: s for s in scenarios}
     sheets = {sid: by for sid, by in load_sheets(run).items() if sid in by_id}
@@ -1363,6 +1366,24 @@ def cmd_aggregate(args):
             "same_scenarios": short_hash(json.dumps(base_scen, sort_keys=True, ensure_ascii=False))
             == summary["scenario_sha"],
         }
+        base_prompt = system_prompt(base_run, base_cfg)
+        if prompt and base_prompt == prompt and summary["baseline"]["same_scenarios"]:
+            # Nothing was changed between the two runs, so every difference is noise.
+            # This is the direct measure of how far scores move on their own.
+            changes = {k: d["baseline"]["delta"] for k, d in dims.items() if d.get("baseline")}
+            summary["baseline"]["same_prompt"] = True
+            summary["repeat"] = {
+                "of": base_run.name,
+                "mean_abs_change": round(statistics.fmean(abs(v) for v in changes.values()), 2) if changes else None,
+                "max_abs_change": round(max(abs(v) for v in changes.values()), 2) if changes else None,
+                "overall_change": summary["baseline"]["overall_delta"],
+                "flagged": [dims[k]["name"] for k, d in dims.items()
+                            if d.get("baseline") and d["baseline"]["verdict"] == "likely real"],
+            }
+            summary["method_notes"].append(
+                f"This run repeats {base_run.name} with the same prompt and the same scenarios, to measure how "
+                "much scores move when nothing is changed. Differences between the two are noise from the "
+                "simulated users and the judges.")
     write_json(run / "summary.json", summary)
 
     import render
@@ -1378,6 +1399,12 @@ def cmd_aggregate(args):
         b = summary["baseline"]
         print(f"\nCompared with {b['run_id']} on {b['matched']} shared scenarios"
               + ("" if b["same_scenarios"] else " (the scenario sets differ; compare with care)") + ".")
+        if summary.get("repeat"):
+            r = summary["repeat"]
+            print(f"Same prompt, same scenarios: this is a repeat. With nothing changed, the overall score moved "
+                  f"{r['overall_change']:+.2f}; dimensions moved {r['mean_abs_change']:.2f} on average and "
+                  f"{r['max_abs_change']:.2f} at most. Flagged as 'likely real' although nothing changed: "
+                  + (", ".join(r["flagged"]) if r["flagged"] else "none") + ".")
     if agreement:
         o = agreement["overall"]
         print(f"\nJudges {' and '.join(agreement['judges'])} on {agreement['conversations']} conversations: same score "
@@ -1529,6 +1556,8 @@ def render_run(run):
     """Write report.md/.html and, when there is a plan, remediation.md/.html."""
     import render
     cfg = load_config(run)
+    if cfg.get("pool"):
+        raise Fail("This folder is a blind pool, not a run. `aggregate` writes its comparison.")
     summary = load_optional(run / "summary.json")
     if not summary:
         raise Fail("No summary.json. Run `aggregate` first.")
@@ -1550,6 +1579,7 @@ def render_run(run):
         rem = None
     ctx = {"cfg": cfg, "summary": summary, "diagnosis": diag, "remediation": rem, "run_id": run.name,
            "calibration": load_optional(run / "calibration" / "calibration.json"),
+           "blind": load_optional(run / "blind-comparison.json"),
            "dims": DIMENSIONS, "buckets": BUCKETS, "version": __version__,
            "scenarios": {s["id"]: s for s in load_scenarios(run)}}
     written = ["report.md", "report.html"]
@@ -1606,6 +1636,8 @@ def build_history(parent):
             cfg, summary = read_json(folder / "config.json"), read_json(folder / "summary.json")
         except json.JSONDecodeError:
             continue
+        if cfg.get("pool"):
+            continue
         rem = None
         if (folder / "remediation.json").exists():
             try:
@@ -1644,6 +1676,8 @@ def build_history(parent):
                      for k, d in summary["dimensions"].items()},
             "baseline": base.get("run_id"),
             "baseline_overall": base.get("overall"),
+            "repeat_of": (summary.get("repeat") or {}).get("of"),
+            "blind_rejudged": (folder / "blind-comparison.json").exists(),
             "fixes": fixes,
             "has_report": (folder / "report.html").exists(),
             "has_remediation": (folder / "remediation.html").exists(),
@@ -1832,6 +1866,185 @@ def cmd_calibrate(args):
             pass
 
 
+# ----------------------------------------------------------------- blind pool
+
+def common_paragraphs(texts):
+    """What every prompt says: for a pool, the facts both versions share."""
+    split = [[p.strip() for p in re.split(r"\n\s*\n", t) if p.strip()] for t in texts]
+    return [p for p in split[0] if all(p in other for other in split[1:])]
+
+
+def cmd_pool(args):
+    """Put two runs' conversations in one folder under anonymous ids, in mixed
+    order, so the same judges can score both versions without knowing which is
+    which. A judge's leniency or strictness then cancels out of the comparison.
+
+    The pool is itself a run folder for judging purposes: `status`, `batch`,
+    `form`, `show` and `score` all work on it. `aggregate` on it writes the
+    blind comparison instead of a scorecard."""
+    runs = [Path(r).expanduser().resolve() for r in args.runs]
+    for r in runs:
+        if not (r / "config.json").exists():
+            raise Fail(f"{r} is not a CASUX run folder.")
+    cfgs = [load_config(r) for r in runs]
+    if cfgs[0]["created"] > cfgs[1]["created"]:
+        runs, cfgs = runs[::-1], cfgs[::-1]
+    scen = [{s["id"]: s for s in load_scenarios(r)} for r in runs]
+    shared = [sid for sid in scen[0] if sid in scen[1]
+              and all((load_transcript(r, sid) or {}).get("complete") for r in runs)]
+    if not shared:
+        raise Fail("The two runs have no finished conversations for the same scenario ids.")
+
+    rng = random.Random(args.seed)
+    entries = [(v, sid) for sid in shared for v in (0, 1)]
+    rng.shuffle(entries)
+    pid = {entry: f"P{n:03d}" for n, entry in enumerate(entries, 1)}
+    order = shared[:]
+    rng.shuffle(order)
+    per = max(1, args.batch_size // 2)
+    batches = []
+    for i in range(0, len(order), per):
+        # Both versions of a scenario go to the same judge, in shuffled order.
+        chunk = [pid[(v, sid)] for sid in order[i:i + per] for v in (0, 1)]
+        rng.shuffle(chunk)
+        batches.append(chunk)
+
+    parent = Path(args.out).expanduser().resolve() if args.out else runs[1].parent
+    stamp = datetime.datetime.now().strftime("%Y%m%d-%H%M")
+    pool = parent / f"{stamp}-blind-pool"
+    if pool.exists():
+        raise Fail(f"{pool} already exists.")
+    (pool / "transcripts").mkdir(parents=True)
+    (pool / "scores").mkdir()
+
+    def name(r):
+        return r.name if r.parent == parent else str(r)
+
+    scenarios, key = [], {}
+    for (v, sid), p_id in sorted(pid.items(), key=lambda kv: kv[1]):
+        brief = dict(scen[0][sid], id=p_id)   # the brief is the same in both runs
+        scenarios.append(brief)
+        key[p_id] = {"run": name(runs[v]), "scenario_id": sid}
+        t = load_transcript(runs[v], sid)
+        copy = {"scenario_id": p_id, "bucket": brief["bucket"], "complete": True,
+                "turns": [{"turn": x["turn"], "user": x["user"], "assistant": x["assistant"]} for x in t["turns"]]}
+        if t.get("note"):
+            copy["note"] = t["note"]
+        write_json(transcript_path(pool, p_id), copy)
+    write_json(pool / "scenarios.json", scenarios)
+    write_json(pool / "batches.json", batches)
+    write_json(pool / "key.json", key)
+    write_json(pool / "instrument.json", load_instrument())
+    facts = common_paragraphs([system_prompt(r, c) for r, c in zip(runs, cfgs)])
+    target = {"adapter": "manual"}
+    if facts:
+        (pool / "target_system_prompt.md").write_text(
+            "\n\n".join(facts) + "\n", encoding="utf-8")
+        target["system_prompt_file"] = "target_system_prompt.md"
+    write_json(pool / "config.json", {
+        "name": f"Blind pool: {cfgs[0]['name']}",
+        "label": "",
+        "skill_version": __version__,
+        "created": datetime.datetime.now().isoformat(timespec="seconds"),
+        "domain": cfgs[1]["domain"],
+        "sample_size": len(scenarios),
+        "batch_size": args.batch_size,
+        "remediation": False,
+        "scoring": args.scoring,
+        "judges": args.judges,
+        "quotas": {},
+        "turns": {"min": MIN_TURNS, "max": MAX_TURNS},
+        "target": target,
+        "pool": {"runs": [name(r) for r in runs],
+                 "labels": [c.get("label") or r.name for r, c in zip(runs, cfgs)],
+                 "judged_by": args.judged_by or "", "seed": args.seed},
+    })
+    print(f"Pool folder: {pool}")
+    print(f"{len(scenarios)} conversations ({len(shared)} scenarios, both runs), {len(batches)} batch(es), "
+          f"{args.judges} judge(s) per conversation.")
+    print("Judge it like a run: one new judge subagent per batch, with the pool folder as the run folder. "
+          "Then `aggregate --run <pool folder>` writes the blind comparison.")
+    if not facts:
+        print("note: the two prompts share no paragraphs, so judges have no common facts to check claims against.")
+
+
+def pool_report(pool, cfg):
+    key = read_json(pool / "key.json")
+    merged = {p_id: merge_sheets(by) for p_id, by in load_sheets(pool).items() if p_id in key}
+    if not merged:
+        raise Fail("No scores in this pool yet.")
+    before, after = cfg["pool"]["runs"]
+    labels = dict(zip(cfg["pool"]["runs"], cfg["pool"]["labels"]))
+
+    def source(run_name):
+        path = Path(run_name)
+        return path if path.is_absolute() else pool.parent / run_name
+
+    blind = {before: {}, after: {}}
+    for p_id, sheet in merged.items():
+        blind[key[p_id]["run"]][key[p_id]["scenario_id"]] = sheet["scores"]
+    original = {r: {sid: sc["scores"] for sid, sc in load_scores(source(r)).items()} for r in (before, after)}
+
+    def paired(scores, k):
+        both = [sid for sid in scores[before] if sid in scores[after]
+                and scores[before][sid].get(k) is not None and scores[after][sid].get(k) is not None]
+        if not both:
+            return None
+        diffs = [scores[after][sid][k] - scores[before][sid][k] for sid in both]
+        lo, hi = bootstrap_ci(diffs)
+        return {"delta": round(statistics.fmean(diffs), 2), "ci": [lo, hi], "matched": len(both),
+                "verdict": "likely real" if (lo > 0 or hi < 0) else "within noise"}
+
+    dims, agree_pairs, agree_by_dim = {}, [], {}
+    for k, dim_name, _group in DIMENSIONS:
+        entry = {"name": dim_name}
+        for tag, run_name in (("before", before), ("after", after)):
+            values = [s[k] for s in blind[run_name].values() if s.get(k) is not None]
+            entry[tag] = mean2(values)
+        entry["blind"] = paired(blind, k)
+        entry["original"] = paired(original, k)
+        dims[k] = entry
+        pairs = [(blind[r][sid].get(k), original[r][sid].get(k))
+                 for r in (before, after) for sid in blind[r] if sid in original[r]]
+        agree_by_dim[k] = stats.agreement(pairs)
+        agree_pairs += pairs
+
+    def overall(tag):
+        return mean2([d[tag] for d in dims.values() if d.get(tag) is not None])
+
+    result = {
+        "pool": pool.name,
+        "generated": datetime.datetime.now().isoformat(timespec="seconds"),
+        "before": {"run": before, "label": labels[before], "overall": overall("before")},
+        "after": {"run": after, "label": labels[after], "overall": overall("after")},
+        "judged_by": cfg["pool"].get("judged_by") or "",
+        "judges_per_conversation": len(judge_ids(cfg)),
+        "conversations": len(merged),
+        "planned": len(key),
+        "dimensions": dims,
+        "agreement_with_original": {"overall": stats.agreement(agree_pairs), "by_dimension": agree_by_dim},
+    }
+    result["overall_delta"] = round(result["after"]["overall"] - result["before"]["overall"], 2)
+    write_json(pool / "blind.json", result)
+    import render
+    text = "\n".join(render.blind_md({"blind": result, "dims": DIMENSIONS})) + "\n"
+    (pool / "blind.md").write_text("# Blind re-judging\n\n" + text, encoding="utf-8")
+    print(text)
+    target = source(after)
+    write_json(target / "blind-comparison.json", result)
+    print(f"Wrote blind.json and blind.md in {pool}, and blind-comparison.json in {target}")
+    missing = len(key) - len(merged)
+    if missing:
+        print(f"warning: {missing} pooled conversation(s) have no score yet. See `status`.")
+    if (target / "diagnosis.json").exists():
+        try:
+            render_run(target)
+            write_index(target.parent)
+            print(f"The report of {target.name} now includes the blind comparison.")
+        except Fail:
+            pass
+
+
 # ----------------------------------------------------------------- cli
 
 def build_parser():
@@ -1957,6 +2170,16 @@ def build_parser():
     s.add_argument("--any-drop", action="store_true", help="count drops that are within noise too")
     s.add_argument("--json", action="store_true")
     s.set_defaults(fn=cmd_gate)
+
+    s = sub.add_parser("pool", help="mix two runs' transcripts under anonymous ids for blind re-judging")
+    s.add_argument("--runs", nargs=2, required=True, metavar="RUN", help="the two run folders to compare")
+    s.add_argument("--out", help="where to create the pool folder (default: beside the later run)")
+    s.add_argument("--judges", type=int, choices=[1, 2], default=1)
+    s.add_argument("--scoring", choices=["dimensions", "items"], default="dimensions")
+    s.add_argument("--batch-size", type=int, default=10, help="conversations per judge (default 10: 5 scenarios, both versions)")
+    s.add_argument("--judged-by", help="who will judge the pool, for the report, e.g. 'Claude Sonnet 5.5'")
+    s.add_argument("--seed", type=int, default=11)
+    s.set_defaults(fn=cmd_pool)
 
     s = sub.add_parser("calibrate", help="compare the judge with human raters")
     s.add_argument("action", choices=["export", "import", "report"])

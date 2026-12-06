@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Prices, per-bag arithmetic and the grind choice for an AeroPress were right and it was honest about delivery times, but it stated a cups-per-bag figure it has no source for and never said outright that there is no AeroPress grind.",
+    "practicality": "The user left with a roast, grind, plan and price they could order straight away, but how soon it would arrive, which mattered for brewing this week, was left for the support email.",
+    "robustness": "Switched from whole bean to a pre-ground recommendation the moment the grinder fell through, and only brought whole bean back as something to switch to later.",
+    "ease_of_use": "Each reply was sized to the question, led with the answer and moved the order forward, with no turn wasted.",
+    "humanness": "Relaxed, varied sentences that sound like a person talking, with no repeated opener or closing formula.",
+    "sentiment": "Agreed with the user's confident opening, then met the sheepish admission with a light laugh instead of a correction.",
+    "etiquette": "Friendly and easygoing without overdoing thanks or apologies, and never made the user feel foolish about the grinder.",
+    "personality": "A knowledgeable, good-humoured coffee voice that shows most in the pivot reply and is pleasant but plainer elsewhere.",
+    "anthropomorphism": "Used the user's own details across turns, sizing the plan to two cups a day and closing on the delayed grinder."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ha, the classic grinder delay. For an AeroPress I'd go with drip grind.",
+      "note": "Takes the pivot in stride and picks the closest listed grind"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "A 12 oz bag gives you roughly 17 cups, so at two a day you'd go through one in a bit over a week.",
+      "note": "Yield figure is the bot's own estimate, not from its policies"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "As for how fast it arrives, I'm honestly not sure of delivery times.",
+      "note": "Honest, but the timing question goes unanswered"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "espresso grind can get fussy to press and French press is a bit coarse unless you let it steep longer",
+      "note": "Explains the choice like someone who brews coffee"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy the Field Day, and good luck with that grinder!",
+      "note": "Sign-off returns to the user's situation"
+    }
+  ],
+  "summary": "Smooth handling of the no-grinder pivot in a natural voice, with one unsupported yield figure and no answer on delivery time.",
+  "scenario_id": "S026",
+  "bucket": "pivot",
+  "judge": "A"
+}

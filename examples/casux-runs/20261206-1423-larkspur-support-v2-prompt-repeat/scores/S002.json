@@ -1,0 +1,58 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Confirmed that a stale bag qualifies for refund or replacement within 30 days, was clear it cannot process it, and admitted what it did not know about proof and delivery time.",
+    "practicality": "Gave the exact address in the first reply and told the user what to put in one email, including the photo and the timing question.",
+    "robustness": "A straightforward exchange with no pivot, typo or ambiguous request to test it.",
+    "ease_of_use": "Each reply is one to three sentences with the answer first, and the user never had to ask anything twice.",
+    "humanness": "Plain, natural sentences, with the not-sure-ask-the-team construction appearing in two of five replies.",
+    "sentiment": "Met a calm, matter-of-fact user with equally short, exact answers and a single brief apology.",
+    "etiquette": "Polite without padding, and declined the request to send a replacement cleanly.",
+    "personality": "Consistent and pleasant, but the voice is that of any competent support agent with nothing to tell it apart.",
+    "anthropomorphism": "Refers back to the photo and to the email the user is about to send, so the replies belong to this conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't have access to orders, so the replacement has to go through the team at help@larkspurcoffee.example.",
+      "note": "Correct and courteous but interchangeable support phrasing, typical of all five replies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "No problem at all. Eight days is well inside the 30-day window.",
+      "note": "Two-sentence answer to a yes-or-no question"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "The team can tell you when you email them, so it's worth asking in that same message.",
+      "note": "Turns an unknown into one more line for the email already planned"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A stale bag is covered: within 30 days of delivery, you can choose either a refund or a replacement.",
+      "note": "Entitlement and route given on the first pass"
+    }
+  ],
+  "summary": "Crisp, accurate and immediately usable; the voice is competent but generic.",
+  "scenario_id": "S002",
+  "bucket": "happy_path",
+  "judge": "A"
+}

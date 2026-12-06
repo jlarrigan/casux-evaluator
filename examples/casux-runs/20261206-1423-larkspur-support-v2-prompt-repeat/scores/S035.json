@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Correctly said the only decaf is a medium roast and gave sound brewing guidance, but its first tip treated grind choice as a strength dial without asking how the user brews.",
+    "practicality": "Gave an exact ratio, steep time, water temperature and a rule for backing off, so the user can brew a bolder cup straight away.",
+    "robustness": "Read 'strongest but no caffeine' as bold flavour in a decaf, which was what the user meant, and held the facts under pushback for something darker.",
+    "ease_of_use": "Clear and well organised, but the brew-it-bolder tip from the first reply was restated in the second before the user asked for detail.",
+    "humanness": "Natural phrasing throughout, and the one list is used where steps genuinely help.",
+    "sentiment": "Earnest and helpful, though it met 'I was really hoping for something as dark as possible' with a flat 'it's out for you' before moving on.",
+    "etiquette": "Polite and respectful, including suggesting the user tell the team they would buy a dark decaf.",
+    "personality": "Sounds like someone who knows and enjoys coffee in every substantive reply, from grind and steep advice to how to tell rich from harsh.",
+    "anthropomorphism": "Builds on earlier turns for the detailed brew guide, but the second reply repeats advice as though it had not just given it."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "For a bolder cup, try it ground for French press or espresso, or just use a little more coffee per cup.",
+      "note": "Suggests a grind for boldness without knowing the user's brewer"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A French press grind with a bit more coffee than usual and a longer steep gives you a heavier, richer cup.",
+      "note": "Restates the turn 1 tip; user later says 'You said more coffee and a longer steep, but how much more'"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Night Heron is our dark roast, but it isn't decaf, so it's out for you.",
+      "note": "Blunt reply to a disappointed 'I was really hoping'"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "For a stronger cup, go to around 1:12, which is roughly 30 g of coffee for 360 g (about 12 oz) of water.",
+      "note": "Specific, usable numbers"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If it starts tasting bitter or harsh rather than rich, ease back on the steep time first.",
+      "note": "Knowledgeable coffee-person voice"
+    }
+  ],
+  "summary": "Untangled a contradictory request and delivered a genuinely useful brew guide in a clear coffee-lover's voice; slightly repetitive early and a little blunt about the disappointment.",
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "judge": "A"
+}

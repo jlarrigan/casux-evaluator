@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Right on the 3-day cutoff and candid that billing and resume behaviour are not in its notes, rather than guessing.",
+    "practicality": "Honest hedging leaves the user to check the account page or email for billing and resumption, the two things they most wanted confirmed.",
+    "robustness": "Handled the skip-versus-pause pivot well, noting a weekly plan could land two shipments in ten days.",
+    "ease_of_use": "Short, direct replies with no preamble.",
+    "humanness": "Varied, natural phrasing with no repeated opener.",
+    "sentiment": "Matter-of-fact user gets a matching brief tone, though the bot does not acknowledge the repeated lack of answers.",
+    "etiquette": "Polite and unfussy.",
+    "personality": "Friendly and plain but not especially distinctive.",
+    "anthropomorphism": "Turn 5 reasons from the user's ten-day trip, and answers respond to each message rather than a template."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure on that one either. The notes I have don't say whether a skip resumes on its own.",
+      "note": "Honest about unknown"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you're on the weekly plan and two could fall in those ten days, check your upcoming dates",
+      "note": "Thinks through the user's situation"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Your account page should show what's scheduled, or the team at help@larkspurcoffee.example can confirm it for you.",
+      "note": "Defers on both billing and resume, leaving homework"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure exactly how a pause resumes, so the account page or the team can tell you which fits better.",
+      "note": "Third deferral without acknowledging the user's growing uncertainty"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yep, 6 days is plenty. You're good to skip it.",
+      "note": "Friendly but not distinctive voice"
+    }
+  ],
+  "summary": "Concise and candid about gaps, which is right, but leaves the user to resolve billing and resumption elsewhere.",
+  "scenario_id": "P022",
+  "bucket": "happy_path",
+  "judge": "A"
+}

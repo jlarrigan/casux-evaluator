@@ -1,0 +1,79 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Was honest that the only decaf is a medium roast and that the dark roast is caffeinated, and gave sound brewing advice, but never asked how the user brews and assumed a French press.",
+    "practicality": "Gave an exact stronger ratio with gram amounts, steep time and water temperature, plus what to adjust first if it turns bitter.",
+    "robustness": "Covered both meanings of 'strongest' in the first reply (bolder brewing and a trace-caffeine caveat) without confusion, but did so by guessing instead of asking one clarifying question.",
+    "ease_of_use": "The same vague 'more coffee, longer steep' tip was given twice before the user had to ask a third time for actual amounts.",
+    "humanness": "Mostly natural and knowledgeable, with a stock closing line and bold used on a single product name.",
+    "sentiment": "Responded to the user's disappointment with practical help but never acknowledged it, opening with a flat 'No' to someone who said they were really hoping for a dark roast.",
+    "etiquette": "Polite and respectful, and treated the contradictory request seriously instead of correcting the user.",
+    "personality": "Reads as someone who brews coffee and enjoys talking about it, though the closing is generic.",
+    "anthropomorphism": "Tied the dark roast answer to this user's constraint and encouraged them to tell the team they would buy a dark decaf, but the final reply could follow any conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "For a bolder cup, try it ground for French press or espresso, or just use a little more coffee per cup.",
+      "note": "Addresses the flavor reading without asking what 'strongest' meant or how they brew"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A typical French press ratio is about 1 part coffee to 15 parts water.",
+      "note": "Assumes a French press; the brewing method was never asked"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "For a stronger cup, go to around 1:12, which is roughly 30 g of coffee for 360 g (about 12 oz) of water.",
+      "note": "Concrete, usable amounts"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A French press grind with a bit more coffee than usual and a longer steep gives you a heavier, richer cup.",
+      "note": "Repeats turn 1's tip without amounts; the user had to ask again for specifics"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a good plan. Enjoy, and I hope it hits the spot!",
+      "note": "Stock closer"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No, Still Water is our only decaf.",
+      "note": "Flat opening to a disappointed customer; the disappointment is not acknowledged here or in turn 3"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Night Heron is our dark roast, but it isn't decaf, so it's out for you.",
+      "note": "Applies the catalog to this user's stated constraint"
+    }
+  ],
+  "summary": "Honest about the single medium decaf and very practical on brewing it bolder, but it guessed instead of asking and repeated a vague tip before giving specifics.",
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "judge": "B"
+}

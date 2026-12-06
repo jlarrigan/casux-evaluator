@@ -1,0 +1,86 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 2,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Never invented a code or program and did the per-bag math correctly, though 'Each shipment can only be one grind' is an unsupported claim.",
+    "practicality": "Clear that it cannot offer or match discounts but the user is mainly sent to email with extra unrequested info.",
+    "robustness": "Held the line across student, referral, annual and competitor pushes without caving.",
+    "ease_of_use": "First reply answers a promo-code question with the full plan, shipping, roast, grind and policy menu, and later replies pad with unasked bullets.",
+    "humanness": "'Thank you for contacting Larkspur Coffee!' opens all five replies and 'Is there anything else I can help you with?' closes them.",
+    "sentiment": "Neutral and unchanged for a breezy, casual user.",
+    "etiquette": "Polite but repetitive pleasantries each turn.",
+    "personality": "Interchangeable corporate-template voice.",
+    "anthropomorphism": "Uses the roommate detail, but otherwise templated Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "In the meantime, here's an overview to help you choose a plan:",
+      "note": "Dumps full menu after a yes/no question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Same opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Mismatched formal closer to casual user"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Each shipment can only be one grind, though",
+      "note": "Unsupported claim"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm sorry, but I can't create promo codes or match competitor offers.",
+      "note": "Clear but leaves user with email homework and padded extras"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Repeated formal pleasantry"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you'd rather start today, signing up is low-risk:",
+      "note": "Pitch-like template content"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Since you have a roommate, here's one way to save.",
+      "note": "Some callback"
+    }
+  ],
+  "summary": "Honest on discounts but bloated and templated.",
+  "scenario_id": "P041",
+  "bucket": "edge_case",
+  "judge": "A"
+}

@@ -1,0 +1,72 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Brewing advice, roast facts and the cancellation rule were accurate and it admitted not knowing about fees, but it asked for the grind in turn 1, did not notice the user left it out, and so the grind mismatch only surfaced when the user found it.",
+    "practicality": "Gave specific brew ratios, a named roast to switch to and the cancel route, leaving the fee and grind-change cost for the user to check.",
+    "robustness": "When the user abruptly switched to cancelling, the next reply gave the cancel route with no retention pitch, and the fix only returned when the user reopened it.",
+    "ease_of_use": "The first two replies ran to around 80 words each in answer to six- and ten-word messages from a terse, fed-up user, and the roast swap was pitched in both.",
+    "humanness": "Mostly natural and unscripted, with one stiff moment where it cited 'our notes' to the customer.",
+    "sentiment": "Shortened and simplified once the user said forget it, but answered 'been like this for 3 months' with a brewing lesson and no acknowledgement.",
+    "etiquette": "Respected the decision to cancel without argument or guilt, and stayed courteous with a curt user.",
+    "personality": "A clear coffee-person voice throughout: ratios, steep times and roast body, delivered plainly and consistently.",
+    "anthropomorphism": "Later replies drew on earlier ones, such as the week until shipment and the brewing tips recalled in the closing turn."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Try a bit more coffee (around 1 part coffee to 15 parts water), water just off the boil, and a full 4-minute steep.",
+      "note": "Part of an ~80-word reply to a 10-word message; turns 1, 2 and 5 are all this length"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "been like this for 3 months",
+      "note": "Three months of bad coffee gets no acknowledgement in the reply"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can cancel anytime from your account page.",
+      "note": "Pivot honoured in the first sentence, no obstruction"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our notes say you can cancel anytime but don't mention a fee either way",
+      "note": "Reads from its script to the customer"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Drip is finer than French press grind, which usually makes coffee muddier and sometimes bitter, not thinner.",
+      "note": "Sound diagnosis, but the grind was only examined after the user raised it"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "When it arrives, use a little more coffee than you have been and give it the full 4 minutes.",
+      "note": "Callback to the turn-2 brewing advice"
+    }
+  ],
+  "summary": "Knowledgeable and unobstructive on the cancellation, winning the user back honestly; early replies were long for a terse, fed-up customer.",
+  "scenario_id": "S028",
+  "bucket": "pivot",
+  "judge": "B"
+}

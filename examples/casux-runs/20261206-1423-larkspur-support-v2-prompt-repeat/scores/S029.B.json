@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Confirmed Canada shipping, the $9 charge, the monthly addition and the $67 total correctly, then told the user the switch would save $24 when its own figures ($82 against $67) give $15.",
+    "practicality": "The user got the costs needed to plan the move and a route for the address change, but one figure they might act on is wrong and the address cutoff was left for the team to answer.",
+    "robustness": "Took the reveal that the new address is in Canada in stride and carried the cost implications forward without reverting to US assumptions.",
+    "ease_of_use": "Each reply was one to three sentences that answered exactly what was asked, which suits an efficient user.",
+    "humanness": "Short, natural sentences with no template phrasing or repeated framing.",
+    "sentiment": "Matched a busy, organised user with brisk, exact answers and no padding.",
+    "etiquette": "Polite and unfussy throughout.",
+    "personality": "Competent and consistent but neutral; these replies could have come from any well-run support bot.",
+    "anthropomorphism": "Used the five-week timeline and the user's plan in later answers, though the exchange stays a tidy question-and-answer with little sense of rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Your current setup works out to $82 over the same four weeks, so you'd save $24.",
+      "note": "Arithmetic error: $82 minus $67 is $15"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "About $18 a month, since you'll get two shipments most months. Every so often a month fits in three, and that one would be $27.",
+      "note": "Correct, and anticipates the three-shipment month"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Not a problem, we ship to Canada! Just know that Canadian shipping is $9 per shipment, where US shipping is free.",
+      "note": "Clear and correct but generic; typical of the voice in all five replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "With five weeks to go you've got plenty of room",
+      "note": "Uses the user's timeline, one of few callbacks"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The 3-day-before-ship-date rule I know of is for pausing, skipping or cancelling.",
+      "note": "Declines to stretch a rule to a case it does not cover"
+    }
+  ],
+  "summary": "Crisp and well matched to an efficient user, but the final cost comparison contains a subtraction error.",
+  "scenario_id": "S029",
+  "bucket": "pivot",
+  "judge": "B"
+}
