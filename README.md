@@ -228,6 +228,8 @@ The dimension names and the idea of what each one covers come from the published
 
 Omar, this section is for you. The skill was built from the paper's abstract and the dissertation abstract, without the items or the factor structure in hand, so it encodes our reading of CASUX and a number of guesses. Below: where to start, what to test, the assumptions we made, what we think needs refining, and the decisions that are yours.
 
+Every item below is also an issue, so there is a place to answer each one: [issues labelled `omar`](https://github.com/jlarrigan/casux-evaluator/issues?q=is%3Aissue+is%3Aopen+label%3Aomar). The full task board, including what Jordan and Claude are doing, is the [CASUX evaluator project](https://github.com/users/jlarrigan/projects/3).
+
 ### Start here (about 30 minutes)
 
 1. **See what it produces.** Clone the repository and open `examples/casux-runs/index.html`. Follow the links to each run's report and remediation plan. No setup is needed.
