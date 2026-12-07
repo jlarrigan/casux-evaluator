@@ -34,7 +34,7 @@ function headline(series, latest, runs) {
     <div class="b-top">
       <div>
         <div class="eyebrow" style="margin:0 0 4px">${esc(series.name)}</div>
-        <h2 class="b-h">${esc(latest.label || latest.run_id)}</h2>
+        <h2 class="b-h"><a href="#/run/${esc(latest.run_id)}">${esc(latest.label || latest.run_id)}</a></h2>
       </div>
       ${pill(statusOf(latest.overall))}
     </div>

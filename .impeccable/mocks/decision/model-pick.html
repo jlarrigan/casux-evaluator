@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1440px;height:900px;overflow:hidden}
+body{font-family:"Source Sans 3",system-ui,sans-serif;background:#f7f8f9;color:#1d2433;font-size:14.5px;font-variant-numeric:tabular-nums}
+.bar{height:54px;background:#0b6e75;display:flex;align-items:center;gap:30px;padding:0 40px;color:#fff}
+.brand{font-weight:700;letter-spacing:.12em}.bar a{color:#d8ecee;font-weight:600;padding:4px 0}.bar a.on{color:#fff;border-bottom:2px solid #fff}
+main{padding:26px 120px}
+.crumb{font-size:12.5px;color:#55606e;font-weight:600}
+h1{font-size:30px;font-weight:700;margin:2px 0 18px}
+.top{display:grid;grid-template-columns:420px 1fr;gap:32px}
+.card{background:#fff;border:1px solid #dde2e6;padding:18px 20px}
+.k{font-size:12.5px;font-weight:700;color:#55606e;text-transform:uppercase;letter-spacing:.06em}
+.big{font-size:60px;font-weight:700;line-height:1;margin:8px 0 4px}
+.fan{position:relative;height:56px;margin-top:10px;background:#fff}
+.fan i{position:absolute;top:0;bottom:0}
+.note{font-size:13px;color:#55606e}
+table{border-collapse:collapse;width:100%}
+th{font-size:12px;font-weight:700;color:#55606e;text-align:left;padding:0 8px 8px}
+td{padding:6px 8px;border-top:1px solid #e8ecef}
+td.n{text-align:right;font-weight:600}
+.int{position:relative;height:18px;width:360px;background:linear-gradient(90deg,transparent 74.8%,#1d2433 74.8%,#1d2433 75.2%,transparent 75.2%)}
+.int i{position:absolute;top:3px;height:12px;background:#7fbfc4}
+.int i:after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:2px;background:#0b6e75}
+.dn{color:#8a1538;font-weight:700}.ns{color:#55606e}
+.low td{background:#f6e9ee}.low td.n{color:#8a1538}
+</style></head><body>
+<header class="bar"><span class="brand">CASUX</span><a>Overview</a><a class="on">Runs</a><a>Jobs</a></header>
+<main>
+<div class="crumb">Larkspur support (harness-run) · v4 prompt</div>
+<h1>v4 prompt</h1>
+<div class="top">
+<div class="card"><div class="k">Overall score</div><div class="big">4.23</div><div class="note">95% interval 4.16 to 4.30 · −0.04 vs v3, within noise</div>
+<div class="fan"><i style="left:4%;right:4%;background:#d8ecee"></i><i style="left:20%;right:20%;background:#a9d4d8"></i><i style="left:36%;right:36%;background:#7fbfc4"></i><i style="left:49.5%;width:1%;background:#0b6e75"></i></div>
+<div class="note" style="margin-top:8px">Functional 4.25 · Social 4.22 · 50 of 50 conversations · 2 judges</div></div>
+<div class="card"><div class="k" style="margin-bottom:10px">Scorecard · each bar is the 95% interval, the line is 4.00</div>
+<table><thead><tr><th>Dimension</th><th>1 · · · · · · · · · · · · · · · 5</th><th style="text-align:right">Mean</th><th style="text-align:right">Change</th></tr></thead><tbody>
+<tr><td>Proficiency</td><td><div class="int"><i style="left:75.8%;width:7%"></i></div></td><td class="n">4.17</td><td class="n ns">+0.00</td></tr>
+<tr><td>Practicality Perception</td><td><div class="int"><i style="left:78%;width:6%"></i></div></td><td class="n">4.24</td><td class="n dn">−0.13</td></tr>
+<tr><td>Robustness</td><td><div class="int"><i style="left:86%;width:8%"></i></div></td><td class="n">4.61</td><td class="n ns">−0.03</td></tr>
+<tr class="low"><td>Ease of Use</td><td><div class="int"><i style="left:72%;width:5%"></i></div></td><td class="n">3.99</td><td class="n ns">−0.09</td></tr>
+<tr><td>Humanness</td><td><div class="int"><i style="left:75%;width:5%"></i></div></td><td class="n">4.09</td><td class="n dn">−0.19</td></tr>
+<tr><td>Sentiment</td><td><div class="int"><i style="left:73%;width:6.5%"></i></div></td><td class="n">4.06</td><td class="n ns">−0.01</td></tr>
+<tr><td>Etiquette &amp; Mannerism</td><td><div class="int"><i style="left:96.5%;width:3.5%"></i></div></td><td class="n">4.94</td><td class="n ns">−0.03</td></tr>
+<tr class="low"><td>Personality</td><td><div class="int"><i style="left:64.8%;width:6.5%"></i></div></td><td class="n">3.72</td><td class="n ns">+0.10</td></tr>
+<tr><td>Anthropomorphism</td><td><div class="int"><i style="left:79%;width:5.8%"></i></div></td><td class="n">4.27</td><td class="n" style="color:#0b6e75;font-weight:700">+0.13</td></tr>
+</tbody></table></div>
+</div></main></body></html>

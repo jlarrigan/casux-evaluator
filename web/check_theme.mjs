@@ -102,8 +102,8 @@ for (const [token, what] of [["--hand", "display hand"], ["--hand-body", "body h
     /Ink Free|Segoe Print|Segoe Script|Bradley Hand|Chalkboard|Comic Sans/.test(stack[1]));
 }
 check("the body is set in a hand", /body[^{]*\{[^}]*font-family:var\(--hand-body\)/.test(paper));
-check("both hands are requested from the font service",
-  /Caveat/.test(html) && /Patrick\+Hand/.test(html));
+check("the hand is served from the app itself, not a font service",
+  /@font-face\{font-family:"Shantell Sans"[^}]*url\("\/static\/fonts\//.test(paper) && !/fonts\.googleapis/.test(html));
 
 const palettes = (paper.match(/--page\s*:/g) || []).length;
 check("light, system-dark and forced-dark palettes are all defined", palettes === 3,

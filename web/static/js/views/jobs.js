@@ -38,12 +38,12 @@ function classify(line) {
   return "";
 }
 
-function jobRow(job, selected) {
+function jobRow(job, selected, runId) {
   const mark = { running: "●", done: "✓", failed: "✕", stopped: "■" }[job.status] || "·";
   const colour = { running: "var(--accent)", done: "var(--up)", failed: "var(--down)" }[job.status] || "var(--ink2)";
   return `<tr class="click ${selected === job.id ? "on" : ""}" data-job-id="${esc(job.id)}">
     <td style="color:${colour};width:18px">${mark}</td>
-    <td><b>${esc(job.command)}</b>${job.run_id ? `<div class="muted small">${esc(job.run_id)}</div>` : ""}</td>
+    <td><a href="${runId ? `#/run/${esc(runId)}/jobs?job=${esc(job.id)}` : `#/jobs?job=${esc(job.id)}`}"><b>${esc(job.command)}</b></a>${job.run_id ? `<div class="muted small">${esc(job.run_id)}</div>` : ""}</td>
     <td class="small">${esc(job.status)}${job.code !== null && job.code !== 0 ? ` (${job.code})` : ""}</td>
     <td class="small muted">${when(job.started)}</td>
   </tr>`;
@@ -74,15 +74,15 @@ export async function render(target, { runId }) {
     <div class="split" style="margin-top:20px">
       <div>
         <div class="row" style="justify-content:space-between;margin-bottom:8px">
-          <h3 id="title">${selected ? "Output" : "No job selected"}</h3>
+          <h2 class="as-h3" id="title">${selected ? "Output" : "No job selected"}</h2>
           <button id="stop" class="tiny" hidden>Stop</button>
         </div>
         <div class="console" id="console">${selected ? "Connecting…" : "Start a step from a run page."}</div>
       </div>
       <div>
-        <h3 style="margin-bottom:8px">History</h3>
+        <h2 class="as-h3" style="margin-bottom:8px">History</h2>
         <div class="card" style="padding:14px 16px">
-          ${jobs.length ? `<table><tbody>${jobs.map((job) => jobRow(job, selected)).join("")}</tbody></table>`
+          ${jobs.length ? `<table><tbody>${jobs.map((job) => jobRow(job, selected, runId)).join("")}</tbody></table>`
             : empty("Nothing has run yet", "Open a run and start a step.")}
         </div>
       </div>

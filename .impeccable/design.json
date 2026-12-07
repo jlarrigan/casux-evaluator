@@ -1,0 +1,773 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T20:43:47+00:00",
+  "title": "Design System: CASUX Evaluator — Games Program",
+  "extensions": {
+    "scope": "Records the Games Program theme (web/static/css/games.css) over web/static/css/app.css. The Paper and Paper (Omar's original) themes coexist as alternative skins over the same markup and are not described.",
+    "colorMeta": {
+      "program-blue": {
+        "role": "primary",
+        "displayName": "Program Blue",
+        "purpose": "Functional group; band; links, focus and selection edges (known double duty).",
+        "canonical": "#1f6aa5",
+        "oklch": "oklch(50.9% 0.118 247)",
+        "tonalRamp": [
+          "#000c1b",
+          "#032743",
+          "#11456d",
+          "#24659b",
+          "#4887bf",
+          "#78aad9",
+          "#a7cef2",
+          "#d9f2ff"
+        ]
+      },
+      "program-blue-tint": {
+        "role": "primary",
+        "displayName": "Program Blue Tint",
+        "purpose": "Selected state; user bubble.",
+        "canonical": "#e3eef7",
+        "oklch": "oklch(94.3% 0.017 242)",
+        "tonalRamp": [
+          "#090b0d",
+          "#212629",
+          "#3c4348",
+          "#5a6269",
+          "#7b848b",
+          "#9fa6ac",
+          "#c4cacf",
+          "#ebeff2"
+        ]
+      },
+      "program-green": {
+        "role": "secondary",
+        "displayName": "Program Green",
+        "purpose": "Social group.",
+        "canonical": "#2e7a32",
+        "oklch": "oklch(51.5% 0.130 144)",
+        "tonalRamp": [
+          "#001001",
+          "#082e0b",
+          "#1a4f1d",
+          "#2e7231",
+          "#519552",
+          "#7fb57e",
+          "#add6ac",
+          "#ddf7dc"
+        ]
+      },
+      "program-green-tint": {
+        "role": "secondary",
+        "displayName": "Program Green Tint",
+        "purpose": "Added diff lines.",
+        "canonical": "#e5f1e5",
+        "oklch": "oklch(94.6% 0.020 145)",
+        "tonalRamp": [
+          "#090c09",
+          "#222722",
+          "#3d443d",
+          "#5b645b",
+          "#7c857c",
+          "#9fa89f",
+          "#c5cbc5",
+          "#ecf0ec"
+        ]
+      },
+      "below-orange": {
+        "role": "tertiary",
+        "displayName": "Below Orange",
+        "purpose": "Below the 4.00 line, nothing else.",
+        "canonical": "#c25e00",
+        "oklch": "oklch(59.3% 0.152 52)",
+        "tonalRamp": [
+          "#1b0300",
+          "#431400",
+          "#6e2b00",
+          "#9c4400",
+          "#c26623",
+          "#dd9060",
+          "#f6ba96",
+          "#ffe5ce"
+        ]
+      },
+      "below-tint": {
+        "role": "tertiary",
+        "displayName": "Below Tint",
+        "purpose": "Wash behind a row or cell below the line.",
+        "canonical": "#fdf0e3",
+        "oklch": "oklch(96.2% 0.022 68)",
+        "tonalRamp": [
+          "#0d0b08",
+          "#29241f",
+          "#484039",
+          "#695f55",
+          "#8b8076",
+          "#aca39a",
+          "#cfc8c1",
+          "#f2eee9"
+        ]
+      },
+      "below-ink": {
+        "role": "tertiary",
+        "displayName": "Below Ink",
+        "purpose": "Orange as text and as the Needs-work mark; 5.2:1 on Below Tint.",
+        "canonical": "#a14e00",
+        "oklch": "oklch(51.8% 0.132 53)",
+        "tonalRamp": [
+          "#190500",
+          "#3f1800",
+          "#693000",
+          "#954a0a",
+          "#ba6b36",
+          "#d6946a",
+          "#f0bd9d",
+          "#ffe7d2"
+        ]
+      },
+      "real-drop-red": {
+        "role": "tertiary",
+        "displayName": "Real-Drop Red",
+        "purpose": "Failure; a drop likely real.",
+        "canonical": "#b3261e",
+        "oklch": "oklch(50.1% 0.178 29)",
+        "tonalRamp": [
+          "#1f0000",
+          "#4a0604",
+          "#791812",
+          "#aa2d24",
+          "#d25346",
+          "#ec8375",
+          "#ffb1a4",
+          "#ffdfd7"
+        ]
+      },
+      "blue-black-ink": {
+        "role": "neutral",
+        "displayName": "Blue-Black Ink",
+        "purpose": "Text, rules, pass marks.",
+        "canonical": "#17212b",
+        "oklch": "oklch(24.3% 0.024 249)",
+        "tonalRamp": [
+          "#080b0f",
+          "#20262b",
+          "#3b434b",
+          "#58636d",
+          "#79848f",
+          "#9da6b0",
+          "#c3cad2",
+          "#eaeff4"
+        ]
+      },
+      "slate-ink": {
+        "role": "neutral",
+        "displayName": "Slate Ink",
+        "purpose": "Labels and secondary text.",
+        "canonical": "#4f5c68",
+        "oklch": "oklch(46.8% 0.025 246)",
+        "tonalRamp": [
+          "#080c0f",
+          "#20262c",
+          "#3a434c",
+          "#57636e",
+          "#778490",
+          "#9ca6b0",
+          "#c2cad2",
+          "#eaeff4"
+        ]
+      },
+      "cool-white-ground": {
+        "role": "neutral",
+        "displayName": "Cool White Ground",
+        "purpose": "Page ground under the column grid.",
+        "canonical": "#f4f6f7",
+        "oklch": "oklch(97.2% 0.003 229)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242526",
+          "#414243",
+          "#606162",
+          "#818283",
+          "#a4a5a6",
+          "#c8c9ca",
+          "#eeeeef"
+        ]
+      },
+      "module-white": {
+        "role": "neutral",
+        "displayName": "Module White",
+        "purpose": "Modules, buttons, inputs.",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100.0% 0.000 90)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "grid-hairline": {
+        "role": "neutral",
+        "displayName": "Grid Hairline",
+        "purpose": "Rules inside modules; tracks.",
+        "canonical": "#dde3e7",
+        "oklch": "oklch(91.2% 0.008 237)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#232527",
+          "#3f4345",
+          "#5d6265",
+          "#7e8386",
+          "#a1a6a8",
+          "#c6cacc",
+          "#edeff0"
+        ]
+      },
+      "module-rule": {
+        "role": "neutral",
+        "displayName": "Module Rule",
+        "purpose": "Module and control borders.",
+        "canonical": "#c3ccd2",
+        "oklch": "oklch(84.0% 0.013 237)",
+        "tonalRamp": [
+          "#090b0d",
+          "#222628",
+          "#3d4347",
+          "#5b6267",
+          "#7c8489",
+          "#a0a6aa",
+          "#c5cacd",
+          "#eceff1"
+        ]
+      },
+      "axis-grey": {
+        "role": "neutral",
+        "displayName": "Axis Grey",
+        "purpose": "Chart axes.",
+        "canonical": "#9aa6af",
+        "oklch": "oklch(71.8% 0.019 240)",
+        "tonalRamp": [
+          "#090c0e",
+          "#21262a",
+          "#3c4349",
+          "#59636a",
+          "#79848c",
+          "#9ea6ad",
+          "#c3cacf",
+          "#ebeff3"
+        ]
+      },
+      "quote-ground": {
+        "role": "neutral",
+        "displayName": "Quote Ground",
+        "purpose": "Quoted evidence and code.",
+        "canonical": "#eef1f3",
+        "oklch": "oklch(95.6% 0.004 236)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242526",
+          "#404243",
+          "#5f6263",
+          "#808384",
+          "#a3a5a7",
+          "#c8c9ca",
+          "#edeeef"
+        ]
+      },
+      "removed-tint": {
+        "role": "tertiary",
+        "displayName": "Removed Tint",
+        "purpose": "Removed diff lines.",
+        "canonical": "#fbe7e5",
+        "oklch": "oklch(94.3% 0.022 24)",
+        "tonalRamp": [
+          "#0e0a09",
+          "#2b2322",
+          "#4a3f3e",
+          "#6c5d5c",
+          "#8e7e7c",
+          "#afa1a0",
+          "#d1c6c5",
+          "#f4edec"
+        ]
+      },
+      "night-ground": {
+        "role": "neutral",
+        "displayName": "Night Ground",
+        "purpose": "Dark-mode page.",
+        "canonical": "#0e161d",
+        "oklch": "oklch(19.6% 0.019 245)",
+        "tonalRamp": [
+          "#090b0e",
+          "#21262a",
+          "#3c4349",
+          "#5a626b",
+          "#7a848c",
+          "#9ea6ad",
+          "#c4cad0",
+          "#ebeff3"
+        ]
+      },
+      "night-module": {
+        "role": "neutral",
+        "displayName": "Night Module",
+        "purpose": "Dark-mode modules.",
+        "canonical": "#152029",
+        "oklch": "oklch(23.7% 0.023 244)",
+        "tonalRamp": [
+          "#080c0e",
+          "#20262b",
+          "#3a434b",
+          "#57636d",
+          "#78848f",
+          "#9ca7af",
+          "#c2cad1",
+          "#eaeff4"
+        ]
+      },
+      "night-ink": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "purpose": "Dark-mode text.",
+        "canonical": "#e6edf2",
+        "oklch": "oklch(94.2% 0.010 239)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#232527",
+          "#3e4346",
+          "#5d6266",
+          "#7d8387",
+          "#a1a6a9",
+          "#c6cacc",
+          "#eceff1"
+        ]
+      },
+      "night-slate": {
+        "role": "neutral",
+        "displayName": "Night Slate",
+        "purpose": "Dark-mode secondary text.",
+        "canonical": "#a3b1bd",
+        "oklch": "oklch(75.3% 0.023 244)",
+        "tonalRamp": [
+          "#080c0e",
+          "#20262b",
+          "#3a434b",
+          "#57636d",
+          "#78848e",
+          "#9ca7af",
+          "#c2cad1",
+          "#eaeff4"
+        ]
+      },
+      "night-rule": {
+        "role": "neutral",
+        "displayName": "Night Rule",
+        "purpose": "Dark-mode borders.",
+        "canonical": "#2f3f4c",
+        "oklch": "oklch(35.9% 0.031 243)",
+        "tonalRamp": [
+          "#070c0f",
+          "#1e262d",
+          "#38444d",
+          "#546370",
+          "#748592",
+          "#99a7b3",
+          "#c0cbd4",
+          "#e9eff5"
+        ]
+      },
+      "night-band": {
+        "role": "primary",
+        "displayName": "Night Band",
+        "purpose": "Dark-mode header band.",
+        "canonical": "#174f7c",
+        "oklch": "oklch(41.5% 0.094 247)",
+        "tonalRamp": [
+          "#010c18",
+          "#0d273d",
+          "#204565",
+          "#356590",
+          "#5687b4",
+          "#82aacf",
+          "#afcdea",
+          "#ddf1ff"
+        ]
+      },
+      "night-blue": {
+        "role": "primary",
+        "displayName": "Night Blue",
+        "purpose": "Dark-mode functional group and primary action.",
+        "canonical": "#4f9bd9",
+        "oklch": "oklch(66.8% 0.119 246)",
+        "tonalRamp": [
+          "#000c1c",
+          "#012743",
+          "#0c456e",
+          "#1e669b",
+          "#4488c0",
+          "#75abd9",
+          "#a6cef2",
+          "#d8f2ff"
+        ]
+      },
+      "night-green": {
+        "role": "secondary",
+        "displayName": "Night Green",
+        "purpose": "Dark-mode social group.",
+        "canonical": "#5fae62",
+        "oklch": "oklch(68.1% 0.134 145)",
+        "tonalRamp": [
+          "#001001",
+          "#062e0a",
+          "#174f1c",
+          "#2b7330",
+          "#4f9551",
+          "#7db67e",
+          "#acd7ab",
+          "#dcf8db"
+        ]
+      },
+      "night-orange": {
+        "role": "tertiary",
+        "displayName": "Night Orange",
+        "purpose": "Dark-mode below the line.",
+        "canonical": "#f08a2c",
+        "oklch": "oklch(72.9% 0.159 58)",
+        "tonalRamp": [
+          "#1b0400",
+          "#431500",
+          "#6e2c00",
+          "#9b4500",
+          "#c16800",
+          "#dc9156",
+          "#f6bb90",
+          "#ffe6ca"
+        ]
+      },
+      "night-below-tint": {
+        "role": "tertiary",
+        "displayName": "Night Below Tint",
+        "purpose": "Dark-mode below-line wash.",
+        "canonical": "#3a2410",
+        "oklch": "oklch(28.3% 0.046 61)",
+        "tonalRamp": [
+          "#100a05",
+          "#2e2218",
+          "#503e2f",
+          "#735c49",
+          "#957d69",
+          "#b5a190",
+          "#d6c6b9",
+          "#f7ece4"
+        ]
+      },
+      "night-red": {
+        "role": "tertiary",
+        "displayName": "Night Red",
+        "purpose": "Dark-mode failure and real drop.",
+        "canonical": "#f07468",
+        "oklch": "oklch(70.2% 0.155 27)",
+        "tonalRamp": [
+          "#1d0101",
+          "#460e0b",
+          "#73221d",
+          "#a23831",
+          "#c95b51",
+          "#e4887d",
+          "#fdb4ab",
+          "#ffe1db"
+        ]
+      },
+      "night-link": {
+        "role": "primary",
+        "displayName": "Night Link",
+        "purpose": "Dark-mode links and accent.",
+        "canonical": "#6fb0e6",
+        "oklch": "oklch(73.5% 0.103 245)",
+        "tonalRamp": [
+          "#000c19",
+          "#07273f",
+          "#184568",
+          "#2c6693",
+          "#4e88b7",
+          "#7cabd2",
+          "#abceed",
+          "#dbf2ff"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The one hero figure per page: the Overall score on a run, or the runs-page headline figure."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page title (h1)."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Secondary figures in the figure row and measures."
+      },
+      "section": {
+        "displayName": "Section",
+        "purpose": "Uppercase section heads (h2).",
+        "textTransform": "uppercase"
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Module titles (h3), sentence case."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Prose, 37em measure in wide modules."
+      },
+      "table": {
+        "displayName": "Table",
+        "purpose": "Table cells; figures at 750."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Names data: column heads (11px, .08em), figure keys, group heads, module labels; never above a title (that takes the path style).",
+        "textTransform": "uppercase"
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Floor for small print: footnotes, meta, captions."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Code, console, the runs path."
+      }
+    },
+    "shadows": [
+      {
+        "name": "none",
+        "value": "none",
+        "purpose": "Every module, card, toast and tile; no cast shadows."
+      },
+      {
+        "name": "current-step-rule",
+        "value": "inset 0 3px var(--functional)",
+        "purpose": "Blue top rule on the active pipeline step."
+      },
+      {
+        "name": "greeting-rule",
+        "value": "inset 0 3px 0 var(--ink)",
+        "purpose": "Ink top rule on the intro greeting module."
+      },
+      {
+        "name": "heat-cell-edge",
+        "value": "inset 0 0 0 1px var(--grid)",
+        "purpose": "Hairline around every heat cell."
+      },
+      {
+        "name": "heat-cell-below",
+        "value": "inset 0 0 0 1.5px var(--below)",
+        "purpose": "Edge of a heat cell below the 4.00 line."
+      },
+      {
+        "name": "cited-ring",
+        "value": "0 0 0 1px var(--functional)",
+        "purpose": "Doubles the blue edge on a cited bot turn."
+      },
+      {
+        "name": "highlight-underline",
+        "value": "inset 0 -2px 0 var(--ink)",
+        "purpose": "Ink underline under a highlighted transcript passage (9% ink tint ground)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "state-change",
+        "value": "border-color .15s, background .15s, color .15s",
+        "purpose": "Hover and selection state on modules and controls; the only motion this theme keeps."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "@media (prefers-reduced-motion:reduce) { transition:none }",
+        "purpose": "Every base transition is disabled for reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "980px",
+        "purpose": "Figure row to 2 x 2; pipeline steps to a 2-column grid."
+      },
+      {
+        "name": "phone",
+        "value": "640px",
+        "purpose": "Scorecard drops .m, .ci, .low columns; heat map tightens."
+      }
+    ],
+    "grid": {
+      "contentWidth": "1120px",
+      "columns": 12,
+      "line": "1px rgba(23,33,43,.05) light / rgba(230,237,242,.035) dark",
+      "purpose": "Visible column grid on the page ground, aligned to the content column."
+    },
+    "heat": {
+      "formula": "color-mix(in srgb, var(--ink) calc(clamp(0,(var(--v) - .5) * 2,1) * var(--heat-max)), var(--surface))",
+      "heatMax": {
+        "light": "40%",
+        "dark": "28%"
+      }
+    },
+    "markupHooks": [
+      "data-dim on dimension icons (group colour)",
+      ".m .ci .low on scorecard columns (phone hiding)",
+      "--v and data-below on heat cells"
+    ]
+  },
+  "components": [
+    {
+      "name": "Default Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Square secondary action; edge turns ink on hover.",
+      "html": "<button class=\"ds-btn\">Transcripts</button>",
+      "css": ".ds-btn{font-family:\"Hanken Grotesk\",\"Helvetica Neue\",Helvetica,Arial,sans-serif;font-size:13.5px;font-weight:650;padding:7px 14px;border:1px solid #c3ccd2;border-radius:0;background:#fff;color:#17212b;cursor:pointer;transition:border-color .15s} .ds-btn:hover{border-color:#17212b} .ds-btn:focus-visible{outline:2px solid #1f6aa5;outline-offset:2px}"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one main action on a view; ink fill, slate ink on hover. Not blue.",
+      "html": "<button class=\"ds-btn-primary\">Open report</button>",
+      "css": ".ds-btn-primary{font-family:\"Hanken Grotesk\",\"Helvetica Neue\",Helvetica,Arial,sans-serif;font-size:13.5px;font-weight:650;padding:7px 14px;border:1px solid #17212b;border-radius:0;background:#17212b;color:#f4f6f7;cursor:pointer;transition:background .15s,border-color .15s} .ds-btn-primary:hover{background:#4f5c68;border-color:#4f5c68} .ds-btn-primary:focus-visible{outline:2px solid #1f6aa5;outline-offset:2px;border-radius:0}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Square hairline field; accent outline on focus.",
+      "html": "<input class=\"ds-input\" placeholder=\"Customer support for a coffee subscription\">",
+      "css": ".ds-input{font-family:\"Hanken Grotesk\",\"Helvetica Neue\",Helvetica,Arial,sans-serif;font-size:14px;padding:8px 10px;border:1px solid #c3ccd2;border-radius:0;background:#fff;color:#17212b;width:320px} .ds-input::placeholder{color:#4f5c68} .ds-input:focus{outline:2px solid #1f6aa5;outline-offset:-1px;border-color:transparent}"
+    },
+    {
+      "name": "Band Navigation",
+      "kind": "nav",
+      "refersTo": "band",
+      "description": "Full-width Program Blue band; active page is a white block.",
+      "html": "<nav class=\"ds-band\"><span class=\"ds-brand\">CASUX</span><a class=\"ds-nav\" href=\"#\">Overview</a><a class=\"ds-nav ds-on\" href=\"#\">Runs</a><a class=\"ds-nav\" href=\"#\">Jobs</a></nav>",
+      "css": ".ds-band{display:flex;align-items:center;gap:2px;height:54px;padding:0 28px;background:#1f6aa5;font-family:\"Hanken Grotesk\",\"Helvetica Neue\",Helvetica,Arial,sans-serif} .ds-brand{color:#fff;font-weight:850;letter-spacing:.2em;font-size:14px;margin-right:26px} .ds-nav{color:#fff;font-weight:650;font-size:14px;padding:6px 12px;text-decoration:none;border-radius:0} .ds-nav:hover{background:rgba(255,255,255,.14)} .ds-nav.ds-on{background:#fff;color:#1f6aa5} .ds-nav:focus-visible{outline:2px solid #fff;outline-offset:2px}"
+    },
+    {
+      "name": "Selected Chip",
+      "kind": "chip",
+      "refersTo": "chip-selected",
+      "description": "Square chip; selected takes blue tint and blue edge.",
+      "html": "<span class=\"ds-chip\">Pivot</span> <span class=\"ds-chip ds-chip-on\">Edge case</span>",
+      "css": ".ds-chip{font-family:\"Hanken Grotesk\",\"Helvetica Neue\",Helvetica,Arial,sans-serif;font-size:13px;padding:3px 10px;border:1px solid #c3ccd2;border-radius:0;background:#fff;color:#17212b;display:inline-block;cursor:pointer} .ds-chip:hover{border-color:#17212b} .ds-chip-on{background:#e3eef7;border-color:#1f6aa5}"
+    },
+    {
+      "name": "Module",
+      "kind": "card",
+      "refersTo": "module",
+      "description": "Square white module with a hairline edge; no shadow.",
+      "html": "<section class=\"ds-module\"><div class=\"ds-label\">Start a study</div><h3 class=\"ds-title\">The bot</h3><p class=\"ds-body\">Tell me about your bot and who it is meant to serve.</p></section>",
+      "css": ".ds-module{font-family:\"Hanken Grotesk\",\"Helvetica Neue\",Helvetica,Arial,sans-serif;background:#fff;border:1px solid #c3ccd2;border-radius:0;padding:18px 20px;max-width:420px;color:#17212b} .ds-label{font-size:11.5px;font-weight:750;letter-spacing:.09em;text-transform:uppercase;color:#4f5c68} .ds-title{font-size:16px;font-weight:750;margin:8px 0 4px} .ds-body{font-size:14.5px;line-height:1.5;margin:0}"
+    },
+    {
+      "name": "Dimension Tile",
+      "kind": "custom",
+      "refersTo": "dimension-tile-functional",
+      "description": "The signature: a solid square tile in the group colour carrying the white pictogram, before every dimension name.",
+      "html": "<span class=\"ds-dim\"><span class=\"ds-tile\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" width=\"14\" height=\"14\"><circle cx=\"11\" cy=\"13\" r=\"7.6\"/><circle cx=\"11\" cy=\"13\" r=\"3.4\"/></svg></span>Proficiency</span> <span class=\"ds-dim\"><span class=\"ds-tile ds-social\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" width=\"14\" height=\"14\"><circle cx=\"11\" cy=\"13\" r=\"7.6\"/><circle cx=\"11\" cy=\"13\" r=\"3.4\"/></svg></span>Humanness</span>",
+      "css": ".ds-dim{font-family:\"Hanken Grotesk\",\"Helvetica Neue\",Helvetica,Arial,sans-serif;font-size:13.5px;color:#17212b;display:inline-flex;align-items:center;margin-right:18px} .ds-tile{width:20px;height:20px;background:#1f6aa5;color:#fff;display:inline-flex;align-items:center;justify-content:center;margin-right:9px;border-radius:0} .ds-tile.ds-social{background:#2e7a32}"
+    },
+    {
+      "name": "Scorecard Row",
+      "kind": "custom",
+      "refersTo": "scorecard-row-below",
+      "description": "Tile, group-colour meter with ink 4.00 threshold, tabular mean, drawn status; a row below the line turns orange whole.",
+      "html": "<table class=\"ds-score\"><tr><td><span class=\"ds-tile\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" width=\"14\" height=\"14\"><circle cx=\"11\" cy=\"13\" r=\"7.6\"/><circle cx=\"11\" cy=\"13\" r=\"3.4\"/></svg></span>Robustness</td><td><div class=\"ds-meter\"><i style=\"width:92%\"></i><b></b></div></td><td class=\"ds-num\">4.61</td><td><span class=\"ds-pill\"><i><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" width=\"12\" height=\"12\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"/></svg></i>Pass</span></td></tr><tr class=\"ds-below\"><td><span class=\"ds-tile\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" width=\"14\" height=\"14\"><circle cx=\"11\" cy=\"13\" r=\"7.6\"/><circle cx=\"11\" cy=\"13\" r=\"3.4\"/></svg></span>Ease of Use</td><td><div class=\"ds-meter\"><i style=\"width:74.75%\"></i><b></b></div></td><td class=\"ds-num\">3.99</td><td><span class=\"ds-pill ds-warn\"><i><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"square\" width=\"12\" height=\"12\"><path d=\"M12 5v9M12 18.5v.5\"/></svg></i>Needs work</span></td></tr></table>",
+      "css": ".ds-score{font-family:\"Hanken Grotesk\",\"Helvetica Neue\",Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums;border-collapse:collapse;font-size:13.5px;color:#17212b;width:560px} .ds-score td{padding:8px 10px;border-top:1px solid #dde3e7} .ds-score tr:hover td{background:#f4f6f7} .ds-tile{width:20px;height:20px;background:#1f6aa5;color:#fff;display:inline-flex;align-items:center;justify-content:center;margin-right:9px;vertical-align:-5px} .ds-meter{position:relative;height:9px;width:170px;background:#dde3e7} .ds-meter i{position:absolute;left:0;top:0;bottom:0;background:#1f6aa5} .ds-meter b{position:absolute;left:calc(75% - 1px);top:-3px;bottom:-3px;width:2px;background:#17212b} .ds-num{font-weight:750} .ds-pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700} .ds-pill i{width:17px;height:17px;display:inline-flex;align-items:center;justify-content:center;background:#17212b;color:#f4f6f7} .ds-below td{background:#fdf0e3} .ds-below .ds-meter i{background:#c25e00} .ds-warn{color:#a14e00} .ds-warn i{background:#a14e00;color:#fff}"
+    },
+    {
+      "name": "Figure Row",
+      "kind": "custom",
+      "refersTo": "hero-figure",
+      "description": "Key figures standing on a 3px ink rule, split by hairlines; one Display-size hero.",
+      "html": "<div class=\"ds-figs\"><div class=\"ds-fig\"><div class=\"ds-k\">Overall</div><div class=\"ds-hero\">4.23<small>/5</small></div><div class=\"ds-c\">&minus;0.04 vs v3 prompt</div></div><div class=\"ds-fig\"><div class=\"ds-k\">Functional</div><div class=\"ds-v\">4.25</div><div class=\"ds-c\">right, useful, robust, easy</div></div><div class=\"ds-fig\"><div class=\"ds-k\">Social</div><div class=\"ds-v\">4.22</div><div class=\"ds-c\">human, warm, mannered</div></div></div>",
+      "css": ".ds-figs{font-family:\"Hanken Grotesk\",\"Helvetica Neue\",Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums;display:flex;border-top:3px solid #17212b;color:#17212b} .ds-fig{padding:12px 18px 6px 0;margin-right:18px;border-right:1px solid #c3ccd2} .ds-fig:last-child{border-right:0} .ds-k{font-size:11.5px;font-weight:750;letter-spacing:.09em;text-transform:uppercase;color:#4f5c68} .ds-hero{font-size:60px;font-weight:850;letter-spacing:-.03em;line-height:1} .ds-hero small{font-size:14px;font-weight:400} .ds-v{font-size:28px;font-weight:750;letter-spacing:-.01em} .ds-c{font-size:12px;color:#4f5c68}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Games Program",
+    "overview": "The system follows Otl Aicher's identity program for the 1972 Munich Olympics: a coded system on a strict grid. The code is the nine CASUX dimensions. Functional dimensions are blue and social ones are green. Each dimension has a solid square tile carrying its white pictogram, and the tile appears wherever the dimension is named: scorecard rows, diagnosis headings, intro cards. Once a reader learns the code on one screen, they can read it on every other screen.\n\nThe page is dense on purpose. A cool white ground shows a faint twelve-column grid across the 1120px content width, and the modules sit on that grid. Modules are square, white and edged with a hairline. A deep blue band across the top carries the brand and navigation. Hierarchy comes from weight and case on a tight type scale. Only one figure per page is allowed to be big, usually the Overall score, which stands on a heavy ink rule. Every number is tabular and shown with its interval and its change.\n\nColour carries meaning, never decoration. Blue and green name the two groups, and the main action is set in ink. Orange means \"below the 4.00 line\" and nothing else. Red means a drop that is likely real. A pass is plain ink and gets no colour. Depth comes from the grid and the rules between modules, not from light.",
+    "keyCharacteristics": [
+      "Coded square dimension tiles in two group colours, used everywhere a dimension is named.",
+      "A faint visible column grid on the page ground; modules sit on it.",
+      "Square corners throughout; hairline module edges; no cast shadows.",
+      "Hierarchy by weight (650 to 850) and uppercase tracking, not by size jumps.",
+      "Tabular figures everywhere; one hero figure per page.",
+      "Light and dark modes keep the same code; the dimension tiles keep their full-depth colour in both modes."
+    ],
+    "rules": [
+      {
+        "name": "The One Colour, One Meaning Rule",
+        "body": "Green means social. Orange means below the 4.00 line. Red means a failure or a drop that is likely real. None of them is ever used for emphasis or decoration, and primary actions are ink, not a hue. Blue names the functional group. In the build it is also the interactive colour (links, focus, selection, the current step). That is a known double duty: don't extend it to anything new.",
+        "section": "colors"
+      },
+      {
+        "name": "The Readable Orange Rule",
+        "body": "Orange set as text, or as a mark carrying a glyph, uses Below Ink (`below-ink`). Below Orange (`below-orange`) is for bars and edges only.",
+        "section": "colors"
+      },
+      {
+        "name": "The Plain Pass Rule",
+        "body": "Passing needs no colour. A pass and a positive change are set in ink, so that colour on the page always signals something to look at.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink Heat Rule",
+        "body": "Heat-map cells shade from ink on the surface, from light at 3 to dark at 5, up to 40% ink in light mode and 28% in dark mode. They never shade from blue, because a blue ramp would read as \"functional\". A cell below the line takes the orange tint and edge instead.",
+        "section": "colors"
+      },
+      {
+        "name": "The Rank by Weight Rule",
+        "body": "Raise a level with weight and case before size. The scale steps are 12, 13.5, 14.5, 15, 16, 28 and 30, plus one display size.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Big Figure Rule",
+        "body": "One figure per page is allowed to be big. Everything else stays at 28px or below.",
+        "section": "typography"
+      },
+      {
+        "name": "The Path, Not Kicker Rule",
+        "body": "The line above a page title is a breadcrumb path in sentence case: 13px, weight 600, no tracking, slate ink, with its links at 700. It is never an uppercase kicker. The same applies inside modules: a label sitting directly above a title takes the path style. Where the path says nothing (the runs and jobs pages), it is removed.",
+        "section": "typography"
+      },
+      {
+        "name": "The Depth Is the Grid Rule",
+        "body": "Never lift a module with a blurred shadow. To show state, change the edge: hairline at rest, ink on hover, blue when selected or current.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** put the coded square tile, in its group colour, before every dimension name that appears in a list, table or heading.",
+      "**Do** use orange only for \"below the 4.00 line\": Below Ink for text and marks, Below Orange for bars and edges. Use red only for a failure or a drop that is likely real.",
+      "**Do** set every figure in tabular numerals with its interval and change beside it, and keep one Display-size figure per page.",
+      "**Do** keep every corner square (0px), including focus outlines, and every module edge a 1px hairline. Show state by changing the edge (ink on hover, blue when selected).",
+      "**Do** meet WCAG 2.1 AA in both modes: text at 4.5:1 or better on its actual ground, focus visibly outlined on everything reachable (white inside the band), and every transition behind `prefers-reduced-motion`.",
+      "**Do** keep small print at 12px or above, and prose at a 37em measure in wide modules.",
+      "**Do** use uppercase tracked labels (750, 11.5px, 0.09em) to name data: column heads, figure keys, group heads and module labels."
+    ],
+    "donts": [
+      "**Don't** add blurred or offset drop shadows, glows or lift on hover. Inset 1–3px rules are the only use of `box-shadow`.",
+      "**Don't** round a corner anywhere in this theme.",
+      "**Don't** shade data in blue unless it means \"functional\". Heat and intensity ramps are drawn in ink, and highlights are drawn in an ink tint.",
+      "**Don't** make a primary action blue, and don't give blue any job beyond the functional group, the band, links and the existing selection states.",
+      "**Don't** give a pass or a positive change a colour; ink is enough.",
+      "**Don't** set an uppercase kicker above a page or module title. The line above a title is a sentence-case path, or nothing.",
+      "**Don't** type status glyphs or icons as characters. Draw them as SVG marks in the pictogram stroke.",
+      "**Don't** introduce a mascot or illustration in this theme. The greeting stands as a plain module."
+    ]
+  }
+}

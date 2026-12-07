@@ -54,11 +54,11 @@ function scorecard(summary) {
     const self = d.self_report;
     rows += `<tr class="sc">
       <td class="name">${dimensionIcon(key, "dicon xs")}${esc(name)}</td>
-      <td style="width:170px">${meter(d.mean, d.ci)}</td>
+      <td class="m" style="width:170px">${meter(d.mean, d.ci)}</td>
       <td class="num"><b>${fmt(d.mean)}</b></td>
       ${hasSelf ? `<td class="num" title="What the simulated users said about their own experience">${
         self ? fmt(self.mean) : "–"}</td>` : ""}
-      <td class="num small muted">${d.ci ? `${fmt(d.ci[0])}–${fmt(d.ci[1])}` : ""}</td>
+      <td class="num small muted ci">${d.ci ? `${fmt(d.ci[0])}–${fmt(d.ci[1])}` : ""}</td>
       ${hasBase ? `<td class="num">${delta(base && base.delta, base && base.verdict)}</td>` : ""}
       <td class="low small">${esc(d.lowest_label || "")}</td>
       <td>${pill(d.status)}</td>
@@ -66,12 +66,12 @@ function scorecard(summary) {
   }
   return `<table>
     <thead><tr>
-      <th>Dimension</th><th></th>
+      <th>Dimension</th><th class="m"></th>
       <th class="num">${hasSelf ? "Judge" : "Mean"}</th>
       ${hasSelf ? '<th class="num">Users</th>' : ""}
-      <th class="num">95% CI</th>
+      <th class="num ci">95% CI</th>
       ${hasBase ? '<th class="num">vs baseline</th>' : ""}
-      <th>Weakest bucket</th><th>Status</th>
+      <th class="low">Weakest bucket</th><th>Status</th>
     </tr></thead>
     <tbody>${rows}</tbody></table>`;
 }

@@ -159,12 +159,13 @@ export const DIMENSION = {
 
 /** The SVG for one of the nine dimensions. */
 export function dimensionIcon(key, cls = "dicon") {
-  return iconSvg(DIMENSION[key] || '<circle cx="12" cy="12" r="8"/>', cls);
+  // data-dim lets a theme colour a mark by its dimension or group.
+  return iconSvg(DIMENSION[key] || '<circle cx="12" cy="12" r="8"/>', cls, key);
 }
 
 /** The SVG for one facet, or for one of its values. */
-export function iconSvg(inner, cls = "ficon") {
-  return `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+export function iconSvg(inner, cls = "ficon", dim = "") {
+  return `<svg class="${cls}"${dim ? ` data-dim="${dim}"` : ""} viewBox="0 0 24 24" fill="none" stroke="currentColor"
     stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${
     S(inner)}</svg>`;
 }

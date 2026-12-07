@@ -41,7 +41,7 @@ function fixCard(fix, summary) {
       <div style="flex:1;min-width:0">
         <div class="eyebrow" style="margin-bottom:4px">${esc(fix.id)} ·
           ${esc(FIX_TYPES[fix.fix_type] || fix.fix_type || "")}</div>
-        <h3>${esc(fix.title)}</h3>
+        <h2 class="as-h3">${esc(fix.title)}</h2>
         <div class="row" style="margin-top:7px">${dims}</div>
       </div>
       <div style="text-align:right">

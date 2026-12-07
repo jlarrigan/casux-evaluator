@@ -1,0 +1,326 @@
+/* Paper, as Omar first wrote it (casux-web-and-self-report, 10f5dbf), kept as a
+ * theme to compare against. Unchanged except for this note and the font import,
+ * which used to be a <link> in index.html. */
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Patrick+Hand&display=swap");
+
+/* Paper.
+ *
+ * A theme layer over app.css: warm stock on a desk, ink rather than pixels,
+ * sheets that sit on top of one another and lift when you reach for them.
+ * Loaded after app.css, so it only redefines what it needs to.
+ *
+ * Two rules held throughout:
+ *   - Handwriting is for things you point at: headings, buttons, chips, labels.
+ *     Anything you have to READ — a transcript, a rationale — stays in the sans,
+ *     and anything you have to COMPARE — a score, a delta — stays tabular.
+ *   - Every movement is behind prefers-reduced-motion.
+ */
+
+/* --------------------------------------------------------------- stock */
+
+:root{
+  /* Two hands. Caveat has the swing for headings and buttons; Patrick Hand is
+     an upright print hand that survives being read at 15px, which Caveat does
+     not. Both fall back to a handwriting face the machine already ships. */
+  --hand:"Caveat","Segoe Script","Bradley Hand ITC","Bradley Hand",
+    "Chalkboard SE",'Comic Sans MS',cursive;
+  --hand-body:"Patrick Hand","Ink Free","Segoe Print","Chalkboard SE",
+    'Comic Sans MS',cursive;
+  --sans:system-ui,-apple-system,"Segoe UI",sans-serif;
+
+  /* Kraft. Sampled off the reference: shadowed folds through to lit ridges. */
+  --page:#cdb995;            /* the desk: kraft, mid-tone */
+  --surface:#e7dac0;         /* a sheet laid on it, a shade lighter */
+  --sheet-2:#ddcfb2;         /* the one under that */
+  --ink:#3a2f22;             /* brown-black, as ink on kraft goes */
+  --ink2:#7a6a52;
+  --grid:#c0ab86;
+  --axis:#a08d6c;
+  --border:rgba(74,57,34,.26);
+  --accent:#23508f;          /* ballpoint, dark enough to sit on tan */
+  --track:#cdd4e0;
+  --good:#3c6b2f;            /* green pen */
+  --warn:#9c6a12;
+  --crit:#a33726;            /* red pen */
+  --up:#3c6b2f;
+  --down:#a33726;
+  --code:#ddcfb2;
+  --add:#d3dfc2;
+  --del:#e9cfc6;
+  --crease:rgba(92,70,40,.10);
+
+  /* Crumple: low-frequency turbulence lit from one side, which is how a fold
+     reads — a bright ridge with a shadow beside it. The fine grain on top is
+     the tooth of the stock. Both tile, so they can repeat without seams. */
+  --crumple:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='620' height='620'%3E%3Cfilter id='c' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.013' numOctaves='5' seed='11' stitchTiles='stitch' result='n'/%3E%3CfeDiffuseLighting in='n' lighting-color='%23ffffff' surfaceScale='2.6'%3E%3CfeDistantLight azimuth='238' elevation='60'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='620' height='620' filter='url(%23c)'/%3E%3C/svg%3E");
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+  --lift:0 1px 1px rgba(60,46,28,.10), 0 3px 6px rgba(60,46,28,.09), 0 10px 22px rgba(60,46,28,.08);
+  --lift-2:0 2px 3px rgba(60,46,28,.12), 0 10px 20px rgba(60,46,28,.14), 0 26px 50px rgba(60,46,28,.12);
+  --crumple-blend:multiply;
+  --crumple-opacity:1;
+  --grain-blend:multiply;
+  --grain-opacity:.3;
+}
+
+/* Dark is the same stock under a lamp rather than a different material:
+   scorched kraft, not grey. */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --page:#2b2318;--surface:#3b3022;--sheet-2:#332a1e;--ink:#f2e6cf;--ink2:#b6a287;
+  --grid:#50422f;--axis:#6b5942;--border:rgba(255,238,206,.16);--accent:#8fb6f0;
+  --track:#2c3850;--good:#8cc47c;--warn:#dfae57;--crit:#e8897a;
+  --up:#8cc47c;--down:#e8897a;--code:#2a2318;--add:#2b3a22;--del:#44271f;
+  --crease:rgba(255,238,206,.05);
+  --lift:0 1px 1px rgba(0,0,0,.45), 0 4px 10px rgba(0,0,0,.45), 0 12px 28px rgba(0,0,0,.38);
+  --lift-2:0 2px 4px rgba(0,0,0,.55), 0 12px 26px rgba(0,0,0,.55), 0 30px 60px rgba(0,0,0,.45);
+  --crumple-blend:overlay;--crumple-opacity:.5;
+  --grain-blend:soft-light;--grain-opacity:.4;
+}}
+:root[data-theme="dark"]{
+  --page:#2b2318;--surface:#3b3022;--sheet-2:#332a1e;--ink:#f2e6cf;--ink2:#b6a287;
+  --grid:#50422f;--axis:#6b5942;--border:rgba(255,238,206,.16);--accent:#8fb6f0;
+  --track:#2c3850;--good:#8cc47c;--warn:#dfae57;--crit:#e8897a;
+  --up:#8cc47c;--down:#e8897a;--code:#2a2318;--add:#2b3a22;--del:#44271f;
+  --crease:rgba(255,238,206,.05);
+  --lift:0 1px 1px rgba(0,0,0,.45), 0 4px 10px rgba(0,0,0,.45), 0 12px 28px rgba(0,0,0,.38);
+  --lift-2:0 2px 4px rgba(0,0,0,.55), 0 12px 26px rgba(0,0,0,.55), 0 30px 60px rgba(0,0,0,.45);
+  --crumple-blend:overlay;--crumple-opacity:.5;
+  --grain-blend:soft-light;--grain-opacity:.4;
+}
+
+/* The desk: a whole crumpled sheet, lit from the upper left, with the tooth of
+   the stock over it. The crumple multiplies into the kraft so the folds darken
+   it rather than greying it out. */
+body{
+  background-color:var(--page);
+  background-image:
+    radial-gradient(1200px 700px at 12% -12%, rgba(255,250,235,.3), transparent 62%),
+    var(--crumple);
+  background-size:auto, 620px 620px;
+  background-blend-mode:normal, var(--crumple-blend);
+  background-attachment:fixed, fixed;
+}
+body:before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:var(--grain);background-size:150px;
+  opacity:var(--grain-opacity);mix-blend-mode:var(--grain-blend);
+}
+main,.topbar{position:relative;z-index:1}
+
+/* --------------------------------------------------------------- hand */
+
+/* Everything is written by hand. The body face is the upright, legible one;
+   the display face has the swing. */
+body,input,select,textarea,button,.btn,.chip{font-family:var(--hand-body)}
+
+h1,h2,h3,.b-h,.brand,
+.eyebrow,.b-label,.strip-label,.grid-label,.deck-count,.dim-group,
+button,.btn,.chip,.step-chip,.opt b,.mini span,
+.dcard-head b,.face .nm,.pill,.tag,.split-top b{
+  font-family:var(--hand);
+}
+
+/* A hand runs small and tight for its point size; give it room. */
+body{font-size:16.5px;line-height:1.62}
+p,td,li,.small,.muted,.bubble .said,.bubble,.dcard-note,.face .anchor,.face .asks,
+.opt span,.tile span,.weak-row,.dim-row,.run-row,blockquote q{letter-spacing:.004em}
+.bubble .said{font-size:16.5px;line-height:1.75}
+td{font-size:15.5px}
+.small,.muted.small,p.small{font-size:14px}
+.face .asks{font-size:14px}
+.face .anchor{font-size:12.5px;line-height:1.4}
+.tile span{font-size:14px}
+.opt b{font-size:14.5px}
+.opt span{font-size:12.5px}
+.dcard-head span{font-size:13.5px}
+.dim-row{font-size:14px}
+.run-row .rl b{font-size:15px}
+.run-row .rl small,.split-row small{font-size:12.5px}
+h1{font-size:40px;letter-spacing:.004em;font-weight:700}
+h2{font-size:26px;font-weight:700}
+h3,.b-h{font-size:21px;font-weight:700}
+.brand{font-size:19px;letter-spacing:.1em;font-weight:700}
+.eyebrow,.b-label,.strip-label,.grid-label,.dim-group{
+  font-size:14px;letter-spacing:.06em;font-weight:700;text-transform:uppercase}
+button,.btn,.chip,.step-chip{font-size:15px;letter-spacing:.01em;font-weight:600}
+button.tiny,.chip.tiny,.act-links .btn{font-size:13.5px}
+.pill,.tag{font-size:14px;font-weight:700}
+.tile span{font-size:13.5px;font-weight:600}
+.face .nm{font-size:18px}
+.dcard-head b{font-size:18px}
+.topbar nav a{font-family:var(--hand);font-size:16px;font-weight:600}
+
+/* Figures are written out too, in the display hand, which has the better
+   numerals. Tabular is still asked for so columns line up where the face
+   supports it. */
+.hero-num b,.dim-row .dv,.dim-row .dd,.run-row .ro,.run-row .rd,.split-top span,
+.mini b,.prog-nums b,.weak-row b,td.num,th.num,.measure .v,.cell,.badge,
+.face .anchor i,.tile .pick{
+  font-family:var(--hand);font-variant-numeric:tabular-nums;font-weight:700}
+.hero-num b{font-size:66px;letter-spacing:0}
+.measure .v{font-size:34px}
+
+/* Machine output is the one thing a hand must not touch: a transcript of a
+   command, a log line, a hash. Those stay monospaced and literal. */
+code,kbd,pre,pre.code,.console,.root{font-family:ui-monospace,SFMono-Regular,Menlo,
+  Consolas,monospace;font-variant-numeric:normal}
+
+/* --------------------------------------------------------------- sheets */
+
+/* Each sheet is crumpled too, from a different corner of the same tile, so no
+   two cards show the same folds. */
+.card,.b,.tile,.mini,.strip,.bubble,.dcard,.measure,.spark,.opt,.step-body,
+.face,.prog-card,.err,.toast{
+  background-color:var(--surface);
+  background-image:
+    linear-gradient(170deg,rgba(255,250,236,.42),transparent 46%),
+    radial-gradient(120% 90% at 85% 8%,var(--crease),transparent 55%),
+    var(--crumple);
+  background-size:auto, auto, 620px 620px;
+  background-blend-mode:normal, normal, var(--crumple-blend);
+}
+.b-hero{background-position:0 0, 0 0, 20% 30%}
+.b-dims{background-position:0 0, 0 0, 70% 10%}
+.b-runs{background-position:0 0, 0 0, 45% 65%}
+.b-weak{background-position:0 0, 0 0, 85% 80%}
+.b-act{background-position:0 0, 0 0, 10% 85%}
+.dcard{background-position:0 0, 0 0, 55% 40%}
+.face.back{background-position:0 0, 0 0, 30% 70%}
+
+/* The grain, and a crease or two, on anything that is meant to be paper.
+ *
+ * .dcard and .face are left out of both lines on purpose: app.css positions
+ * them absolutely and animates them itself (the deck's swipe, the card flip).
+ * Forcing position:relative here drops them into normal flow and the whole
+ * stack unrolls down the page; overriding their transition kills the swipe. */
+.card,.b,.strip,.bubble,.measure,.prog-card{position:relative}
+.card,.b,.strip,.bubble,.measure,.prog-card{
+  box-shadow:var(--lift);
+  transition:transform .3s cubic-bezier(.2,.7,.3,1),box-shadow .3s ease;
+}
+.dcard,.face{box-shadow:var(--lift)}
+/* .bubble is left out: app.css builds its speech tail from :before and :after,
+   and a grain overlay here would overwrite the tail's inner triangle. The
+   bubble gets its paper from the ruled lines instead. */
+.card:after,.b:after,.strip:after,.dcard:after,.measure:after,
+.face:after,.prog-card:after{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background-image:var(--grain);background-size:150px;
+  opacity:var(--grain-opacity);mix-blend-mode:var(--grain-blend);
+}
+
+/* Sheets underneath, so a card reads as the top of a small pile. */
+.b,.dcard.now,.strip{isolation:isolate}
+.b:before,.strip:before{
+  content:"";position:absolute;inset:0;border-radius:inherit;background:var(--sheet-2);
+  box-shadow:var(--lift);transform:rotate(-.55deg) translate(-2px,3px);z-index:-1;
+}
+.b-dims:before{transform:rotate(-.9deg) translate(-3px,3px)}
+.b-act:before{transform:rotate(.5deg) translate(2px,3px)}
+
+/* A torn bottom edge, on the sheet UNDERNEATH. Clipping the card itself would
+   clip its shadow away with it; clipping the one behind lets a ragged edge show
+   past the bottom while the card on top keeps its depth. */
+.b-hero:before,.strip:before{
+  clip-path:polygon(0 0,100% 0,100% calc(100% - 7px),96% 100%,92% calc(100% - 5px),
+    86% 99%,80% calc(100% - 6px),73% 100%,66% calc(100% - 4px),58% 99%,
+    50% calc(100% - 6px),42% 100%,35% calc(100% - 4px),27% 99%,
+    20% calc(100% - 6px),13% 100%,7% calc(100% - 5px),0 99%);
+}
+.b-hero:before{transform:rotate(.7deg) translate(3px,7px)}
+.strip:before{transform:rotate(-.55deg) translate(-2px,7px)}
+
+/* --------------------------------------------------------------- lift */
+
+.b[data-run],.tile,.opt,.mini,.prog-card,.chip,button,.btn,.flip{
+  transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s ease,
+    border-color .15s,background .15s,color .15s;
+}
+/* The flat lift is for cards tilt.js has not taken over; :not(.tilt) keeps the
+   two from fighting, which they would, since this selector is the heavier one. */
+.b[data-run]:not(.tilt):hover,.prog-card:not(.tilt):hover{
+  transform:translateY(-4px) rotate(-.35deg);box-shadow:var(--lift-2)}
+.b[data-run]:hover,.prog-card:hover{border-color:var(--accent)}
+.tile:hover{transform:translateY(-3px) rotate(.7deg);box-shadow:var(--lift)}
+.tile.on{transform:translateY(-2px) rotate(-.5deg);box-shadow:var(--lift)}
+.opt:hover{transform:translateY(-2px) rotate(-.4deg);box-shadow:var(--lift)}
+.mini:hover{transform:translateY(-2px) rotate(.6deg)}
+
+button,.btn{box-shadow:0 1px 0 rgba(60,46,28,.12),0 2px 4px rgba(60,46,28,.10)}
+button:hover,.btn:hover{transform:translateY(-2px) rotate(-.5deg);
+  box-shadow:0 2px 0 rgba(60,46,28,.14),0 7px 14px rgba(60,46,28,.14)}
+button:active,.btn:active{transform:translateY(1px) rotate(0deg);
+  box-shadow:0 1px 2px rgba(60,46,28,.18)}
+button.primary,.btn.primary{box-shadow:0 2px 0 rgba(20,46,100,.35),0 6px 14px rgba(32,74,160,.3)}
+button.ghost{box-shadow:none}
+button.ghost:hover{box-shadow:0 2px 6px rgba(60,46,28,.12)}
+.chip:hover{transform:translateY(-2px) rotate(.6deg)}
+.chip.on{box-shadow:0 1px 0 rgba(60,46,28,.1),0 3px 7px rgba(60,46,28,.12)}
+
+/* Pointer-reactive tilt, set by tilt.js on the element itself. */
+.tilt{transform-style:preserve-3d;will-change:transform}
+.tilt:hover{
+  transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))
+    translateY(-5px) scale(1.012);
+  box-shadow:var(--lift-2);
+}
+.tilt>*{transform:translateZ(14px)}
+
+/* --------------------------------------------------------------- entrance */
+
+@keyframes sheet-in{
+  from{opacity:0;transform:translateY(16px) rotate(-1.4deg) scale(.985)}
+  to{opacity:1;transform:none}
+}
+.bento>.b,.dimgrid>.flip,.prog>.prog-card,.measures>.measure{
+  animation:sheet-in .46s both cubic-bezier(.2,.75,.3,1)}
+.bento>.b:nth-child(1){animation-delay:.02s}
+.bento>.b:nth-child(2){animation-delay:.08s}
+.bento>.b:nth-child(3){animation-delay:.14s}
+.bento>.b:nth-child(4){animation-delay:.2s}
+.bento>.b:nth-child(5){animation-delay:.26s}
+.bento>.b:nth-child(6){animation-delay:.32s}
+
+/* --------------------------------------------------------------- details */
+
+.topbar{
+  background:linear-gradient(180deg,var(--surface),var(--sheet-2));
+  border-bottom:1px solid var(--border);box-shadow:0 2px 10px rgba(60,46,28,.09)}
+.topbar nav a.on{box-shadow:inset 0 -2px 0 var(--accent)}
+
+/* Ruled lines behind the agent's speech, like a notebook. */
+.bubble{border-width:2px;border-style:solid;border-color:var(--ink);
+  background-image:repeating-linear-gradient(transparent,transparent 25px,
+    rgba(90,120,180,.14) 25px,rgba(90,120,180,.14) 26px)}
+.bubble:before{border-right-color:var(--ink)}
+.bubble:after{border-right-color:var(--surface)}
+
+blockquote{border-left-width:4px;border-radius:0 10px 10px 0;
+  background:linear-gradient(90deg,var(--track),transparent 70%)}
+pre.code{border:1px solid var(--border);box-shadow:inset 0 1px 4px rgba(60,46,28,.08)}
+
+/* Tape at the corner of the summary card. */
+.dcard.summary:before{
+  content:"";position:absolute;top:-9px;left:50%;width:74px;height:20px;
+  transform:translateX(-50%) rotate(-2.2deg);
+  background:rgba(226,214,180,.62);border-left:1px dashed rgba(120,100,70,.3);
+  border-right:1px dashed rgba(120,100,70,.3);z-index:5}
+
+/* app.css gives the back face a flat background, which would wipe the grain
+   off with it; put the paper back on, one shade down from the front. */
+.face.back{background-color:var(--sheet-2);
+  background-image:linear-gradient(170deg,rgba(255,255,255,.4),transparent 45%),
+    radial-gradient(120% 90% at 85% 8%,var(--crease),transparent 55%)}
+.flip:hover .face.front{transform:none}
+.dots i.on{background:var(--accent)}
+
+.console{background:#1b1814;border:1px solid var(--border);box-shadow:inset 0 2px 8px rgba(0,0,0,.5)}
+
+/* --------------------------------------------------------------- stillness */
+
+@media (prefers-reduced-motion:reduce){
+  .bento>.b,.dimgrid>.flip,.prog>.prog-card,.measures>.measure{animation:none}
+  .b[data-run]:hover,.prog-card:hover,.tile:hover,.tile.on,.opt:hover,.mini:hover,
+  button:hover,.btn:hover,.chip:hover,.tilt:hover{transform:none}
+  .card,.b,.strip,.bubble,.dcard,.measure,.face,.prog-card,.tilt,button,.btn,.chip,.tile,.opt{
+    transition:none}
+}

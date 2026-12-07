@@ -30,7 +30,8 @@ function dimensionCard(dim, index) {
   const anchors = dim.anchors || {};
   const indicators = (dim.indicators || []).slice(0, 4);
   return `<button class="flip" data-key="${esc(dim.key)}" style="--n:${index}"
-      aria-label="${esc(dim.name)} — turn over for what it means">
+      aria-label="${esc(dim.name)} — turn over for what it means" aria-pressed="false"
+      aria-describedby="back-${esc(dim.key)}">
     <span class="flip-in">
       <span class="face front">
         <span class="face-top">
@@ -41,7 +42,7 @@ function dimensionCard(dim, index) {
         <span class="asks">${esc(dim.asks || "")}</span>
         <span class="turn">turn over</span>
       </span>
-      <span class="face back">
+      <span class="face back" id="back-${esc(dim.key)}">
         <span class="face-top">${dimensionIcon(dim.key, "dicon sm")}</span>
         <b class="nm">${esc(dim.name)}</b>
         <span class="anchor"><i>5</i>${esc(anchors["5"] || "")}</span>
@@ -63,7 +64,7 @@ export async function render(target, _params) {
       <section class="intro-left">
         <div class="say">
           ${avatar()}
-          <div class="bubble" id="bubble"><p class="said"></p></div>
+          <div class="bubble"><p class="sr-only">${LINES.map(esc).join(" ")}</p><div id="bubble" aria-hidden="true"><p class="said"></p></div></div>
         </div>
 
         <div class="strip">
@@ -121,7 +122,9 @@ export async function render(target, _params) {
 
   // Turning a card over. Click, Enter and Space all work since it is a button.
   target.querySelectorAll(".flip").forEach((card) => {
-    card.addEventListener("click", () => card.classList.toggle("on"));
+    card.addEventListener("click", () => {
+      card.setAttribute("aria-pressed", String(card.classList.toggle("on")));
+    });
   });
 
   wireBuilder(target.querySelector("#builder"), catalogue);

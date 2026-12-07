@@ -92,7 +92,9 @@ export function heatCell(value, tip) {
   if (value === null || value === undefined) return '<span class="cell na">–</span>';
   const index = Math.max(0, Math.min(RAMP.length - 1, Math.round(((value - 1) / 4) * (RAMP.length - 1))));
   const ink = index >= 6 ? "#fff" : "#0b0b0b";
-  return `<span class="cell" style="background:${RAMP[index]};color:${ink}"${tip ? ` title="${esc(tip)}"` : ""}>${fmt(value)}</span>`;
+  const below = value < 4 ? " data-below" : "";
+  return `<span class="cell" style="background:${RAMP[index]};color:${ink};--v:${((value - 1) / 4).toFixed(3)}"${below}${
+    tip ? ` title="${esc(tip)}"` : ""}>${fmt(value)}</span>`;
 }
 
 export function delta(value, verdict) {

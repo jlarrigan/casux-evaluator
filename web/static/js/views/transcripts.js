@@ -88,7 +88,7 @@ async function renderList(target, runId) {
       ? row.scored_by.join(" ")
       : `<span class="muted">${row.scored_by.join(" ") || "–"}</span>`;
     return `<tr class="click" data-sid="${esc(row.id)}">
-      <td><b>${esc(row.id)}</b></td>
+      <td><a href="#/run/${esc(runId)}/transcripts/${esc(row.id)}"><b>${esc(row.id)}</b></a></td>
       <td><span class="tag">${esc(BUCKET_NAME[row.bucket] || row.bucket || "")}</span></td>
       <td>${esc(row.title)}</td>
       <td class="small">${state}</td>
@@ -142,6 +142,7 @@ function responseCard(response, instrument) {
     return `<div class="scorerow" title="${esc(detail)}">
       <span class="nm">${dimensionIcon(key, "dicon xs")}${esc(name)}${answered.length < asked.length
         ? ` <span class="muted small">· ${answered.length}/${asked.length}</span>` : ""}</span>
+      <span class="sr-only">${esc(detail)}</span>
       <span class="vals"><span class="v">${mean === null || mean === undefined
         ? "–" : Number(mean).toFixed(1)}</span></span>
     </div>`;
@@ -170,7 +171,7 @@ function briefCard(scenario) {
     .map(([key, value]) => `<span class="tag">${esc(value)}</span>`).join(" ");
   return `<div class="card">
     <div class="eyebrow" style="margin-bottom:6px">The brief · the bot never saw this</div>
-    <h3>${esc(scenario.title || scenario.id)}</h3>
+    <h2 class="as-h3">${esc(scenario.title || scenario.id)}</h2>
     ${respondent ? `<div class="chips" style="margin:9px 0 10px">${respondent}</div>` : ""}
     <p class="small muted" style="margin:8px 0 10px">
       <b>${esc(persona.who || "")}</b><br>
@@ -202,11 +203,12 @@ function scoresCard(sheets, evidence) {
     const why = sheets.map((sheet) =>
       `${twoJudges ? `${sheet.judge}: ` : ""}${(sheet.rationale || {})[key] || ""}`).join("\n\n");
     const count = evidence.filter((item) => item.dimension === key).length;
-    return `<div class="scorerow ${twoJudges ? "split2" : ""}" data-dim="${esc(key)}"
-      title="${esc(why)}">
+    return `<button type="button" class="scorerow ${twoJudges ? "split2" : ""}" data-dim="${esc(key)}"
+      title="${esc(why)}" aria-describedby="why-${esc(key)}">
       <span class="nm">${dimensionIcon(key, "dicon xs")}${esc(name)}${count ? ` <span class="muted small">· ${count}q</span>` : ""}</span>
       <span class="vals">${cells}</span>
-    </div>`;
+      <span class="sr-only" id="why-${esc(key)}">${esc(why)}</span>
+    </button>`;
   }).join("");
 
   const summaries = sheets.map((sheet) => `<div class="small" style="margin-top:10px">

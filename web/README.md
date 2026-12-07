@@ -124,9 +124,13 @@ showing past the bottom of the big ones. They lift and tilt toward the pointer
 (`static/js/tilt.js`, seven degrees, cards only — never the deck or the builder,
 which have their own motion and their own form fields).
 
-It is written throughout in two hands: Patrick Hand for anything read at body
-size, Caveat for headings, buttons and figures. Both fall back to a handwriting
-face Windows and macOS already ship, so the theme survives being offline. The
+It is written throughout in one hand, Shantell Sans, a marker hand drawn for
+legibility, in two registers: upright for anything read, with its informality
+axis turned up for headings, buttons and figures. Its strokes keep their weight
+at small sizes and its digits are tabular. The font is served from
+`static/fonts/` (SIL Open Font License, `static/fonts/OFL-ShantellSans.txt`), so the app needs
+no network; if it fails to load, the stack falls back to a handwriting face
+Windows and macOS already ship. The
 one thing a hand never touches is machine output — a command, a log line, a hash
 — which stays monospaced and literal.
 

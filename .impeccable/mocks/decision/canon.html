@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1440px;height:900px;overflow:hidden}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f3f4f6;color:#111827;font-size:14px;display:grid;grid-template-columns:232px 1fr;font-variant-numeric:tabular-nums}
+aside{background:#fff;border-right:1px solid #e5e7eb;padding:20px 14px}
+.brand{font-weight:700;font-size:16px;padding:4px 10px 18px}
+aside a{display:block;padding:8px 10px;border-radius:8px;color:#374151;font-weight:500}
+aside a.on{background:#eff6ff;color:#2563eb}
+main{padding:28px 36px}
+.crumb{font-size:13px;color:#6b7280}h1{font-size:24px;font-weight:650;margin:4px 0 20px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.kpi{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:16px 18px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.kpi .k{font-size:13px;color:#6b7280}.kpi .v{font-size:28px;font-weight:650;margin-top:4px}.kpi .d{font-size:12.5px;color:#6b7280}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:18px 20px;margin-top:20px}
+.card h2{font-size:15px;font-weight:650;margin-bottom:12px}
+table{border-collapse:collapse;width:100%}th{font-size:12px;color:#6b7280;text-align:left;font-weight:600;padding:0 8px 8px}
+td{padding:9px 8px;border-top:1px solid #f0f1f3}td.n{text-align:right}
+.bar{height:8px;width:240px;background:#e5e7eb;border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:#2563eb;border-radius:4px}
+.pill{font-size:12px;font-weight:600;padding:2px 9px;border-radius:99px;background:#dcfce7;color:#166534}
+.pill.w{background:#fef3c7;color:#92400e}
+</style></head><body>
+<aside><div class="brand">CASUX</div><a>Overview</a><a class="on">Runs</a><a>Jobs</a></aside>
+<main><div class="crumb">Runs / Larkspur support (harness-run)</div><h1>v4 prompt</h1>
+<div class="kpis"><div class="kpi"><div class="k">Overall</div><div class="v">4.23</div><div class="d">−0.04 vs v3</div></div><div class="kpi"><div class="k">Functional</div><div class="v">4.25</div><div class="d">right, useful, robust, easy</div></div><div class="kpi"><div class="k">Social</div><div class="v">4.22</div><div class="d">human, warm, mannered</div></div><div class="kpi"><div class="k">Coverage</div><div class="v">50 / 50</div><div class="d">2 judges</div></div></div>
+<div class="card"><h2>Scorecard</h2><table><thead><tr><th>Dimension</th><th></th><th style="text-align:right">Mean</th><th style="text-align:right">Change</th><th>Status</th></tr></thead><tbody>
+<tr><td>Proficiency</td><td><div class="bar"><i style="width:79%"></i></div></td><td class="n">4.17</td><td class="n">+0.00</td><td><span class="pill">Pass</span></td></tr>
+<tr><td>Practicality Perception</td><td><div class="bar"><i style="width:81%"></i></div></td><td class="n">4.24</td><td class="n">−0.13</td><td><span class="pill">Pass</span></td></tr>
+<tr><td>Robustness</td><td><div class="bar"><i style="width:90%"></i></div></td><td class="n">4.61</td><td class="n">−0.03</td><td><span class="pill">Pass</span></td></tr>
+<tr><td>Ease of Use</td><td><div class="bar"><i style="width:75%"></i></div></td><td class="n">3.99</td><td class="n">−0.09</td><td><span class="pill w">Needs work</span></td></tr>
+<tr><td>Humanness</td><td><div class="bar"><i style="width:77%"></i></div></td><td class="n">4.09</td><td class="n">−0.19</td><td><span class="pill">Pass</span></td></tr>
+<tr><td>Sentiment</td><td><div class="bar"><i style="width:77%"></i></div></td><td class="n">4.06</td><td class="n">−0.01</td><td><span class="pill">Pass</span></td></tr>
+<tr><td>Etiquette &amp; Mannerism</td><td><div class="bar"><i style="width:99%"></i></div></td><td class="n">4.94</td><td class="n">−0.03</td><td><span class="pill">Pass</span></td></tr>
+<tr><td>Personality</td><td><div class="bar"><i style="width:68%"></i></div></td><td class="n">3.72</td><td class="n">+0.10</td><td><span class="pill w">Needs work</span></td></tr>
+<tr><td>Anthropomorphism</td><td><div class="bar"><i style="width:82%"></i></div></td><td class="n">4.27</td><td class="n">+0.13</td><td><span class="pill">Pass</span></td></tr>
+</tbody></table></div></main></body></html>

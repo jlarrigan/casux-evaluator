@@ -1,0 +1,298 @@
+/* Games Program.
+ *
+ * A theme layer over app.css, after Otl Aicher's identity program for the 1972
+ * Munich Olympics: a coded system on a strict grid. The nine CASUX dimensions
+ * are the code. Functional dimensions are blue, social ones green, and each is
+ * marked by a solid square tile carrying its pictogram, everywhere it is named.
+ *
+ * Rules held throughout:
+ *   - One colour, one meaning. Blue and green name the two groups; orange marks
+ *     a dimension below the 4.00 line and is used for nothing else. Red is a
+ *     drop that is likely real.
+ *   - Rank by weight and case, on a tight type scale; one figure per page is
+ *     allowed to be big.
+ *   - Square corners, hairline rules, no shadows. Depth is the grid, not light.
+ *   - Every figure is tabular, with its interval and change beside it.
+ */
+
+/* --------------------------------------------------------------- type */
+
+/* Hanken Grotesk: a Swiss-cut grotesk with equal-width figures. Served from this
+   folder, so the app works offline; OFL, see fonts/OFL-HankenGrotesk.txt. */
+@font-face{font-family:"Hanken Grotesk";font-style:normal;font-weight:100 900;font-display:swap;
+  src:url("/static/fonts/HankenGrotesk-latin.woff2") format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,
+    U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Hanken Grotesk";font-style:normal;font-weight:100 900;font-display:swap;
+  src:url("/static/fonts/HankenGrotesk-latin-ext.woff2") format("woff2");
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,
+    U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,
+    U+2C60-2C7F,U+A720-A7FF}
+
+/* --------------------------------------------------------------- program */
+
+:root{
+  --sans:"Hanken Grotesk","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --page:#f4f6f7;            /* cool white ground */
+  --surface:#ffffff;
+  --ink:#17212b;             /* blue-black */
+  --ink2:#4f5c68;
+  --grid:#dde3e7;            /* rules inside modules */
+  --rule:#c3ccd2;            /* module borders */
+  --axis:#9aa6af;
+  --border:#c3ccd2;
+  --band:#1f6aa5;            /* the header band */
+  --functional:#1f6aa5;      /* group one */
+  --functional-tint:#e3eef7;
+  --social:#2e7a32;          /* group two */
+  --social-tint:#e5f1e5;
+  --functional-tile:#1f6aa5;--social-tile:#2e7a32;   /* the marks keep their depth in both modes */
+  --below:#c25e00;           /* below the line, and nothing else */
+  --below-tint:#fdf0e3;
+  --below-ink:#a14e00;       /* orange as text: 5.2:1 on the below-line tint */
+  --on-below:#fff;           /* the mark drawn on an orange square */
+  --accent:#1f6aa5;
+  --on-accent:#fff;
+  --track:#e3eef7;
+  --good:#17212b;            /* a pass needs no colour */
+  --warn:#c25e00;
+  --crit:#b3261e;
+  --up:#17212b;
+  --down:#b3261e;
+  --code:#eef1f3;--add:#e5f1e5;--del:#fbe7e5;
+  --colgrid:rgba(23,33,43,.05);
+  --heat-max:40%;           /* darkest heat cell, as a share of ink */
+  --shadow:none;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --page:#0e161d;--surface:#152029;--ink:#e6edf2;--ink2:#a3b1bd;--grid:#24323e;--rule:#2f3f4c;
+  --axis:#5b6c79;--border:#2f3f4c;--band:#174f7c;--functional:#4f9bd9;--functional-tint:#173049;
+  --social:#5fae62;--social-tint:#1a3320;--below:#f08a2c;--below-tint:#3a2410;--below-ink:#f08a2c;--on-below:#0e161d;--accent:#6fb0e6;
+  --on-accent:#0e161d;--track:#173049;--good:#e6edf2;--warn:#f08a2c;--crit:#f07468;
+  --up:#e6edf2;--down:#f07468;--code:#1b2833;--add:#1a3320;--del:#3a1a17;--colgrid:rgba(230,237,242,.035);--heat-max:28%;
+}}
+:root[data-theme="dark"]{
+  --page:#0e161d;--surface:#152029;--ink:#e6edf2;--ink2:#a3b1bd;--grid:#24323e;--rule:#2f3f4c;
+  --axis:#5b6c79;--border:#2f3f4c;--band:#174f7c;--functional:#4f9bd9;--functional-tint:#173049;
+  --social:#5fae62;--social-tint:#1a3320;--below:#f08a2c;--below-tint:#3a2410;--below-ink:#f08a2c;--on-below:#0e161d;--accent:#6fb0e6;
+  --on-accent:#0e161d;--track:#173049;--good:#e6edf2;--warn:#f08a2c;--crit:#f07468;
+  --up:#e6edf2;--down:#f07468;--code:#1b2833;--add:#1a3320;--del:#3a1a17;--colgrid:rgba(230,237,242,.035);--heat-max:28%;
+}
+
+/* The ground: the program's column grid, left visible. Twelve columns over the
+   content width, so modules visibly sit on it. */
+body{
+  font-family:var(--sans);font-size:14.5px;line-height:1.5;font-variant-numeric:tabular-nums;
+  background-color:var(--page);
+  background-image:linear-gradient(90deg,var(--colgrid) 1px,transparent 1px);
+  background-size:calc(min(1120px,100vw) / 12) 100%;
+  background-position:calc(50vw - min(560px,50vw)) 0;
+}
+input,select,textarea,button,.btn,.chip{font-family:var(--sans)}
+::selection{background:var(--functional-tint);color:var(--ink)}
+
+h1{font-size:30px;font-weight:800;letter-spacing:-.015em;line-height:1.15}
+h2{font-size:15px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;margin:34px 0 12px}
+h3,h2.as-h3,.b-h{font-size:16px;font-weight:750;letter-spacing:-.005em;text-transform:none}
+h1,h2,h3,.b-h{text-wrap:balance}
+p,li{text-wrap:pretty}
+.eyebrow,.b-label,.strip-label,.grid-label,.dim-group,.turn .who,.step .n,.measure .k,.grp td{
+  font-size:11.5px;font-weight:750;letter-spacing:.09em;text-transform:uppercase;color:var(--ink2)}
+.small,.muted.small{font-size:12.5px}
+th{font-size:11px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);padding:0 10px 8px}
+td{font-size:13.5px;padding:8px 10px}
+.heat th{white-space:normal}
+/* Small print stays at 12px or more. */
+.split-row small,.run-row .rl small,.dim-row .dd,.run-row .rd,.b-foot,.prog-nums span,.dcard-note,
+.mini span,.opt span,.face .turn,.face .items,.dcard-foot .chosen,blockquote .src,.quote .who{font-size:12px}
+/* A comfortable measure for prose on wide modules. */
+.card>p,.card>div.small,.card li,.lede,.dim .why,p.muted.small{max-width:37em}
+a{color:var(--accent)}
+code,kbd,pre,.console,.root{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+
+/* Above a page title, the line is a path, not a kicker: sentence case at body
+   size. The runs and jobs pages carry a purely decorative one, removed. */
+.pagehead .eyebrow,.b-top .eyebrow,.eyebrow:has(+ h1,+ h2,+ h3){font-size:13px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--ink2);margin-bottom:2px}
+.pagehead .eyebrow a{font-weight:700}
+#view:has(.series) .pagehead .eyebrow,#view:has(#console) .pagehead .eyebrow{display:none}
+
+/* --------------------------------------------------------------- the band */
+
+.topbar{background:var(--band);border-bottom:0;height:54px;gap:28px;padding:0 28px}
+.brand{color:#fff;font-weight:850;letter-spacing:.2em;font-size:14px}
+.brand:hover{color:#fff;opacity:.85}
+.topbar nav{gap:2px}
+.topbar nav a{color:#fff;font-weight:650;font-size:14px;border-radius:0;padding:6px 12px}
+.topbar nav a:hover{background:rgba(255,255,255,.14);color:#fff}
+.topbar nav a.on{background:#fff;color:var(--band)}
+.topbar .root{color:#fff;opacity:.92}
+.topbar .badge{background:#fff;color:var(--band)}
+.topbar button.ghost{color:#fff}
+.topbar button.ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.skin-pick select{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55);border-radius:0}
+.skin-pick select option{color:#17212b;background:#fff}
+:focus-visible{border-radius:0}
+.topbar :focus-visible{outline-color:#fff}
+#theme{font-size:0;width:34px;height:30px;display:inline-flex;align-items:center;justify-content:center}
+#theme::before{content:"";width:16px;height:16px;background:currentColor;
+  -webkit-mask:var(--mark-mode) center/contain no-repeat;mask:var(--mark-mode) center/contain no-repeat}
+
+/* --------------------------------------------------------------- modules */
+
+/* Every container is a square module with a hairline edge. No shadows, no
+   rounded sheets: the grid carries the structure. */
+.card,.b,.strip,.measure,.prog-card,.face,.dcard,.opt,.toast,.err,.steps,.step-body .mini,.mini{
+  border-radius:0;box-shadow:none;border-color:var(--rule)}
+.card,.b,.strip,.measure,.prog-card{background:var(--surface)}
+.card{padding:18px 20px}
+.b{border-radius:0;padding:16px 18px}
+.b[data-run]:hover,.prog-card:hover{border-color:var(--ink)}
+
+button,.btn{border-radius:0;font-weight:650;border-color:var(--rule);background:var(--surface)}
+button:hover,.btn:hover{border-color:var(--ink)}
+button.primary,.btn.primary{background:var(--ink);border-color:var(--ink);color:var(--page)}
+button.primary:hover,.btn.primary:hover{filter:none;background:var(--ink2);border-color:var(--ink2)}
+input,select,textarea{border-radius:0;border-color:var(--rule)}
+.chip,.tag,.pill i,.badge,.cell,.scorerow .v,.dcard .tile,.face .tag{border-radius:0}
+.chip.on{background:var(--functional-tint);border-color:var(--functional);color:var(--ink)}
+.tag{color:var(--ink2);border-color:var(--rule);font-weight:650}
+
+/* --------------------------------------------------------------- the code */
+
+/* The signature: each dimension's mark as a solid square tile in its group's
+   colour, wherever a dimension is named. */
+.dicon{border-radius:0;color:#fff;background:var(--functional-tile);stroke-width:2.3}
+.dicon.sm{border-radius:0}
+.dicon.xs{width:20px;height:20px;padding:3px;background:var(--functional-tile);opacity:1;vertical-align:-5px;margin-right:9px}
+.dicon[data-dim="humanness"],.dicon[data-dim="sentiment"],.dicon[data-dim="etiquette"],
+.dicon[data-dim="personality"],.dicon[data-dim="anthropomorphism"]{background:var(--social-tile)}
+
+/* Bars carry the same code; a row below the line turns orange, bar and all. */
+.meter{height:9px;border-radius:0;background:var(--grid)}
+.meter .fill{border-radius:0;background:var(--functional)}
+.meter .thr{background:var(--ink);width:2px;left:calc(75% - 1px)}
+.meter .ci,.meter .ci:before,.meter .ci:after{background:var(--ink)}
+tr:has(.dicon[data-dim="humanness"],.dicon[data-dim="sentiment"],.dicon[data-dim="etiquette"],
+  .dicon[data-dim="personality"],.dicon[data-dim="anthropomorphism"]) .meter .fill{background:var(--social)}
+tr:has(.pill.warn,.pill.crit) td,tr:has(.pill.warn,.pill.crit) td.muted{background:var(--below-tint);color:var(--ink)}
+tr:has(.pill.warn,.pill.crit) .meter .fill{background:var(--below)}
+.dbar{border-radius:0;background:var(--grid)}
+.dbar .fill{border-radius:0}
+.dbar .fill.good{background:var(--functional)}
+.dim-row:has(.dicon[data-dim="humanness"],.dicon[data-dim="sentiment"],.dicon[data-dim="etiquette"],
+  .dicon[data-dim="personality"],.dicon[data-dim="anthropomorphism"]) .dbar .fill.good,
+.split-row+.split-row .dbar .fill{background:var(--social)}
+.dbar .fill.warn{background:var(--below)}
+
+/* Status: a pass is plain ink; only the line and a failure take colour. The
+   marks are drawn, in the pictograms' stroke, not typed as characters. */
+:root{
+  --mark-mode:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a10 10 0 1 0 0 20V2z'/%3E%3Ccircle cx='12' cy='12' r='9' fill='none' stroke='black' stroke-width='2'/%3E%3C/svg%3E");
+  --mark-pass:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='square'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E");
+  --mark-warn:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='square'%3E%3Cpath d='M12 5v9M12 18.5v.5'/%3E%3C/svg%3E");
+  --mark-fail:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='square'%3E%3Cpath d='M6.5 6.5l11 11M17.5 6.5l-11 11'/%3E%3C/svg%3E");
+}
+.pill.good i,.pill.warn i,.pill.crit i{font-size:0}
+.pill.good i::before,.pill.warn i::before,.pill.crit i::before{content:"";width:12px;height:12px;background:currentColor}
+.pill.good i::before{-webkit-mask:var(--mark-pass) center/contain no-repeat;mask:var(--mark-pass) center/contain no-repeat}
+.pill.warn i::before{-webkit-mask:var(--mark-warn) center/contain no-repeat;mask:var(--mark-warn) center/contain no-repeat}
+.pill.crit i::before{-webkit-mask:var(--mark-fail) center/contain no-repeat;mask:var(--mark-fail) center/contain no-repeat}
+.pill{font-weight:700}
+.pill.good i{background:var(--ink);color:var(--page)}
+.pill.warn i{background:var(--below-ink);color:var(--on-below)}
+.pill.warn{color:var(--below-ink)}
+.pill.crit i{background:var(--crit);color:#fff}
+.pill.crit{color:var(--crit)}
+.grp td{border-top:0;padding-top:18px;color:var(--ink)}
+
+/* --------------------------------------------------------------- figures */
+
+/* One figure owns the first glance: the overall score, on a rule. */
+.tiles:not(.dcard .tiles){gap:0;border-top:3px solid var(--ink);margin-top:20px}
+.tiles:not(.dcard .tiles)>.tile{background:none;border:0;border-right:1px solid var(--rule);border-radius:0;
+  padding:12px 18px 6px 0;margin-right:18px;box-shadow:none}
+.tiles:not(.dcard .tiles)>.tile:last-child{border-right:0;margin-right:0}
+.tile .k{font-size:11.5px;font-weight:750;letter-spacing:.09em;text-transform:uppercase;color:var(--ink2)}
+.tile .v{font-size:28px;font-weight:750;letter-spacing:-.01em}
+.tile.hero .v{font-size:60px;font-weight:850;letter-spacing:-.03em;line-height:1}
+.hero-num b{font-size:60px;font-weight:850;letter-spacing:-.03em}
+.measure .v{font-size:28px;font-weight:800}
+td.num b,.dim-row .dv,.run-row .ro,.split-top span,.weak-row b,.prog-nums b{font-weight:750}
+
+/* Pipeline steps: the program's horizontal band of stages. */
+.steps{border-radius:0;background:var(--surface)}
+.step{border-color:var(--rule)}
+.step.done .s{color:var(--ink)}
+.step.now .s{color:var(--functional)}
+.step.now{box-shadow:inset 0 3px var(--functional)}
+
+/* The heat map: the shared ramp is blue, which here would read as "functional",
+   so cells are redrawn from ink on the same scale, light to dark across 3 to 5,
+   and a cell below the 4.00 line is marked in orange like any other. */
+.cell{border-radius:0}
+.heat .cell:not(.na){
+  background:color-mix(in srgb,var(--ink) calc(clamp(0,(var(--v,0) - .5) * 2,1) * var(--heat-max)),var(--surface))!important;
+  color:var(--ink)!important;box-shadow:inset 0 0 0 1px var(--grid)}
+.heat .cell[data-below]{background:var(--below-tint)!important;box-shadow:inset 0 0 0 1.5px var(--below)}
+
+/* --------------------------------------------------------------- reading */
+
+blockquote,.quote{border:0;border-radius:0;background:var(--code);padding:9px 13px}
+pre.code{border-radius:0;border:1px solid var(--rule)}
+pre.code .add,pre.code .del{padding:2px 8px;margin:0 -8px}
+.console{border-radius:0}
+.bubble{border-radius:0}
+.bubble.user{background:var(--functional-tint);border-color:var(--functional-tint)}
+.bubble.bot{background:var(--surface);border-color:var(--rule)}
+.turn.cited .bubble.bot{border-color:var(--functional);box-shadow:0 0 0 1px var(--functional)}
+.turn mark{background:color-mix(in srgb,var(--ink) 9%,var(--surface));color:var(--ink);box-shadow:inset 0 -2px 0 var(--ink)}
+button.scorerow:hover{background:var(--functional-tint)}
+
+/* --------------------------------------------------------------- overview */
+
+/* The program has no mascot: the greeting stands as a plain module. */
+.say .agent{display:none}
+.say .bubble{border:1px solid var(--rule);border-radius:0;box-shadow:inset 0 3px 0 var(--ink);min-height:0}
+.say .bubble:before,.say .bubble:after{display:none}
+.flip{animation:none}
+.face{background:var(--surface)}
+.face.back{background:var(--page);border-color:var(--ink)}
+.flip:hover .face.front{border-color:var(--ink)}
+.face .tag.functional{color:var(--functional);border-color:var(--functional)}
+.face .tag.social{color:var(--social);border-color:var(--social)}
+.face .nm{font-weight:800;font-size:15px}
+.face .anchor i{border-radius:0;background:var(--ink);color:var(--page)}
+.opt.on,.pick.on,.dcard .tile.on{background:var(--functional-tint);border-color:var(--functional)}
+.step-chip i{border-radius:0;color:var(--ink)}
+.dots i{border-radius:0}
+
+/* --------------------------------------------------------------- narrow */
+
+@media (max-width:980px){
+  /* Figures in a 2 x 2: one rule between the columns, none hanging at the edge. */
+  .tiles:not(.dcard .tiles)>.tile{border-right:0;margin-right:0;padding-right:12px}
+  .tiles:not(.dcard .tiles)>.tile:nth-child(odd){border-right:1px solid var(--rule);margin-right:14px}
+  /* Pipeline stages in a clean 2-column grid instead of a ragged wrap. */
+  .steps{display:grid;grid-template-columns:1fr 1fr}
+  .step{border-left:0;border-top:1px solid var(--rule)}
+  .step:nth-child(odd){border-right:1px solid var(--rule)}
+  .step:nth-child(-n+2){border-top:0}
+}
+@media (max-width:640px){
+  /* The scorecard keeps what a phone reader needs: name, mean, change, status. */
+  td.m,th.m,td.ci,th.ci,td.low,th.low{display:none}
+  td,th{padding-left:6px;padding-right:6px}
+  th,td .pill{white-space:normal}
+  .card{padding:14px 12px}
+  td .pill{gap:4px}
+  .heat th{font-size:11.5px;letter-spacing:0;text-transform:none;padding:0 3px 6px;hyphens:auto}
+  .heat td{padding:5px 3px}
+  .heat .cell{min-width:0;font-size:12px}
+  .heat td.name{font-size:12px;overflow-wrap:normal}
+  .heat th:first-child{width:31%}
+}
+
+/* --------------------------------------------------------------- motion */
+
+/* Motion is functional only: state changes, no lift or tilt (tilt.js marks
+   cards, but only the paper theme gives that mark a transform). */

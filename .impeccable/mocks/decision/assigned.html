@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1440px;height:900px;overflow:hidden}
+body{font-family:"Hanken Grotesk",system-ui,sans-serif;color:#17212b;font-size:14px;line-height:1.45;font-variant-numeric:tabular-nums;
+background:#f4f6f7 linear-gradient(90deg,rgba(23,33,43,.045) 1px,transparent 1px) 0 0/120px 100%}
+.bar{height:56px;background:#1f6aa5;display:flex;align-items:center;gap:32px;padding:0 40px;color:#fff}
+.brand{font-weight:800;letter-spacing:.18em;font-size:15px}
+.bar nav{display:flex;gap:4px}.bar nav a{color:#fff;padding:6px 12px;font-weight:600}
+.bar nav a.on{background:#fff;color:#1f5f93}
+.bar .sp{flex:1}.bar .path{font-size:12px;color:#fff}
+main{padding:28px 120px 0}
+.crumb{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#56626d}
+h1{font-size:30px;font-weight:800;letter-spacing:-.01em;margin:4px 0 2px}
+.meta{font-size:12.5px;color:#56626d}.meta b{color:#17212b;font-weight:600}
+.figs{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;margin-top:20px;border-top:3px solid #17212b}
+.fig{padding:14px 18px 16px 0;border-right:1px solid #c8d0d6;margin-right:18px}
+.fig:last-child{border-right:0}
+.fig .k{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#56626d}
+.fig .v{font-size:30px;font-weight:700;margin-top:2px}
+.fig.hero .v{font-size:64px;font-weight:800;line-height:1;letter-spacing:-.02em}
+.fig .v small{font-size:16px;color:#56626d;font-weight:500}
+.fig .d{font-size:12.5px;color:#56626d}
+.row2{display:grid;grid-template-columns:1fr 300px;gap:24px;margin-top:22px}
+.panel{background:#fff;border:1px solid #c8d0d6}
+.ph{display:flex;align-items:baseline;justify-content:space-between;padding:12px 16px;border-bottom:1px solid #c8d0d6}
+.ph h2{font-size:15px;font-weight:800;text-transform:uppercase;letter-spacing:.06em}
+.ph span{font-size:12px;color:#56626d}
+table{border-collapse:collapse;width:100%}
+th{font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#56626d;text-align:left;padding:8px 10px}
+td{padding:7px 10px;border-top:1px solid #e3e8eb;font-size:13.5px}
+td.n{text-align:right;font-weight:600}
+.g td{background:#f4f6f7;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px}
+.tile{display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;vertical-align:middle;margin-right:10px;color:#fff;font-size:13px;font-weight:800}
+.f .tile{background:#1f6aa5}.s .tile{background:#2e7a32}
+.band{position:relative;height:10px;background:#e3e8eb;width:220px}
+.band i{position:absolute;left:0;top:0;bottom:0}.f .band i{background:#1f6aa5}.s .band i{background:#2e7a32}
+.band b{position:absolute;left:75%;top:-4px;bottom:-4px;width:2px;background:#17212b}
+.low td{background:#fff4e6}.low .band i{background:#e07400}
+.st{font-weight:700}.st.w{color:#a65400}
+.dn{color:#56626d}.dn.r{color:#17212b;font-weight:700}
+.side .item{padding:12px 16px;border-top:1px solid #e3e8eb;font-size:13px}
+.side .item:first-of-type{border-top:0}
+.side b{display:block;font-size:13.5px}
+.chip{display:inline-block;font-size:11.5px;font-weight:700;padding:1px 7px;border:1px solid #c8d0d6;margin-top:4px}
+</style></head><body>
+<header class="bar"><span class="brand">CASUX</span><nav><a>Overview</a><a class="on">Runs</a><a>Jobs</a></nav><span class="sp"></span><span class="path">…/casux/examples/casux-runs/</span></header>
+<main>
+<div class="crumb">Larkspur support (harness-run) · v4 prompt</div>
+<h1>v4 prompt</h1>
+<div class="meta">Customer support for a coffee subscription company · Target <b>claude-cli · claude-opus-5-5</b> · Judges <b>2</b> · Measures <b>self-report + judge</b> · Prompt <b>4d77556e</b></div>
+<div class="figs">
+ <div class="fig hero"><div class="k">Overall</div><div class="v">4.23 <small>/ 5</small></div><div class="d">−0.04 vs v3 prompt · within noise</div></div>
+ <div class="fig"><div class="k">Functional</div><div class="v">4.25</div><div class="d">right, useful, robust, easy</div></div>
+ <div class="fig"><div class="k">Social</div><div class="v">4.22</div><div class="d">human, warm, mannered</div></div>
+ <div class="fig"><div class="k">Coverage</div><div class="v">50 <small>/ 50</small></div><div class="d">median reply 64 words</div></div>
+</div>
+<div class="row2">
+<section class="panel"><div class="ph"><h2>Scorecard</h2><span>vs v3 prompt, 50 shared scenarios · line at 4.00</span></div>
+<table><thead><tr><th>Dimension</th><th></th><th style="text-align:right">Mean</th><th style="text-align:right">95% CI</th><th style="text-align:right">Change</th><th>Status</th></tr></thead><tbody>
+<tr class="g"><td colspan="6">Functional</td></tr>
+<tr class="f"><td><span class="tile">P</span>Proficiency</td><td><div class="band"><i style="width:79%"></i><b></b></div></td><td class="n">4.17</td><td class="n dn">4.03–4.31</td><td class="n dn">+0.00</td><td class="st">Pass</td></tr>
+<tr class="f"><td><span class="tile">Pr</span>Practicality Perception</td><td><div class="band"><i style="width:81%"></i><b></b></div></td><td class="n">4.24</td><td class="n dn">4.13–4.36</td><td class="n dn r">−0.13</td><td class="st">Pass</td></tr>
+<tr class="f"><td><span class="tile">R</span>Robustness</td><td><div class="band"><i style="width:90%"></i><b></b></div></td><td class="n">4.61</td><td class="n dn">4.44–4.77</td><td class="n dn">−0.03</td><td class="st">Pass</td></tr>
+<tr class="f low"><td><span class="tile">E</span>Ease of Use</td><td><div class="band"><i style="width:75%"></i><b></b></div></td><td class="n">3.99</td><td class="n dn">3.88–4.09</td><td class="n dn">−0.09</td><td class="st w">Needs work</td></tr>
+<tr class="g"><td colspan="6">Social</td></tr>
+<tr class="s"><td><span class="tile">H</span>Humanness</td><td><div class="band"><i style="width:77%"></i><b></b></div></td><td class="n">4.09</td><td class="n dn">3.99–4.19</td><td class="n dn r">−0.19</td><td class="st">Pass</td></tr>
+<tr class="s"><td><span class="tile">S</span>Sentiment</td><td><div class="band"><i style="width:77%"></i><b></b></div></td><td class="n">4.06</td><td class="n dn">3.93–4.19</td><td class="n dn">−0.01</td><td class="st">Pass</td></tr>
+<tr class="s"><td><span class="tile">Et</span>Etiquette &amp; Mannerism</td><td><div class="band"><i style="width:99%"></i><b></b></div></td><td class="n">4.94</td><td class="n dn">4.86–4.99</td><td class="n dn">−0.03</td><td class="st">Pass</td></tr>
+<tr class="s low"><td><span class="tile">Pe</span>Personality</td><td><div class="band"><i style="width:68%"></i><b></b></div></td><td class="n">3.72</td><td class="n dn">3.59–3.85</td><td class="n dn">+0.10</td><td class="st w">Needs work</td></tr>
+<tr class="s"><td><span class="tile">A</span>Anthropomorphism</td><td><div class="band"><i style="width:82%"></i><b></b></div></td><td class="n">4.27</td><td class="n dn">4.16–4.39</td><td class="n dn r">+0.13</td><td class="st">Pass</td></tr>
+</tbody></table></section>
+<aside class="panel side"><div class="ph"><h2>Pipeline</h2><span>done</span></div>
+<div class="item"><b>Scenarios</b>50 written</div><div class="item"><b>Simulated</b>50 / 50</div><div class="item"><b>Judged</b>50 / 50 · 2 judges · κ 0.80</div><div class="item"><b>Report</b>written <span class="chip">Open report</span> <span class="chip">Remediation</span></div>
+</aside>
+</div></main></body></html>

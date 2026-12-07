@@ -11,16 +11,31 @@
  *   - Every movement is behind prefers-reduced-motion.
  */
 
+/* --------------------------------------------------------------- hand */
+
+/* One hand, two registers. Shantell Sans is a marker hand drawn for legibility:
+   it has real weight in its strokes, so small labels keep their contrast instead
+   of thinning to hairlines, and it has tabular figures, so scores line up. Its
+   informality axis gives the headings and buttons their swing (--hand) while
+   anything read at length stays upright and plain (--hand-body). Served from
+   this folder, so the app works offline; OFL, see fonts/OFL-ShantellSans.txt. */
+@font-face{font-family:"Shantell Sans";font-style:normal;font-weight:300 800;font-display:swap;
+  src:url("/static/fonts/ShantellSans-latin.woff2") format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,
+    U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Shantell Sans";font-style:normal;font-weight:300 800;font-display:swap;
+  src:url("/static/fonts/ShantellSans-latin-ext.woff2") format("woff2");
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,
+    U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,
+    U+2C60-2C7F,U+A720-A7FF}
+
 /* --------------------------------------------------------------- stock */
 
 :root{
-  /* Two hands. Caveat has the swing for headings and buttons; Patrick Hand is
-     an upright print hand that survives being read at 15px, which Caveat does
-     not. Both fall back to a handwriting face the machine already ships. */
-  --hand:"Caveat","Segoe Script","Bradley Hand ITC","Bradley Hand",
-    "Chalkboard SE",'Comic Sans MS',cursive;
-  --hand-body:"Patrick Hand","Ink Free","Segoe Print","Chalkboard SE",
-    'Comic Sans MS',cursive;
+  --hand:"Shantell Sans","Segoe Print","Bradley Hand","Chalkboard SE",'Comic Sans MS',cursive;
+  --hand-body:"Shantell Sans","Ink Free","Segoe Print","Chalkboard SE",'Comic Sans MS',cursive;
+  --informal:"INFM" 60,"BNCE" 0;     /* headings, buttons, labels */
+  --formal:"INFM" 0,"BNCE" 0;        /* anything read */
   --sans:system-ui,-apple-system,"Segoe UI",sans-serif;
 
   /* Kraft. Sampled off the reference: shadowed folds through to lit ridges. */
@@ -28,11 +43,12 @@
   --surface:#e7dac0;         /* a sheet laid on it, a shade lighter */
   --sheet-2:#ddcfb2;         /* the one under that */
   --ink:#3a2f22;             /* brown-black, as ink on kraft goes */
-  --ink2:#7a6a52;
+  --ink2:#4f4234;            /* 4.5:1 even in the desk's darker folds */
   --grid:#c0ab86;
   --axis:#a08d6c;
   --border:rgba(74,57,34,.26);
-  --accent:#23508f;          /* ballpoint, dark enough to sit on tan */
+  --accent:#1e4784;          /* ballpoint, dark enough to sit on tan */
+  --on-accent:#fff;
   --track:#cdd4e0;
   --good:#3c6b2f;            /* green pen */
   --warn:#9c6a12;
@@ -43,6 +59,11 @@
   --add:#d3dfc2;
   --del:#e9cfc6;
   --crease:rgba(92,70,40,.10);
+  /* The light catching a sheet's top edge. Under the lamp it has to be faint, or
+     it lifts the dark stock toward the colour of the ink written on it. */
+  --sheen:rgba(255,250,236,.42);
+  --sheen-back:rgba(255,255,255,.4);
+  --btn-lift:0 2px 0 rgba(20,46,100,.35),0 6px 14px rgba(32,74,160,.3);
 
   /* Crumple: low-frequency turbulence lit from one side, which is how a fold
      reads — a bright ridge with a shadow beside it. The fine grain on top is
@@ -53,6 +74,7 @@
   --lift-2:0 2px 3px rgba(60,46,28,.12), 0 10px 20px rgba(60,46,28,.14), 0 26px 50px rgba(60,46,28,.12);
   --crumple-blend:multiply;
   --crumple-opacity:1;
+  --desk-light:rgba(255,250,235,.3);
   --grain-blend:multiply;
   --grain-opacity:.3;
 }
@@ -65,10 +87,13 @@
   --track:#2c3850;--good:#8cc47c;--warn:#dfae57;--crit:#e8897a;
   --up:#8cc47c;--down:#e8897a;--code:#2a2318;--add:#2b3a22;--del:#44271f;
   --crease:rgba(255,238,206,.05);
+  --sheen:rgba(255,240,210,.045);--sheen-back:rgba(255,240,210,.03);
+  --on-accent:#13233f;--btn-lift:0 2px 0 rgba(0,0,0,.4),0 5px 12px rgba(0,0,0,.35);
   --lift:0 1px 1px rgba(0,0,0,.45), 0 4px 10px rgba(0,0,0,.45), 0 12px 28px rgba(0,0,0,.38);
   --lift-2:0 2px 4px rgba(0,0,0,.55), 0 12px 26px rgba(0,0,0,.55), 0 30px 60px rgba(0,0,0,.45);
-  --crumple-blend:overlay;--crumple-opacity:.5;
+  --crumple-blend:multiply;--crumple-opacity:.5;--desk-light:rgba(255,240,210,.05);
   --grain-blend:soft-light;--grain-opacity:.4;
+  --ink2:#c7b79c;
 }}
 :root[data-theme="dark"]{
   --page:#2b2318;--surface:#3b3022;--sheet-2:#332a1e;--ink:#f2e6cf;--ink2:#b6a287;
@@ -76,10 +101,13 @@
   --track:#2c3850;--good:#8cc47c;--warn:#dfae57;--crit:#e8897a;
   --up:#8cc47c;--down:#e8897a;--code:#2a2318;--add:#2b3a22;--del:#44271f;
   --crease:rgba(255,238,206,.05);
+  --sheen:rgba(255,240,210,.045);--sheen-back:rgba(255,240,210,.03);
+  --on-accent:#13233f;--btn-lift:0 2px 0 rgba(0,0,0,.4),0 5px 12px rgba(0,0,0,.35);
   --lift:0 1px 1px rgba(0,0,0,.45), 0 4px 10px rgba(0,0,0,.45), 0 12px 28px rgba(0,0,0,.38);
   --lift-2:0 2px 4px rgba(0,0,0,.55), 0 12px 26px rgba(0,0,0,.55), 0 30px 60px rgba(0,0,0,.45);
-  --crumple-blend:overlay;--crumple-opacity:.5;
+  --crumple-blend:multiply;--crumple-opacity:.5;--desk-light:rgba(255,240,210,.05);
   --grain-blend:soft-light;--grain-opacity:.4;
+  --ink2:#c7b79c;
 }
 
 /* The desk: a whole crumpled sheet, lit from the upper left, with the tooth of
@@ -88,7 +116,7 @@
 body{
   background-color:var(--page);
   background-image:
-    radial-gradient(1200px 700px at 12% -12%, rgba(255,250,235,.3), transparent 62%),
+    radial-gradient(1200px 700px at 12% -12%, var(--desk-light), transparent 62%),
     var(--crumple);
   background-size:auto, 620px 620px;
   background-blend-mode:normal, var(--crumple-blend);
@@ -101,58 +129,65 @@ body:before{
 }
 main,.topbar{position:relative;z-index:1}
 
-/* --------------------------------------------------------------- hand */
+/* --------------------------------------------------------------- registers */
 
-/* Everything is written by hand. The body face is the upright, legible one;
-   the display face has the swing. */
-body,input,select,textarea,button,.btn,.chip{font-family:var(--hand-body)}
+/* Everything is written by hand. The body is the upright register; the things
+   you point at get the swing. */
+body,input,select,textarea,button,.btn,.chip{font-family:var(--hand-body);font-variation-settings:var(--formal)}
 
 h1,h2,h3,.b-h,.brand,
 .eyebrow,.b-label,.strip-label,.grid-label,.deck-count,.dim-group,
 button,.btn,.chip,.step-chip,.opt b,.mini span,
 .dcard-head b,.face .nm,.pill,.tag,.split-top b{
-  font-family:var(--hand);
+  font-family:var(--hand);font-variation-settings:var(--informal);
 }
 
-/* A hand runs small and tight for its point size; give it room. */
-body{font-size:16.5px;line-height:1.62}
+/* A hand runs wide for its point size; give it room. */
+h1,h2,h3,.b-h{text-wrap:balance}
+p,li,.small{text-wrap:pretty}
+/* A comfortable measure, about 70 letters, for prose on the wide cards. In em,
+   because Shantell's broad zero makes a ch hold far more letters than it looks. */
+.card>p,.card>div.small,.card li,.lede,.dim .why,p.muted.small{max-width:36em}
+.face .nm{overflow-wrap:anywhere;hyphens:auto}
+body{font-size:15px;line-height:1.6}
 p,td,li,.small,.muted,.bubble .said,.bubble,.dcard-note,.face .anchor,.face .asks,
 .opt span,.tile span,.weak-row,.dim-row,.run-row,blockquote q{letter-spacing:.004em}
-.bubble .said{font-size:16.5px;line-height:1.75}
-td{font-size:15.5px}
-.small,.muted.small,p.small{font-size:14px}
-.face .asks{font-size:14px}
-.face .anchor{font-size:12.5px;line-height:1.4}
-.tile span{font-size:14px}
-.opt b{font-size:14.5px}
-.opt span{font-size:12.5px}
-.dcard-head span{font-size:13.5px}
-.dim-row{font-size:14px}
-.run-row .rl b{font-size:15px}
-.run-row .rl small,.split-row small{font-size:12.5px}
-h1{font-size:40px;letter-spacing:.004em;font-weight:700}
-h2{font-size:26px;font-weight:700}
-h3,.b-h{font-size:21px;font-weight:700}
-.brand{font-size:19px;letter-spacing:.1em;font-weight:700}
+.bubble .said{font-size:15px;line-height:1.7}
+td{font-size:14px}
+.small,.muted.small,p.small{font-size:13px}
+.face .asks{font-size:13px}
+.face .anchor{font-size:12px;line-height:1.4}
+.tile span{font-size:13px}
+.opt b{font-size:13.5px}
+.opt span{font-size:12px}
+.dcard-head span{font-size:12.5px}
+.dim-row{font-size:13px}
+.run-row .rl b{font-size:14px}
+.run-row .rl small,.split-row small{font-size:12px}
+h1{font-size:31px;letter-spacing:-.005em;font-weight:700;line-height:1.2}
+h2{font-size:21px;font-weight:700}
+h3,h2.as-h3,.b-h{font-size:17px;font-weight:700}
+.brand{font-size:16px;letter-spacing:.08em;font-weight:750}
 .eyebrow,.b-label,.strip-label,.grid-label,.dim-group{
-  font-size:14px;letter-spacing:.06em;font-weight:700;text-transform:uppercase}
-button,.btn,.chip,.step-chip{font-size:15px;letter-spacing:.01em;font-weight:600}
-button.tiny,.chip.tiny,.act-links .btn{font-size:13.5px}
-.pill,.tag{font-size:14px;font-weight:700}
-.tile span{font-size:13.5px;font-weight:600}
-.face .nm{font-size:18px}
-.dcard-head b{font-size:18px}
-.topbar nav a{font-family:var(--hand);font-size:16px;font-weight:600}
+  font-size:12px;letter-spacing:.06em;font-weight:650;text-transform:uppercase}
+button,.btn,.chip,.step-chip{font-size:14px;letter-spacing:0;font-weight:600}
+button.tiny,.chip.tiny,.act-links .btn{font-size:12.5px}
+.pill,.tag{font-size:12.5px;font-weight:650}
+.tile span{font-size:12.5px;font-weight:550}
+.face .nm{font-size:15.5px}
+.dcard-head b{font-size:15.5px}
+.topbar nav a{font-family:var(--hand);font-variation-settings:var(--informal);font-size:14.5px;font-weight:600}
 
-/* Figures are written out too, in the display hand, which has the better
-   numerals. Tabular is still asked for so columns line up where the face
-   supports it. */
-.hero-num b,.dim-row .dv,.dim-row .dd,.run-row .ro,.run-row .rd,.split-top span,
-.mini b,.prog-nums b,.weak-row b,td.num,th.num,.measure .v,.cell,.badge,
-.face .anchor i,.tile .pick{
-  font-family:var(--hand);font-variant-numeric:tabular-nums;font-weight:700}
-.hero-num b{font-size:66px;letter-spacing:0}
-.measure .v{font-size:34px}
+/* Figures are written by hand too, with tabular digits so columns line up. */
+.hero-num b,.mini b,.measure .v,.tile .v{
+  font-family:var(--hand);font-variation-settings:var(--informal);font-variant-numeric:tabular-nums;font-weight:750}
+/* Anything compared in a column stays in the upright hand, which reads at table
+   sizes; Caveat's swing is kept for the headline figures above. */
+.dim-row .dv,.dim-row .dd,.run-row .ro,.run-row .rd,.split-top span,.prog-nums b,.weak-row b,
+td.num,th.num,.cell,.badge,.scorerow .v,.face .anchor i,.tile .pick{
+  font-family:var(--hand-body);font-variation-settings:var(--formal);font-variant-numeric:tabular-nums;font-weight:650}
+.hero-num b{font-size:52px;letter-spacing:-.01em}
+.measure .v{font-size:28px}
 
 /* Machine output is the one thing a hand must not touch: a transcript of a
    command, a log line, a hash. Those stay monospaced and literal. */
@@ -167,7 +202,7 @@ code,kbd,pre,pre.code,.console,.root{font-family:ui-monospace,SFMono-Regular,Men
 .face,.prog-card,.err,.toast{
   background-color:var(--surface);
   background-image:
-    linear-gradient(170deg,rgba(255,250,236,.42),transparent 46%),
+    linear-gradient(170deg,var(--sheen),transparent 46%),
     radial-gradient(120% 90% at 85% 8%,var(--crease),transparent 55%),
     var(--crumple);
   background-size:auto, auto, 620px 620px;
@@ -245,14 +280,15 @@ button:hover,.btn:hover{transform:translateY(-2px) rotate(-.5deg);
   box-shadow:0 2px 0 rgba(60,46,28,.14),0 7px 14px rgba(60,46,28,.14)}
 button:active,.btn:active{transform:translateY(1px) rotate(0deg);
   box-shadow:0 1px 2px rgba(60,46,28,.18)}
-button.primary,.btn.primary{box-shadow:0 2px 0 rgba(20,46,100,.35),0 6px 14px rgba(32,74,160,.3)}
+button.primary,.btn.primary{box-shadow:var(--btn-lift)}
 button.ghost{box-shadow:none}
 button.ghost:hover{box-shadow:0 2px 6px rgba(60,46,28,.12)}
 .chip:hover{transform:translateY(-2px) rotate(.6deg)}
 .chip.on{box-shadow:0 1px 0 rgba(60,46,28,.1),0 3px 7px rgba(60,46,28,.12)}
 
 /* Pointer-reactive tilt, set by tilt.js on the element itself. */
-.tilt{transform-style:preserve-3d;will-change:transform}
+.tilt{transform-style:preserve-3d}
+.tilt:hover{will-change:transform}
 .tilt:hover{
   transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))
     translateY(-5px) scale(1.012);
@@ -283,11 +319,11 @@ button.ghost:hover{box-shadow:0 2px 6px rgba(60,46,28,.12)}
 .topbar nav a.on{box-shadow:inset 0 -2px 0 var(--accent)}
 
 /* Ruled lines behind the agent's speech, like a notebook. */
-.bubble{border-width:2px;border-style:solid;border-color:var(--ink);
+.say .bubble{border-width:2px;border-style:solid;border-color:var(--ink);
   background-image:repeating-linear-gradient(transparent,transparent 25px,
     rgba(90,120,180,.14) 25px,rgba(90,120,180,.14) 26px)}
-.bubble:before{border-right-color:var(--ink)}
-.bubble:after{border-right-color:var(--surface)}
+.say .bubble:before{border-right-color:var(--ink)}
+.say .bubble:after{border-right-color:var(--surface)}
 
 blockquote{border-left-width:4px;border-radius:0 10px 10px 0;
   background:linear-gradient(90deg,var(--track),transparent 70%)}
@@ -303,7 +339,7 @@ pre.code{border:1px solid var(--border);box-shadow:inset 0 1px 4px rgba(60,46,28
 /* app.css gives the back face a flat background, which would wipe the grain
    off with it; put the paper back on, one shade down from the front. */
 .face.back{background-color:var(--sheet-2);
-  background-image:linear-gradient(170deg,rgba(255,255,255,.4),transparent 45%),
+  background-image:linear-gradient(170deg,var(--sheen-back),transparent 45%),
     radial-gradient(120% 90% at 85% 8%,var(--crease),transparent 55%)}
 .flip:hover .face.front{transform:none}
 .dots i.on{background:var(--accent)}

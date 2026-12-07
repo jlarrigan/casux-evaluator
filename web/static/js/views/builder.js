@@ -58,9 +58,9 @@ function quotas(n) {
 
 export function builderHtml() {
   return `<div class="builder" id="builder">
-    <div class="steps-pick" role="tablist">
+    <div class="steps-pick" aria-label="Study setup steps">
       ${STEPS.map(([key, name], i) => `<button type="button" class="chip step-chip${
-        i === 0 ? " on" : ""}" data-step="${key}" role="tab">
+        i === 0 ? " on" : ""}" data-step="${key}"${i === 0 ? ' aria-current="step"' : ""}>
         <i>${i + 1}</i>${esc(name)}<em class="dot" hidden>●</em></button>`).join("")}
     </div>
     <div class="step-body" id="stepbody"></div>
@@ -283,7 +283,9 @@ export function wireBuilder(root, catalogue) {
   function draw() {
     body.innerHTML = stepHtml(state.step, state, catalogue);
     root.querySelectorAll(".step-chip").forEach((chip) => {
-      chip.classList.toggle("on", chip.dataset.step === state.step);
+      const on = chip.dataset.step === state.step;
+      chip.classList.toggle("on", on);
+      if (on) chip.setAttribute("aria-current", "step"); else chip.removeAttribute("aria-current");
       chip.querySelector(".dot").hidden = !ready(chip.dataset.step);
     });
     const judges = Number(state.fields.judges) || 1;

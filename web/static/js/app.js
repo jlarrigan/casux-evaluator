@@ -67,6 +67,27 @@ function markNav(key) {
 
 // --------------------------------------------------------------- chrome
 
+// The visual themes. Each is one stylesheet layered over app.css; index.html
+// applies the saved one before first paint and keeps the same list of names.
+const SKINS = [
+  ["paper", "Paper"],
+  ["paper-original", "Paper (Omar's original)"],
+  ["games", "Games Program"],
+];
+
+function setupSkin() {
+  const link = document.getElementById("skin");
+  const select = document.getElementById("skin-select");
+  const saved = new URLSearchParams(location.search).get("skin") || localStorage.getItem("casux-skin");
+  const current = SKINS.some(([key]) => key === saved) ? saved : SKINS[0][0];
+  select.innerHTML = SKINS.map(([key, name]) =>
+    `<option value="${key}"${key === current ? " selected" : ""}>${name}</option>`).join("");
+  select.addEventListener("change", () => {
+    link.href = `/static/css/${select.value}.css`;
+    localStorage.setItem("casux-skin", select.value);
+  });
+}
+
 function setupTheme() {
   const saved = localStorage.getItem("casux-theme");
   if (saved) document.documentElement.dataset.theme = saved;
@@ -103,6 +124,7 @@ async function showRoot() {
 
 window.addEventListener("hashchange", route);
 setupTheme();
+setupSkin();
 watchTilt(target);
 showRoot();
 route();
