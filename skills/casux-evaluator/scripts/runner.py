@@ -423,3 +423,83 @@ def record_usage(h, run, step, args, started, usage, done):
         "cost_usd_reported": round(sum(u["cost_usd"] for u in usage), 2),
     })
     h.write_json(path, log)
+
+
+# ----------------------------------------------------------------- brief check
+
+GAP_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "prompt_gaps": {"type": "array", "items": {"type": "string"}},
+        "success_needs_missing_fact": {"type": "boolean"},
+        "suggested_success": {"type": "string"},
+    },
+    "required": ["prompt_gaps", "success_needs_missing_fact", "suggested_success"],
+    "additionalProperties": False,
+}
+
+GAP_SYSTEM = (
+    "You check one test scenario for a customer-facing chatbot against the bot's own system prompt, before the "
+    "scenario is run. The scenario describes a simulated user: what they want, what they hold back, the events "
+    "planned for the conversation, and what an excellent bot would do (success_looks_like).\n\n"
+    "List, as short plain sentences, the facts this conversation will need that the bot's prompt does not state: "
+    "things the user will ask about, or that success depends on, which the bot can only guess. Examples: \"Whether "
+    "delivery frequency can be changed on the account page\", \"Gift subscription prices\". Do not list general "
+    "knowledge any assistant has, things the bot should rightly decline (medical advice, other companies' products), "
+    "or facts the prompt does state, even in other words. An empty list is a good answer when nothing is missing.\n\n"
+    "Then say whether success_looks_like expects the bot to state a fact the prompt does not give. If it does, "
+    "suggest a rewrite of success_looks_like that describes what the bot can honestly do instead (say it does not "
+    "know, and where to ask), keeping the rest. If it does not, suggested_success is an empty string.\n\n" + ENV_NOTE)
+
+
+def check_briefs(h, run, cfg, args):
+    prompt = h.system_prompt(run, cfg)
+    if not prompt:
+        raise RunnerError("This run has no system prompt for the bot, so there is nothing to check briefs against.")
+    scenarios = h.load_scenarios(run)
+    todo = [x for x in scenarios if args.force or "prompt_gaps" not in x]
+    if not todo:
+        say("Every scenario already has prompt_gaps. Use --force to check them again.")
+        return
+    opts = backend_options(args, run)
+    system = GAP_SYSTEM + "\n\n## The bot's system prompt\n\n" + prompt
+    say(f"Checking {len(todo)} brief(s) against the bot's prompt with {who(args)}, {args.parallel} at a time.")
+    started, usage, results, failed = time.time(), [], {}, {}
+
+    def work(x):
+        try:
+            session = Session(args.backend, system, GAP_SCHEMA, args.model, opts)
+            brief = {k: v for k, v in x.items() if k not in ("prompt_gaps",)}
+            out = session.ask("## The scenario\n\n" + json.dumps(brief, indent=2, ensure_ascii=False))
+            gaps = [g.strip() for g in out.get("prompt_gaps") or [] if isinstance(g, str) and g.strip()]
+            results[x["id"]] = (gaps, bool(out.get("success_needs_missing_fact")),
+                                str(out.get("suggested_success") or "").strip())
+            usage.append(session.usage)
+        except RunnerError as e:
+            failed[x["id"]] = str(e)
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=args.parallel) as pool:
+        list(pool.map(work, todo))
+    for x in scenarios:
+        if x["id"] in results:
+            x["prompt_gaps"] = results[x["id"]][0]
+    path = run / "scenarios.json"
+    tmp = path.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(scenarios, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    os.replace(tmp, path)
+    record_usage(h, run, "check-briefs", args, started, usage, len(results))
+    gaps = h.collect_gaps(scenarios)
+    say(f"Checked {len(results)} brief(s) in {time.time() - started:.0f}s. prompt_gaps written to scenarios.json.")
+    if gaps:
+        say(f"Facts the scenarios need that the prompt does not give ({len(gaps)}):")
+        for gap, ids in gaps.items():
+            say(f"  {gap}  ({', '.join(ids)})")
+    rewrite = {sid: r[2] for sid, r in results.items() if r[1] and r[2]}
+    if rewrite:
+        say(f"\nThese briefs expect the bot to state a fact it was not given. Rewrite success_looks_like before "
+            f"simulating, or the judges must choose between brief and prompt ({len(rewrite)}):")
+        for sid, text in sorted(rewrite.items()):
+            say(f"  {sid}: {text}")
+    if failed:
+        say("Failed (run again to retry): " + " ".join(sorted(failed)))
+

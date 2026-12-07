@@ -1,13 +1,18 @@
 # Copy to .github/workflows/casux-gate.yml in the repository that holds your bot's prompt.
 #
 # It does not run an evaluation (that needs Claude). It checks the latest CASUX run
-# committed under casux-runs/ and fails the pull request when:
+# committed under RUNS_DIR and fails the pull request when:
 #   - the prompt file has changed since that run tested it, so a prompt change
 #     cannot merge without a fresh evaluation committed alongside it;
 #   - any dimension is below the minimum score;
 #   - any dimension fell against its baseline run by more than noise.
 #
-# Adjust the three values under `env`.
+# Adjust the values under `env`.
+#
+# While the casux-evaluator repository is private, the second checkout needs a token
+# that can read it: create a fine-grained personal access token with read access to
+# that repository, save it as a secret named CASUX_SKILL_TOKEN, and keep the `token:`
+# line below. Once the repository is public, delete the `token:` line.
 
 name: casux gate
 
@@ -20,6 +25,7 @@ on:
 env:
   BOT_NAME: "Larkspur support"        # the --name your runs were created with
   PROMPT_FILE: "prompts/support.md"   # the prompt those runs test
+  RUNS_DIR: "casux-runs"              # where the runs are committed
   MIN_SCORE: "3.5"
 
 jobs:
@@ -29,12 +35,13 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
         with:
-          repository: <owner>/<repo>   # this skill's repository
+          repository: jlarrigan/casux-evaluator
           path: .casux
+          token: ${{ secrets.CASUX_SKILL_TOKEN }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Check the latest CASUX run
         run: >
           python .casux/skills/casux-evaluator/scripts/casux.py gate
-          --name "$BOT_NAME" --prompt-file "$PROMPT_FILE" --min-score "$MIN_SCORE"
+          --out "$RUNS_DIR" --name "$BOT_NAME" --prompt-file "$PROMPT_FILE" --min-score "$MIN_SCORE"

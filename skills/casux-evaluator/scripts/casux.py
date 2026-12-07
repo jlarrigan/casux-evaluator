@@ -10,6 +10,7 @@ Subcommands:
   init       create a run folder and its config
   ping       send one message to the target to prove the connection works
   plan       validate scenarios.json against the bucket quotas, cut it into batches
+  check-briefs  have a model list the facts each brief needs that the bot's prompt lacks
   batch      print the scenario briefs for one batch or a list of ids (for a simulator)
   chat       send one user turn of one conversation; record and print the reply
   simulate   play every unfinished conversation with a model, in parallel (no subagents)
@@ -548,9 +549,13 @@ def cmd_init(args):
                 raise Fail(f"--scenarios-from latest: no scored run named {args.name!r} in {run.parent}.")
             src_run = run.parent / earlier[0]["runs"][-1]["run_id"]
         else:
-            src_run = Path(args.scenarios_from).expanduser().resolve()
+            src_run = Path(args.scenarios_from).expanduser()
+            if not src_run.exists() and (run.parent / args.scenarios_from).exists():
+                src_run = run.parent / args.scenarios_from     # a sibling run, by name
+            src_run = src_run.resolve()
         src = src_run / "scenarios.json"
         if not src.exists():
+            shutil.rmtree(run)
             raise Fail(f"No scenarios.json in {src_run}.")
         shutil.copyfile(src, run / "scenarios.json")
         # A sibling run is stored by name, so the run folders can be moved or committed together.
@@ -1558,6 +1563,15 @@ def cmd_aggregate(args):
             "overall_delta": round(summary["overall_mean"] - statistics.fmean(base_means), 2),
             "same_scenarios": scenario_hash(base_scen) == summary["scenario_sha"],
         }
+        matched = summary["baseline"]["matched"]
+        if matched < 30 and not cfg.get("rejudge_of"):
+            # Measured on the example's two runs of the same prompt (examples/README):
+            # with nothing changed, the share of dimensions marked "likely real".
+            rate = 9 if matched < 12 else 7 if matched < 24 else 5
+            summary["method_notes"].append(
+                f"Only {matched} conversations are compared with the baseline. At this size, about {rate}% of "
+                "dimensions are marked \"likely real\" even when nothing has changed, so with nine dimensions expect "
+                "the occasional false alarm. Treat a single \"likely real\" change near the noise floor with caution.")
         base_prompt = system_prompt(base_run, base_cfg)
         if cfg.get("rejudge_of"):
             summary["baseline"]["same_prompt"] = True
@@ -2316,6 +2330,15 @@ def cmd_simulate(args):
         raise Fail(str(e))
 
 
+def cmd_check_briefs(args):
+    import runner
+    run = run_dir(args)
+    try:
+        runner.check_briefs(sys.modules[__name__], run, load_config(run), args)
+    except runner.RunnerError as e:
+        raise Fail(str(e))
+
+
 def cmd_judge(args):
     import runner
     run = run_dir(args)
@@ -2488,6 +2511,12 @@ def build_parser():
     s.add_argument("--judge", default="all", help="A, B, or all (default)")
     model_args(s)
     s.set_defaults(fn=cmd_judge)
+
+    s = sub.add_parser("check-briefs", help="have a model list the facts each brief needs that the prompt lacks")
+    s.add_argument("--run", required=True)
+    s.add_argument("--force", action="store_true", help="check briefs that already have prompt_gaps again")
+    model_args(s)
+    s.set_defaults(fn=cmd_check_briefs)
 
     s = sub.add_parser("rejudge", help="copy a run's transcripts into a new folder to score them differently")
     s.add_argument("--run", required=True)

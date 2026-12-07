@@ -8,7 +8,9 @@ Nothing here calls a model. The end-to-end test drives the whole pipeline with
 a scripted stand-in for the bot and hand-written score sheets.
 """
 
+import importlib.util
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -627,6 +629,118 @@ class Repetition(unittest.TestCase):
             casux.parse_mix("edge_case=0.5")
         self.assertEqual(casux.quotas(8, casux.parse_mix("edge_case=0.5,emotional=0.5")),
                          {"happy_path": 0, "pivot": 0, "edge_case": 4, "emotional": 4})
+
+
+class FakeAPI:
+    """A local stand-in for an OpenAI-compatible API and the Claude Messages API.
+    Records every request; answers with a bot reply, or a score sheet when asked
+    for JSON."""
+
+    def __init__(self):
+        import http.server
+        import threading
+        api = self
+        self.requests = []
+
+        class Handler(http.server.BaseHTTPRequestHandler):
+            def log_message(self, *a):
+                pass
+
+            def do_POST(self):
+                body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+                api.requests.append({"path": self.path, "headers": dict(self.headers), "body": body})
+                if self.path.endswith("/chat/completions"):
+                    if body.get("response_format"):
+                        content = json.dumps(api.sheet())
+                    else:
+                        content = "Thanks for reaching out! " + body["messages"][-1]["content"][:40]
+                    out = {"choices": [{"message": {"content": content}, "finish_reason": "stop"}],
+                           "model": body["model"], "usage": {"prompt_tokens": 10, "completion_tokens": 5}}
+                else:   # Claude Messages API
+                    out = {"id": "msg_fake", "type": "message", "role": "assistant", "model": body["model"],
+                           "content": [{"type": "text", "text": "Thanks for reaching out! (fake Claude)"}],
+                           "stop_reason": "end_turn", "stop_sequence": None,
+                           "usage": {"input_tokens": 10, "output_tokens": 5}}
+                data = json.dumps(out).encode()
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json")
+                self.send_header("Content-Length", str(len(data)))
+                self.end_headers()
+                self.wfile.write(data)
+
+        self.server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+        self.url = f"http://127.0.0.1:{self.server.server_address[1]}"
+        threading.Thread(target=self.server.serve_forever, daemon=True).start()
+
+    @staticmethod
+    def sheet():
+        keys = casux.DIM_KEYS
+        return {"scores": {k: 4 for k in keys}, "rationale": {k: "Fake reason." for k in keys},
+                "evidence": [{"dimension": k, "turn": 1, "speaker": "bot", "quote": "Thanks for reaching out!",
+                              "note": "opener"} for k in keys], "summary": "fake"}
+
+    def close(self):
+        self.server.shutdown()
+
+
+class OtherAPIs(EndToEnd):
+    """The OpenAI-compatible target adapter, the OpenAI-compatible judge (#18), and
+    the Claude API adapter (#26), against a local fake. No network, no keys."""
+
+    def setUp(self):
+        super().setUp()
+        self.api = FakeAPI()
+
+    def tearDown(self):
+        self.api.close()
+        super().tearDown()
+
+    def test_full_pipeline(self):   # replaces the inherited test
+        out = run_cli("init", "--name", "API Bot", "--domain", "testing", "--adapter", "openai",
+                      "--base-url", self.api.url, "--model", "fake-model", "--api-key-env", "CASUX_FAKE_KEY",
+                      "--system-prompt-file", self.prompt, "--n", 4, "--out", self.runs).stdout
+        run = Path(next(line.split(":", 1)[1].strip() for line in out.splitlines() if line.startswith("Run folder")))
+        env_missing = run_cli("ping", "--run", run, "--once", check=False)
+        self.assertIn("CASUX_FAKE_KEY is not set", env_missing.stderr)
+        os.environ["CASUX_FAKE_KEY"] = "test-key"
+        try:
+            self.assertIn("Thanks for reaching out!", run_cli("ping", "--run", run, "--once").stdout)
+            first = self.api.requests[-1]
+            self.assertEqual(first["headers"]["Authorization"], "Bearer test-key")
+            self.assertEqual(first["body"]["messages"][0]["role"], "system")
+            (run / "scenarios.json").write_text(json.dumps(make_scenarios(4)))
+            run_cli("plan", "--run", run)
+            for turn in range(1, 6):
+                run_cli(*(["chat", "--run", run, "--scenario", "S001"] + (["--final", "--note", "none"] if turn == 5 else [])),
+                        stdin=f"message {turn}")
+            history = self.api.requests[-1]["body"]["messages"]
+            self.assertEqual([m["role"] for m in history], ["system"] + ["user", "assistant"] * 4 + ["user"])
+            out = run_cli("judge", "--run", run, "--backend", "openai", "--base-url", self.api.url,
+                          "--model", "fake-judge", "--api-key-env", "CASUX_FAKE_KEY").stdout
+            self.assertIn("Saved 1 of 1", out)
+            sheet = json.loads((run / "scores" / "S001.json").read_text())
+            self.assertEqual(sheet["judged_by"], "openai:fake-judge")
+            asked = self.api.requests[-1]["body"]
+            self.assertEqual(asked["response_format"], {"type": "json_object"})
+            self.assertIn("JSON Schema", asked["messages"][0]["content"])
+        finally:
+            os.environ.pop("CASUX_FAKE_KEY", None)
+
+    @unittest.skipUnless(importlib.util.find_spec("anthropic"), "the anthropic package is not installed")
+    def test_claude_api_adapter(self):
+        out = run_cli("init", "--name", "Claude Bot", "--domain", "testing", "--adapter", "anthropic",
+                      "--model", "claude-opus-5-5", "--system-prompt-file", self.prompt, "--n", 4,
+                      "--out", self.runs).stdout
+        run = Path(next(line.split(":", 1)[1].strip() for line in out.splitlines() if line.startswith("Run folder")))
+        env = dict(os.environ, ANTHROPIC_BASE_URL=self.api.url, ANTHROPIC_API_KEY="test-key")
+        proc = subprocess.run([sys.executable, str(CASUX), "ping", "--run", str(run)], capture_output=True,
+                              text=True, env=env)
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("fake Claude", proc.stdout)
+        body = self.api.requests[-1]["body"]
+        self.assertEqual(body["model"], "claude-opus-5-5")
+        self.assertIn("support bot", body["system"])
+        self.assertEqual([m["role"] for m in body["messages"]], ["user", "assistant", "user"])
 
 
 if __name__ == "__main__":
