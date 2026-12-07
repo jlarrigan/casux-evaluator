@@ -7,6 +7,7 @@ The harness needs one thing from a target: given the conversation so far and a n
 - [claude-cli: a system prompt, no API key](#claude-cli)
 - [anthropic: a system prompt through the Claude API](#anthropic)
 - [openai: any OpenAI-compatible endpoint](#openai)
+- [url: a chatbot or agent already running at a URL](#url)
 - [command: anything else you can script](#command)
 - [manual: a bot only you can reach](#manual)
 - [If a reply contains your own details](#if-a-reply-contains-your-own-details)
@@ -55,6 +56,51 @@ casux.py init --name "..." --domain "..." --adapter openai \
 - `--system-prompt-file` is optional. Leave it out when the endpoint already applies its own prompt (a deployed assistant behind a compatible API).
 - The full history is sent on every turn.
 - `--extra-body '{"temperature": 0.7}'` adds request fields.
+
+## url
+
+For a chatbot or agent that is already running and answers on an address. This is the adapter for testing the thing itself rather than a prompt: a deployed support bot, an agent behind a webhook, a product API.
+
+```bash
+casux.py init --name "..." --domain "..." --adapter url \
+  --url https://api.example.com/chat
+```
+
+Each turn posts one JSON object:
+
+```json
+{
+  "message": "the user's new message",
+  "session_id": "a uuid, the same for every turn of one conversation",
+  "messages": [{"role": "user", "content": "..."}, {"role": "assistant", "content": "..."}],
+  "history": [{"role": "user", "content": "..."}],
+  "turn": 3
+}
+```
+
+A stateful endpoint can thread on `session_id` and ignore the rest; a stateless one can rebuild the conversation from `messages`. Sending both means most endpoints work with no configuration at all.
+
+The reply is looked for where endpoints usually put it: `choices[0].message.content`, `reply`, `response`, `answer`, `message`, `output`, `text`, `content`, `result`, the same keys under `data`, and the last entry of `messages`. If yours is somewhere else, say so:
+
+```bash
+  --reply-path "result.conversation.last_message.text"
+```
+
+Other options, all optional:
+
+| Option | For |
+|---|---|
+| `--api-key-env MY_TOKEN` | The **name** of the env var holding the key. The key is never written to disk |
+| `--auth-header "X-Api-Key: {key}"` | How to send it. Default `Authorization: Bearer {key}` |
+| `--header "X-Tenant: acme"` | Any extra header. Repeatable |
+| `--message-field prompt` | If the endpoint wants the message under another name |
+| `--session-field conversation_id` | Likewise for the session |
+| `--request-style openai` | Send a chat-completions body instead (use the `openai` adapter unless you need the extra header options) |
+| `--extra-body '{"stream": false}'` | Fields merged into every request |
+
+**Always `ping` first.** It sends two turns and checks the bot still remembers the first at the second. A URL target that silently starts a new session each turn will otherwise produce a set of plausible transcripts and a Robustness score that means nothing.
+
+If `ping` reports that no reply was found, it prints the first 300 characters of the response: find the field holding the text and pass it as `--reply-path`. If the endpoint streams by default, turn streaming off with `--extra-body`; the harness reads one JSON response per turn.
 
 ## command
 

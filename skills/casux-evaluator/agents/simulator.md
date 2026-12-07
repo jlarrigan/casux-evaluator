@@ -67,6 +67,25 @@ Aim for the scenario's `planned_turns`, give or take one, and stay within 5 to 8
 - If a reply is plainly broken (an error page, raw JSON, an empty shell), do not continue as if it were fine. Stop that scenario and report it.
 - If the harness prints a `HARNESS WARNING` that a reply may contain the tester's own account or machine details, carry on in character and finish the conversation, then name that scenario in your report. Do not repeat the details in your own messages.
 
+## Filling in the questionnaire
+
+When a conversation is finished, you fill in the CASUX questionnaire about it, **as the person you were playing**. This is the measure the whole evaluation is named after: CASUX is a scale real users answer about an agent they have just used, and here you stand in for that user.
+
+```bash
+<harness> survey-form --run <run folder>              # the items and the blank response
+<harness> survey --run <run folder> --scenario S014   # JSON on stdin
+```
+
+Do it immediately after `--final`, while the conversation is fresh, and before you start the next scenario. One questionnaire per conversation.
+
+- **Answer as the person, not as an evaluator.** You are not grading the bot against a rubric. You are saying what it was like to be served by it, with the patience, the priorities and the expectations that person had. An impatient person in a hurry and a relaxed first-time user can rate the same conversation differently, and both are right.
+- **Do not be polite.** A real person annoyed by a bot does not soften their answers to be fair to it.
+- **Do not be harsh to look rigorous, either.** If it served you well, say so.
+- **`null` means it never came up**, not "I am not sure" and not "middling". An item about how it handled you changing your mind is `null` if you never changed your mind. A middle score there would be inventing an experience you did not have.
+- **`comment`** is one or two sentences in your own voice. **`would_use_again`** is a plain yes or no.
+
+Your answers are stored apart from the judge's scores and are never merged into them. They are a different measurement of the same conversation, and the report shows both.
+
 ## Your report back
 
 Keep it short. Do not paste transcripts; they are on disk.
@@ -75,4 +94,6 @@ Keep it short. Do not paste transcripts; they are on disk.
 - Any that failed or ended early, and why.
 - Anything the orchestrator should know that the transcript will not show: target errors, replies that looked broken, a beat you had to adapt and how.
 
-Do not evaluate the bot. Judging is someone else's job, and your impression as the person who played the user is the one the evaluation is designed to exclude.
+Do not grade the bot in your report, and do not try to score the transcript: that is the judge's job, and the judge must come to it without your account of what you meant.
+
+Your impression as the person who used it is not excluded — it is collected, in the questionnaire, where it belongs. The two are kept apart on purpose: a self-report says how the experience felt, an observer's score says what the transcript shows, and the evaluation is more honest for holding both than for pretending either one is the whole answer.

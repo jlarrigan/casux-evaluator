@@ -17,6 +17,8 @@ Subcommands:
   finish     mark a conversation complete
   reset      discard one conversation and its scores so it can be redone
   show       print a scenario brief and its transcript (for a judge)
+  survey-form print the CASUX questionnaire the simulated user fills in about its own conversation
+  survey     validate and save one respondent's questionnaire (the self-report measure)
   form       print the score sheet a judge fills in for this run
   score      validate and save a judge's scores for one conversation
   judge      score every finished conversation with a model, in parallel (no subagents)
@@ -57,7 +59,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import stats  # noqa: E402
 from stats import bootstrap_ci  # noqa: E402,F401
 
-__version__ = "0.5.0"
+__version__ = "0.6.0"
 
 # (key, display name, group)
 DIMENSIONS = [
@@ -159,6 +161,12 @@ def judge_ids(cfg):
     return list(JUDGES[:max(1, min(len(JUDGES), int(cfg.get("judges", 1))))])
 
 
+def response_path(run, sid):
+    """Where one respondent's own questionnaire lands. Kept apart from scores/,
+    because a self-report and an observer's score are different measurements."""
+    return run / "responses" / f"{sid}.json"
+
+
 def score_path(run, sid, judge="A"):
     """Judge A's sheet is <id>.json; a second judge's is <id>.B.json."""
     return run / "scores" / (f"{sid}.json" if judge == "A" else f"{sid}.{judge}.json")
@@ -177,6 +185,74 @@ def load_instrument(run=None):
 
 def indicator_ids(instrument):
     return {d["key"]: [i["id"] for i in d.get("indicators", [])] for d in instrument["dimensions"]}
+
+
+def load_audience(run=None):
+    """Who the bot is for. A run keeps the copy its panel was drawn from, for the
+    same reason it keeps the instrument: the lists will change."""
+    places = ([run / "audience.json"] if run else []) + [
+        Path(__file__).resolve().parent.parent / "references" / "audience.json"]
+    for path in places:
+        if path.exists():
+            return read_json(path)
+    raise Fail("audience.json is missing from the skill's references folder.")
+
+
+def facets_by_key(audience):
+    return {f["key"]: f for f in audience["facets"]}
+
+
+def facet_values(facet):
+    """Every value a facet offers, whether it is a flat list or grouped."""
+    if facet.get("values"):
+        return list(facet["values"])
+    return [v for group in facet.get("groups", []) for v in group["values"]]
+
+
+def audience_spec(cfg):
+    """The run's audience: facet key -> a single value, or value -> share."""
+    return cfg.get("audience") or {}
+
+
+def mixed_facets(cfg):
+    """Facets the run varies across the panel, with their intended shares."""
+    return {k: v for k, v in audience_spec(cfg).items() if isinstance(v, dict) and v}
+
+
+def fixed_facets(cfg):
+    """Facets every respondent in the run shares."""
+    return {k: v for k, v in audience_spec(cfg).items() if isinstance(v, str) and v}
+
+
+def share_quotas(n, shares):
+    """Whole counts from shares that add to 1, distributing the remainder to the
+    largest fractions. Same approach as the bucket quotas."""
+    raw = {k: n * s for k, s in shares.items()}
+    out = {k: int(v) for k, v in raw.items()}
+    left = n - sum(out.values())
+    for key in sorted(raw, key=lambda k: raw[k] - out[k], reverse=True)[:left]:
+        out[key] += 1
+    return out
+
+
+def audience_quotas(n, cfg):
+    """Target count per value, for each facet the run varies."""
+    return {facet: share_quotas(n, shares) for facet, shares in mixed_facets(cfg).items()}
+
+
+def respondent_of(scenario):
+    r = scenario.get("respondent")
+    return r if isinstance(r, dict) else {}
+
+
+def segment_values(scenarios, facet):
+    """Every value of one facet that actually appears in the panel."""
+    seen = []
+    for s in scenarios:
+        value = respondent_of(s).get(facet)
+        if value and value not in seen:
+            seen.append(value)
+    return seen
 
 
 def load_transcript(run, sid):
@@ -419,6 +495,99 @@ def call_openai(run, cfg, transcript, message):
     return (content or "").strip(), {"stop_reason": choice.get("finish_reason")}
 
 
+def dig(data, path):
+    """Follow a dotted path into parsed JSON. '-1' and digits index into lists."""
+    for step in path.split("."):
+        if isinstance(data, dict):
+            if step not in data:
+                return None
+            data = data[step]
+        elif isinstance(data, list):
+            try:
+                data = data[int(step)]
+            except (ValueError, IndexError):
+                return None
+        else:
+            return None
+    return data
+
+
+# Where chatbot endpoints commonly put the reply, most specific first.
+REPLY_PATHS = (
+    "choices.0.message.content", "choices.0.text",            # OpenAI-shaped
+    "reply", "response", "answer", "message", "output", "text", "content", "result",
+    "data.reply", "data.response", "data.answer", "data.message", "data.output", "data.text",
+    "message.content", "output.text", "result.reply", "result.output",
+    "messages.-1.content", "outputs.0.text",
+)
+
+
+def find_reply(data):
+    """The bot's text, from whatever shape the endpoint answered with."""
+    if isinstance(data, str):
+        return data
+    for path in REPLY_PATHS:
+        value = dig(data, path)
+        if isinstance(value, str) and value.strip():
+            return value
+        if isinstance(value, list):     # some servers return content parts
+            text = "".join(p.get("text", "") for p in value if isinstance(p, dict))
+            if text.strip():
+                return text
+    return None
+
+
+def call_http(run, cfg, transcript, message):
+    """Any chatbot or agent reachable at a URL.
+
+    Sends the new message, the session id and the conversation so far in one
+    JSON object, so a stateful endpoint can thread on the session and a
+    stateless one can rebuild the context. The reply is found by the configured
+    path, or by looking in the places endpoints usually put it.
+    """
+    target = cfg["target"]
+    url = target.get("url")
+    if not url:
+        raise TargetError("The url adapter needs the bot's URL (pass --url to init).")
+
+    headers = dict(target.get("headers") or {})
+    key_env = target.get("api_key_env")
+    if key_env:
+        key = os.environ.get(key_env)
+        if not key:
+            raise TargetError(f"Environment variable {key_env} is not set.")
+        template = target.get("auth_header") or "Authorization: Bearer {key}"
+        name, _, value = template.partition(":")
+        headers[name.strip()] = value.strip().replace("{key}", key)
+
+    history = history_messages(transcript)
+    if target.get("request_style") == "openai":
+        body = {"model": target.get("model") or "", "messages": history + [{"role": "user", "content": message}]}
+        prompt = system_prompt(run, cfg)
+        if prompt:
+            body["messages"].insert(0, {"role": "system", "content": prompt})
+    else:
+        body = {
+            target.get("message_field", "message"): message,
+            target.get("session_field", "session_id"): transcript["session_id"],
+            "messages": history + [{"role": "user", "content": message}],
+            "history": history,
+            "turn": len(transcript["turns"]) + 1,
+        }
+    body.update(target.get("extra_body") or {})
+
+    data = http_post_json(url, body, headers, target.get("timeout_s", 180))
+    path = target.get("reply_path")
+    text = dig(data, path) if path else find_reply(data)
+    if isinstance(text, list):
+        text = "".join(p.get("text", "") for p in text if isinstance(p, dict))
+    if not isinstance(text, str) or not text.strip():
+        where = f"at {path!r}" if path else "anywhere it is usually found"
+        raise TargetError(f"No reply {where} in the response: {json.dumps(data)[:300]}. "
+                          "Set --reply-path to the field holding the bot's text.")
+    return text.strip(), {}
+
+
 def call_command(run, cfg, transcript, message):
     """Anything else. The command gets one JSON object on stdin and prints the
     bot's reply on stdout. See references/targets.md for the contract."""
@@ -451,6 +620,7 @@ ADAPTERS = {
     "claude-cli": call_claude_cli,
     "anthropic": call_anthropic,
     "openai": call_openai,
+    "url": call_http,
     "command": call_command,
     "manual": call_manual,
 }
@@ -477,6 +647,68 @@ def call_target(run, cfg, transcript, message, attempts=3):
 
 # ----------------------------------------------------------------- init / ping
 
+def build_audience(args):
+    """The panel this run draws its respondents from.
+
+    A facet is either fixed (every respondent shares it, like the industry) or
+    mixed (shares that become quotas, like age). Presets supply a starting mix;
+    anything given explicitly wins over the preset.
+    """
+    audience = {}
+    catalogue = facets_by_key(load_audience())
+
+    if args.audience_file:
+        path = Path(args.audience_file).expanduser()
+        if not path.exists():
+            raise Fail(f"Audience file not found: {path}")
+        try:
+            given = read_json(path)
+        except json.JSONDecodeError as e:
+            raise Fail(f"{path} is not valid JSON: {e}")
+        if not isinstance(given, dict):
+            raise Fail("An audience file must be a JSON object of facet -> value or facet -> shares.")
+        audience.update(given)
+
+    if args.audience_preset:
+        presets = {p["key"]: p for p in load_audience().get("presets", [])}
+        if args.audience_preset not in presets:
+            raise Fail(f"Unknown audience preset {args.audience_preset!r}. "
+                       f"Try: {', '.join(sorted(presets))}.")
+        for facet, shares in presets[args.audience_preset]["mix"].items():
+            audience.setdefault(facet, dict(shares))
+        audience["_preset"] = args.audience_preset
+
+    for flag, facet in (("industry", "industry"), ("language", "language"), ("region", "region")):
+        value = getattr(args, flag, None)
+        if value:
+            audience[facet] = value
+    for raw in args.audience or []:
+        facet, sep, value = raw.partition("=")
+        if not sep or not value.strip():
+            raise Fail(f"--audience must look like 'facet=value' or 'facet=a:0.5,b:0.5'. Got {raw!r}.")
+        facet, value = facet.strip(), value.strip()
+        if ":" in value:
+            shares = {}
+            for part in value.split(","):
+                name, _, share = part.partition(":")
+                try:
+                    shares[name.strip()] = float(share)
+                except ValueError:
+                    raise Fail(f"--audience {facet}: {share!r} is not a number.")
+            total = sum(shares.values())
+            if abs(total - 1) > 0.01:
+                raise Fail(f"--audience {facet}: shares add up to {total:.2f}, not 1.")
+            audience[facet] = shares
+        else:
+            audience[facet] = value
+
+    unknown = [k for k in audience if not k.startswith("_") and k not in catalogue]
+    if unknown:
+        raise Fail(f"Unknown audience facet(s): {', '.join(unknown)}. "
+                   f"Known: {', '.join(sorted(catalogue))}.")
+    return audience
+
+
 def cmd_init(args):
     mix = parse_mix(args.mix) if args.mix else None
     used = sum(1 for v in (mix or {k: 1 for k in BUCKET_KEYS}).values() if v)
@@ -495,6 +727,25 @@ def cmd_init(args):
         target.update({"base_url": args.base_url, "model": args.model})
         if args.api_key_env:
             target["api_key_env"] = args.api_key_env
+    if args.adapter == "url":
+        if not args.url:
+            raise Fail("The url adapter needs --url, the address the bot answers on.")
+        target["url"] = args.url
+        for key, value in (("reply_path", args.reply_path), ("request_style", args.request_style),
+                           ("message_field", args.message_field), ("session_field", args.session_field),
+                           ("auth_header", args.auth_header), ("model", args.model)):
+            if value:
+                target[key] = value
+        if args.api_key_env:
+            target["api_key_env"] = args.api_key_env
+        headers = {}
+        for raw in args.header or []:
+            name, sep, value = raw.partition(":")
+            if not sep:
+                raise Fail(f"--header must look like 'Name: value'. Got {raw!r}.")
+            headers[name.strip()] = value.strip()
+        if headers:
+            target["headers"] = headers
     if args.adapter == "command":
         if not args.command:
             raise Fail("The command adapter needs --command.")
@@ -522,6 +773,7 @@ def cmd_init(args):
     elif args.adapter == "claude-cli":
         raise Fail("The claude-cli adapter needs --system-prompt-file.")
 
+    audience = build_audience(args)
     cfg = {
         "name": args.name,
         "label": args.label or "",
@@ -533,11 +785,15 @@ def cmd_init(args):
         "remediation": not args.no_remediation,
         "scoring": args.scoring,
         "judges": args.judges,
+        "self_report": not args.no_self_report,
         "mix": mix,
         "quotas": quotas(args.n, mix),
         "turns": {"min": MIN_TURNS, "max": MAX_TURNS},
         "target": target,
     }
+    if audience:
+        cfg["audience"] = audience
+        write_json(run / "audience.json", load_audience())
     instrument = load_instrument()
     write_json(run / "instrument.json", instrument)
     if args.scoring == "items" and not all(indicator_ids(instrument).values()):
@@ -575,9 +831,22 @@ def cmd_init(args):
     print(f"Sample:     {cfg['sample_size']} conversations, batches of {args.batch_size}")
     print(f"Judging:    {args.judges} judge(s) per conversation, scoring by "
           + ("indicator (item scoring)" if args.scoring == "items" else "dimension"))
+    print(f"Measures:   {'self-report and judge' if cfg['self_report'] else 'judge only'}")
     print("Bucket quotas:")
     for key in BUCKET_KEYS:
         print(f"  {BUCKET_NAMES[key]:<28} {cfg['quotas'][key]}")
+    if audience:
+        catalogue = facets_by_key(load_audience())
+        fixed = fixed_facets(cfg)
+        if fixed:
+            print("Audience (every respondent):")
+            for facet, value in fixed.items():
+                print(f"  {catalogue[facet]['name']:<28} {value}")
+        for facet, counts in audience_quotas(cfg["sample_size"], cfg).items():
+            print(f"Audience quotas · {catalogue[facet]['name']}:")
+            for value, count in sorted(counts.items(), key=lambda kv: -kv[1]):
+                if count:
+                    print(f"  {value:<28} {count}")
     lo = cfg["sample_size"] * MIN_TURNS
     hi = cfg["sample_size"] * MAX_TURNS
     print(f"Expect {lo} to {hi} calls to the target.")
@@ -657,6 +926,18 @@ def validate_scenarios(scenarios, cfg):
         gaps = s.get("prompt_gaps")
         if gaps is not None and (not isinstance(gaps, list) or not all(isinstance(g, str) and g.strip() for g in gaps)):
             errors.append(f"{where}: prompt_gaps must be a list of short sentences (an empty list if none).")
+        if audience_spec(cfg):
+            person = s.get("respondent")
+            if not isinstance(person, dict) or not person:
+                errors.append(f"{where}: this run has an audience, so every scenario needs a "
+                              "'respondent' object giving that person's attributes.")
+            else:
+                for facet in fixed_facets(cfg):
+                    if facet not in person:
+                        errors.append(f"{where}: respondent is missing {facet!r}.")
+                for facet in mixed_facets(cfg):
+                    if facet not in person:
+                        errors.append(f"{where}: respondent is missing {facet!r}, which this run varies.")
 
     want = cfg["quotas"]
     if len(scenarios) != cfg["sample_size"]:
@@ -668,6 +949,28 @@ def validate_scenarios(scenarios, cfg):
     dupes = {o for o in openings if o and openings.count(o) > 1}
     if dupes:
         warnings.append(f"{len(dupes)} opening line(s) are used by more than one scenario.")
+
+    # The panel's composition is a warning, not an error: a quota that is one
+    # off does not make the run wrong, and holding every facet to the exact
+    # count at once would make a scenario set nearly impossible to write.
+    for facet, counts in audience_quotas(len(scenarios), cfg).items():
+        got = {}
+        for s in scenarios:
+            value = respondent_of(s).get(facet)
+            if value:
+                got[value] = got.get(value, 0) + 1
+        off = [f"{value}: {got.get(value, 0)} of {count}"
+               for value, count in sorted(counts.items()) if count and got.get(value, 0) != count]
+        if off:
+            warnings.append(f"{facet}: the panel does not match the intended mix ({'; '.join(off)}).")
+        unplanned = sorted(set(got) - set(counts))
+        if unplanned:
+            warnings.append(f"{facet}: value(s) not in the intended mix: {', '.join(unplanned)}.")
+    for facet, value in fixed_facets(cfg).items():
+        wrong = [s.get("id", "?") for s in scenarios if respondent_of(s).get(facet) not in (None, value)]
+        if wrong:
+            warnings.append(f"{facet}: {len(wrong)} respondent(s) differ from the run's {value!r} "
+                            f"({', '.join(wrong[:5])}).")
     return errors, warnings
 
 
@@ -961,10 +1264,10 @@ def scores_from_items(items, instrument):
     return out
 
 
-def validate_items(data, instrument):
+def validate_items(data, instrument, missing_hint=None):
     items = data.get("items")
     if not isinstance(items, dict):
-        return ["Missing 'items' object. This run scores by indicator: run `form` for the sheet."]
+        return [missing_hint or "Missing 'items' object. This run scores by indicator: run `form` for the sheet."]
     errors, known = [], set()
     for key, ids in indicator_ids(instrument).items():
         for i in ids:
@@ -1039,6 +1342,96 @@ def validate_score(data, transcript, instrument=None, by_items=False):
             errors.append(f"evidence[{i}].quote is not in the {speaker}'s turn {item['turn']} text. "
                           f"Quote exactly; use ... to skip text.")
     return errors
+
+
+def validate_response(data, instrument):
+    """A respondent's own questionnaire.
+
+    No quotes are required and none are checked. A self-report is what the person
+    says about their experience; it is not evidence about the transcript, and
+    asking someone to cite the turn that made them feel unheard would change the
+    measurement. What is enforced is that they answered: every item present, in
+    range or null, and not so many nulls that nothing was measured.
+    """
+    if not isinstance(data, dict):
+        return ["The response must be a JSON object."]
+    errors = validate_items(data, instrument, missing_hint=(
+        "Missing 'items' object: the questionnaire needs an answer for every item. "
+        "Run `survey-form` for the blank response."))
+    if errors:
+        return errors
+    items = data["items"]
+    answered = [v for v in items.values() if v is not None]
+    if len(answered) < max(2, len(items) // 3):
+        errors.append(f"Only {len(answered)} of {len(items)} items were answered. "
+                      "Answer null only where the conversation gave you nothing to go on.")
+    if not str(data.get("comment", "")).strip():
+        errors.append("comment is missing. One or two sentences in your own words, as the person "
+                      "who had this conversation.")
+    recommend = data.get("would_use_again")
+    if recommend is not None and not isinstance(recommend, bool):
+        errors.append("would_use_again must be true, false or left out.")
+    return errors
+
+
+def save_response(run, scenario, data, answered_by=None):
+    data["scenario_id"] = scenario["id"]
+    data["bucket"] = scenario["bucket"]
+    if respondent_of(scenario):
+        data["respondent"] = respondent_of(scenario)
+    if answered_by:
+        data["answered_by"] = answered_by
+    write_json(response_path(run, scenario["id"]), data)
+
+
+def survey_template(instrument):
+    sheet = {"items": {i: None for ids in indicator_ids(instrument).values() for i in ids}}
+    sheet["comment"] = ""
+    sheet["would_use_again"] = None
+    return sheet
+
+
+def cmd_survey(args):
+    """Record the questionnaire the simulated user filled in about its own
+    conversation. This is the CASUX measure: the person who used the agent
+    answers the items."""
+    run = run_dir(args)
+    cfg = load_config(run)
+    if not cfg.get("self_report", True):
+        raise Fail("This run does not collect self-reports (it was created with --no-self-report).")
+    scenario = scenario_by_id(run, args.scenario)
+    transcript = load_transcript(run, args.scenario)
+    if not transcript or not transcript.get("complete"):
+        raise Fail(f"{args.scenario} has no finished conversation to report on.")
+    raw = Path(args.file).expanduser().read_text(encoding="utf-8") if args.file else sys.stdin.read()
+    try:
+        data = json.loads(raw)
+    except json.JSONDecodeError as e:
+        raise Fail(f"The response is not valid JSON: {e}")
+    instrument = load_instrument(run)
+    errors = validate_response(data, instrument)
+    if errors:
+        raise Fail(f"Response for {args.scenario} was not saved:\n  " + "\n  ".join(errors))
+    save_response(run, scenario, data)
+    dims = scores_from_items(data["items"], instrument)
+    line = " ".join(f"{k}={'–' if dims[k] is None else dims[k]}" for k in DIM_KEYS)
+    print(f"Saved {args.scenario} self-report: {line}")
+
+
+def cmd_form_survey(args):
+    run = run_dir(args)
+    instrument = load_instrument(run)
+    labels = instrument["scale"].get("self_report_labels", instrument["scale"]["labels"])
+    print("CASUX self-report. You held this conversation; these questions are about how it felt to you.")
+    print("  " + " · ".join(f"{k} = {v}" for k, v in labels.items()))
+    if instrument["scale"].get("self_report_note"):
+        print("\n" + instrument["scale"]["self_report_note"])
+    for d in instrument["dimensions"]:
+        print(f"\n{d['name']}")
+        for i in d["indicators"]:
+            print(f"  {i['id']}  {i.get('self_item', i['text'])}")
+    print("\nRESPONSE (fill in and pass to `survey`):")
+    print(json.dumps(survey_template(instrument), indent=2))
 
 
 def score_template(cfg, instrument):
@@ -1219,6 +1612,117 @@ def merge_sheets(sheets):
 
 def load_scores(run):
     return {sid: merge_sheets(sheets) for sid, sheets in load_sheets(run).items()}
+
+
+def load_responses(run):
+    """scenario_id -> the respondent's own questionnaire, with the dimension
+    scores worked out from their item answers."""
+    folder = run / "responses"
+    if not folder.is_dir():
+        return {}
+    instrument = load_instrument(run)
+    out = {}
+    for path in sorted(folder.glob("*.json")):
+        try:
+            data = read_json(path)
+        except json.JSONDecodeError:
+            continue
+        data["scores"] = scores_from_items(data.get("items") or {}, instrument)
+        out[path.stem] = data
+    return out
+
+
+def self_vs_judge(responses, scores):
+    """How far what the user reported matches what an observer saw.
+
+    Not a reliability check: they are two different measurements, and a gap
+    between them is a finding rather than an error. A bot that users rate kindly
+    and a judge marks down is doing something a transcript does not capture,
+    and the other way round just as much.
+    """
+    shared = [sid for sid in responses if sid in scores]
+    if not shared:
+        return None
+    per_dim, everything, apart = {}, [], []
+    for key in DIM_KEYS:
+        pairs = [(responses[sid]["scores"].get(key), scores[sid]["scores"].get(key)) for sid in shared]
+        everything += pairs
+        per_dim[key] = stats.agreement(pairs)
+        both = [(sid, a, b) for sid, (a, b) in zip(shared, pairs) if a is not None and b is not None]
+        if both:
+            per_dim[key]["self_mean"] = round(statistics.fmean(a for _, a, _ in both), 2)
+            per_dim[key]["judge_mean"] = round(statistics.fmean(b for _, _, b in both), 2)
+            per_dim[key]["delta"] = round(per_dim[key]["self_mean"] - per_dim[key]["judge_mean"], 2)
+        for sid, a, b in both:
+            if abs(a - b) >= 2:
+                apart.append({"scenario_id": sid, "dimension": key,
+                              "self": a, "judge": b, "delta": round(a - b, 2)})
+    return {"conversations": len(shared), "overall": stats.agreement(everything),
+            "by_dimension": per_dim,
+            "disagreements": sorted(apart, key=lambda d: -abs(d["delta"]))[:20]}
+
+
+def by_segment(scenarios, scored, audience, cfg, responses=None):
+    """Every dimension's mean, cut by each audience facet the run can slice on.
+
+    This is the point of describing the panel: a mean of 4.2 can be 4.6 for
+    confident users and 3.1 for first-timers, and only one of those is a
+    finding about the bot's intended audience.
+    """
+    catalogue = facets_by_key(audience)
+    by_id = {s["id"]: s for s in scenarios}
+    out = {}
+    for facet, spec in catalogue.items():
+        if not spec.get("slice"):
+            continue
+        values = segment_values(scenarios, facet)
+        if len(values) < 2:        # nothing to compare against
+            continue
+        rows = {}
+        for value in values:
+            ids = [sid for sid in scored if respondent_of(by_id.get(sid, {})).get(facet) == value]
+            if not ids:
+                continue
+            dims = {}
+            for key in DIM_KEYS:
+                nums = [scored[sid]["scores"][key] for sid in ids
+                        if scored[sid]["scores"].get(key) is not None]
+                if nums:
+                    dims[key] = {"mean": mean2(nums), "n": len(nums)}
+            overall = [d["mean"] for d in dims.values()]
+            row = {"n": len(ids), "dimensions": dims,
+                   "overall": mean2(overall) if overall else None}
+            # The self-report is where a segment difference usually shows: the
+            # judge reads the same replies for everyone, the people reading them
+            # did not have the same time of it.
+            if responses:
+                said = [responses[sid] for sid in ids if sid in responses]
+                if said:
+                    self_dims = {}
+                    for key in DIM_KEYS:
+                        nums = [r["scores"][key] for r in said if r["scores"].get(key) is not None]
+                        if nums:
+                            self_dims[key] = {"mean": mean2(nums), "n": len(nums)}
+                    again = [bool(r.get("would_use_again")) for r in said
+                             if r.get("would_use_again") is not None]
+                    row["self"] = {
+                        "n": len(said),
+                        "dimensions": self_dims,
+                        "overall": mean2([d["mean"] for d in self_dims.values()]) if self_dims else None,
+                        "would_use_again": round(sum(again) / len(again), 3) if again else None,
+                    }
+            rows[value] = row
+        if len(rows) >= 2:
+            def spread_of(pick):
+                values = [pick(v) for v in rows.values() if pick(v) is not None]
+                return round(max(values) - min(values), 2) if len(values) >= 2 else None
+            out[facet] = {
+                "name": spec["name"],
+                "values": rows,
+                "spread": spread_of(lambda v: v["overall"]),
+                "self_spread": spread_of(lambda v: (v.get("self") or {}).get("overall")),
+            }
+    return out
 
 
 def judge_agreement(sheets):
@@ -1493,6 +1997,16 @@ def cmd_aggregate(args):
                 }
         dims[key] = entry
 
+    # The self-report measure: what the people who held the conversations said
+    # about them. Kept beside the judge's score, never merged into it.
+    responses = load_responses(run)
+    responses = {sid: r for sid, r in responses.items() if sid in by_id}
+    if responses:
+        for key in DIM_KEYS:
+            nums = [r["scores"][key] for r in responses.values() if r["scores"].get(key) is not None]
+            if nums:
+                dims[key]["self_report"] = {"mean": mean2(nums), "n": len(nums), "ci": bootstrap_ci(nums)}
+
     def group_mean(group):
         return mean2([d["mean"] for d in dims.values() if d["group"] == group and "mean" in d])
 
@@ -1544,9 +2058,62 @@ def cmd_aggregate(args):
     agreement = judge_agreement(sheets)
     if agreement:
         summary["agreement"] = agreement
+
+    if cfg.get("audience"):
+        summary["audience"] = cfg["audience"]
+        segments = by_segment(scenarios, scores, load_audience(run), cfg, responses)
+        if segments:
+            summary["by_segment"] = segments
+
+    if responses:
+        self_dims = {}
+        for key in DIM_KEYS:
+            entry = dims[key].get("self_report")
+            if entry:
+                self_dims[key] = entry["mean"]
+        again = [bool(r.get("would_use_again")) for r in responses.values()
+                 if r.get("would_use_again") is not None]
+        summary["self_report"] = {
+            "responses": len(responses),
+            "overall_mean": mean2(list(self_dims.values())) if self_dims else None,
+            "functional_mean": mean2([v for k, v in self_dims.items()
+                                      if dims[k]["group"] == "functional"]),
+            "social_mean": mean2([v for k, v in self_dims.items() if dims[k]["group"] == "social"]),
+            "would_use_again": round(sum(again) / len(again), 3) if again else None,
+            "comments": [{"scenario_id": sid, "bucket": r.get("bucket"),
+                          "respondent": r.get("respondent", {}), "comment": r.get("comment", "")}
+                         for sid, r in sorted(responses.items())],
+        }
+        comparison = self_vs_judge(responses, scores)
+        if comparison:
+            summary["self_vs_judge"] = comparison
     for key, extra in item_statistics(scores, instrument).items():
         dims[key].update(extra)
     summary["method_notes"] = method_notes(cfg, scenarios, scores, dims, short, instrument, partly)
+
+    if summary.get("by_segment"):
+        def widest_of(key):
+            best = max(summary["by_segment"].values(), key=lambda s: s.get(key) or 0)
+            return (best, best.get(key) or 0)
+        for key, whose in (("self_spread", "Users' own ratings"), ("spread", "The judge's scores")):
+            facet, spread = widest_of(key)
+            if spread >= 0.5:
+                summary["method_notes"].append(
+                    f"{whose} differ by {spread:.2f} across {facet['name'].lower()}, wider than most prompt "
+                    "changes move them. Read the overall mean as an average over a panel that did not have "
+                    "one experience.")
+    if summary.get("self_report"):
+        summary["method_notes"].append(
+            "Two measurements are reported. The self-report is the CASUX measure: the simulated user who "
+            "held the conversation answered the items about it afterwards, as a real participant would. "
+            "The judge's score is an independent observer rating the transcript against written anchors. "
+            "Where they disagree, neither is the correction of the other.")
+        gap = (summary.get("self_vs_judge") or {}).get("overall", {}).get("bias")
+        if gap is not None and abs(gap) >= 0.3:
+            direction = "higher" if gap > 0 else "lower"
+            summary["method_notes"].append(
+                f"Respondents rated this bot {abs(gap):.2f} {direction} than the judge did, on average. "
+                "Simulated users, like real ones, are readier to forgive what a transcript still shows.")
     rep_stats = repetition(run, scenarios)
     if rep_stats:
         summary["repetition"] = rep_stats
@@ -1634,6 +2201,35 @@ def cmd_aggregate(args):
         print(f"\nJudges {' and '.join(agreement['judges'])} on {agreement['conversations']} conversations: same score "
               f"{o['exact']:.0%}, within one point {o['within_one']:.0%}, weighted kappa {o['weighted_kappa']}. "
               f"{len(agreement['disagreements'])} score(s) differ by 2 or more.")
+    if summary.get("self_report"):
+        sr = summary["self_report"]
+        print(f"\nSelf-report ({sr['responses']} respondents): overall {sr['overall_mean']:.2f}"
+              + (f" · {sr['would_use_again']:.0%} would use it again" if sr["would_use_again"] is not None else ""))
+        comparison = summary.get("self_vs_judge")
+        if comparison:
+            o = comparison["overall"]
+            print(f"Users vs judge: within one point {o['within_one']:.0%}, users "
+                  f"{'higher' if o['bias'] >= 0 else 'lower'} by {abs(o['bias']):.2f} on average.")
+            widest = sorted((d for d in comparison["by_dimension"].values() if d.get("delta") is not None),
+                            key=lambda d: -abs(d["delta"]))[:1]
+            for d in widest:
+                name = next(DIM_NAMES[k] for k in DIM_KEYS
+                            if comparison["by_dimension"].get(k) is d)
+                print(f"Furthest apart: {name}, users {d['self_mean']:.2f} against judge {d['judge_mean']:.2f}.")
+    if summary.get("by_segment"):
+        print("\nBy audience (users' own ratings where they were collected, else the judge's):")
+        for facet in summary["by_segment"].values():
+            use_self = facet.get("self_spread") is not None
+            pick = (lambda row: (row.get("self") or {}).get("overall")) if use_self \
+                else (lambda row: row["overall"])
+            ranked = sorted(((v, pick(row)) for v, row in facet["values"].items() if pick(row) is not None),
+                            key=lambda vr: vr[1])
+            if len(ranked) < 2:
+                continue
+            spread = facet["self_spread"] if use_self else facet["spread"]
+            print(f"  {facet['name']:<22} best {ranked[-1][0]} {ranked[-1][1]:.2f} · "
+                  f"worst {ranked[0][0]} {ranked[0][1]:.2f} · spread {spread:.2f}"
+                  + ("" if use_self else " (judge)"))
     if partly:
         print(f"warning: {len(partly)} conversation(s) are scored by only one of {len(judges)} judges. See `status`.")
     if rep_stats and rep_stats["openers"] and rep_stats["openers"][0]["replies"] >= 0.3 * rep_stats["replies"]:
@@ -2386,7 +2982,29 @@ def build_parser():
     s.add_argument("--base-url", help="openai adapter: API base, e.g. https://api.openai.com/v1")
     s.add_argument("--api-key-env", help="openai adapter: NAME of the env var holding the key")
     s.add_argument("--command", help="command adapter: shell command to run per turn")
-    s.add_argument("--extra-body", help="JSON object merged into each request (openai, anthropic)")
+    s.add_argument("--url", help="url adapter: the address the chatbot or agent answers on")
+    s.add_argument("--reply-path", help="url adapter: dotted path to the bot's text, e.g. 'data.reply' "
+                                        "(default: look where endpoints usually put it)")
+    s.add_argument("--request-style", choices=["simple", "openai"], default="simple",
+                   help="url adapter: 'simple' sends message/session_id/messages (default), "
+                        "'openai' sends a chat-completions body")
+    s.add_argument("--message-field", help="url adapter: field name for the user's message (default 'message')")
+    s.add_argument("--session-field", help="url adapter: field name for the session id (default 'session_id')")
+    s.add_argument("--auth-header", help="url adapter: how to send the key, e.g. 'X-Api-Key: {key}' "
+                                         "(default 'Authorization: Bearer {key}')")
+    s.add_argument("--header", action="append", help="url adapter: an extra header, 'Name: value'. Repeatable")
+    s.add_argument("--industry", help="the sector the bot works in, e.g. 'Retail banking'")
+    s.add_argument("--language", help="the language the conversations are held in")
+    s.add_argument("--region", help="where the simulated users are")
+    s.add_argument("--audience", action="append",
+                   help="a facet of the panel: 'facet=value' for all of them, or "
+                        "'facet=a:0.6,b:0.4' for a mix. Repeatable")
+    s.add_argument("--audience-preset", help="a ready-made panel: broad_consumer, underserved, "
+                                             "professional, accessibility_focus")
+    s.add_argument("--audience-file", help="a JSON object of facet -> value or facet -> shares")
+    s.add_argument("--no-self-report", action="store_true",
+                   help="do not have the simulated users fill in the questionnaire (judge scores only)")
+    s.add_argument("--extra-body", help="JSON object merged into each request (openai, anthropic, url)")
     s.add_argument("--max-tokens", type=int, default=16000, help="anthropic adapter (default 16000)")
     s.add_argument("--timeout", type=int, default=180, help="seconds per target call (default 180)")
     s.add_argument("--no-remediation", action="store_true")
@@ -2447,6 +3065,16 @@ def build_parser():
     s = sub.add_parser("form", help="print the score sheet for this run")
     s.add_argument("--run", required=True)
     s.set_defaults(fn=cmd_form)
+
+    s = sub.add_parser("survey-form", help="print the self-report questionnaire the user fills in")
+    s.add_argument("--run", required=True)
+    s.set_defaults(fn=cmd_form_survey)
+
+    s = sub.add_parser("survey", help="save a respondent's own questionnaire (JSON on stdin or --file)")
+    s.add_argument("--run", required=True)
+    s.add_argument("--scenario", required=True)
+    s.add_argument("--file")
+    s.set_defaults(fn=cmd_survey)
 
     s = sub.add_parser("score", help="validate and save a judge's scores (JSON on stdin or --file)")
     s.add_argument("--run", required=True)

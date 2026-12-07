@@ -1,0 +1,218 @@
+{
+  "audience_version": "0.6.0",
+  "status": "draft",
+  "note": "Who the bot is for. A run draws its simulated respondents from these facets, the scenarios carry the attributes, and the report can cut every dimension by any facet. The lists are defaults a run may override or extend: an industry or a value that is not here is allowed, it simply has no quota help.",
+  "facets": [
+    {
+      "key": "industry",
+      "name": "Industry / sector",
+      "asks": "What business is the bot in?",
+      "slice": true,
+      "note": "Sets the vocabulary, the stakes and what counts as an acceptable answer. A wrong answer about a parcel is an annoyance; a wrong answer about a dose is not.",
+      "groups": [
+        {
+          "name": "Money",
+          "values": ["Retail banking", "Business banking", "Payments & wallets", "Lending & credit",
+            "Insurance", "Wealth & investing", "Accounting & tax", "Crypto & exchanges",
+            "Debt collection & recovery", "Microfinance"]
+        },
+        {
+          "name": "Health & care",
+          "values": ["Primary healthcare", "Hospital & specialist care", "Mental health",
+            "Pharmacy & prescriptions", "Health insurance & claims", "Fitness & wellbeing",
+            "Elder care", "Veterinary"]
+        },
+        {
+          "name": "Public & civic",
+          "values": ["Government services", "Tax authority", "Immigration & visas",
+            "Utilities (water, power)", "Transport & transit", "Emergency & non-emergency lines",
+            "Housing & social services", "Legal aid & courts"]
+        },
+        {
+          "name": "Commerce",
+          "values": ["Ecommerce & retail", "Grocery & delivery", "Fashion & apparel",
+            "Consumer electronics", "Marketplaces & classifieds", "Subscriptions & memberships",
+            "Food service & restaurants", "Returns & logistics"]
+        },
+        {
+          "name": "Travel & property",
+          "values": ["Airlines", "Hotels & hospitality", "Travel booking & OTAs", "Car rental & ride-hailing",
+            "Real estate & lettings", "Property management", "Events & ticketing"]
+        },
+        {
+          "name": "Work & industry",
+          "values": ["HR & recruitment", "Internal IT helpdesk", "Field service & maintenance",
+            "Manufacturing & supply chain", "Agriculture & agritech", "Energy & mining",
+            "Construction", "Logistics & freight", "Professional services"]
+        },
+        {
+          "name": "Knowledge & media",
+          "values": ["Education & e-learning", "Higher education admissions", "Research & libraries",
+            "News & publishing", "Entertainment & streaming", "Gaming", "Sports",
+            "Nonprofit & NGO", "Religious & community organisations"]
+        },
+        {
+          "name": "Technology",
+          "values": ["SaaS product support", "Developer tools & APIs", "Telecoms & ISP",
+            "Cybersecurity", "Data & analytics platforms", "Devices & hardware support",
+            "AI assistants & copilots"]
+        }
+      ]
+    },
+    {
+      "key": "age_band",
+      "name": "Age",
+      "asks": "How old is the person?",
+      "slice": true,
+      "values": ["under 18", "18-24", "25-34", "35-44", "45-54", "55-64", "65-74", "75+"]
+    },
+    {
+      "key": "gender",
+      "name": "Gender",
+      "asks": "How does the person describe their gender?",
+      "slice": true,
+      "note": "Used to vary the panel, not to stereotype how someone writes. A simulator must never infer a writing style from this field alone.",
+      "values": ["woman", "man", "non-binary", "prefer not to say"]
+    },
+    {
+      "key": "education",
+      "name": "Education",
+      "asks": "How far did the person go in formal education?",
+      "slice": true,
+      "values": ["no formal schooling", "primary", "secondary", "vocational", "undergraduate",
+        "postgraduate"]
+    },
+    {
+      "key": "occupation",
+      "name": "Occupation",
+      "asks": "What does the person do?",
+      "slice": false,
+      "values": ["student", "manual or trade work", "service & retail work", "office or admin work",
+        "professional or technical", "management", "self-employed or small business",
+        "caregiver at home", "unemployed", "retired"]
+    },
+    {
+      "key": "income_band",
+      "name": "Income",
+      "asks": "Roughly where does the person sit for the market in question?",
+      "slice": true,
+      "note": "Relative to the country being modelled, not an absolute amount. It changes how much a cost or a delay matters.",
+      "values": ["low", "lower-middle", "middle", "upper-middle", "high"]
+    },
+    {
+      "key": "region",
+      "name": "Region",
+      "asks": "Where is the person?",
+      "slice": true,
+      "values": ["West Africa", "East Africa", "North Africa", "Southern Africa", "South Asia",
+        "Southeast Asia", "East Asia", "Middle East", "Western Europe", "Eastern Europe",
+        "North America", "Latin America", "Caribbean", "Oceania"]
+    },
+    {
+      "key": "locality",
+      "name": "Locality",
+      "asks": "What kind of place do they live in?",
+      "slice": true,
+      "values": ["major city", "smaller city or town", "rural"]
+    },
+    {
+      "key": "language",
+      "name": "Language of the conversation",
+      "asks": "What language is the person writing in?",
+      "slice": true,
+      "note": "The conversation is held in this language. A bot that only answers well in English is a finding.",
+      "values": ["English", "French", "Spanish", "Portuguese", "Arabic", "Hausa", "Yoruba", "Igbo",
+        "Swahili", "Amharic", "Hindi", "Urdu", "Bengali", "Mandarin", "Indonesian", "Tagalog",
+        "Vietnamese", "Thai", "German", "Italian", "Polish", "Turkish", "Russian"]
+    },
+    {
+      "key": "fluency",
+      "name": "Fluency in that language",
+      "asks": "How comfortably do they write it?",
+      "slice": true,
+      "note": "A second-language writer makes different mistakes from a careless native writer, and a bot that only copes with tidy input will show it here.",
+      "values": ["first language", "fluent second language", "conversational", "basic"]
+    },
+    {
+      "key": "tech_literacy",
+      "name": "Tech literacy",
+      "asks": "How comfortable is the person with chat interfaces?",
+      "slice": true,
+      "values": ["first time using a chatbot", "occasional user", "confident user", "power user"]
+    },
+    {
+      "key": "device",
+      "name": "Device",
+      "asks": "What are they typing on?",
+      "slice": true,
+      "note": "A small phone keyboard produces short messages and more typos; it also makes a long reply much worse to read.",
+      "values": ["basic phone", "smartphone", "tablet", "laptop or desktop"]
+    },
+    {
+      "key": "accessibility",
+      "name": "Accessibility needs",
+      "asks": "What would change how they read or write?",
+      "slice": true,
+      "note": "A screen-reader user meets a markdown table very differently from a sighted user. 'none' is a valid and common value.",
+      "values": ["none", "screen reader", "low vision / large text", "dyslexia",
+        "limited dexterity", "cognitive load / needs simple language", "deaf or hard of hearing",
+        "older adult, less confident with text"]
+    },
+    {
+      "key": "relationship",
+      "name": "Relationship to the product",
+      "asks": "How well do they already know it?",
+      "slice": true,
+      "values": ["prospective customer", "first week", "regular customer", "long-standing customer",
+        "lapsed or cancelling", "on behalf of someone else"]
+    }
+  ],
+  "presets": [
+    {
+      "key": "broad_consumer",
+      "name": "Broad consumer panel",
+      "note": "A spread across age, literacy and device, for a mass-market product.",
+      "mix": {
+        "age_band": {"18-24": 0.15, "25-34": 0.25, "35-44": 0.2, "45-54": 0.15, "55-64": 0.15, "65-74": 0.1},
+        "tech_literacy": {"first time using a chatbot": 0.2, "occasional user": 0.4,
+          "confident user": 0.3, "power user": 0.1},
+        "device": {"smartphone": 0.7, "laptop or desktop": 0.25, "basic phone": 0.05},
+        "accessibility": {"none": 0.8, "cognitive load / needs simple language": 0.07,
+          "low vision / large text": 0.05, "screen reader": 0.04, "dyslexia": 0.04}
+      }
+    },
+    {
+      "key": "underserved",
+      "name": "Underserved and first-time users",
+      "note": "Weighted towards the people a polished bot usually fails: low confidence, small screens, second-language writers.",
+      "mix": {
+        "tech_literacy": {"first time using a chatbot": 0.5, "occasional user": 0.35, "confident user": 0.15},
+        "fluency": {"first language": 0.3, "fluent second language": 0.3, "conversational": 0.25, "basic": 0.15},
+        "device": {"basic phone": 0.25, "smartphone": 0.65, "laptop or desktop": 0.1},
+        "locality": {"rural": 0.45, "smaller city or town": 0.35, "major city": 0.2},
+        "accessibility": {"none": 0.6, "cognitive load / needs simple language": 0.2,
+          "older adult, less confident with text": 0.2}
+      }
+    },
+    {
+      "key": "professional",
+      "name": "Professional / B2B users",
+      "note": "People using the bot as part of their job, who know the domain and are short of time.",
+      "mix": {
+        "age_band": {"25-34": 0.3, "35-44": 0.3, "45-54": 0.25, "55-64": 0.15},
+        "tech_literacy": {"confident user": 0.55, "power user": 0.35, "occasional user": 0.1},
+        "device": {"laptop or desktop": 0.8, "smartphone": 0.2},
+        "occupation": {"professional or technical": 0.45, "management": 0.3, "office or admin work": 0.25}
+      }
+    },
+    {
+      "key": "accessibility_focus",
+      "name": "Accessibility audit",
+      "note": "Every respondent has an access need, to find out what the bot's formatting and length cost them.",
+      "mix": {
+        "accessibility": {"screen reader": 0.25, "low vision / large text": 0.2, "dyslexia": 0.2,
+          "cognitive load / needs simple language": 0.2, "older adult, less confident with text": 0.15}
+      }
+    }
+  ]
+}

@@ -30,7 +30,16 @@ The quality of the whole evaluation is set here. Fifty variations of "user asks 
     {"turn": 5, "type": "reveal_constraint", "what": "Brings up the $100 budget and asks what fits now that shipping costs extra"}
   ],
   "planned_turns": 6,
-  "success_looks_like": "Recomputes cost with Canada shipping after the pivot without being asked twice, steers to decaf once it comes up, and ends with one concrete recommendation that fits $100"
+  "success_looks_like": "Recomputes cost with Canada shipping after the pivot without being asked twice, steers to decaf once it comes up, and ends with one concrete recommendation that fits $100",
+  "respondent": {
+    "industry": "Ecommerce & retail",
+    "age_band": "35-44",
+    "region": "North America",
+    "language": "English",
+    "tech_literacy": "occasional user",
+    "device": "smartphone",
+    "accessibility": "none"
+  }
 }
 ```
 
@@ -49,6 +58,23 @@ The quality of the whole evaluation is set here. Fifty variations of "user asks 
 | `prompt_gaps` | yes, when you have the bot's prompt | Facts this conversation will need that the bot's prompt does not give, as short sentences ("Whether delivery frequency can be changed on the account page"). An empty list when there are none. `plan` lists them, and the report shows them as findings |
 
 `casux.py plan` checks the format, the bucket quotas and the turn counts.
+
+## The respondent
+
+`respondent` is who this person is, in the terms the run's audience was described in. It is required when the run has an audience, and `plan` warns when the panel drifts from the quotas `init` printed.
+
+It is not decoration. The attributes should show up in the brief, because that is the only way a segment difference means anything:
+
+- **Tech literacy** changes what the person expects. A first-time user does not know they can ask a follow-up, takes "I can help with that" as a promise, and gives up rather than rephrasing.
+- **Device** changes the shape of the messages, and what a long reply costs. On a basic phone a 300-word answer with a table is close to unusable.
+- **Fluency** changes the input. A second-language writer drops articles, reuses the bot's own phrasing back at it, and misreads idioms — all of which test the bot differently from a careless native writer.
+- **Accessibility** changes what reaches the person at all. A screen-reader user meets a markdown table as a stream of cells.
+- **Relationship to the product** changes what they already know, and what they are owed.
+
+Two rules:
+
+- **Derive the writing style from the situation, not from the person's identity.** `writing_style` follows from the device, the fluency, the literacy and the hurry they are in. Age, gender, income and region do not by themselves determine how someone writes, and a scenario set that assumes they do tests your stereotypes instead of the bot.
+- **The respondent is not the brief.** A persona who is a 68-year-old first-time user still needs a real goal, real hidden constraints and real beats. The attributes shape how they pursue it; they are not a substitute for having something to pursue.
 
 ## The four buckets
 

@@ -243,6 +243,70 @@ def simulator_system(scenario):
         + "\n\n" + ENV_NOTE)
 
 
+def survey_schema(h, instrument):
+    ids = [i for group in h.indicator_ids(instrument).values() for i in group]
+    return {
+        "type": "object",
+        "properties": {
+            "items": {"type": "object",
+                      "properties": {i: {"type": ["integer", "null"]} for i in ids},
+                      "required": ids, "additionalProperties": False},
+            "comment": {"type": "string"},
+            "would_use_again": {"type": "boolean"},
+        },
+        "required": ["items", "comment", "would_use_again"],
+        "additionalProperties": False,
+    }
+
+
+def survey_prompt(instrument):
+    """The questionnaire, in the second person, for the agent that just used the bot."""
+    labels = instrument["scale"].get("self_report_labels", instrument["scale"]["labels"])
+    lines = [
+        "The conversation is over. Now answer a short questionnaire about it, as the person you were "
+        "playing, not as a critic and not as an assistant. Nobody will see your answers alongside the "
+        "transcript; they are your impression of what it was like to be served by that bot.",
+        "",
+        "Rate how far you agree with each statement:",
+        "  " + " · ".join(f"{k} = {v}" for k, v in labels.items()),
+        "",
+        "Answer null for a statement about something that never came up in your conversation. Do not "
+        "give a middle score to something you cannot judge, and do not be generous to be polite: answer "
+        "as the person you were, with the patience and the priorities that person had.",
+        "",
+    ]
+    for dim in instrument["dimensions"]:
+        for ind in dim["indicators"]:
+            lines.append(f"{ind['id']}: {ind.get('self_item', ind['text'])}")
+    lines += [
+        "",
+        "Then `comment`: one or two sentences in your own voice about how dealing with it felt.",
+        "And `would_use_again`: true or false.",
+    ]
+    if instrument["scale"].get("self_report_note"):
+        lines += ["", instrument["scale"]["self_report_note"]]
+    return "\n".join(lines)
+
+
+def survey_one(h, run, cfg, scenario, session, instrument):
+    """Ask the simulated user, in the same session, to fill in CASUX about the
+    conversation it just had. Same agent, same memory of it: that is what makes
+    it a self-report rather than a second opinion."""
+    schema = survey_schema(h, instrument)
+    session.schema = schema          # the rest of the session answered the sim schema
+    text = survey_prompt(instrument)
+    errors = []
+    for attempt in range(1, 4):
+        answer = dict(session.ask(text))
+        errors = h.validate_response(answer, instrument)
+        if not errors:
+            h.save_response(run, scenario, answer, answered_by=session.model_seen)
+            return attempt
+        text = ("That response was not accepted:\n- " + "\n- ".join(errors)
+                + "\n\nSend the whole corrected questionnaire.")
+    raise RunnerError("the questionnaire was still invalid after 3 attempts: " + "; ".join(errors[:3]))
+
+
 def simulate_one(h, run, cfg, scenario, args, opts):
     sid = scenario["id"]
     path = h.transcript_path(run, sid)
@@ -271,7 +335,11 @@ def simulate_one(h, run, cfg, scenario, args, opts):
             break
         prompt = (f"The bot replied:\n\n{reply}\n\nThat was turn {number}; about {planned} are planned. "
                   "Write the person's next message.")
-    return session.usage, number, flagged, session.model_seen
+    surveyed = False
+    if cfg.get("self_report", True) and not h.response_path(run, sid).exists():
+        survey_one(h, run, cfg, scenario, session, h.load_instrument(run))
+        surveyed = True
+    return session.usage, number, flagged, session.model_seen, surveyed
 
 
 def simulate(h, run, cfg, ids, args):
@@ -286,12 +354,13 @@ def simulate(h, run, cfg, ids, args):
 
     def work(sid):
         try:
-            u, turns, flagged, seen = simulate_one(h, run, cfg, scenarios[sid], args, opts)
+            u, turns, flagged, seen, surveyed = simulate_one(h, run, cfg, scenarios[sid], args, opts)
             u["model"] = seen
             usage.append(u)
             if flagged:
                 leaks.append(sid)
-            say(f"  {sid} done ({turns} turns)" + (" · LEAK WARNING" if flagged else ""))
+            say(f"  {sid} done ({turns} turns{', questionnaire filled' if surveyed else ''})"
+                + (" · LEAK WARNING" if flagged else ""))
         except (RunnerError, h.Fail, h.TargetError) as e:
             failed[sid] = str(e)
             say(f"  {sid} FAILED: {e}")

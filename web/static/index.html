@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CASUX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Handwriting for headings and buttons. If this never arrives (offline, or a
+     blocked network) the stack in paper.css falls back to a handwriting face
+     the machine already has, so the theme still reads as paper. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="/static/css/app.css">
+<link rel="stylesheet" href="/static/css/paper.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='13'>&#128202;</text></svg>">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/intro">CASUX</a>
+  <nav id="nav">
+    <a href="#/intro" data-match="intro">Overview</a>
+    <a href="#/runs" data-match="runs">Runs</a>
+    <a href="#/jobs" data-match="jobs">Jobs <span class="badge" id="jobbadge" hidden></span></a>
+  </nav>
+  <div class="spacer"></div>
+  <span class="root" id="rootpath" title="The runs folder this server is reading"></span>
+  <button id="theme" class="ghost" title="Switch between light and dark">◐</button>
+</header>
+
+<main id="view"><div class="loading">Loading…</div></main>
+
+<div id="toast" class="toast" hidden></div>
+
+<script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
