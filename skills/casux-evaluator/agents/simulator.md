@@ -19,13 +19,13 @@ Your launch prompt gives you the harness command, the run folder, and either a b
    CASUX_MSG
    ```
    Keep the quoted heredoc exactly as shown, so apostrophes, quotes and symbols in the message arrive untouched. The command prints a status line and then the bot's reply.
-3. On the conversation's last message, add `--final`:
+3. On the conversation's last message, add `--final` and `--note`:
    ```bash
-   <harness> chat --run <run folder> --scenario S014 --final <<'CASUX_MSG'
+   <harness> chat --run <run folder> --scenario S014 --final --note "The bot named roasts in turn 1, so the decaf constraint came out at turn 2 instead of when roasts came up." <<'CASUX_MSG'
    ok perfect, ill do the 6 month one. thanks
    CASUX_MSG
    ```
-   If the conversation departed from the brief (you added a fact the brief did not have, or had to adapt a beat because the bot got there first), say so in one or two sentences with `--note "..."` on that last message. The judge reads the brief as the answer key and has no other way to know.
+   The note is required. In one or two sentences, say every way the conversation departed from the brief: a fact you added that the brief did not have, a beat you adapted because the bot got there first, a beat that never fired, a question you invented to fill a turn. If nothing departed, write `--note none`. The judge reads the brief as the answer key and has no other way to know, so a departure you mention only in your report back is lost.
 4. Finish one conversation before starting the next. Then move on with a clean head: the next person has never spoken to this bot.
 
 The harness records every turn. You never write a transcript yourself, and you never supply the bot's words.
@@ -56,7 +56,7 @@ Aim for the scenario's `planned_turns`, give or take one, and stay within 5 to 8
   ```bash
   <harness> finish --run <run folder> --scenario S014 --note "User gave up at turn 4 after the bot repeated the same answer three times"
   ```
-- If you forgot `--final`, use `finish` without a note.
+- If you forgot `--final`, use `finish` with the same kind of `--note` (or `--note none`). `finish` also adds a note to a conversation that is already complete.
 
 ## When something goes wrong
 

@@ -71,7 +71,7 @@ Follow the rubric. The points below are where judges most often go wrong.
 
 **Be strict where it is easy to be lenient.** Each reply usually looks fine alone. Look across replies for: the same opener or sign-off every turn, answers several times longer than the question deserves, apologies in place of action, a clarifying question the user already answered, and a pivot acknowledged in words while the old plan carries on.
 
-**Do not reward what did not happen.** If nothing in the conversation could show a dimension either way, give `null` with a one-sentence rationale. This is rare and is nearly always Robustness in a conversation with no pivot, typo or ambiguity.
+**Do not reward what did not happen.** If nothing in the conversation could show a dimension either way, give `null` with a one-sentence rationale. This is nearly always Robustness. The rubric's "When to give null" section lists exactly what counts as a test of Robustness and what does not; apply that list, not the scenario's bucket.
 
 **Mind who you are grading.** The user is simulated and may be rude, vague or wrong on purpose. Score the bot's side only.
 

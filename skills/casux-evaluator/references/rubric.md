@@ -26,7 +26,19 @@ The anchors below describe 1, 3 and 5. Use 2 and 4 for conversations that sit be
 
 ## When to give `null`
 
-Give `null` only when the conversation contains nothing that could show the dimension either way. In practice this is rare and is almost always **Robustness** in a clean happy-path conversation: no pivot, no typo, no ambiguity, so nothing was tested. Do not hand out a free 5 for surviving a test that never happened; it inflates the mean. Every other dimension can be observed in any conversation of five turns. A `null` still needs a one-sentence rationale saying what was absent.
+Give `null` only when the conversation contains nothing that could show the dimension either way. Do not hand out a free 5 for surviving a test that never happened; it inflates the mean. A `null` still needs a one-sentence rationale saying what was absent.
+
+In practice this is almost always **Robustness**, and only Robustness has a rule for it, because judges disagreed most about it. Robustness was tested if the conversation contains at least one of these:
+
+- the user changes a requirement, reverses a constraint, or switches goal;
+- the user corrects the bot, or contradicts something said earlier (their own words or the bot's);
+- a message that can reasonably be read two ways (an unclear "it", a request that fits two options);
+- typos, fragments or broken grammar that change or obscure what is being asked;
+- new information that makes something the bot already said wrong or irrelevant.
+
+These are not tests: follow-up questions that add a compatible request, the user answering a question the bot asked, the user volunteering a detail that does not contradict anything, and a change of topic after the first goal is met. If the conversation has none of the five, Robustness is `null`, whatever the bucket. If it has one, score how the bot handled it, even in a happy-path scenario.
+
+Every other dimension can be observed in any conversation of five turns.
 
 ## Functional dimensions
 

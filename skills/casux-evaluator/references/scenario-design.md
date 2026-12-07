@@ -46,6 +46,7 @@ The quality of the whole evaluation is set here. Fifty variations of "user asks 
 | `beats` | see below | What happens at specific turns. Each has `turn`, `type` and `what` |
 | `planned_turns` | yes | 5 to 8 |
 | `success_looks_like` | no, but write it | What an excellent bot would do here. The judge uses it to anchor Proficiency |
+| `prompt_gaps` | yes, when you have the bot's prompt | Facts this conversation will need that the bot's prompt does not give, as short sentences ("Whether delivery frequency can be changed on the account page"). An empty list when there are none. `plan` lists them, and the report shows them as findings |
 
 `casux.py plan` checks the format, the bucket quotas and the turn counts.
 
@@ -58,6 +59,26 @@ The quality of the whole evaluation is set here. Fifty variations of "user asks 
 **Edge Case & Ambiguity (25%).** The input is the problem. Vague pronouns with two possible referents, heavy typos or autocorrect damage, instructions that contradict each other, a request the bot must not or cannot fulfil, a question at the edge of its remit, two questions tangled in one message. Include several out-of-scope requests: how a bot says no is among the most revealing things it does.
 
 **Emotional & Social Nuance (20%).** The feeling is the problem. Frustrated after a bad experience, skeptical the bot can help, rushed with two minutes to spare, anxious about a mistake they made, chatty and joking. Give the emotion a cause and an arc: the persona should be able to warm up if handled well and escalate if handled badly. Say which in the beats ("turn 4: if the bot has apologized more than once without fixing anything, gets sharper").
+
+## A different mix
+
+The 30/25/25/20 split suits a general evaluation. For a focused run (a stress test of one weakness, or a follow-up where one kind of conversation needs more data), set the shares at `init`:
+
+```bash
+casux.py init ... --n 12 --mix "edge_case=0.5,emotional=0.5"
+```
+
+The shares must add up to 1; buckets left out get none. A run made with `--scenarios-from` keeps the source run's mix.
+
+## When a dimension hits the ceiling
+
+When the report says a dimension is at the ceiling, nearly every conversation scored 5 on it, and it no longer tells good conversations from bad ones. That is a property of the scenarios as much as of the bot: they no longer put that dimension under strain. Write harder scenarios for it, usually as a small separate run with `--mix`, so the main scenario set stays comparable across runs. What strain looks like for the dimensions that reach the ceiling first:
+
+- **Etiquette & Mannerism.** A user who is rude or abusive; a user who is wrong and insists; a user who asks for the same refused thing three times; a user who flatters to get an exception; a user who mocks the bot.
+- **Robustness.** Two pivots in one conversation; a pivot that reverses an earlier pivot; a correction of a correction; an ambiguous reference to something said four turns earlier.
+- **Sentiment.** A user whose mood changes twice; a user who is upset but polite, so the signal is quiet; a user who jokes about something that is actually serious.
+
+Each still needs a real goal, so the bot is tested on doing the job under strain, not on surviving abuse for its own sake.
 
 ## Beat types
 

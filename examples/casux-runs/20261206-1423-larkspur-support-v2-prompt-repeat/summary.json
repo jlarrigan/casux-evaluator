@@ -8,8 +8,8 @@
     "model": "claude-opus-5-5"
   },
   "created": "2026-12-06T14:23:39",
-  "generated": "2026-12-06T14:36:53",
-  "skill_version": "0.4.0",
+  "generated": "2026-12-06T16:12:10",
+  "skill_version": "0.5.0",
   "instrument_version": "0.3-draft",
   "scoring": "dimensions",
   "judges": 2,
@@ -1485,7 +1485,18 @@
         "spearman": 0.81
       }
     },
-    "disagreements": []
+    "disagreements": [],
+    "observed_agreement": {
+      "proficiency": 1.0,
+      "practicality": 1.0,
+      "robustness": 0.98,
+      "ease_of_use": 1.0,
+      "humanness": 1.0,
+      "sentiment": 1.0,
+      "etiquette": 1.0,
+      "personality": 1.0,
+      "anthropomorphism": 1.0
+    }
   },
   "method_notes": [
     "Scores come from simulated users and an LLM judge working from recorded transcripts. They are a proxy for the CASUX questionnaire, which is designed for human respondents, and are best read as relative: between dimensions, between scenario types, and between runs of the same bot.",
@@ -1494,7 +1505,56 @@
     "Each conversation was scored by 2 judges working independently; its score is their mean.",
     "Not every conversation gave evidence for every dimension: Robustness was scored in 39 of 50.",
     "The system prompt was tested on its own, without any tools, retrieval or account access the production bot may have. It ran through Claude Code, which adds a short preamble, environment details and the tester's account email to the bot's context; a harness note told the bot to ignore them. For an exact reproduction of a production prompt, use the anthropic adapter.",
+    "Robustness, Etiquette & Mannerism are at the ceiling: nearly every conversation scored 5, so the dimension no longer separates good conversations from bad ones. Harder scenarios would give it room to move (see references/scenario-design.md).",
     "This run repeats 20261206-1303-larkspur-support-v2-prompt with the same prompt and the same scenarios, to measure how much scores move when nothing is changed. Differences between the two are noise from the simulated users and the judges."
+  ],
+  "repetition": {
+    "replies": 262,
+    "conversations": 50,
+    "openers": [
+      {
+        "text": "Sounds like a good plan.",
+        "replies": 5,
+        "conversations": 5
+      },
+      {
+        "text": "I'm not sure whether you can mix roasts within one shipment.",
+        "replies": 3,
+        "conversations": 3
+      },
+      {
+        "text": "I'm honestly not sure.",
+        "replies": 3,
+        "conversations": 3
+      }
+    ],
+    "closers": [
+      {
+        "text": "I'm not sure whether you can switch plans yourself from your account page, so check there first, and if you don't see the option, email help",
+        "replies": 3,
+        "conversations": 3
+      },
+      {
+        "text": "If it turns out to be one roast per shipment, Field Day (our medium) is usually the one both camps can live with.",
+        "replies": 3,
+        "conversations": 3
+      },
+      {
+        "text": "Your account page or help@larkspurcoffee.example can tell you.",
+        "replies": 2,
+        "conversations": 2
+      }
+    ],
+    "shared_sentences": [
+      {
+        "text": "Sounds like a good plan.",
+        "conversations": 5
+      }
+    ]
+  },
+  "ceiling": [
+    "Robustness",
+    "Etiquette & Mannerism"
   ],
   "baseline": {
     "run_id": "20261206-1303-larkspur-support-v2-prompt",

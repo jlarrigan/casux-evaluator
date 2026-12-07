@@ -23,6 +23,14 @@ This run repeats the v2 prompt on the same 50 scenarios with nothing changed, to
 
 Compared with `20261206-1303-larkspur-support-v2-prompt` on 50 shared scenarios. "likely real" means the 95% interval of the paired change excludes zero. That run used the same prompt, so every difference here is noise.
 
+### Repeated across conversations
+
+Each judge reads one conversation at a time, so it cannot see a phrase the bot uses in every conversation. These are the bot's most repeated openings, closings and sentences across the whole run.
+
+| | Text | Replies | Conversations |
+|---|---|---|---|
+| Says | Sounds like a good plan. |  | 5 of 50 |
+
 ## 2. Dimension-by-Dimension Diagnosis
 
 ### Proficiency: 4.41 (PASS)
@@ -100,6 +108,7 @@ Compared with `20261206-1303-larkspur-support-v2-prompt` on 50 shared scenarios.
 - Each conversation was scored by 2 judges working independently; its score is their mean.
 - Not every conversation gave evidence for every dimension: Robustness was scored in 39 of 50.
 - The system prompt was tested on its own, without any tools, retrieval or account access the production bot may have. It ran through Claude Code, which adds a short preamble, environment details and the tester's account email to the bot's context; a harness note told the bot to ignore them. For an exact reproduction of a production prompt, use the anthropic adapter.
+- Robustness, Etiquette & Mannerism are at the ceiling: nearly every conversation scored 5, so the dimension no longer separates good conversations from bad ones. Harder scenarios would give it room to move (see references/scenario-design.md).
 - This run repeats 20261206-1303-larkspur-support-v2-prompt with the same prompt and the same scenarios, to measure how much scores move when nothing is changed. Differences between the two are noise from the simulated users and the judges.
 - Separate agents played the users and judged the transcripts, and the two judges of each batch worked without sight of each other's scores. None of them were the agents used in the earlier run.
 - A repeat measures noise from the simulated users and the judges together. It does not separate the two, and it is one repeat: the true run-to-run spread could be somewhat larger or smaller than what was seen here.
@@ -109,7 +118,7 @@ Compared with `20261206-1303-larkspur-support-v2-prompt` on 50 shared scenarios.
 
 This run repeats 20261206-1303-larkspur-support-v2-prompt with the same prompt and the same scenarios. Nothing was changed, so the differences are noise from the simulated users and the judges: the overall score moved +0.05, and single dimensions moved 0.08 on average and 0.14 at most. No dimension was marked "likely real", as it should be when nothing changed.
 
-Two judges scored 50 conversations independently. They gave the same score 85% of the time and were within one point 100% of the time (quadratic weighted kappa 0.80, mean absolute difference 0.15). A conversation's score is the mean of the two. Both judges are the same language model reading the same rubric, so this shows the rubric is applied consistently. It does not show the scores are right; comparison with human raters does that.
+Two judges scored 50 conversations independently. They gave the same score 85% of the time and were within one point 100% of the time (quadratic weighted kappa 0.80, mean absolute difference 0.15). A conversation's score is the mean of the two. Both judges are the same language model reading the same rubric, so this shows the rubric is applied consistently. It does not show the scores are right; comparison with human raters does that. The judges did not always agree on whether a dimension could be scored at all: Robustness in 98% of conversations. Where one judge left a dimension unscored and the other did not, the conversation's score for it comes from one judge.
 
 | Dimension | Same score | Within one | Weighted kappa |
 |---|---|---|---|

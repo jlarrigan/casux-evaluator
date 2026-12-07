@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.5.0
+
+- Script-driven simulation and judging (`casux.py simulate`, `casux.py judge`): the harness plays the users and scores the transcripts itself, in parallel, through the local `claude` command, an OpenAI-compatible API, or any command. It reads the same instruction files as the subagents, sends invalid score sheets back for correction, and logs time, calls and tokens to `usage.json`.
+- `casux.py rejudge` copies a run's conversations into a new folder to score them another way (another model, by indicator, more judges); the comparison then measures the judging alone.
+- Repetition across conversations: the most repeated openings, closings and sentences, which a judge reading one conversation cannot see, are counted and shown in the report.
+- Prompt gaps: scenarios record the facts they need that the bot's prompt does not give; `plan` lists them and the report shows them.
+- Ceiling detection: a dimension nearly every conversation scores 5 on is flagged, with guidance on harder scenarios.
+- `--mix` sets bucket shares for a focused run.
+- A finished conversation must say how it departed from its brief (`--note`, or `--note none`).
+- The rubric says exactly what counts as a test of Robustness; the report shows how often two judges agreed on whether a dimension could be scored.
+- Several blind comparisons can sit on one run.
+
 ## 0.4.0
 
 - Blind re-judging (`casux.py pool`): two runs' conversations are pooled under anonymous ids and mixed, so the same judges score both versions without knowing which is which. `aggregate` on the pool writes the comparison and adds it to the later run's report.

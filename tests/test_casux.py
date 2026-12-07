@@ -192,7 +192,7 @@ class EndToEnd(unittest.TestCase):
         for scenario in json.loads((run / "scenarios.json").read_text()):
             sid = scenario["id"]
             for turn in range(1, 6):
-                args = ["chat", "--run", run, "--scenario", sid] + (["--final"] if turn == 5 else [])
+                args = ["chat", "--run", run, "--scenario", sid] + (["--final", "--note", "none"] if turn == 5 else [])
                 run_cli(*args, stdin=f"message {turn} with 'quotes' and $symbols")
             robustness = None if scenario["bucket"] == "happy_path" else value
             run_cli("score", "--run", run, "--scenario", sid, stdin=json.dumps(score_sheet(value, robustness)))
@@ -236,7 +236,7 @@ class EndToEnd(unittest.TestCase):
         self.assertFalse((first / "transcripts" / "S008.json").exists())
         self.assertFalse((first / "scores" / "S008.json").exists())
         for turn in range(1, 6):
-            run_cli(*(["chat", "--run", first, "--scenario", "S008"] + (["--final"] if turn == 5 else [])),
+            run_cli(*(["chat", "--run", first, "--scenario", "S008"] + (["--final", "--note", "none"] if turn == 5 else [])),
                     stdin=f"again {turn}")
         run_cli("score", "--run", first, "--scenario", "S008", stdin=json.dumps(score_sheet(2)))
 
@@ -302,7 +302,7 @@ class EndToEnd(unittest.TestCase):
             run_cli("score", "--run", pool, "--scenario", p_id, stdin=json.dumps(score_sheet(value)))
         out = run_cli("aggregate", "--run", pool).stdout
         self.assertIn("re-judged blind", out.lower())
-        blind = json.loads((second / "blind-comparison.json").read_text())
+        blind = json.loads((second / "blind-comparisons" / f"{pool.name}.json").read_text())
         self.assertEqual(blind["dimensions"]["humanness"]["blind"]["delta"], 2.0)
         self.assertEqual(blind["dimensions"]["humanness"]["original"]["delta"], 2.0)
         self.assertIn("Re-judged blind", (second / "report.html").read_text())
@@ -436,7 +436,7 @@ class TwoJudgesItemsGateCalibration(EndToEnd):
         ids = [s["id"] for s in make_scenarios()]
         for sid in ids:
             for turn in range(1, 6):
-                run_cli(*(["chat", "--run", run, "--scenario", sid] + (["--final"] if turn == 5 else [])),
+                run_cli(*(["chat", "--run", run, "--scenario", sid] + (["--final", "--note", "none"] if turn == 5 else [])),
                         stdin=f"message {turn}")
         # A dimension-style sheet is refused on an item-scored run.
         refused = run_cli("score", "--run", run, "--scenario", "S001", stdin=json.dumps(score_sheet(4)), check=False)
@@ -516,6 +516,117 @@ class TwoJudgesItemsGateCalibration(EndToEnd):
         cfg = json.loads((second / "config.json").read_text())
         self.assertEqual(cfg["scenarios_from"], first.name)
         self.assertEqual(json.loads((second / "scenarios.json").read_text()), make_scenarios())
+
+
+FAKE_SIMULATOR = """import json, sys
+p = json.load(sys.stdin)
+n = sum(1 for m in p["messages"] if m["role"] == "user")
+print(json.dumps({"message": f"customer message {n} about my order", "final": n >= 5,
+                  "note": "none" if n >= 5 else ""}))
+"""
+
+# First answer quotes something the bot never said, to exercise the correction loop.
+FAKE_JUDGE = """import json, sys
+p = json.load(sys.stdin)
+keys = list(p["schema"]["properties"]["rationale"]["properties"])
+first = len(p["messages"]) == 1
+quote = "words the bot never said" if first else "Thanks for reaching out!"
+sheet = {"rationale": {k: "A scripted reason." for k in keys},
+         "evidence": [{"dimension": k, "turn": 1, "speaker": "bot", "quote": quote, "note": "opener"} for k in keys],
+         "summary": "scripted"}
+if "items" in p["schema"]["properties"]:
+    sheet["items"] = {i: 3 for i in p["schema"]["properties"]["items"]["properties"]}
+else:
+    sheet["scores"] = {k: 3 for k in keys}
+    sheet["scores"]["robustness"] = None
+print(json.dumps(sheet))
+"""
+
+
+class NewInFive(EndToEnd):
+    """0.5.0: required departure notes, prompt gaps, mixes, repetition, the
+    script-driven runner, and re-judging."""
+
+    def test_full_pipeline(self):   # replaces the inherited test
+        run = self.start_run("mix", ["--mix", "edge_case=0.5,emotional=0.5"])
+        cfg = json.loads((run / "config.json").read_text())
+        self.assertEqual(cfg["quotas"], {"happy_path": 0, "pivot": 0, "edge_case": 4, "emotional": 4})
+        scenarios = [dict(x, bucket=("edge_case" if i < 4 else "emotional"),
+                          beats=[{"turn": 2, "type": "complication", "what": "x"}])
+                     for i, x in enumerate(make_scenarios())]
+        scenarios[0]["prompt_gaps"] = ["Whether a pause restarts by itself"]
+        scenarios[1]["prompt_gaps"] = ["whether a pause restarts by itself."]
+        (run / "scenarios.json").write_text(json.dumps(scenarios))
+        out = run_cli("plan", "--run", run).stdout
+        self.assertIn("6 scenario(s) have no 'prompt_gaps' field", out)
+        self.assertIn("Whether a pause restarts by itself  (S001, S002)", out)
+
+        # The last message needs a departure note.
+        for turn in range(1, 5):
+            run_cli("chat", "--run", run, "--scenario", "S001", stdin=f"hello {turn}")
+        refused = run_cli("chat", "--run", run, "--scenario", "S001", "--final", stdin="bye", check=False)
+        self.assertIn("needs --note", refused.stderr)
+        run_cli("chat", "--run", run, "--scenario", "S001", "--final", "--note", "Added a pet.", stdin="bye")
+        t = json.loads((run / "transcripts" / "S001.json").read_text())
+        self.assertEqual(t["note"], "Added a pet.")
+        self.assertTrue(t["departures_reported"])
+
+        # The harness plays the remaining users and judges everything, with scripted stand-ins.
+        sim = self.dir / "sim.py"
+        sim.write_text(FAKE_SIMULATOR)
+        judge = self.dir / "judge.py"
+        judge.write_text(FAKE_JUDGE)
+        out = run_cli("simulate", "--run", run, "--backend", "command", "--command", f"{sys.executable} {sim}",
+                      "--parallel", 3).stdout
+        self.assertIn("Simulated 7 of 7", out)
+        t = json.loads((run / "transcripts" / "S004.json").read_text())
+        self.assertEqual(len(t["turns"]), 5)
+        self.assertTrue(t["complete"] and t["departures_reported"])
+        self.assertNotIn("No departure note", run_cli("status", "--run", run).stdout)
+        out = run_cli("judge", "--run", run, "--backend", "command", "--command", f"{sys.executable} {judge}",
+                      "--parallel", 4).stdout
+        self.assertIn("Saved 8 of 8", out)
+        self.assertIn("needed a corrected sheet", out)
+        sheet = json.loads((run / "scores" / "S003.json").read_text())
+        self.assertEqual(sheet["judged_by"], "command:default model")
+        usage = json.loads((run / "usage.json").read_text())
+        self.assertEqual([u["step"] for u in usage], ["simulate", "judge"])
+
+        out = run_cli("aggregate", "--run", run).stdout
+        summary = json.loads((run / "summary.json").read_text())
+        self.assertEqual(summary["prompt_gaps"], {"Whether a pause restarts by itself": ["S001", "S002"]})
+        rep = summary["repetition"]
+        self.assertEqual(rep["openers"][0]["text"], "Thanks for reaching out!")
+        self.assertEqual(rep["openers"][0]["replies"], 40)
+        self.assertEqual(summary["dimensions"]["robustness"]["status"], "NOT OBSERVED")
+        self.assertIn("usage", summary)
+
+        # Re-judging copies the conversations; the change column then measures the judging alone.
+        out = run_cli("rejudge", "--run", run, "--scoring", "items", "--judged-by", "a scripted judge").stdout
+        again = Path(next(line.split(":", 1)[1].strip() for line in out.splitlines() if line.startswith("Run folder")))
+        self.assertEqual(len(list((again / "transcripts").glob("*.json"))), 8)
+        run_cli("judge", "--run", again, "--backend", "command", "--command", f"{sys.executable} {judge}")
+        out = run_cli("aggregate", "--run", again).stdout
+        self.assertNotIn("this is a repeat", out)
+        summary = json.loads((again / "summary.json").read_text())
+        self.assertEqual(summary["rejudge"]["of"], run.name)
+        self.assertEqual(summary["dimensions"]["proficiency"]["mean"], 3.0)
+        history = json.loads((self.runs / "history.json").read_text())
+        self.assertEqual([r["run_id"] for s in history["series"] for r in s["runs"]], [run.name])
+
+
+class Repetition(unittest.TestCase):
+    def test_sentences_and_ceiling(self):
+        self.assertEqual(casux._norm("**Thank you** for contacting us!"), "thank you for contacting us")
+        dims = {"etiquette": {"name": "Etiquette", "mean": 4.94, "n": 50, "distribution": {"5": 47, "4": 3}},
+                "humanness": {"name": "Humanness", "mean": 4.4, "n": 50, "distribution": {"5": 25, "4": 25}}}
+        self.assertEqual(casux.ceiling(dims), ["Etiquette"])
+
+    def test_mix_must_add_up(self):
+        with self.assertRaises(casux.Fail):
+            casux.parse_mix("edge_case=0.5")
+        self.assertEqual(casux.quotas(8, casux.parse_mix("edge_case=0.5,emotional=0.5")),
+                         {"happy_path": 0, "pivot": 0, "edge_case": 4, "emotional": 4})
 
 
 if __name__ == "__main__":

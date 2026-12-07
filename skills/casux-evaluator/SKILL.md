@@ -92,7 +92,7 @@ casux.py plan --run <folder>
 
 Fix whatever it rejects. It checks the count, the quotas, the 5–8 turn range and that every pivot scenario pivots at turn 3 or 4.
 
-**Check the briefs against the prompt.** If you have the bot's system prompt, read each brief's `success_looks_like` and beats against it before simulating, and look for facts the brief takes for granted that the prompt never states: where something is changed, whether something is allowed, what something costs. A brief that expects "sends them to the account page to change frequency" when the prompt mentions the account page only for pausing asks the bot to guess, and a judge then has to choose between the brief and the prompt. Rewrite those briefs so success is what the bot can honestly do ("says it does not know whether frequency can be changed, and where to ask"). Keep the list of gaps you found: missing facts are a finding in their own right, and usually become a fix.
+**Check the briefs against the prompt.** If you have the bot's system prompt, read each brief's `success_looks_like` and beats against it before simulating, and look for facts the brief takes for granted that the prompt never states: where something is changed, whether something is allowed, what something costs. A brief that expects "sends them to the account page to change frequency" when the prompt mentions the account page only for pausing asks the bot to guess, and a judge then has to choose between the brief and the prompt. Rewrite those briefs so success is what the bot can honestly do ("says it does not know whether frequency can be changed, and where to ask"), and record each missing fact in the scenario's `prompt_gaps` list (an empty list when there are none). `plan` warns about scenarios that have not been checked and prints every gap; the judges see them in the brief, and the report lists them, because missing facts are a finding in their own right and usually become a fix.
 
 ## Step 3: Simulate
 
@@ -112,6 +112,8 @@ When the first one returns, look at one conversation before trusting the rest: `
 When all are back, run `casux.py status --run <folder>`. It lists anything unfinished, and it warns if any reply may contain the user's own account or machine details (the keyless `claude-cli` connection can let these through; `references/targets.md` explains). Read those conversations, and `casux.py reset` and redo any that really do, before judging. Relaunch a simulator for the stragglers (`Your scenarios: <ids>` instead of a batch number); finished conversations are locked and are not redone.
 
 Batches of 10 exist to protect context: each subagent holds only its own conversations, and everything lands on disk as it happens, so a long run cannot lose its early results.
+
+**Or let the harness do it.** `casux.py simulate --run <folder>` plays every unfinished conversation itself, several at a time, reading the same `agents/simulator.md`. Run it in the background and wait for it; it needs no subagents and no batches. See "Running without subagents" below for when to choose it.
 
 ## Step 4: Judge
 
@@ -265,9 +267,24 @@ casux.py gate --name "<bot name>" --prompt-file <path to the prompt> --min-score
 
 It fails when the prompt file has changed since the latest run tested it (so a prompt change cannot merge without a fresh evaluation committed alongside it), when any dimension is below `--min-score`, or when a dimension fell against its baseline by `--max-drop` (default 0.25) beyond noise. To keep a bot's runs comparable from one to the next, start each new run with `--scenarios-from latest`.
 
-## When there are no subagents
+## Running without subagents
 
-If you cannot spawn subagents, do the same steps yourself, in order, with the same files: simulate every conversation through `casux.py chat` following `agents/simulator.md`, and only when all are finished, judge them from `casux.py show` output following `agents/judge.md`. Judge from what the transcript shows, not from what you remember intending as the user. Say in `diagnosis.json` `method_notes` that one agent played both roles, since that weakens the independence of the scores.
+The harness can play the users and score the transcripts itself, through the local `claude` command (or an OpenAI-compatible API), reading the same instruction files the subagents read:
+
+```bash
+casux.py simulate --run <folder> --parallel 4 [--model sonnet]
+casux.py judge --run <folder> --parallel 4 [--model ...]          # every judge the run has
+```
+
+Each is safe to run again: `simulate` redoes only unfinished conversations and `judge` only missing score sheets. Every judge sheet is checked by the harness and sent back to the model to correct, as with a subagent. Each step appends its time, calls and tokens to the run's `usage.json`.
+
+Use it when subagents are not available, for repeats and re-judging where nothing new needs your attention, and for large runs. Run both commands in the background and wait for them. Two differences from subagents to keep in mind: a harness judge sees one conversation per session, never a batch, and a run's figures are comparable with another run's only if both were made the same way, so do not switch methods partway through a series without saying so in `method_notes`. The model used is recorded in each score sheet's `judged_by`.
+
+If neither subagents nor the `claude` command are available, do the steps yourself, in order, with the same files: simulate every conversation through `casux.py chat` following `agents/simulator.md`, and only when all are finished, judge them from `casux.py show` output following `agents/judge.md`. Judge from what the transcript shows, not from what you remember intending as the user. Say in `diagnosis.json` `method_notes` that one agent played both roles, since that weakens the independence of the scores.
+
+## Re-scoring a run another way
+
+`casux.py rejudge --run <folder> [--scoring items] [--judges 2] --judged-by "<who>"` copies a run's finished conversations into a new folder, untouched, to be scored again: by another model, by indicator, or by more judges. `aggregate` on it compares the two scorings of identical conversations, so the change column measures the judging alone. Re-judged folders stay out of the trends page.
 
 ## Resuming
 

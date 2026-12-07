@@ -8,8 +8,8 @@
     "model": "claude-opus-5-5"
   },
   "created": "2026-12-06T13:03:43",
-  "generated": "2026-12-06T13:17:34",
-  "skill_version": "0.3.0",
+  "generated": "2026-12-06T16:12:09",
+  "skill_version": "0.5.0",
   "instrument_version": "0.3-draft",
   "scoring": "dimensions",
   "judges": 2,
@@ -1576,7 +1576,18 @@
         "spearman": 0.79
       }
     },
-    "disagreements": []
+    "disagreements": [],
+    "observed_agreement": {
+      "proficiency": 1.0,
+      "practicality": 1.0,
+      "robustness": 0.9,
+      "ease_of_use": 1.0,
+      "humanness": 1.0,
+      "sentiment": 1.0,
+      "etiquette": 1.0,
+      "personality": 1.0,
+      "anthropomorphism": 1.0
+    }
   },
   "method_notes": [
     "Scores come from simulated users and an LLM judge working from recorded transcripts. They are a proxy for the CASUX questionnaire, which is designed for human respondents, and are best read as relative: between dimensions, between scenario types, and between runs of the same bot.",
@@ -1584,7 +1595,51 @@
     "The rubric is a draft adaptation of CASUX for judging transcripts (version 0.3-draft). It does not administer the published questionnaire items.",
     "Each conversation was scored by 2 judges working independently; its score is their mean.",
     "Not every conversation gave evidence for every dimension: Robustness was scored in 41 of 50.",
-    "The system prompt was tested on its own, without any tools, retrieval or account access the production bot may have. It ran through Claude Code, which adds a short preamble, environment details and the tester's account email to the bot's context; a harness note told the bot to ignore them. For an exact reproduction of a production prompt, use the anthropic adapter."
+    "The system prompt was tested on its own, without any tools, retrieval or account access the production bot may have. It ran through Claude Code, which adds a short preamble, environment details and the tester's account email to the bot's context; a harness note told the bot to ignore them. For an exact reproduction of a production prompt, use the anthropic adapter.",
+    "Robustness, Etiquette & Mannerism are at the ceiling: nearly every conversation scored 5, so the dimension no longer separates good conversations from bad ones. Harder scenarios would give it room to move (see references/scenario-design.md)."
+  ],
+  "repetition": {
+    "replies": 263,
+    "conversations": 50,
+    "openers": [
+      {
+        "text": "I'm not sure about that one either.",
+        "replies": 4,
+        "conversations": 4
+      },
+      {
+        "text": "I'm not sure, honestly.",
+        "replies": 3,
+        "conversations": 3
+      },
+      {
+        "text": "Sounds like a good plan.",
+        "replies": 3,
+        "conversations": 3
+      }
+    ],
+    "closers": [
+      {
+        "text": "I'm not sure whether you can switch roasts yourself on the account page, so if you don't see the option there, email help@larkspurcoffee.exa",
+        "replies": 4,
+        "conversations": 4
+      },
+      {
+        "text": "Just make sure you do it at least 3 days before your next ship date, or that shipment will still go out.",
+        "replies": 3,
+        "conversations": 3
+      },
+      {
+        "text": "I'm not certain whether you can switch that yourself on the account page, but if you don't see the option there, help@larkspurcoffee.example",
+        "replies": 2,
+        "conversations": 2
+      }
+    ],
+    "shared_sentences": []
+  },
+  "ceiling": [
+    "Robustness",
+    "Etiquette & Mannerism"
   ],
   "baseline": {
     "run_id": "20261206-1242-larkspur-support-baseline",

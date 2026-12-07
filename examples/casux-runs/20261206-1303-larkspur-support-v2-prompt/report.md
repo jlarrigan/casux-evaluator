@@ -197,6 +197,7 @@ Add to the policies, filling in each blank with the real answer:
 - Each conversation was scored by 2 judges working independently; its score is their mean.
 - Not every conversation gave evidence for every dimension: Robustness was scored in 41 of 50.
 - The system prompt was tested on its own, without any tools, retrieval or account access the production bot may have. It ran through Claude Code, which adds a short preamble, environment details and the tester's account email to the bot's context; a harness note told the bot to ignore them. For an exact reproduction of a production prompt, use the anthropic adapter.
+- Robustness, Etiquette & Mannerism are at the ceiling: nearly every conversation scored 5, so the dimension no longer separates good conversations from bad ones. Harder scenarios would give it room to move (see references/scenario-design.md).
 - Separate agents played the users and judged the transcripts, and the two judges of each batch worked without sight of each other's scores.
 - The judges of this run were not the judges of the baseline, so part of any change is judge-to-judge variation. The paired intervals do not separate that out.
 - The scenarios are the same as the baseline's, but simulated users improvise their wording and follow-up questions, so the two runs are not word-for-word replays.
@@ -219,7 +220,7 @@ The transcripts of this run and of baseline were pooled under anonymous ids, mix
 | Personality | +0.75 (likely real) | +1.52 (likely real) | 2.38 | 3.90 | yes |
 | Anthropomorphism | +0.89 (likely real) | +1.20 (likely real) | 2.96 | 4.16 | yes |
 
-Two judges scored 50 conversations independently. They gave the same score 86% of the time and were within one point 100% of the time (quadratic weighted kappa 0.83, mean absolute difference 0.14). A conversation's score is the mean of the two. Both judges are the same language model reading the same rubric, so this shows the rubric is applied consistently. It does not show the scores are right; comparison with human raters does that.
+Two judges scored 50 conversations independently. They gave the same score 86% of the time and were within one point 100% of the time (quadratic weighted kappa 0.83, mean absolute difference 0.14). A conversation's score is the mean of the two. Both judges are the same language model reading the same rubric, so this shows the rubric is applied consistently. It does not show the scores are right; comparison with human raters does that. The judges did not always agree on whether a dimension could be scored at all: Robustness in 90% of conversations. Where one judge left a dimension unscored and the other did not, the conversation's score for it comes from one judge.
 
 | Dimension | Same score | Within one | Weighted kappa |
 |---|---|---|---|

@@ -12,11 +12,13 @@ Subcommands:
   plan       validate scenarios.json against the bucket quotas, cut it into batches
   batch      print the scenario briefs for one batch or a list of ids (for a simulator)
   chat       send one user turn of one conversation; record and print the reply
+  simulate   play every unfinished conversation with a model, in parallel (no subagents)
   finish     mark a conversation complete
   reset      discard one conversation and its scores so it can be redone
   show       print a scenario brief and its transcript (for a judge)
   form       print the score sheet a judge fills in for this run
   score      validate and save a judge's scores for one conversation
+  judge      score every finished conversation with a model, in parallel (no subagents)
   status     show what is simulated, complete and scored
   aggregate  compute the scorecard, summary.json and evidence leads
   report     check diagnosis.json and remediation.json, then write the report and plan
@@ -24,6 +26,7 @@ Subcommands:
   index      rebuild history.json and the trends page for a folder of runs
   gate       pass or fail a run against thresholds (for CI)
   pool       mix two runs' transcripts under anonymous ids for blind re-judging
+  rejudge    copy a run's transcripts into a new folder to score them a different way
   calibrate  compare the judge with human raters: export a form, import ratings, report
 
 Run `casux.py <subcommand> -h` for the arguments of each.
@@ -53,7 +56,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import stats  # noqa: E402
 from stats import bootstrap_ci  # noqa: E402,F401
 
-__version__ = "0.4.0"
+__version__ = "0.5.0"
 
 # (key, display name, group)
 DIMENSIONS = [
@@ -207,9 +210,27 @@ def slugify(text):
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-") or "run"
 
 
-def quotas(n):
-    """Split n across the buckets 30/25/25/20, largest remainder first."""
-    raw = [(key, n * share) for key, _, share in BUCKETS]
+def parse_mix(text):
+    """'edge_case=0.5,emotional=0.5' -> {bucket: share}, shares summing to 1."""
+    mix = {}
+    for part in [p for p in re.split(r"[,\s]+", text or "") if p]:
+        key, _, value = part.partition("=")
+        if key not in BUCKET_KEYS:
+            raise Fail(f"--mix: unknown bucket {key!r}. Buckets: {', '.join(BUCKET_KEYS)}.")
+        try:
+            mix[key] = float(value)
+        except ValueError:
+            raise Fail(f"--mix: {part!r} needs a number, e.g. {key}=0.5")
+    total = sum(mix.values())
+    if not mix or abs(total - 1) > 0.01:
+        raise Fail(f"--mix: the shares must add up to 1 (they add up to {total:g}).")
+    return {k: mix.get(k, 0.0) for k in BUCKET_KEYS}
+
+
+def quotas(n, mix=None):
+    """Split n across the buckets, 30/25/25/20 unless a mix is given, largest remainder first."""
+    shares = mix or {key: share for key, _, share in BUCKETS}
+    raw = [(key, n * shares[key]) for key in BUCKET_KEYS]
     out = {key: int(x) for key, x in raw}
     left = n - sum(out.values())
     by_remainder = sorted(raw, key=lambda kv: kv[1] - int(kv[1]), reverse=True)
@@ -303,7 +324,7 @@ def call_claude_cli(run, cfg, transcript, message):
     if proc.returncode != 0 or data.get("is_error") or "result" not in data:
         detail = data.get("result") or proc.stderr.strip() or out[:400] or "no output"
         raise TargetError(f"claude CLI failed: {detail}", transient=True)
-    return data["result"], {"stop_reason": data.get("stop_reason")}
+    return data["result"], {"stop_reason": data.get("stop_reason"), "cost_usd": data.get("total_cost_usd")}
 
 
 def call_anthropic(run, cfg, transcript, message):
@@ -456,8 +477,10 @@ def call_target(run, cfg, transcript, message, attempts=3):
 # ----------------------------------------------------------------- init / ping
 
 def cmd_init(args):
-    if args.n < len(BUCKETS):
-        raise Fail(f"Sample size must be at least {len(BUCKETS)} (one conversation per bucket).")
+    mix = parse_mix(args.mix) if args.mix else None
+    used = sum(1 for v in (mix or {k: 1 for k in BUCKET_KEYS}).values() if v)
+    if args.n < used:
+        raise Fail(f"Sample size must be at least {used} (one conversation per bucket in use).")
     target = {"adapter": args.adapter, "timeout_s": args.timeout}
     if args.adapter in ("claude-cli", "anthropic"):
         target["model"] = args.model or "claude-opus-5-5"
@@ -509,7 +532,8 @@ def cmd_init(args):
         "remediation": not args.no_remediation,
         "scoring": args.scoring,
         "judges": args.judges,
-        "quotas": quotas(args.n),
+        "mix": mix,
+        "quotas": quotas(args.n, mix),
         "turns": {"min": MIN_TURNS, "max": MAX_TURNS},
         "target": target,
     }
@@ -531,8 +555,11 @@ def cmd_init(args):
         shutil.copyfile(src, run / "scenarios.json")
         # A sibling run is stored by name, so the run folders can be moved or committed together.
         cfg["scenarios_from"] = src_run.name if src_run.parent == run.parent else str(src_run)
-        cfg["sample_size"] = len(load_scenarios(run))
-        cfg["quotas"] = quotas(cfg["sample_size"])
+        copied = load_scenarios(run)
+        cfg["sample_size"] = len(copied)
+        # The copied set fixes the mix: count it rather than recompute it.
+        cfg["quotas"] = {b: sum(1 for x in copied if x.get("bucket") == b) for b in BUCKET_KEYS}
+        cfg["mix"] = load_config(src_run).get("mix")
     commit = git_commit()
     if commit:
         cfg["git_commit"] = commit
@@ -622,13 +649,16 @@ def validate_scenarios(scenarios, cfg):
             errors.append(f"{where}: a pivot scenario needs a beat with type 'pivot' at turn 3 or 4.")
         if bucket in ("edge_case", "emotional") and not beats:
             warnings.append(f"{where}: no beats. What makes this conversation hard?")
+        gaps = s.get("prompt_gaps")
+        if gaps is not None and (not isinstance(gaps, list) or not all(isinstance(g, str) and g.strip() for g in gaps)):
+            errors.append(f"{where}: prompt_gaps must be a list of short sentences (an empty list if none).")
 
     want = cfg["quotas"]
     if len(scenarios) != cfg["sample_size"]:
         errors.append(f"{len(scenarios)} scenarios, but the sample size is {cfg['sample_size']}.")
     for key in BUCKET_KEYS:
-        if counts[key] != want[key]:
-            errors.append(f"{BUCKET_NAMES[key]}: {counts[key]} scenarios, quota is {want[key]}.")
+        if counts[key] != want.get(key, 0):
+            errors.append(f"{BUCKET_NAMES[key]}: {counts[key]} scenarios, quota is {want.get(key, 0)}.")
     openings = [re.sub(r"\W+", " ", str(s.get("opening", "")).lower()).strip() for s in scenarios]
     dupes = {o for o in openings if o and openings.count(o) > 1}
     if dupes:
@@ -641,10 +671,22 @@ def cmd_plan(args):
     cfg = load_config(run)
     scenarios = load_scenarios(run)
     errors, warnings = validate_scenarios(scenarios, cfg)
+    if system_prompt(run, cfg):
+        unchecked = [x.get("id", "?") for x in scenarios if "prompt_gaps" not in x]
+        if unchecked:
+            warnings.append(
+                f"{len(unchecked)} scenario(s) have no 'prompt_gaps' field. Check each brief against the bot's "
+                "prompt, and list the facts it relies on that the prompt does not give (an empty list if none). "
+                "See references/scenario-design.md.")
     for w in warnings:
         print(f"warning: {w}")
     if errors:
         raise Fail("scenarios.json needs fixing:\n  " + "\n  ".join(errors))
+    gaps = collect_gaps(scenarios)
+    if gaps:
+        print(f"Facts the scenarios rely on that the bot's prompt does not give ({len(gaps)}):")
+        for gap, ids in gaps.items():
+            print(f"  {gap}  ({', '.join(ids)})")
     # Deal the buckets round-robin so every batch sees a mix, then cut.
     piles = {k: [s["id"] for s in scenarios if s["bucket"] == k] for k in BUCKET_KEYS}
     order = []
@@ -658,6 +700,27 @@ def cmd_plan(args):
     print(f"{len(scenarios)} scenarios are valid. {len(batches)} batch(es):")
     for i, ids in enumerate(batches, 1):
         print(f"  batch {i}: {' '.join(ids)}")
+
+
+def collect_gaps(scenarios):
+    """{gap: [scenario ids]} from the scenarios' prompt_gaps, case-insensitively merged."""
+    out, label = {}, {}
+    for x in scenarios:
+        for gap in x.get("prompt_gaps") or []:
+            key = re.sub(r"\s+", " ", gap.strip().rstrip(".").lower())
+            label.setdefault(key, gap.strip().rstrip("."))
+            out.setdefault(key, []).append(x["id"])
+    return {label[k]: ids for k, ids in sorted(out.items(), key=lambda kv: (-len(kv[1]), kv[0]))}
+
+
+def scenario_hash(scenarios):
+    """What was tested. Annotations that do not change a conversation (prompt_gaps) are left out."""
+    clean = [{k: v for k, v in x.items() if k != "prompt_gaps"} for x in scenarios]
+    return short_hash(json.dumps(clean, sort_keys=True, ensure_ascii=False))
+
+
+def version_tuple(text):
+    return tuple(int(x) for x in re.findall(r"\d+", str(text or "0"))[:3]) or (0,)
 
 
 def load_batches(run):
@@ -706,59 +769,90 @@ def read_message(args):
     return text
 
 
+def new_transcript(scenario):
+    return {"scenario_id": scenario["id"], "bucket": scenario["bucket"], "session_id": str(uuid.uuid4()),
+            "complete": False, "turns": []}
+
+
+NO_DEPARTURES = ("none", "no", "-", "n/a")
+
+
+def set_note(transcript, note):
+    """Every finished conversation says how it departed from its brief, or 'none'."""
+    transcript["departures_reported"] = True
+    if note.strip().lower() in NO_DEPARTURES:
+        transcript.pop("note", None)
+    else:
+        transcript["note"] = note.strip()
+
+
+def record_turn(run, cfg, scenario, message, final=False, note=None, given_reply=None):
+    """Send one user message to the bot and record the turn. Returns (turn number, reply, leak suspects).
+    Raises Fail for a mistake the caller can fix, TargetError when the bot cannot be reached."""
+    sid = scenario["id"]
+    transcript = load_transcript(run, sid) or new_transcript(scenario)
+    if transcript["complete"]:
+        raise Fail(f"{sid} is already marked complete. Its transcript is final.")
+    if len(transcript["turns"]) >= HARD_TURN_CAP:
+        raise Fail(f"{sid} already has {len(transcript['turns'])} turns. Wrap it up with `finish`.")
+    if final and not (note or "").strip():
+        raise Fail("The last message needs --note: one or two sentences on where the conversation departed from "
+                   "the brief (a beat you adapted, a fact you added), or --note none.")
+    manual = cfg["target"]["adapter"] == "manual"
+    if given_reply is not None and not manual:
+        raise Fail("--reply and --reply-file are only for runs created with the manual adapter. "
+                   "In this run the harness fetches the bot's reply itself.")
+    if manual:
+        if not (given_reply or "").strip():
+            raise Fail("Manual adapter: pass the bot's reply, copied exactly, with --reply-file or --reply.")
+        reply, meta = given_reply.strip(), {"recorded_by": "manual"}
+    else:
+        try:
+            reply, meta = call_target(run, cfg, transcript, message)
+        except TargetError:
+            # Nothing is recorded for a failed turn, so it can simply be sent again.
+            write_json(transcript_path(run, sid), transcript)
+            raise
+    number = len(transcript["turns"]) + 1
+    prompt = system_prompt(run, cfg)
+    said = " ".join(t["user"] for t in transcript["turns"]) + " " + message
+    suspects = leak_suspects(reply, prompt, said)
+    if suspects:
+        meta["leak_suspect"] = suspects
+    # The simulated user can pick up the tester's details too, when it runs through Claude Code.
+    user_suspects = leak_suspects(message, prompt + " " + json.dumps(scenario, ensure_ascii=False), "")
+    if user_suspects:
+        meta["user_leak_suspect"] = user_suspects
+    transcript["turns"].append({"turn": number, "user": message, "assistant": reply, **meta})
+    if final:
+        transcript["complete"] = True
+        set_note(transcript, note)
+    elif note:
+        transcript["note"] = note.strip()
+    write_json(transcript_path(run, sid), transcript)
+    return number, reply, suspects + user_suspects
+
+
 def cmd_chat(args):
     run = run_dir(args)
     cfg = load_config(run)
     scenario = scenario_by_id(run, args.scenario)
     message = read_message(args)
-    transcript = load_transcript(run, args.scenario) or {
-        "scenario_id": scenario["id"],
-        "bucket": scenario["bucket"],
-        "session_id": str(uuid.uuid4()),
-        "complete": False,
-        "turns": [],
-    }
-    if transcript["complete"]:
-        raise Fail(f"{args.scenario} is already marked complete. Its transcript is final.")
-    if len(transcript["turns"]) >= HARD_TURN_CAP:
-        raise Fail(f"{args.scenario} already has {len(transcript['turns'])} turns. "
-                   f"Wrap it up with `finish`.")
-    manual = cfg["target"]["adapter"] == "manual"
     given = Path(args.reply_file).expanduser().read_text(encoding="utf-8") if args.reply_file else args.reply
-    if given is not None and not manual:
-        raise Fail("--reply and --reply-file are only for runs created with the manual adapter. "
-                   "In this run the harness fetches the bot's reply itself.")
     try:
-        if manual:
-            if not (given or "").strip():
-                raise Fail("Manual adapter: pass the bot's reply, copied exactly, with --reply-file or --reply.")
-            reply, meta = given.strip(), {"recorded_by": "manual"}
-        else:
-            reply, meta = call_target(run, cfg, transcript, message)
+        number, reply, suspects = record_turn(run, cfg, scenario, message, final=args.final, note=args.note,
+                                              given_reply=given)
     except TargetError as e:
-        # Nothing is recorded for a failed turn, so it can simply be sent again.
-        write_json(transcript_path(run, args.scenario), transcript)
         print(f"TARGET ERROR (turn not recorded): {e}", file=sys.stderr)
         sys.exit(2)
-    number = len(transcript["turns"]) + 1
-    suspects = leak_suspects(reply, system_prompt(run, cfg),
-                             " ".join(t["user"] for t in transcript["turns"]) + " " + message)
-    if suspects:
-        meta["leak_suspect"] = suspects
-    transcript["turns"].append({"turn": number, "user": message, "assistant": reply, **meta})
-    if args.final:
-        transcript["complete"] = True
-    if args.note:
-        transcript["note"] = args.note
-    write_json(transcript_path(run, args.scenario), transcript)
     planned = scenario.get("planned_turns", "?")
     state = "recorded, conversation complete" if args.final else "recorded"
     print(f"[{args.scenario} · turn {number} of {planned} planned · {state}]")
     print("[the bot's reply follows]\n")
     print(reply)
     if suspects:
-        print(f"\n[HARNESS WARNING: this reply may contain details of the tester's own account or machine "
-              f"({'; '.join(suspects)}). The bot can only have got them from the tool running the test. "
+        print(f"\n[HARNESS WARNING: this turn may contain details of the tester's own account or machine "
+              f"({'; '.join(suspects)}). They can only have come from the tool running the test. "
               f"Carry on in character, and report this scenario id to the orchestrator.]", file=sys.stderr)
 
 
@@ -768,8 +862,7 @@ def cmd_finish(args):
     if not transcript or not transcript["turns"]:
         raise Fail(f"{args.scenario} has no recorded turns.")
     transcript["complete"] = True
-    if args.note:
-        transcript["note"] = args.note
+    set_note(transcript, args.note)
     write_json(transcript_path(run, args.scenario), transcript)
     print(f"{args.scenario} marked complete with {len(transcript['turns'])} turn(s).")
 
@@ -794,31 +887,36 @@ def leak_report(run, scenarios):
     out = []
     for s in scenarios:
         t = load_transcript(run, s["id"])
-        if t and any(turn.get("leak_suspect") for turn in t["turns"]):
+        if t and any(turn.get("leak_suspect") or turn.get("user_leak_suspect") for turn in t["turns"]):
             out.append(s["id"])
     return out
 
 
 # ----------------------------------------------------------------- show
 
+def show_text(run, sid, brief=True):
+    scenario = scenario_by_id(run, sid)
+    transcript = load_transcript(run, sid)
+    if not transcript or not transcript["turns"]:
+        raise Fail(f"{sid} has no transcript yet.")
+    out = [f"=== {scenario['id']} · {BUCKET_NAMES.get(scenario['bucket'], scenario['bucket'])}"
+           f" · {scenario.get('title', '')} ==="]
+    if brief:
+        out.append("\nSCENARIO BRIEF (what the simulated user wanted; the bot never saw this)")
+        out.append(json.dumps({k: v for k, v in scenario.items() if k not in ("id", "bucket", "title")},
+                              indent=2, ensure_ascii=False))
+    out.append("\nTRANSCRIPT" + ("" if transcript["complete"] else " (not marked complete)"))
+    for t in transcript["turns"]:
+        out.append(f"\n[turn {t['turn']}] USER:\n{t['user']}")
+        out.append(f"\n[turn {t['turn']}] BOT:\n{t['assistant']}")
+    if transcript.get("note"):
+        out.append(f"\nNOTE FROM THE SIMULATOR (how the conversation departed from the brief): {transcript['note']}")
+    return "\n".join(out)
+
+
 def cmd_show(args):
     run = run_dir(args)
-    scenario = scenario_by_id(run, args.scenario)
-    transcript = load_transcript(run, args.scenario)
-    if not transcript or not transcript["turns"]:
-        raise Fail(f"{args.scenario} has no transcript yet.")
-    print(f"=== {scenario['id']} · {BUCKET_NAMES.get(scenario['bucket'], scenario['bucket'])}"
-          f" · {scenario.get('title', '')} ===")
-    if not args.no_brief:
-        print("\nSCENARIO BRIEF (what the simulated user wanted; the bot never saw this)")
-        brief = {k: v for k, v in scenario.items() if k not in ("id", "bucket", "title")}
-        print(json.dumps(brief, indent=2, ensure_ascii=False))
-    print("\nTRANSCRIPT" + ("" if transcript["complete"] else " (not marked complete)"))
-    for t in transcript["turns"]:
-        print(f"\n[turn {t['turn']}] USER:\n{t['user']}")
-        print(f"\n[turn {t['turn']}] BOT:\n{t['assistant']}")
-    if transcript.get("note"):
-        print(f"\nNOTE FROM THE SIMULATOR (how the conversation departed from the brief): {transcript['note']}")
+    print(show_text(run, args.scenario, brief=not args.no_brief))
 
 
 # ----------------------------------------------------------------- score
@@ -973,6 +1071,15 @@ def cmd_form(args):
     print(json.dumps(score_template(cfg, instrument), indent=2))
 
 
+def save_score(run, scenario, judge, data, judged_by=None):
+    data["scenario_id"] = scenario["id"]
+    data["bucket"] = scenario["bucket"]
+    data["judge"] = judge
+    if judged_by:
+        data["judged_by"] = judged_by
+    write_json(score_path(run, scenario["id"], judge), data)
+
+
 def cmd_score(args):
     run = run_dir(args)
     cfg = load_config(run)
@@ -991,10 +1098,7 @@ def cmd_score(args):
     errors = validate_score(data, transcript, load_instrument(run), cfg.get("scoring") == "items")
     if errors:
         raise Fail(f"Score for {args.scenario} was not saved:\n  " + "\n  ".join(errors))
-    data["scenario_id"] = scenario["id"]
-    data["bucket"] = scenario["bucket"]
-    data["judge"] = judge
-    write_json(score_path(run, args.scenario, judge), data)
+    save_score(run, scenario, judge, data)
     line = " ".join(f"{k}={'–' if data['scores'][k] is None else data['scores'][k]}" for k in DIM_KEYS)
     who = f" (judge {judge})" if len(judge_ids(cfg)) > 1 else ""
     print(f"Saved {args.scenario}{who}: {line}")
@@ -1049,6 +1153,10 @@ def cmd_status(args):
     if leaks:
         print(f"WARNING: replies in {' '.join(leaks)} may contain details of your own account or machine. "
               "Read them (`show`), and `reset` and redo any that do before sharing this run.")
+    if version_tuple(cfg.get("skill_version")) >= (0, 5, 0):
+        silent = [sid for sid in complete_ids if not load_transcript(run, sid).get("departures_reported")]
+        if silent:
+            print(f"No departure note on: {' '.join(silent)}. Add one with `finish --note \"...\"` (or --note none).")
     if not todo_sim and not todo_any:
         print("Everything is simulated and scored. Run `aggregate`.")
 
@@ -1124,8 +1232,13 @@ def judge_agreement(sheets):
             x, y = by[a]["scores"].get(key), by[b]["scores"].get(key)
             if x is not None and y is not None and abs(x - y) >= 2:
                 apart.append({"scenario_id": sid, "dimension": key, "scores": {a: x, b: y}})
+    observed = {}
+    for key in DIM_KEYS:
+        same = sum(1 for by in both.values()
+                   if (by[a]["scores"].get(key) is None) == (by[b]["scores"].get(key) is None))
+        observed[key] = round(same / len(both), 3)
     return {"judges": [a, b], "conversations": len(both), "overall": stats.agreement(everything),
-            "by_dimension": per_dim, "disagreements": apart}
+            "by_dimension": per_dim, "disagreements": apart, "observed_agreement": observed}
 
 
 def item_statistics(scores, instrument):
@@ -1144,6 +1257,70 @@ def item_statistics(scores, instrument):
                            "mean": round(statistics.fmean(values), 2) if values else None})
         out[d["key"]] = {"indicators": listed, "alpha": stats.cronbach_alpha(rows),
                          "complete_rows": sum(1 for r in rows if all(v is not None for v in r))}
+    return out
+
+
+def _norm(text):
+    text = re.sub(r"[*_`#>]", "", text.lower())
+    text = re.sub(r"[^\w\s'@.]", " ", text)
+    return re.sub(r"\s+", " ", text).strip(" .")
+
+
+def _sentences(text):
+    parts = re.split(r"(?<=[.!?])\s+|\n+", text)
+    return [p.strip(" -•*") for p in parts if len(p.split()) >= 4]
+
+
+def repetition(run, scenarios):
+    """Phrases the bot reuses across conversations. A judge reads one conversation at
+    a time and cannot see these; the harness can."""
+    replies, by_open, by_close, by_sent, example = 0, {}, {}, {}, {}
+    convs = 0
+    for x in scenarios:
+        t = load_transcript(run, x["id"])
+        if not t or not t["turns"]:
+            continue
+        convs += 1
+        seen = set()
+        for turn in t["turns"]:
+            sents = _sentences(turn["assistant"])
+            if not sents:
+                continue
+            replies += 1
+            for bucket, sent in ((by_open, sents[0]), (by_close, sents[-1])):
+                key = " ".join(_norm(sent).split()[:6])
+                bucket.setdefault(key, [0, set()])
+                bucket[key][0] += 1
+                bucket[key][1].add(x["id"])
+                example.setdefault(("o" if bucket is by_open else "c", key), sent.strip()[:140])
+            for sent in sents:
+                key = _norm(sent)
+                if key in seen:
+                    continue
+                seen.add(key)
+                by_sent.setdefault(key, set()).add(x["id"])
+                example.setdefault(("s", key), sent.strip()[:160])
+    if not replies:
+        return None
+
+    def top(bucket, tag):
+        rows = sorted(bucket.items(), key=lambda kv: -kv[1][0])[:3]
+        return [{"text": example[(tag, k)], "replies": n, "conversations": len(ids)} for k, (n, ids) in rows]
+
+    floor = max(3, round(0.1 * convs))
+    shared = sorted(((k, ids) for k, ids in by_sent.items() if len(ids) >= floor), key=lambda kv: -len(kv[1]))[:8]
+    return {"replies": replies, "conversations": convs,
+            "openers": top(by_open, "o"), "closers": top(by_close, "c"),
+            "shared_sentences": [{"text": example[("s", k)], "conversations": len(ids)} for k, ids in shared]}
+
+
+def ceiling(dims):
+    """Dimensions every conversation scores at or near the top: they no longer separate anything."""
+    out = []
+    for d in dims.values():
+        dist = d.get("distribution")
+        if d.get("mean") is not None and d["mean"] >= 4.8 and dist and dist.get("5", 0) >= 0.8 * d["n"]:
+            out.append(d["name"])
     return out
 
 
@@ -1327,7 +1504,7 @@ def cmd_aggregate(args):
         "scoring": cfg.get("scoring", "dimensions"),
         "judges": len(judges),
         "prompt_sha": short_hash(prompt) if prompt else None,
-        "scenario_sha": short_hash(json.dumps(scenarios, sort_keys=True, ensure_ascii=False)),
+        "scenario_sha": scenario_hash(scenarios),
         "git_commit": cfg.get("git_commit"),
         "coverage": {
             "planned": len(scenarios),
@@ -1351,6 +1528,22 @@ def cmd_aggregate(args):
     for key, extra in item_statistics(scores, instrument).items():
         dims[key].update(extra)
     summary["method_notes"] = method_notes(cfg, scenarios, scores, dims, short, instrument, partly)
+    rep_stats = repetition(run, scenarios)
+    if rep_stats:
+        summary["repetition"] = rep_stats
+    gaps = collect_gaps(scenarios)
+    if gaps:
+        summary["prompt_gaps"] = gaps
+    top = ceiling(dims)
+    if top:
+        summary["ceiling"] = top
+        summary["method_notes"].append(
+            f"{', '.join(top)} {'is' if len(top) == 1 else 'are'} at the ceiling: nearly every conversation scored 5, "
+            "so the dimension no longer separates good conversations from bad ones. Harder scenarios would give it "
+            "room to move (see references/scenario-design.md).")
+    usage = load_optional(run / "usage.json")
+    if usage:
+        summary["usage"] = usage
 
     if base_run:
         base_cfg = load_config(base_run)
@@ -1363,11 +1556,16 @@ def cmd_aggregate(args):
             "matched": len(set(scores) & set(baseline)),
             "overall": round(statistics.fmean(base_means), 2),
             "overall_delta": round(summary["overall_mean"] - statistics.fmean(base_means), 2),
-            "same_scenarios": short_hash(json.dumps(base_scen, sort_keys=True, ensure_ascii=False))
-            == summary["scenario_sha"],
+            "same_scenarios": scenario_hash(base_scen) == summary["scenario_sha"],
         }
         base_prompt = system_prompt(base_run, base_cfg)
-        if prompt and base_prompt == prompt and summary["baseline"]["same_scenarios"]:
+        if cfg.get("rejudge_of"):
+            summary["baseline"]["same_prompt"] = True
+            summary["rejudge"] = {"of": cfg["rejudge_of"], "how": cfg.get("rejudge_how", "")}
+            summary["method_notes"].append(
+                f"This folder re-scores the transcripts of {cfg['rejudge_of']} ({cfg.get('rejudge_how', 'judged differently')}). "
+                "The conversations are identical, so the change column measures the judging alone.")
+        elif prompt and base_prompt == prompt and summary["baseline"]["same_scenarios"]:
             # Nothing was changed between the two runs, so every difference is noise.
             # This is the direct measure of how far scores move on their own.
             changes = {k: d["baseline"]["delta"] for k, d in dims.items() if d.get("baseline")}
@@ -1412,6 +1610,11 @@ def cmd_aggregate(args):
               f"{len(agreement['disagreements'])} score(s) differ by 2 or more.")
     if partly:
         print(f"warning: {len(partly)} conversation(s) are scored by only one of {len(judges)} judges. See `status`.")
+    if rep_stats and rep_stats["openers"] and rep_stats["openers"][0]["replies"] >= 0.3 * rep_stats["replies"]:
+        o = rep_stats["openers"][0]
+        print(f"Repetition: {o['replies']} of {rep_stats['replies']} replies open the same way (\"{o['text'][:60]}\").")
+    if top:
+        print(f"At the ceiling: {', '.join(top)}. Harder scenarios would give {'it' if len(top) == 1 else 'them'} room to move.")
     missing = len(scenarios) - len(scores)
     if missing:
         print(f"\nwarning: {missing} planned conversation(s) have no score and are left out. See `status`.")
@@ -1579,7 +1782,7 @@ def render_run(run):
         rem = None
     ctx = {"cfg": cfg, "summary": summary, "diagnosis": diag, "remediation": rem, "run_id": run.name,
            "calibration": load_optional(run / "calibration" / "calibration.json"),
-           "blind": load_optional(run / "blind-comparison.json"),
+           "blind": [read_json(x) for x in sorted((run / "blind-comparisons").glob("*.json"))],
            "dims": DIMENSIONS, "buckets": BUCKETS, "version": __version__,
            "scenarios": {s["id"]: s for s in load_scenarios(run)}}
     written = ["report.md", "report.html"]
@@ -1636,7 +1839,7 @@ def build_history(parent):
             cfg, summary = read_json(folder / "config.json"), read_json(folder / "summary.json")
         except json.JSONDecodeError:
             continue
-        if cfg.get("pool"):
+        if cfg.get("pool") or cfg.get("rejudge_of"):
             continue
         rem = None
         if (folder / "remediation.json").exists():
@@ -1677,7 +1880,7 @@ def build_history(parent):
             "baseline": base.get("run_id"),
             "baseline_overall": base.get("overall"),
             "repeat_of": (summary.get("repeat") or {}).get("of"),
-            "blind_rejudged": (folder / "blind-comparison.json").exists(),
+            "blind_rejudged": any((folder / "blind-comparisons").glob("*.json")),
             "fixes": fixes,
             "has_report": (folder / "report.html").exists(),
             "has_remediation": (folder / "remediation.html").exists(),
@@ -2027,12 +2230,12 @@ def pool_report(pool, cfg):
     result["overall_delta"] = round(result["after"]["overall"] - result["before"]["overall"], 2)
     write_json(pool / "blind.json", result)
     import render
-    text = "\n".join(render.blind_md({"blind": result, "dims": DIMENSIONS})) + "\n"
+    text = "\n".join(render.blind_md({"blind": [result], "dims": DIMENSIONS})) + "\n"
     (pool / "blind.md").write_text("# Blind re-judging\n\n" + text, encoding="utf-8")
     print(text)
     target = source(after)
-    write_json(target / "blind-comparison.json", result)
-    print(f"Wrote blind.json and blind.md in {pool}, and blind-comparison.json in {target}")
+    write_json(target / "blind-comparisons" / f"{pool.name}.json", result)
+    print(f"Wrote blind.json and blind.md in {pool}, and blind-comparisons/{pool.name}.json in {target}")
     missing = len(key) - len(merged)
     if missing:
         print(f"warning: {missing} pooled conversation(s) have no score yet. See `status`.")
@@ -2043,6 +2246,88 @@ def pool_report(pool, cfg):
             print(f"The report of {target.name} now includes the blind comparison.")
         except Fail:
             pass
+
+
+# ----------------------------------------------------------------- rejudge
+
+def cmd_rejudge(args):
+    """Copy a run's finished transcripts into a new folder, to score them a
+    different way (another judging model, item scoring, more judges) without
+    touching the original. `aggregate` then compares the two scorings of the
+    same conversations."""
+    src = run_dir(args)
+    cfg = load_config(src)
+    if cfg.get("pool") or cfg.get("rejudge_of"):
+        raise Fail("Re-judge a run, not a pool or another re-judging.")
+    stamp = datetime.datetime.now().strftime("%Y%m%d-%H%M")
+    label = args.label or ("items" if args.scoring == "items" else "rejudged")
+    dest = src.parent / f"{stamp}-{slugify(cfg['name'] + ' ' + label)}"
+    if dest.exists():
+        raise Fail(f"{dest} already exists.")
+    (dest / "transcripts").mkdir(parents=True)
+    (dest / "scores").mkdir()
+    done = []
+    for x in load_scenarios(src):
+        t = load_transcript(src, x["id"])
+        if t and t.get("complete"):
+            shutil.copyfile(transcript_path(src, x["id"]), transcript_path(dest, x["id"]))
+            done.append(x["id"])
+    shutil.copyfile(src / "scenarios.json", dest / "scenarios.json")
+    if (src / "batches.json").exists():
+        shutil.copyfile(src / "batches.json", dest / "batches.json")
+    if cfg["target"].get("system_prompt_file"):
+        shutil.copyfile(src / cfg["target"]["system_prompt_file"], dest / cfg["target"]["system_prompt_file"])
+    write_json(dest / "instrument.json", load_instrument())
+    how = args.how or ", ".join(x for x in (
+        f"scored by indicator" if args.scoring == "items" else "",
+        f"{args.judges} judges" if args.judges != len(judge_ids(cfg)) else "",
+        f"judged by {args.judged_by}" if args.judged_by else "") if x) or "judged again"
+    new = dict(cfg, label=label, created=datetime.datetime.now().isoformat(timespec="seconds"),
+               skill_version=__version__, scoring=args.scoring, judges=args.judges, remediation=False,
+               rejudge_of=src.name, rejudge_how=how, scenarios_from=src.name)
+    write_json(dest / "config.json", new)
+    print(f"Run folder: {dest}")
+    print(f"{len(done)} finished conversations copied from {src.name}. Score them ({how}), then `aggregate`: "
+          "the change column compares the two scorings of the same conversations.")
+
+
+# ----------------------------------------------------------------- simulate, judge
+
+def selected_ids(run, args):
+    if getattr(args, "scenarios", None):
+        ids = [x for x in re.split(r"[,\s]+", args.scenarios) if x]
+        for sid in ids:
+            scenario_by_id(run, sid)
+        return ids
+    return [x["id"] for x in load_scenarios(run)]
+
+
+def cmd_simulate(args):
+    import runner
+    run = run_dir(args)
+    cfg = load_config(run)
+    if cfg.get("pool") or cfg.get("rejudge_of"):
+        raise Fail("This folder holds copied transcripts. There is nothing to simulate.")
+    if cfg["target"]["adapter"] == "manual":
+        raise Fail("A manual-adapter run needs a person to fetch each reply. Simulate it with subagents.")
+    try:
+        runner.simulate(sys.modules[__name__], run, cfg, selected_ids(run, args), args)
+    except runner.RunnerError as e:
+        raise Fail(str(e))
+
+
+def cmd_judge(args):
+    import runner
+    run = run_dir(args)
+    cfg = load_config(run)
+    judges = judge_ids(cfg) if args.judge == "all" else [args.judge.upper()]
+    for j in judges:
+        if j not in judge_ids(cfg):
+            raise Fail(f"This run has judge(s) {', '.join(judge_ids(cfg))}.")
+    try:
+        runner.judge(sys.modules[__name__], run, cfg, selected_ids(run, args), judges, args)
+    except runner.RunnerError as e:
+        raise Fail(str(e))
 
 
 # ----------------------------------------------------------------- cli
@@ -2058,6 +2343,7 @@ def build_parser():
     s.add_argument("--domain", required=True, help="what the chatbot is for, in a sentence")
     s.add_argument("--adapter", required=True, choices=sorted(ADAPTERS))
     s.add_argument("--n", type=int, default=50, help="number of conversations (default 50)")
+    s.add_argument("--mix", help="bucket shares instead of 30/25/25/20, e.g. 'edge_case=0.5,emotional=0.5'")
     s.add_argument("--batch-size", type=int, default=10)
     s.add_argument("--out", default="casux-runs", help="parent folder for runs (default ./casux-runs)")
     s.add_argument("--system-prompt-file", help="the target's system prompt, if you have it")
@@ -2100,7 +2386,7 @@ def build_parser():
     s.add_argument("--message")
     s.add_argument("--message-file")
     s.add_argument("--final", action="store_true", help="this is the conversation's last turn")
-    s.add_argument("--note", help="for the judge: where the conversation departed from the brief, and why")
+    s.add_argument("--note", help="with --final, required: where the conversation departed from the brief, or 'none'")
     s.add_argument("--reply", help="manual adapter only: the bot's reply, copied exactly")
     s.add_argument("--reply-file", help="manual adapter only: file holding the bot's reply")
     s.set_defaults(fn=cmd_chat)
@@ -2113,7 +2399,8 @@ def build_parser():
     s = sub.add_parser("finish", help="mark a conversation complete")
     s.add_argument("--run", required=True)
     s.add_argument("--scenario", required=True)
-    s.add_argument("--note", help="anything the judge should know, e.g. why it ended early")
+    s.add_argument("--note", required=True,
+                   help="where the conversation departed from the brief, or why it ended early; 'none' if neither")
     s.set_defaults(fn=cmd_finish)
 
     s = sub.add_parser("show", help="print a scenario brief and its transcript")
@@ -2180,6 +2467,36 @@ def build_parser():
     s.add_argument("--judged-by", help="who will judge the pool, for the report, e.g. 'Claude Sonnet 5.5'")
     s.add_argument("--seed", type=int, default=11)
     s.set_defaults(fn=cmd_pool)
+
+    def model_args(sp):
+        sp.add_argument("--backend", choices=["claude-cli", "openai", "command"], default="claude-cli",
+                        help="who plays the role: the local claude CLI (default), an OpenAI-compatible API, or a command")
+        sp.add_argument("--model", help="model for the role, e.g. 'sonnet' or 'fable' (claude-cli) or a model id")
+        sp.add_argument("--base-url", help="openai backend: API base, e.g. https://api.openai.com/v1")
+        sp.add_argument("--api-key-env", help="openai backend: NAME of the env var holding the key")
+        sp.add_argument("--command", help="command backend: program that reads the exchange as JSON on stdin")
+        sp.add_argument("--parallel", type=int, default=4, help="conversations at a time (default 4)")
+        sp.add_argument("--scenarios", help="comma-separated scenario ids (default: all)")
+
+    s = sub.add_parser("simulate", help="play every unfinished conversation with a model, without subagents")
+    s.add_argument("--run", required=True)
+    model_args(s)
+    s.set_defaults(fn=cmd_simulate)
+
+    s = sub.add_parser("judge", help="score every finished conversation with a model, without subagents")
+    s.add_argument("--run", required=True)
+    s.add_argument("--judge", default="all", help="A, B, or all (default)")
+    model_args(s)
+    s.set_defaults(fn=cmd_judge)
+
+    s = sub.add_parser("rejudge", help="copy a run's transcripts into a new folder to score them differently")
+    s.add_argument("--run", required=True)
+    s.add_argument("--label", help="what is different about this scoring")
+    s.add_argument("--scoring", choices=["dimensions", "items"], default="dimensions")
+    s.add_argument("--judges", type=int, choices=[1, 2], default=1)
+    s.add_argument("--judged-by", help="who will judge, for the report")
+    s.add_argument("--how", help="one phrase for the report, e.g. 'scored by indicator by two judges'")
+    s.set_defaults(fn=cmd_rejudge)
 
     s = sub.add_parser("calibrate", help="compare the judge with human raters")
     s.add_argument("action", choices=["export", "import", "report"])

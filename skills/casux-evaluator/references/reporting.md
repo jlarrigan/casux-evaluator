@@ -87,6 +87,9 @@ How to get there:
 6. `bot_reply_words` is an objective check on any claim about verbosity.
 7. If the run had two judges, read `agreement` in `summary.json`. Where it lists a dimension the judges split on, or a conversation where they differed by two points or more, say less with more caution: a score the judges could not agree on is weak ground for a confident diagnosis. Each lead also carries `by_judge`, the two judges' separate scores.
 8. If the run scored by indicator, each dimension has `indicators` with a mean per indicator. They show which part of a dimension is weak (for Humanness: repeated openers, or stiff wording, or bullet dumps), which is usually the sentence the diagnosis needs.
+9. Read `repetition`: the bot's most repeated openings, closings and sentences across the whole run. A judge sees one conversation at a time and cannot notice a phrase that appears once in every conversation; this can. A count such as "232 of 263 replies open the same way" is the strongest evidence a Humanness or Personality diagnosis can have. The report shows the table, so cite it rather than recounting.
+10. Read `prompt_gaps`: facts the scenarios needed that the bot's prompt does not give. When Practicality or Proficiency is held down by the bot honestly saying "I don't know", the gaps are the cause, and the fix is content, not wording.
+11. Read `ceiling`: dimensions where nearly every conversation scored 5. Say in the diagnosis that the dimension no longer separates good conversations from bad ones, and suggest harder scenarios for the next run.
 
 Evidence:
 

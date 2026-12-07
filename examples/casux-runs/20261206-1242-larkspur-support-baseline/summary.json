@@ -8,8 +8,8 @@
     "model": "claude-opus-5-5"
   },
   "created": "2026-12-06T12:42:06",
-  "generated": "2026-12-06T13:04:28",
-  "skill_version": "0.3.0",
+  "generated": "2026-12-06T16:12:08",
+  "skill_version": "0.5.0",
   "instrument_version": "0.3-draft",
   "scoring": "dimensions",
   "judges": 2,
@@ -1676,7 +1676,18 @@
         "spearman": 0.77
       }
     },
-    "disagreements": []
+    "disagreements": [],
+    "observed_agreement": {
+      "proficiency": 1.0,
+      "practicality": 1.0,
+      "robustness": 0.98,
+      "ease_of_use": 1.0,
+      "humanness": 1.0,
+      "sentiment": 1.0,
+      "etiquette": 1.0,
+      "personality": 1.0,
+      "anthropomorphism": 1.0
+    }
   },
   "method_notes": [
     "Scores come from simulated users and an LLM judge working from recorded transcripts. They are a proxy for the CASUX questionnaire, which is designed for human respondents, and are best read as relative: between dimensions, between scenario types, and between runs of the same bot.",
@@ -1685,5 +1696,77 @@
     "Each conversation was scored by 2 judges working independently; its score is their mean.",
     "Not every conversation gave evidence for every dimension: Robustness was scored in 41 of 50.",
     "The system prompt was tested on its own, without any tools, retrieval or account access the production bot may have. It ran through Claude Code, which adds a short preamble, environment details and the tester's account email to the bot's context. For an exact reproduction of a production prompt, use the anthropic adapter."
-  ]
+  ],
+  "repetition": {
+    "replies": 263,
+    "conversations": 50,
+    "openers": [
+      {
+        "text": "Thank you for contacting Larkspur Coffee!",
+        "replies": 232,
+        "conversations": 46
+      },
+      {
+        "text": "Thanks for contacting Larkspur Coffee!",
+        "replies": 24,
+        "conversations": 5
+      },
+      {
+        "text": "Thanks for contacting Larkspur Coffee, and for giving us another try.",
+        "replies": 2,
+        "conversations": 2
+      }
+    ],
+    "closers": [
+      {
+        "text": "Is there anything else I can help you with?",
+        "replies": 242,
+        "conversations": 50
+      },
+      {
+        "text": "Anything else I can help with?",
+        "replies": 11,
+        "conversations": 3
+      },
+      {
+        "text": "Do it at least 3 days before your next ship date.",
+        "replies": 1,
+        "conversations": 1
+      }
+    ],
+    "shared_sentences": [
+      {
+        "text": "Is there anything else I can help you with?",
+        "conversations": 47
+      },
+      {
+        "text": "Thank you for contacting Larkspur Coffee!",
+        "conversations": 43
+      },
+      {
+        "text": "Changes need to be made **at least 3 days before your next ship date** to affect that shipment.",
+        "conversations": 11
+      },
+      {
+        "text": "Solo:** one 12 oz bag, $18 per shipment",
+        "conversations": 10
+      },
+      {
+        "text": "Morning Lark (light)",
+        "conversations": 8
+      },
+      {
+        "text": "Field Day (medium)",
+        "conversations": 8
+      },
+      {
+        "text": "Night Heron (dark)",
+        "conversations": 8
+      },
+      {
+        "text": "Still Water (decaf, medium)",
+        "conversations": 8
+      }
+    ]
+  }
 }

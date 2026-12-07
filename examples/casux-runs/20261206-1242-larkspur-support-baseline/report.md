@@ -21,6 +21,23 @@ The bot is accurate and adapts well when users change course, but it is tiring t
 | Personality | 3.09 | Edge Case & Ambiguity (3.00) | NEEDS WORK |
 | Anthropomorphism | 3.75 | Edge Case & Ambiguity (3.58) | NEEDS WORK |
 
+### Repeated across conversations
+
+Each judge reads one conversation at a time, so it cannot see a phrase the bot uses in every conversation. These are the bot's most repeated openings, closings and sentences across the whole run.
+
+| | Text | Replies | Conversations |
+|---|---|---|---|
+| Opens | Thank you for contacting Larkspur Coffee! | 232 of 263 replies | 46 of 50 |
+| Closes | Is there anything else I can help you with? | 242 of 263 replies | 50 of 50 |
+| Says | Is there anything else I can help you with? |  | 47 of 50 |
+| Says | Thank you for contacting Larkspur Coffee! |  | 43 of 50 |
+| Says | Changes need to be made **at least 3 days before your next ship date** to affect that shipment. |  | 11 of 50 |
+| Says | Solo:** one 12 oz bag, $18 per shipment |  | 10 of 50 |
+| Says | Morning Lark (light) |  | 8 of 50 |
+| Says | Field Day (medium) |  | 8 of 50 |
+| Says | Night Heron (dark) |  | 8 of 50 |
+| Says | Still Water (decaf, medium) |  | 8 of 50 |
+
 ## 2. Dimension-by-Dimension Diagnosis
 
 ### Proficiency: 4.08 (PASS)
@@ -198,7 +215,7 @@ Being on the customer's side includes not promising something that may turn out 
 
 ### How far to trust these scores
 
-Two judges scored 50 conversations independently. They gave the same score 86% of the time and were within one point 100% of the time (quadratic weighted kappa 0.90, mean absolute difference 0.14). A conversation's score is the mean of the two. Both judges are the same language model reading the same rubric, so this shows the rubric is applied consistently. It does not show the scores are right; comparison with human raters does that.
+Two judges scored 50 conversations independently. They gave the same score 86% of the time and were within one point 100% of the time (quadratic weighted kappa 0.90, mean absolute difference 0.14). A conversation's score is the mean of the two. Both judges are the same language model reading the same rubric, so this shows the rubric is applied consistently. It does not show the scores are right; comparison with human raters does that. The judges did not always agree on whether a dimension could be scored at all: Robustness in 98% of conversations. Where one judge left a dimension unscored and the other did not, the conversation's score for it comes from one judge.
 
 | Dimension | Same score | Within one | Weighted kappa |
 |---|---|---|---|

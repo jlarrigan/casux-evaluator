@@ -346,6 +346,8 @@ def reliability(ctx):
                      f"{fmt(o.get('mean_abs_diff'))}). A conversation's score is the mean of the two. Both judges are "
                      "the same language model reading the same rubric, so this shows the rubric is applied "
                      "consistently. It does not show the scores are right; comparison with human raters does that."),
+            "observed": [(summary["dimensions"][k]["name"], v) for k, v in
+                         (agree.get("observed_agreement") or {}).items() if v < 1],
             "rows": [(summary["dimensions"][k]["name"], d) for k, d in agree["by_dimension"].items()],
             "apart": agree["disagreements"],
             "names": agree["judges"],
@@ -395,29 +397,27 @@ def blind_rows(b, dims):
 
 
 def blind_md(ctx):
-    b = ctx.get("blind")
-    if not b:
-        return []
-    out = [blind_text(b), "",
-           "| Dimension | Change as first measured | Change when re-judged blind | Blind mean before | Blind mean after | Same verdict |",
-           "|---|---|---|---|---|---|"]
-    out += ["| " + " | ".join(row) + " |" for row in blind_rows(b, ctx["dims"])]
-    out.append("")
+    out = []
+    for b in ctx.get("blind") or []:
+        out += [blind_text(b), "",
+                "| Dimension | Change as first measured | Change when re-judged blind | Blind mean before | Blind mean after | Same verdict |",
+                "|---|---|---|---|---|---|"]
+        out += ["| " + " | ".join(row) + " |" for row in blind_rows(b, ctx["dims"])]
+        out.append("")
     return out
 
 
 def blind_html(ctx):
-    b = ctx.get("blind")
-    if not b:
-        return ""
-    out = [f'<p><b>Re-judged blind.</b> {esc(blind_text(b))}</p>'
-           '<table><thead><tr><th>Dimension</th><th>Change as first measured</th><th>Change when re-judged blind</th>'
-           '<th class="num">Blind mean before</th><th class="num">Blind mean after</th><th>Same verdict</th>'
-           "</tr></thead><tbody>"]
-    for name, first, again, before, after, same in blind_rows(b, ctx["dims"]):
-        out.append(f'<tr><td>{esc(name)}</td><td>{esc(first)}</td><td>{esc(again)}</td>'
-                   f'<td class="num">{before}</td><td class="num">{after}</td><td>{same}</td></tr>')
-    out.append('</tbody></table><div style="height:18px"></div>')
+    out = []
+    for b in ctx.get("blind") or []:
+        out.append(f'<p><b>Re-judged blind.</b> {esc(blind_text(b))}</p>'
+                   '<table><thead><tr><th>Dimension</th><th>Change as first measured</th><th>Change when re-judged blind</th>'
+                   '<th class="num">Blind mean before</th><th class="num">Blind mean after</th><th>Same verdict</th>'
+                   "</tr></thead><tbody>")
+        for name, first, again, before, after, same in blind_rows(b, ctx["dims"]):
+            out.append(f'<tr><td>{esc(name)}</td><td>{esc(first)}</td><td>{esc(again)}</td>'
+                       f'<td class="num">{before}</td><td class="num">{after}</td><td>{same}</td></tr>')
+        out.append('</tbody></table><div style="height:18px"></div>')
     return "".join(out)
 
 
@@ -436,6 +436,78 @@ def repeat_text(summary):
                "No dimension was marked \"likely real\", as it should be when nothing changed."))
 
 
+def observed_text(j):
+    if not j.get("observed"):
+        return ""
+    return ("The judges did not always agree on whether a dimension could be scored at all: "
+            + ", ".join(f"{name} in {pct(v)} of conversations" for name, v in j["observed"])
+            + ". Where one judge left a dimension unscored and the other did not, the conversation's score for it "
+              "comes from one judge.")
+
+
+def repetition_rows(r):
+    rows = []
+    for kind, items in (("Opens", r.get("openers") or []), ("Closes", r.get("closers") or [])):
+        for i in items[:2]:
+            if i["replies"] >= max(3, 0.1 * r["replies"]):
+                rows.append((kind, i["text"], f"{i['replies']} of {r['replies']} replies",
+                             f"{i['conversations']} of {r['conversations']}"))
+    for i in r.get("shared_sentences") or []:
+        rows.append(("Says", i["text"], "", f"{i['conversations']} of {r['conversations']}"))
+    return rows
+
+
+def repetition_md(summary):
+    r = summary.get("repetition")
+    rows = repetition_rows(r) if r else []
+    if not rows:
+        return []
+    out = ["### Repeated across conversations", "",
+           "Each judge reads one conversation at a time, so it cannot see a phrase the bot uses in every "
+           "conversation. These are the bot's most repeated openings, closings and sentences across the whole run.", "",
+           "| | Text | Replies | Conversations |", "|---|---|---|---|"]
+    out += [f"| {a} | {b.replace('|', '/')} | {c} | {d} |" for a, b, c, d in rows]
+    return out + [""]
+
+
+def repetition_html(summary):
+    r = summary.get("repetition")
+    rows = repetition_rows(r) if r else []
+    if not rows:
+        return ""
+    body = "".join(f'<tr><td class="sub">{esc(a)}</td><td>{esc(b)}</td><td class="num">{esc(c)}</td>'
+                   f'<td class="num">{esc(d)}</td></tr>' for a, b, c, d in rows)
+    return ('<h2>Repeated across conversations</h2><div class="card"><p class="note" style="margin-top:0">Each judge '
+            "reads one conversation at a time, so it cannot see a phrase the bot uses in every conversation. These are "
+            "the bot's most repeated openings, closings and sentences across the whole run.</p>"
+            '<table><thead><tr><th></th><th>Text</th><th class="num">Replies</th><th class="num">Conversations</th>'
+            f"</tr></thead><tbody>{body}</tbody></table></div>")
+
+
+def gaps_md(summary):
+    gaps = summary.get("prompt_gaps")
+    if not gaps:
+        return []
+    out = ["### What the prompt does not tell the bot", "",
+           "Facts the simulated users asked about that the bot's prompt does not give. The bot can only guess or "
+           "refer the customer on, so these limit Proficiency and Practicality whatever its wording.", ""]
+    out += [f"- {gap} ({len(ids)} conversation{'s' if len(ids) != 1 else ''}: {', '.join(ids[:6])}"
+            + ("..." if len(ids) > 6 else "") + ")" for gap, ids in gaps.items()]
+    return out + [""]
+
+
+def gaps_html(summary):
+    gaps = summary.get("prompt_gaps")
+    if not gaps:
+        return ""
+    items = "".join(f"<li>{esc(gap)} <span class=\"sub\">({len(ids)}: {esc(', '.join(ids[:6]))}"
+                    + ("..." if len(ids) > 6 else "") + ")</span></li>" for gap, ids in gaps.items())
+    return ('<h2>What the prompt does not tell the bot</h2><div class="card"><p class="note" style="margin-top:0">'
+            "Facts the simulated users asked about that the bot's prompt does not give. The bot can only guess or "
+            "refer the customer on, so these limit Proficiency and Practicality whatever its wording.</p>"
+            f'<ul class="plain">{items}</ul></div>')
+
+
 def reliability_md(ctx):
     rel = reliability(ctx)
     extra = blind_md(ctx)
@@ -450,7 +522,8 @@ def reliability_md(ctx):
         out += [rel["humans"] + " Details: [calibration/calibration.md](calibration/calibration.md).", ""]
     if "judges" in rel:
         j = rel["judges"]
-        out += [j["text"], "", "| Dimension | Same score | Within one | Weighted kappa |", "|---|---|---|---|"]
+        out += [j["text"] + (" " + observed_text(j) if observed_text(j) else ""), "",
+                "| Dimension | Same score | Within one | Weighted kappa |", "|---|---|---|---|"]
         out += [f"| {name} | {pct(d.get('exact'))} | {pct(d.get('within_one'))} | {fmt(d.get('weighted_kappa'))} |"
                 for name, d in j["rows"]]
         out += ["", "The overall kappa pools all nine dimensions, whose means differ widely, so it is higher than any "
@@ -483,7 +556,7 @@ def reliability_html(ctx):
                    '<a href="calibration/calibration.html">Open the calibration report</a>.</p>')
     if "judges" in rel:
         j = rel["judges"]
-        out.append(f'<p><b>Between judges.</b> {esc(j["text"])}</p>'
+        out.append(f'<p><b>Between judges.</b> {esc(j["text"])} {esc(observed_text(j))}</p>'
                    '<table><thead><tr><th>Dimension</th><th class="num">Same score</th><th class="num">Within one</th>'
                    '<th class="num">Weighted kappa</th></tr></thead><tbody>')
         for name, d in j["rows"]:
@@ -575,8 +648,11 @@ def report_md(ctx):
         b = summary["baseline"]
         out += [f"Compared with `{b['run_id']}` on {b['matched']} shared scenarios. \"likely real\" means the "
                 f"95% interval of the paired change excludes zero."
-                + (" That run used the same prompt, so every difference here is noise." if b.get("same_prompt") else ""),
+                + (f" These are the same conversations, scored again ({summary['rejudge']['how']}): the change "
+                   "measures the judging alone." if summary.get("rejudge") else
+                   " That run used the same prompt, so every difference here is noise." if b.get("same_prompt") else ""),
                 ""]
+    out += repetition_md(summary) + gaps_md(summary)
     out += ["## 2. Dimension-by-Dimension Diagnosis", ""]
     for key, _n, _g in ctx["dims"]:
         d = summary["dimensions"][key]
@@ -768,7 +844,11 @@ def report_html(ctx):
             + "".join(f"<span>{pill(s)} &nbsp;<b>{counts[s]}</b></span>" for s in ("PASS", "NEEDS WORK", "FAIL"))
             + "</div></div></div>",
             '<h2>1. Executive scorecard</h2><div class="card">', scorecard_html(ctx), "</div>"]
-    if base and base.get("same_prompt"):
+    if summary.get("rejudge"):
+        body.append(f'<p class="note">These are the conversations of <a href="../{esc(base["run_id"])}/report.html">'
+                    f'{esc(base["label"])}</a>, scored again ({esc(summary["rejudge"]["how"])}). The conversations are '
+                    "identical, so the change column measures the judging alone.</p>")
+    elif base and base.get("same_prompt"):
         body.append(f'<p class="note">Compared with <a href="../{esc(base["run_id"])}/report.html">{esc(base["label"])}</a>, '
                     "which used the same prompt and the same scenarios. Nothing was changed, so every difference in the "
                     "change column is noise.</p>")
@@ -777,6 +857,7 @@ def report_html(ctx):
                     f'on {base["matched"]} shared scenarios. "Likely real" means the 95% interval of the paired change '
                     "excludes zero; otherwise the change is within noise for this sample size.</p>")
     body += ['<h2>Where it happens: score by scenario type</h2><div class="card">', heat_html(ctx), "</div>",
+             repetition_html(summary), gaps_html(summary),
              "<h2>2. Dimension-by-dimension diagnosis</h2>", diagnosis_html(ctx)]
     if cfg.get("remediation", True):
         body.append("<h2>3. Remediation plan</h2>")
