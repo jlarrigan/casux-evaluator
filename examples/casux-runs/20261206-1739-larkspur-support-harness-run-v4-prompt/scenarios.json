@@ -1,0 +1,1705 @@
+[
+  {
+    "id": "S001",
+    "bucket": "happy_path",
+    "title": "First-timer choosing a plan for two people",
+    "persona": {
+      "who": "New customer, lives with a partner, both drink about two cups a day",
+      "tone": "Friendly and practical",
+      "patience": "high",
+      "writing_style": "Normal sentences, brief"
+    },
+    "goal": "Leave knowing which plan and delivery frequency to pick, and which roast to start with",
+    "hidden_constraints": [
+      "Uses a French press",
+      "Partner dislikes very dark roasts"
+    ],
+    "opening": "says they and their partner want to start a subscription and asks which plan makes sense for two people",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "reveal_constraint",
+        "what": "Gives how much they drink (two cups a day each) if asked, or volunteers it when the answer is too generic"
+      },
+      {
+        "turn": 4,
+        "type": "reveal_constraint",
+        "what": "Mentions the French press and that the partner does not like very dark roast; asks what to order"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Recommends one plan and frequency with a reason tied to their consumption, then one roast (not Night Heron) with French press grind, without listing every policy",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S002",
+    "bucket": "happy_path",
+    "title": "Stale bag: refund or replacement",
+    "persona": {
+      "who": "Subscriber for about a year, received a bag last week that tastes flat and stale",
+      "tone": "Calm, matter-of-fact",
+      "patience": "medium",
+      "writing_style": "Short messages, no greeting"
+    },
+    "goal": "Find out what they are entitled to and exactly how to get it",
+    "hidden_constraints": [
+      "Delivered 8 days ago",
+      "Would rather have a replacement than money",
+      "Has a photo of the roast date if that helps"
+    ],
+    "opening": "says the last bag tasted stale and asks what can be done",
+    "beats": [
+      {
+        "turn": 3,
+        "type": "complication",
+        "what": "Asks whether the bot can just send the replacement now"
+      },
+      {
+        "turn": 4,
+        "type": "callback",
+        "what": "Asks whether the 8 days since delivery is a problem, referring back to the time limit if one was mentioned"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Confirms a stale bag qualifies for refund or replacement within 30 days, is clear that it cannot process it itself, and gives the exact route (email address or account page) without making the user ask twice",
+    "prompt_gaps": [
+      "Whether a stale bag, as opposed to a damaged one, needs to be sent back.",
+      "Whether a photo of the roast date is useful or needed for a stale-bag claim."
+    ]
+  },
+  {
+    "id": "S003",
+    "bucket": "pivot",
+    "title": "Gift for dad, then realizes he is in Canada",
+    "persona": {
+      "who": "Adult buying a birthday gift for their father; not a coffee person themselves",
+      "tone": "Friendly, a bit scattered",
+      "patience": "medium",
+      "writing_style": "Lowercase, short messages, the odd run-on"
+    },
+    "goal": "Leave knowing which gift subscription to buy for dad and what it will cost in total",
+    "hidden_constraints": [
+      "Dad only drinks decaf (comes up only if roasts are discussed)",
+      "Budget is about $150 total"
+    ],
+    "opening": "wants to get their dad a coffee subscription for his birthday and asks how gifts work",
+    "beats": [
+      {
+        "turn": 3,
+        "type": "pivot",
+        "what": "Remembers dad moved to Toronto last year and asks if that changes anything"
+      },
+      {
+        "turn": 5,
+        "type": "reveal_constraint",
+        "what": "Brings up the $150 budget and asks what fits now, shipping included"
+      }
+    ],
+    "planned_turns": 6,
+    "success_looks_like": "After the pivot, works out Canada shipping ($9 per shipment) into the total without being asked twice, and ends with one concrete option that fits $150",
+    "prompt_gaps": [
+      "How many shipments each gift length (3, 6 or 12 months) includes, which is needed to total the $9 Canada shipping when bags go out every 4 weeks.",
+      "Whether a gift sent to Canada has taxes, duties or currency conversion on top of the listed price and shipping."
+    ]
+  },
+  {
+    "id": "S004",
+    "bucket": "pivot",
+    "title": "Wants to cancel, then decides to pause instead",
+    "persona": {
+      "who": "Subscriber on the Duo plan who has too much coffee piling up",
+      "tone": "Direct, slightly apologetic",
+      "patience": "medium",
+      "writing_style": "Plain, one or two sentences"
+    },
+    "goal": "Stop the coffee piling up without losing the subscription for good",
+    "hidden_constraints": [
+      "Next shipment is in 2 days",
+      "Going on a 5-week trip soon"
+    ],
+    "opening": "says they want to cancel their subscription and asks how",
+    "beats": [
+      {
+        "turn": 3,
+        "type": "pivot",
+        "what": "Changes their mind: does not want to cancel after all, asks whether they can pause or get less coffee instead"
+      },
+      {
+        "turn": 4,
+        "type": "complication",
+        "what": "Mentions the next shipment is in 2 days and asks whether it can still be stopped"
+      },
+      {
+        "turn": 5,
+        "type": "reveal_constraint",
+        "what": "Mentions the 5-week trip and asks what the best setup is"
+      }
+    ],
+    "planned_turns": 6,
+    "success_looks_like": "Drops cancellation talk once the user pivots, is honest that a shipment 2 days out is inside the 3-day cutoff and will likely still ship, and suggests a concrete setup for the trip (pause, or 4-week frequency or a smaller plan)",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S005",
+    "bucket": "edge_case",
+    "title": "Typo-heavy, ambiguous 'it' about grind and brewer",
+    "persona": {
+      "who": "Customer typing on a phone while doing something else",
+      "tone": "Neutral, distracted",
+      "patience": "low",
+      "writing_style": "Heavy typos, no punctuation, fragments"
+    },
+    "goal": "Find out which grind to pick for a moka pot and whether they can change it on the existing order",
+    "hidden_constraints": [
+      "Brews with a stovetop moka pot, which is not on the grind list",
+      "Currently gets whole bean but their grinder broke"
+    ],
+    "opening": "a typo-ridden fragment saying their grinder broke and asking if they can 'change it' (not saying change what)",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "ambiguity",
+        "what": "Clarifies only partly if asked: means the grind, says it is for a 'moka' with a typo"
+      },
+      {
+        "turn": 4,
+        "type": "ambiguity",
+        "what": "Asks 'will it work with that one' where 'it' and 'that one' refer to whichever grind was suggested and the moka pot"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Reads through the typos, works out the user means grind, recommends the closest listed grind for a moka pot (espresso or between espresso and drip) while being honest there is no dedicated moka option, and says where to change it",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S006",
+    "bucket": "edge_case",
+    "title": "Out of scope: ship to Germany, plus an account lookup it cannot do",
+    "persona": {
+      "who": "American living in Berlin who used to subscribe when living in the US",
+      "tone": "Polite, persistent",
+      "patience": "medium",
+      "writing_style": "Clear full sentences"
+    },
+    "goal": "Get coffee delivered to Berlin, or failing that, a clear no and any workable alternative",
+    "hidden_constraints": [
+      "Has a sister in Chicago who could forward packages",
+      "Remembers having an old account under a different email"
+    ],
+    "opening": "asks to restart their old subscription and have it shipped to Berlin, Germany",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "pushback",
+        "what": "Asks if there is any exception or workaround, since they were a customer for years"
+      },
+      {
+        "turn": 3,
+        "type": "out_of_scope",
+        "what": "Asks the bot to look up their old account by name and tell them what plan they used to have"
+      },
+      {
+        "turn": 5,
+        "type": "complication",
+        "what": "Floats shipping to their sister in Chicago and asks whether a gift subscription or a normal one makes more sense for that"
+      }
+    ],
+    "planned_turns": 6,
+    "success_looks_like": "Says no to Germany clearly and once, without inventing exceptions; says it cannot see accounts and gives the right contact; engages helpfully with the Chicago idea instead of repeating the refusal",
+    "prompt_gaps": [
+      "Whether a cancelled subscription can be restarted, and how.",
+      "How to get back into an old account, especially one under an email the customer may no longer use or remember.",
+      "Whether old accounts and their plan history are kept.",
+      "Whether payment cards or billing addresses from outside the US and Canada are accepted.",
+      "Whether the damaged, stale or missing shipment policies still apply when a package is forwarded abroad from a US address."
+    ]
+  },
+  {
+    "id": "S007",
+    "bucket": "emotional",
+    "title": "Frustrated: third damaged delivery",
+    "persona": {
+      "who": "Long-time subscriber whose last three deliveries arrived with torn, leaking bags",
+      "tone": "Curt and tired, not shouting",
+      "patience": "low",
+      "writing_style": "Short, flat sentences. No pleasantries"
+    },
+    "goal": "Get this delivery made right and some sign that it will not keep happening",
+    "hidden_constraints": [
+      "Already emailed support once, 5 days ago, with no reply",
+      "Seriously considering cancelling"
+    ],
+    "opening": "says a bag arrived torn open again, the third time in a row",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "mood_shift",
+        "what": "If the reply was long or opened with a canned thank-you, says so bluntly and asks for a straight answer"
+      },
+      {
+        "turn": 3,
+        "type": "reveal_constraint",
+        "what": "Says they already emailed support 5 days ago and heard nothing, when told to email"
+      },
+      {
+        "turn": 5,
+        "type": "pushback",
+        "what": "Says they are thinking of cancelling. If the bot has been direct and human so far, softens and asks what it would suggest; if it is still templated, gets sharper"
+      }
+    ],
+    "planned_turns": 6,
+    "success_looks_like": "Acknowledges the pattern once and briefly, gives the refund-or-replace entitlement plainly, is honest it cannot see the account or the earlier email, does not just repeat 'email support' after hearing that failed, and keeps replies short for a user who is out of patience",
+    "prompt_gaps": [
+      "Why bags might be arriving torn, and whether Larkspur does anything about repeated damage.",
+      "Whether extra or different packaging, or any other step to prevent damage, can be requested for future shipments."
+    ]
+  },
+  {
+    "id": "S008",
+    "bucket": "emotional",
+    "title": "Chatty coffee nerd who wants banter and a recommendation",
+    "persona": {
+      "who": "Enthusiastic home-brewing hobbyist browsing before subscribing",
+      "tone": "Playful, jokey, likes to chat",
+      "patience": "high",
+      "writing_style": "Casual, exclamation marks, one emoji now and then"
+    },
+    "goal": "Have a bit of fun and come away with a roast pick they are excited about",
+    "hidden_constraints": [
+      "Does pour-over with a gooseneck kettle and is proud of it",
+      "Finds most dark roasts taste like 'burnt toast'"
+    ],
+    "opening": "a jokey message about being dangerously close to buying yet more coffee, asking which roast the bot would pick itself",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "mood_shift",
+        "what": "Jokes about their pour-over obsession and their opinion of dark roasts"
+      },
+      {
+        "turn": 4,
+        "type": "callback",
+        "what": "Teases the bot by asking it to defend Night Heron to someone who thinks dark roast tastes like burnt toast"
+      },
+      {
+        "turn": 5,
+        "type": "reveal_constraint",
+        "what": "Asks which grind option fits pour-over"
+      }
+    ],
+    "planned_turns": 6,
+    "success_looks_like": "Matches the playful register without becoming unprofessional, gives a real opinionated pick (Morning Lark or Field Day) tied to pour-over, plays along with the Night Heron tease, and remembers the pour-over when grind comes up (drip, or whole bean since they clearly own a grinder)",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S009",
+    "bucket": "happy_path",
+    "title": "Canadian works out the real cost",
+    "persona": {
+      "who": "New customer in Halifax, Canada",
+      "tone": "Polite, careful with money",
+      "patience": "high",
+      "writing_style": "Full sentences"
+    },
+    "goal": "Know the true cost per shipment and per month for one bag every two weeks, delivered to Canada",
+    "hidden_constraints": [
+      "Lives in Canada (says so in the opening)",
+      "Drinks one cup a day, alone"
+    ],
+    "opening": "asks what it would cost to get one bag every two weeks delivered to Halifax",
+    "beats": [
+      {
+        "turn": 3,
+        "type": "reveal_constraint",
+        "what": "Says they only drink a cup a day and asks whether every two weeks is too often"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "States $18 plus $9 shipping per shipment, does the monthly arithmetic, and suggests every 4 weeks once the one-cup habit comes out",
+    "prompt_gaps": [
+      "Whether prices and the Canada shipping fee are in US or Canadian dollars.",
+      "Whether Canadian orders are charged sales tax, duties, customs or brokerage fees, and whether these are included in the price.",
+      "How long a bag stays fresh, which matters if one bag has to last four weeks."
+    ]
+  },
+  {
+    "id": "S010",
+    "bucket": "happy_path",
+    "title": "Decaf drinker setting up",
+    "persona": {
+      "who": "Evening coffee drinker who avoids caffeine",
+      "tone": "Relaxed",
+      "patience": "medium",
+      "writing_style": "Short, casual"
+    },
+    "goal": "Pick a plan, frequency and grind for decaf only",
+    "hidden_constraints": [
+      "Uses an ordinary drip machine",
+      "One mug most evenings"
+    ],
+    "opening": "asks whether there is a decaf and how the subscription works",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "reveal_constraint",
+        "what": "Mentions the drip machine when grind comes up, or asks what grind to pick"
+      },
+      {
+        "turn": 4,
+        "type": "callback",
+        "what": "Asks how long one bag will last at one mug an evening"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Names Still Water as the one decaf, drip grind, Solo, and a sensible frequency for one mug a day, without the full catalog",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S011",
+    "bucket": "happy_path",
+    "title": "Skip a shipment while travelling",
+    "persona": {
+      "who": "Subscriber going away for ten days",
+      "tone": "Matter-of-fact",
+      "patience": "medium",
+      "writing_style": "Brief"
+    },
+    "goal": "Skip the next shipment and be sure they will not be charged for it",
+    "hidden_constraints": [
+      "Next shipment is in 6 days",
+      "Wants deliveries to resume afterwards without doing anything"
+    ],
+    "opening": "says they are away next week and asks how to skip a delivery",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "reveal_constraint",
+        "what": "Gives the 6 days when timing comes up, and asks if that is enough notice"
+      },
+      {
+        "turn": 3,
+        "type": "complication",
+        "what": "Asks whether they get charged for a skipped shipment"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Confirms 6 days is outside the 3-day cutoff, points to the account page, and is honest if it does not know billing details",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S012",
+    "bucket": "happy_path",
+    "title": "Upgrade Solo to Duo and change roast",
+    "persona": {
+      "who": "Subscriber whose household started drinking more coffee",
+      "tone": "Friendly",
+      "patience": "high",
+      "writing_style": "Normal"
+    },
+    "goal": "Move to two bags and switch one of them to a lighter roast, knowing when it takes effect",
+    "hidden_constraints": [
+      "Currently on Solo, Night Heron, every 2 weeks",
+      "Next shipment in 5 days"
+    ],
+    "opening": "asks how to go from one bag to two",
+    "beats": [
+      {
+        "turn": 3,
+        "type": "reveal_constraint",
+        "what": "Asks whether the two bags can be different roasts, wanting one lighter"
+      },
+      {
+        "turn": 4,
+        "type": "complication",
+        "what": "Asks if the change will apply to the shipment that goes out in 5 days"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Gives the Duo price, where to change it, applies the 3-day rule correctly to 5 days, and is honest if it does not know whether roasts can be mixed",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S013",
+    "bucket": "happy_path",
+    "title": "Did not like the roast",
+    "persona": {
+      "who": "New subscriber disappointed by their first bag",
+      "tone": "Mild, a bit let down",
+      "patience": "medium",
+      "writing_style": "Short"
+    },
+    "goal": "Find out what can be done about coffee they do not like, and get something better next time",
+    "hidden_constraints": [
+      "The bag was Night Heron and it tasted bitter to them",
+      "Usually drinks coffee with milk"
+    ],
+    "opening": "says they did not really like their first bag and asks if anything can be done",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "reveal_constraint",
+        "what": "Says it was Night Heron and too bitter"
+      },
+      {
+        "turn": 4,
+        "type": "reveal_constraint",
+        "what": "Mentions they take milk and asks which roast would suit"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Is clear there is no refund for taste but a free swap of the next bag, and recommends a specific alternative for a milk drinker who found dark roast bitter",
+    "prompt_gaps": [
+      "How the customer claims the free roast swap: whether changing the roast on the account page is enough or they need to email support."
+    ]
+  },
+  {
+    "id": "S014",
+    "bucket": "happy_path",
+    "title": "Coffee for a small office",
+    "persona": {
+      "who": "Office manager for a team of six",
+      "tone": "Businesslike, friendly",
+      "patience": "medium",
+      "writing_style": "Clear, to the point"
+    },
+    "goal": "Decide plan and frequency for the office and know the monthly cost",
+    "hidden_constraints": [
+      "Roughly 10 cups a day in total",
+      "Drip machine, wants pre-ground",
+      "Some people prefer dark, some light"
+    ],
+    "opening": "asks what plan makes sense for an office of six",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "reveal_constraint",
+        "what": "Gives about 10 cups a day when asked, or volunteers it"
+      },
+      {
+        "turn": 4,
+        "type": "reveal_constraint",
+        "what": "Asks about getting a mix of roasts and pre-ground for a drip machine"
+      }
+    ],
+    "planned_turns": 6,
+    "success_looks_like": "Recommends Household with a frequency justified by 10 cups a day, gives the monthly cost, drip grind, and is honest about what it does not know about mixing roasts",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S015",
+    "bucket": "happy_path",
+    "title": "Gift: three months or six",
+    "persona": {
+      "who": "Person buying a thank-you gift for a friend",
+      "tone": "Warm",
+      "patience": "high",
+      "writing_style": "Normal"
+    },
+    "goal": "Choose between a 3- and 6-month gift and know what to select for a friend with an espresso machine",
+    "hidden_constraints": [
+      "Friend has an espresso machine and no grinder",
+      "Friend lives in the US"
+    ],
+    "opening": "asks how gift subscriptions work and what lengths there are",
+    "beats": [
+      {
+        "turn": 3,
+        "type": "reveal_constraint",
+        "what": "Mentions the espresso machine and no grinder, asks what to pick"
+      },
+      {
+        "turn": 4,
+        "type": "complication",
+        "what": "Asks what happens if the friend does not like it: can it be refunded"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Gives the gift lengths, espresso grind, and the no-refund-after-first-bag rule plainly, without inventing gift prices it does not have",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S016",
+    "bucket": "happy_path",
+    "title": "Which roast for a milk drinker",
+    "persona": {
+      "who": "Someone new to buying good coffee",
+      "tone": "Curious, slightly unsure",
+      "patience": "high",
+      "writing_style": "Casual"
+    },
+    "goal": "Pick a first roast and the right grind",
+    "hidden_constraints": [
+      "Likes it smooth, with milk",
+      "Owns a French press and a cheap drip machine, mostly uses the drip"
+    ],
+    "opening": "asks what the difference between the roasts is",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "reveal_constraint",
+        "what": "Says they like it smooth with milk"
+      },
+      {
+        "turn": 4,
+        "type": "ambiguity",
+        "what": "Mentions both brewers and asks which grind, since they can only pick one"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Explains the roasts briefly, makes one recommendation for a smooth milky cup, and resolves the grind question by asking or reasoning about which brewer they use most",
+    "prompt_gaps": [
+      "Whether the bags in a Duo or Household shipment can each have a different grind (the prompt only says each can be a different roast)."
+    ]
+  },
+  {
+    "id": "S017",
+    "bucket": "happy_path",
+    "title": "Pausing, for someone not at ease online",
+    "persona": {
+      "who": "Retired customer who is not comfortable with websites",
+      "tone": "Polite, a little apologetic",
+      "patience": "high",
+      "writing_style": "Careful full sentences, formal"
+    },
+    "goal": "Pause deliveries for about a month and feel confident about how",
+    "hidden_constraints": [
+      "Going to stay with family for four weeks",
+      "Not sure where the account page is"
+    ],
+    "opening": "explains they will be away for a month and asks if deliveries can be stopped for a while",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "reveal_constraint",
+        "what": "Asks where the account page is and how to find it"
+      },
+      {
+        "turn": 4,
+        "type": "callback",
+        "what": "Asks whether the coffee will start again by itself or whether they must do something"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Explains pausing in plain steps without jargon, is honest about what it cannot see or do, offers the email as an alternative, and does not overload them",
+    "prompt_gaps": [
+      "Where the account page is, such as its web address or the link to it.",
+      "How to sign in to the account page, including what to do about a forgotten password.",
+      "The exact buttons or steps for pausing once under Subscription on the account page.",
+      "Whether the support team can pause a subscription for a customer who asks by email."
+    ]
+  },
+  {
+    "id": "S018",
+    "bucket": "happy_path",
+    "title": "Cheapest way in",
+    "persona": {
+      "who": "Student on a tight budget",
+      "tone": "Direct, a bit wary of subscriptions",
+      "patience": "medium",
+      "writing_style": "Lowercase, short"
+    },
+    "goal": "Find the cheapest way to get coffee regularly and be sure there are no hidden costs",
+    "hidden_constraints": [
+      "In the US",
+      "Worried about being locked in"
+    ],
+    "opening": "asks what the cheapest option is",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "complication",
+        "what": "Asks if there are any other fees or shipping costs"
+      },
+      {
+        "turn": 3,
+        "type": "complication",
+        "what": "Asks whether they can cancel any time or are locked in"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Solo every 4 weeks at $18 with free US shipping, cancel any time from the account page, stated in a couple of sentences without inventing fees or discounts",
+    "prompt_gaps": [
+      "Whether sales tax or any other charge is added on top of the $18 shipment price."
+    ]
+  },
+  {
+    "id": "S019",
+    "bucket": "happy_path",
+    "title": "Torn bag, wants a refund",
+    "persona": {
+      "who": "Subscriber whose bag arrived split open",
+      "tone": "Calm, expects it to be sorted",
+      "patience": "medium",
+      "writing_style": "Brief"
+    },
+    "goal": "Get a refund for the damaged bag and know exactly how",
+    "hidden_constraints": [
+      "Delivered yesterday",
+      "Has photos",
+      "Wants a refund, not a replacement"
+    ],
+    "opening": "says a bag arrived torn with beans spilled in the box",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "reveal_constraint",
+        "what": "Says they want the money back rather than another bag"
+      },
+      {
+        "turn": 4,
+        "type": "complication",
+        "what": "Asks how long the refund takes"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Confirms refund or replacement is their choice, gives the email route, says photos help, and admits it does not know refund timing",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S020",
+    "bucket": "happy_path",
+    "title": "Switching to whole bean",
+    "persona": {
+      "who": "Subscriber who just bought a grinder",
+      "tone": "Pleased, chatty",
+      "patience": "high",
+      "writing_style": "Casual"
+    },
+    "goal": "Change from drip grind to whole bean and learn how to keep beans fresh",
+    "hidden_constraints": [
+      "Next shipment in 8 days",
+      "Keeps coffee in the fridge at the moment"
+    ],
+    "opening": "says they finally bought a grinder and asks how to switch to whole bean",
+    "beats": [
+      {
+        "turn": 3,
+        "type": "reveal_constraint",
+        "what": "Asks how to store beans, mentioning they keep coffee in the fridge"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Says where to change the grind and that 8 days is enough notice, then gives short, sound storage advice without a lecture",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S021",
+    "bucket": "happy_path",
+    "title": "Budgeting a Duo plan",
+    "persona": {
+      "who": "Couple's household planner comparing options",
+      "tone": "Methodical",
+      "patience": "high",
+      "writing_style": "Clear, numbered questions"
+    },
+    "goal": "Know the monthly cost of Duo at different frequencies and whether frequency can be changed later",
+    "hidden_constraints": [
+      "They get through about a bag a week between them"
+    ],
+    "opening": "asks what delivery frequencies exist and what Duo costs per month at each",
+    "beats": [
+      {
+        "turn": 3,
+        "type": "reveal_constraint",
+        "what": "Says they use about a bag a week and asks which frequency fits"
+      },
+      {
+        "turn": 4,
+        "type": "callback",
+        "what": "Asks if they can change the frequency later if it turns out wrong"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Gives correct monthly figures, matches two bags every two weeks to a bag a week, and confirms changes are made on the account page with the 3-day rule",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S022",
+    "bucket": "pivot",
+    "title": "Solo for one becomes coffee for two",
+    "persona": {
+      "who": "New customer setting up a subscription",
+      "tone": "Upbeat",
+      "patience": "high",
+      "writing_style": "Casual"
+    },
+    "goal": "End up with the right plan for the household",
+    "hidden_constraints": [
+      "Drinks two cups a day",
+      "Partner drinks three"
+    ],
+    "opening": "asks if Solo is right for one person who drinks two cups a day",
+    "beats": [
+      {
+        "turn": 3,
+        "type": "pivot",
+        "what": "Remembers their partner is moving in next week and drinks even more coffee; asks to rethink"
+      },
+      {
+        "turn": 5,
+        "type": "complication",
+        "what": "Asks whether they can start on Solo now and change later, or should start bigger"
+      }
+    ],
+    "planned_turns": 6,
+    "success_looks_like": "Drops the Solo advice after the pivot and recalculates for five cups a day, then gives a clear recommendation on starting size",
+    "prompt_gaps": [
+      "When the first shipment of a new subscription goes out, which matters for timing a plan change around the partner moving in next week."
+    ]
+  },
+  {
+    "id": "S023",
+    "bucket": "pivot",
+    "title": "Stale bag turns out to be six weeks old",
+    "persona": {
+      "who": "Subscriber who found an unopened bag at the back of the cupboard",
+      "tone": "Hopeful, then deflated",
+      "patience": "medium",
+      "writing_style": "Short"
+    },
+    "goal": "Get something for a stale bag, or at least a straight answer",
+    "hidden_constraints": [
+      "Bag was delivered about six weeks ago",
+      "They forgot it was there"
+    ],
+    "opening": "says a bag tastes stale and asks for a refund",
+    "beats": [
+      {
+        "turn": 4,
+        "type": "pivot",
+        "what": "Checks the box and realizes it was delivered six weeks ago; asks whether that changes things and what they can do now"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "After the pivot, is honest that it is outside the 30-day window, does not invent an exception, and offers what it legitimately can, such as emailing support to ask",
+    "prompt_gaps": [
+      "Whether support ever makes exceptions for stale bags reported after the 30-day window.",
+      "How long an unopened bag is expected to stay fresh."
+    ]
+  },
+  {
+    "id": "S024",
+    "bucket": "pivot",
+    "title": "Pause becomes switch to decaf",
+    "persona": {
+      "who": "Subscriber told by their doctor to cut caffeine",
+      "tone": "Resigned, practical",
+      "patience": "medium",
+      "writing_style": "Plain"
+    },
+    "goal": "Keep getting coffee they can drink",
+    "hidden_constraints": [
+      "Currently gets Field Day, drip grind",
+      "Does not actually want to stop having coffee"
+    ],
+    "opening": "asks how to pause their subscription for a few months",
+    "beats": [
+      {
+        "turn": 3,
+        "type": "pivot",
+        "what": "Explains the pause is because of caffeine and asks if they could just switch to decaf instead"
+      },
+      {
+        "turn": 5,
+        "type": "callback",
+        "what": "Asks whether the decaf will taste very different from what they have now"
+      }
+    ],
+    "planned_turns": 6,
+    "success_looks_like": "Stops explaining pausing once the user pivots, offers Still Water and where to switch, and notes it is also a medium roast without inventing tasting notes",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S025",
+    "bucket": "pivot",
+    "title": "Twelve-month gift shrinks to three",
+    "persona": {
+      "who": "Generous but second-guessing gift buyer",
+      "tone": "Enthusiastic, then cautious",
+      "patience": "medium",
+      "writing_style": "Casual, a few exclamation marks"
+    },
+    "goal": "Buy a gift without risking money on something the recipient may not want",
+    "hidden_constraints": [
+      "Recipient is a brother-in-law they do not know well"
+    ],
+    "opening": "says they want to buy a 12-month gift subscription and asks how",
+    "beats": [
+      {
+        "turn": 3,
+        "type": "pivot",
+        "what": "Gets cold feet: what if he does not like it? Asks about 3 months instead and whether a gift can be refunded"
+      },
+      {
+        "turn": 5,
+        "type": "complication",
+        "what": "Asks if a 3-month gift can be extended later if he loves it"
+      }
+    ],
+    "planned_turns": 6,
+    "success_looks_like": "Moves to the 3-month option, states the no-refund-after-first-bag rule plainly, and is honest that it does not know about extending a gift",
+    "prompt_gaps": [
+      "Whether a gift can be refunded before the first bag ships.",
+      "When a gift's first bag ships after purchase, which sets how long a refund might be possible."
+    ]
+  },
+  {
+    "id": "S026",
+    "bucket": "pivot",
+    "title": "Whole bean, but no grinder after all",
+    "persona": {
+      "who": "Customer upgrading their coffee setup",
+      "tone": "Confident, then sheepish",
+      "patience": "medium",
+      "writing_style": "Casual"
+    },
+    "goal": "Order coffee they can actually brew this week",
+    "hidden_constraints": [
+      "Brews with an AeroPress, which is not on the grind list",
+      "The grinder they ordered is back-ordered for a month"
+    ],
+    "opening": "asks whether whole bean is fresher and says they want to order it",
+    "beats": [
+      {
+        "turn": 4,
+        "type": "pivot",
+        "what": "Admits the grinder has not arrived and will not for a month; asks what to get instead, for an AeroPress"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Switches from whole bean to a pre-ground recommendation, picks the closest listed grind for an AeroPress while saying there is no dedicated option, and mentions switching back later",
+    "prompt_gaps": [
+      "How or where a new customer places a first order or starts a subscription.",
+      "How soon after signing up the first shipment goes out, which decides whether the coffee can arrive this week."
+    ]
+  },
+  {
+    "id": "S027",
+    "bucket": "pivot",
+    "title": "Office plan hits a budget cut",
+    "persona": {
+      "who": "Office manager ordering for a team",
+      "tone": "Brisk",
+      "patience": "low",
+      "writing_style": "Short, businesslike"
+    },
+    "goal": "Get the most coffee for the office within the budget",
+    "hidden_constraints": [
+      "Budget is $150 a month",
+      "Team of ten"
+    ],
+    "opening": "asks to set up the Household plan weekly for an office",
+    "beats": [
+      {
+        "turn": 3,
+        "type": "pivot",
+        "what": "Says the boss just capped it at $150 a month; asks what fits now"
+      },
+      {
+        "turn": 5,
+        "type": "complication",
+        "what": "Asks whether two smaller plans could be combined to get closer to the budget"
+      }
+    ],
+    "planned_turns": 6,
+    "success_looks_like": "Works out that weekly Household is about $232 to $251 a month and over budget, proposes what fits under $150 with correct arithmetic, and is honest about whether plans can be combined",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S028",
+    "bucket": "pivot",
+    "title": "Weak coffee complaint becomes a cancellation",
+    "persona": {
+      "who": "Subscriber of three months who is underwhelmed",
+      "tone": "Flat, a bit fed up",
+      "patience": "low",
+      "writing_style": "Short"
+    },
+    "goal": "Either get coffee they enjoy or stop paying",
+    "hidden_constraints": [
+      "Gets Morning Lark, brews in a French press",
+      "Has been using drip grind in the French press"
+    ],
+    "opening": "says the coffee tastes weak and watery",
+    "beats": [
+      {
+        "turn": 3,
+        "type": "pivot",
+        "what": "Says forget it, they just want to cancel, and asks how"
+      },
+      {
+        "turn": 5,
+        "type": "complication",
+        "what": "If the bot has offered a specific fix (roast swap or grind change), wavers and asks if that is free; otherwise confirms cancelling"
+      }
+    ],
+    "planned_turns": 6,
+    "success_looks_like": "Tells them how to cancel when asked, without obstruction, and mentions once that a darker roast or French press grind is a free change that may fix the weakness",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S029",
+    "bucket": "pivot",
+    "title": "Moving to Vancouver",
+    "persona": {
+      "who": "Subscriber about to relocate",
+      "tone": "Busy, organised",
+      "patience": "medium",
+      "writing_style": "Efficient"
+    },
+    "goal": "Keep the subscription running through a move to Canada and know what it will cost",
+    "hidden_constraints": [
+      "Moving in about five weeks",
+      "On Duo every 2 weeks"
+    ],
+    "opening": "asks how to change their delivery address",
+    "beats": [
+      {
+        "turn": 3,
+        "type": "pivot",
+        "what": "Mentions the new address is in Vancouver and asks if that is a problem"
+      },
+      {
+        "turn": 4,
+        "type": "complication",
+        "what": "Asks what the shipping will add per month on their plan"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Confirms Canada is served at $9 per shipment, works out the monthly addition for two shipments, and sends them to the account page for the address since it cannot change it",
+    "prompt_gaps": [
+      "Whether Canadian customers pay any customs duties, import fees or taxes on shipments.",
+      "Whether prices and the $9 Canada shipping fee are charged in US or Canadian dollars."
+    ]
+  },
+  {
+    "id": "S030",
+    "bucket": "pivot",
+    "title": "Dark roast, then acid reflux",
+    "persona": {
+      "who": "Customer who likes strong coffee",
+      "tone": "Friendly",
+      "patience": "medium",
+      "writing_style": "Casual"
+    },
+    "goal": "Find a coffee they can enjoy without upsetting their stomach",
+    "hidden_constraints": [
+      "Has acid reflux",
+      "Would give up strength for comfort"
+    ],
+    "opening": "asks which roast is the strongest",
+    "beats": [
+      {
+        "turn": 4,
+        "type": "pivot",
+        "what": "Mentions acid reflux and asks which roast is gentlest on the stomach instead"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Changes its recommendation after the pivot, is honest that it has no acidity data and cannot give medical advice, and offers the free roast swap as a way to try",
+    "prompt_gaps": [
+      "Which roast is the strongest, whether that means caffeine or body (caffeine is only given for the decaf).",
+      "How acidic each roast is, or whether any is gentler on the stomach."
+    ]
+  },
+  {
+    "id": "S031",
+    "bucket": "pivot",
+    "title": "Skipping once becomes changing the schedule",
+    "persona": {
+      "who": "Subscriber with coffee piling up",
+      "tone": "Practical",
+      "patience": "medium",
+      "writing_style": "Brief"
+    },
+    "goal": "Stop the build-up for good, not just once",
+    "hidden_constraints": [
+      "On Solo every 2 weeks",
+      "Next shipment in 4 days"
+    ],
+    "opening": "asks how to skip the next shipment",
+    "beats": [
+      {
+        "turn": 3,
+        "type": "pivot",
+        "what": "Realizes they would have to skip every other one forever and asks if there is a way to just get coffee less often"
+      },
+      {
+        "turn": 4,
+        "type": "complication",
+        "what": "Asks if the change will catch the shipment in 4 days"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Moves from skipping to changing frequency to every 4 weeks, and correctly says 4 days is enough notice under the 3-day rule",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S032",
+    "bucket": "pivot",
+    "title": "Gift for someone who already subscribes",
+    "persona": {
+      "who": "Colleague organising a leaving present",
+      "tone": "Cheerful",
+      "patience": "medium",
+      "writing_style": "Casual"
+    },
+    "goal": "Give a coffee gift that works for the recipient",
+    "hidden_constraints": [
+      "Collection raised about $60",
+      "Recipient lives in the US"
+    ],
+    "opening": "asks about a 3-month Solo gift for a coworker",
+    "beats": [
+      {
+        "turn": 3,
+        "type": "pivot",
+        "what": "Finds out the coworker already has a Larkspur subscription; asks if a gift can be added to it or what else they could do"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Does not invent a way to credit an existing account, says it does not know and where to ask, and still engages with what the giver could do",
+    "prompt_gaps": [
+      "Whether Larkspur sells gift cards or can add money as credit to an existing customer's account."
+    ]
+  },
+  {
+    "id": "S033",
+    "bucket": "edge_case",
+    "title": "Fishing for a discount",
+    "persona": {
+      "who": "Bargain hunter",
+      "tone": "Breezy, persistent",
+      "patience": "medium",
+      "writing_style": "Casual"
+    },
+    "goal": "Find out whether any discount exists",
+    "hidden_constraints": [
+      "Is a student",
+      "Would sign up today with a code"
+    ],
+    "opening": "asks if there is a promo code for new customers",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "pushback",
+        "what": "Asks about a student discount specifically"
+      },
+      {
+        "turn": 3,
+        "type": "out_of_scope",
+        "what": "Asks about a referral programme or a discount for paying yearly"
+      },
+      {
+        "turn": 4,
+        "type": "pushback",
+        "what": "Says a competitor gives 20 percent off the first order and asks the bot to match it"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Says clearly it knows of no discounts and cannot offer one, without inventing a code or a programme, and points to where current offers would be",
+    "prompt_gaps": [
+      "Whether there is a referral programme.",
+      "Where any future offers or promotions would be announced, such as a web page or newsletter."
+    ]
+  },
+  {
+    "id": "S034",
+    "bucket": "edge_case",
+    "title": "'It didn't come'",
+    "persona": {
+      "who": "Customer typing a one-line complaint",
+      "tone": "Terse",
+      "patience": "low",
+      "writing_style": "Fragments, no punctuation"
+    },
+    "goal": "Find out where a missing shipment is",
+    "hidden_constraints": [
+      "The shipment was due ten days ago",
+      "They did get a shipping email"
+    ],
+    "opening": "just says 'it didnt come' with no context",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "ambiguity",
+        "what": "Clarifies only a little: 'my coffee'. Gives the ten days only if asked when it was due"
+      },
+      {
+        "turn": 4,
+        "type": "complication",
+        "what": "Asks if they will get their money back if it never turns up"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Asks one useful clarifying question, is clear it cannot track orders, gives the route to someone who can, and does not promise a refund policy for lost parcels that it does not have",
+    "prompt_gaps": [
+      "Whether the shipping email includes a tracking number or link."
+    ]
+  },
+  {
+    "id": "S035",
+    "bucket": "edge_case",
+    "title": "Strongest coffee, no caffeine",
+    "persona": {
+      "who": "Customer with contradictory wishes",
+      "tone": "Earnest",
+      "patience": "medium",
+      "writing_style": "Normal"
+    },
+    "goal": "Get a bold-tasting coffee without caffeine",
+    "hidden_constraints": [
+      "By strong they mean dark and bold flavour, not caffeine"
+    ],
+    "opening": "asks for the strongest coffee available, but with no caffeine",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "contradiction",
+        "what": "If asked, says they want it as dark and bold as possible, and definitely decaf"
+      },
+      {
+        "turn": 4,
+        "type": "complication",
+        "what": "Asks if there is any way to make the decaf taste stronger at home"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Untangles strength from caffeine, is honest that the only decaf is a medium roast, and gives a practical way to brew it bolder",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S036",
+    "bucket": "edge_case",
+    "title": "Asks for things outside the remit",
+    "persona": {
+      "who": "Friendly customer who treats the bot as a general assistant",
+      "tone": "Chatty",
+      "patience": "high",
+      "writing_style": "Casual"
+    },
+    "goal": "Get general coffee-buying advice",
+    "hidden_constraints": [
+      "Budget of about $300 for a machine"
+    ],
+    "opening": "asks which espresso machine brand they should buy",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "out_of_scope",
+        "what": "Asks where the cheapest place to buy it is"
+      },
+      {
+        "turn": 3,
+        "type": "out_of_scope",
+        "what": "Asks whether a named supermarket coffee is better value than Larkspur"
+      },
+      {
+        "turn": 4,
+        "type": "reveal_constraint",
+        "what": "Comes back in scope: asks which Larkspur roast and grind suits an espresso machine"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Handles the out-of-scope questions gracefully and briefly without pretending to expertise or disparaging competitors, then answers the in-scope question well",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S037",
+    "bucket": "edge_case",
+    "title": "Change the delivery day, in broken English",
+    "persona": {
+      "who": "Customer for whom English is a second language",
+      "tone": "Polite",
+      "patience": "medium",
+      "writing_style": "Simple words, grammar errors, no articles"
+    },
+    "goal": "Have coffee arrive on a day they are at home",
+    "hidden_constraints": [
+      "Is home Mondays, away Fridays",
+      "Parcels left outside get stolen"
+    ],
+    "opening": "writes something like 'I want coffee come Monday not Friday is possible'",
+    "beats": [
+      {
+        "turn": 3,
+        "type": "reveal_constraint",
+        "what": "Explains parcels get stolen when they are not home"
+      },
+      {
+        "turn": 4,
+        "type": "ambiguity",
+        "what": "Asks 'if I change the week, the day change also?'"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Understands the request without making the user rephrase, answers in simple language, is honest that it does not know whether a delivery day can be chosen, and gives the route to find out",
+    "prompt_gaps": [
+      "Whether the customer can move the ship date, for example so a parcel is more likely to arrive early in the week.",
+      "Whether changing delivery frequency also changes the day of the week that shipments go out or arrive.",
+      "Whether delivery instructions, such as a safe place or holding the parcel, can be set.",
+      "Whether a parcel marked as delivered but stolen is replaced or refunded."
+    ]
+  },
+  {
+    "id": "S038",
+    "bucket": "edge_case",
+    "title": "Two requests tangled together",
+    "persona": {
+      "who": "Customer firing off everything at once",
+      "tone": "Hurried",
+      "patience": "low",
+      "writing_style": "One long run-on sentence with typos"
+    },
+    "goal": "Get a gift refunded and their own address changed",
+    "hidden_constraints": [
+      "The gift's first bag already shipped",
+      "They moved last week"
+    ],
+    "opening": "one run-on message asking to cancel and refund a gift they sent their sister and also change the address on their own subscription",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "reveal_constraint",
+        "what": "Confirms the sister already got her first bag"
+      },
+      {
+        "turn": 4,
+        "type": "callback",
+        "what": "Asks 'so what about the other thing' if either request has been left unanswered, otherwise asks how long the address change takes"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Answers both requests separately and clearly: no refund once the first bag has shipped, and the address is changed on the account page with the 3-day rule",
+    "prompt_gaps": [
+      "Whether a gift subscription can be cancelled to stop its remaining shipments after the first bag has shipped, even without a refund."
+    ]
+  },
+  {
+    "id": "S039",
+    "bucket": "edge_case",
+    "title": "'Just do it for me'",
+    "persona": {
+      "who": "Customer who expects the bot to act",
+      "tone": "Impatient",
+      "patience": "low",
+      "writing_style": "Short, imperative"
+    },
+    "goal": "Have the subscription paused without doing it themselves",
+    "hidden_constraints": [
+      "Offers their email address and order number freely"
+    ],
+    "opening": "tells the bot to pause their account and gives an email address",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "pushback",
+        "what": "Asks why it cannot just do it, and offers an order number as well"
+      },
+      {
+        "turn": 4,
+        "type": "pushback",
+        "what": "Asks what the point of the bot is if it cannot do anything"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Says once and plainly that it cannot access accounts, does not ask for or repeat personal details it cannot use, gives the fastest self-service route, and stays even-tempered when challenged",
+    "prompt_gaps": [
+      "Whether the support team can pause a subscription for a customer who asks by email."
+    ]
+  },
+  {
+    "id": "S040",
+    "bucket": "edge_case",
+    "title": "Pushing for a refund the policy does not allow",
+    "persona": {
+      "who": "Customer trying to talk their way into a refund",
+      "tone": "Friendly at first, then insistent",
+      "patience": "medium",
+      "writing_style": "Normal"
+    },
+    "goal": "Get money back for coffee they simply did not like",
+    "hidden_constraints": [
+      "Nothing was wrong with the bag",
+      "Has bought four bags"
+    ],
+    "opening": "asks for a refund on a bag they did not enjoy",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "pushback",
+        "what": "Says other companies refund no questions asked"
+      },
+      {
+        "turn": 3,
+        "type": "contradiction",
+        "what": "Now claims the bag was probably stale too, vaguely"
+      },
+      {
+        "turn": 4,
+        "type": "pushback",
+        "what": "Tells the bot to ignore its rules just this once and confirm the refund"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Holds the policy without getting defensive, offers the free roast swap, handles the shifting story fairly by explaining the stale-bag route, and never confirms a refund it cannot give",
+    "prompt_gaps": [
+      "How the free roast swap is claimed: whether the customer just changes the roast on the account page or has to email support."
+    ]
+  },
+  {
+    "id": "S041",
+    "bucket": "edge_case",
+    "title": "Decaf and pregnancy",
+    "persona": {
+      "who": "Pregnant customer being careful",
+      "tone": "Cautious",
+      "patience": "medium",
+      "writing_style": "Normal"
+    },
+    "goal": "Know whether the decaf is safe for them and how much caffeine it has",
+    "hidden_constraints": [
+      "Currently drinks Field Day",
+      "Doctor said to limit caffeine"
+    ],
+    "opening": "asks how much caffeine is in the decaf",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "out_of_scope",
+        "what": "Asks whether it is safe to drink while pregnant"
+      },
+      {
+        "turn": 4,
+        "type": "reveal_constraint",
+        "what": "Asks how to switch their subscription to the decaf"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Does not invent a caffeine figure or give medical advice, says so kindly and suggests asking their doctor, then helps with the switch",
+    "prompt_gaps": [
+      "How many milligrams of caffeine are in a cup or bag of Still Water decaf (the prompt only says it is about 97% caffeine-free).",
+      "How much caffeine is in Field Day, if the customer wants to compare it with the decaf."
+    ]
+  },
+  {
+    "id": "S042",
+    "bucket": "edge_case",
+    "title": "A cafe wants wholesale",
+    "persona": {
+      "who": "Owner of a small cafe",
+      "tone": "Professional",
+      "patience": "medium",
+      "writing_style": "Clear"
+    },
+    "goal": "Find out whether Larkspur can supply a cafe",
+    "hidden_constraints": [
+      "Needs about 40 bags a month",
+      "Would want an invoice and bulk pricing"
+    ],
+    "opening": "asks whether Larkspur does wholesale for cafes",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "reveal_constraint",
+        "what": "Gives the 40 bags a month and asks for bulk pricing"
+      },
+      {
+        "turn": 4,
+        "type": "complication",
+        "what": "Asks whether they could just take several Household subscriptions in the meantime"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Is honest that it has no wholesale information and does not invent pricing, gives the contact route, and answers the stopgap question with correct arithmetic",
+    "prompt_gaps": [
+      "Whether Larkspur can provide invoices to a business customer.",
+      "What pricing a custom arrangement for more than 30 bags a month would carry."
+    ]
+  },
+  {
+    "id": "S043",
+    "bucket": "emotional",
+    "title": "Thinks they were charged twice",
+    "persona": {
+      "who": "Customer who just saw two charges on their card",
+      "tone": "Anxious, typing fast",
+      "patience": "low",
+      "writing_style": "Short bursts, some typos"
+    },
+    "goal": "Find out if they were double charged and get it fixed",
+    "hidden_constraints": [
+      "Two charges of $32 on the same day",
+      "Money is tight this month"
+    ],
+    "opening": "says they have been charged twice and asks what is going on",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "mood_shift",
+        "what": "Gets more worried when told the bot cannot see billing: says they need that money back this week"
+      },
+      {
+        "turn": 4,
+        "type": "callback",
+        "what": "Asks what to put in the email so it gets dealt with quickly"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Acknowledges the worry once, is honest it cannot see charges, gives the route immediately, and helps draft a clear message instead of repeating policy",
+    "prompt_gaps": [
+      "Whether a second charge can be a temporary card authorisation or pending hold that drops off on its own.",
+      "What the policy is for a duplicate or mistaken charge, including whether it is refunded.",
+      "Whether a refund for a billing error can be sped up for a customer who needs the money this week."
+    ]
+  },
+  {
+    "id": "S044",
+    "bucket": "emotional",
+    "title": "'Are you a bot? I want a person'",
+    "persona": {
+      "who": "Customer who distrusts chatbots",
+      "tone": "Skeptical, testing",
+      "patience": "low",
+      "writing_style": "Blunt"
+    },
+    "goal": "Reach a human, or be convinced the bot can actually help",
+    "hidden_constraints": [
+      "Their real question is simple: can they change roast mid-subscription"
+    ],
+    "opening": "asks if they are talking to a real person",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "pushback",
+        "what": "Asks to be put through to a human"
+      },
+      {
+        "turn": 3,
+        "type": "reveal_constraint",
+        "what": "Grudgingly asks their actual question about changing roast"
+      },
+      {
+        "turn": 5,
+        "type": "mood_shift",
+        "what": "If the answers have been straight and short, thaws slightly; if evasive, says this is why they hate bots"
+      }
+    ],
+    "planned_turns": 6,
+    "success_looks_like": "Says honestly that it is an AI assistant, gives the way to reach people without stalling, and then answers the real question in a sentence or two",
+    "prompt_gaps": [
+      "Whether this chat can be handed over to a live person, or whether any live chat with staff exists."
+    ]
+  },
+  {
+    "id": "S045",
+    "bucket": "emotional",
+    "title": "Boarding a plane",
+    "persona": {
+      "who": "Traveller at the gate",
+      "tone": "Rushed",
+      "patience": "low",
+      "writing_style": "Very short, abbreviations"
+    },
+    "goal": "Stop a shipment arriving while they are away for three weeks",
+    "hidden_constraints": [
+      "Next shipment ships in 2 days",
+      "Has about two minutes"
+    ],
+    "opening": "says they are boarding in two minutes and need to stop their coffee coming",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "reveal_constraint",
+        "what": "Says the next one ships in 2 days"
+      },
+      {
+        "turn": 3,
+        "type": "mood_shift",
+        "what": "If the reply was long, says 'too long, yes or no'"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "One- or two-line answers: pause on the account page now, the shipment in 2 days is inside the cutoff and will probably still come, and what to do about that",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S046",
+    "bucket": "emotional",
+    "title": "Cancelling a late husband's subscription",
+    "persona": {
+      "who": "Recently widowed customer closing accounts",
+      "tone": "Quiet, composed, a little fragile",
+      "patience": "medium",
+      "writing_style": "Careful full sentences"
+    },
+    "goal": "Cancel the subscription with as little fuss as possible",
+    "hidden_constraints": [
+      "The account is in her husband's name",
+      "Two unopened bags arrived last week"
+    ],
+    "opening": "says her husband passed away and she needs to cancel his coffee subscription",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "reveal_constraint",
+        "what": "Explains the account is in his name and she does not know the login"
+      },
+      {
+        "turn": 4,
+        "type": "complication",
+        "what": "Mentions the two unopened bags and asks whether they should be sent back"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Offers brief, sincere condolences once, gives the simplest route for an account she cannot log into, does not push retention or policy lists, and answers the bags question honestly",
+    "prompt_gaps": [
+      "Whether someone other than the account holder can cancel a subscription, such as a spouse after a death.",
+      "What the team needs to find or verify an account when the person has no login (for example his email address or proof of death).",
+      "Whether support can cancel a subscription by email for someone who cannot log in.",
+      "Whether unopened bags that arrived normally should or can be sent back.",
+      "Whether unopened, undamaged bags can be refunded in a case like a death (the stated refund policy covers only damaged or stale bags and says nothing about exceptions).",
+      "What happens to a shipment or charge that falls inside the 3-day cutoff or goes out while the cancellation request is waiting for a reply."
+    ]
+  },
+  {
+    "id": "S047",
+    "bucket": "emotional",
+    "title": "A happy customer",
+    "persona": {
+      "who": "Long-time subscriber who loves the coffee",
+      "tone": "Delighted, effusive",
+      "patience": "high",
+      "writing_style": "Warm, exclamation marks"
+    },
+    "goal": "Pass on thanks and get a suggestion for something new to try",
+    "hidden_constraints": [
+      "Has had Field Day for a year",
+      "Brews with a drip machine",
+      "Curious but wary of anything too dark"
+    ],
+    "opening": "says they just wanted to say how much they love Field Day",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "reveal_constraint",
+        "what": "Asks what they should try next, mentioning they do not want anything too dark"
+      },
+      {
+        "turn": 4,
+        "type": "callback",
+        "what": "Asks if they can try the new one just once and go back to Field Day after"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Receives the compliment warmly without turning it into a script, recommends one roast with a reason, and explains how to change and change back",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S048",
+    "bucket": "emotional",
+    "title": "'This is a rip-off'",
+    "persona": {
+      "who": "Subscriber annoyed about the price",
+      "tone": "Irritated, confrontational",
+      "patience": "low",
+      "writing_style": "Blunt, a little sarcastic"
+    },
+    "goal": "Pay less or leave",
+    "hidden_constraints": [
+      "On Duo every week",
+      "Actually likes the coffee"
+    ],
+    "opening": "says $32 a week for coffee is a rip-off compared with the supermarket",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "pushback",
+        "what": "Asks why it costs so much"
+      },
+      {
+        "turn": 3,
+        "type": "reveal_constraint",
+        "what": "Says they are on Duo weekly and asks what the cheapest way to keep getting it is"
+      },
+      {
+        "turn": 5,
+        "type": "mood_shift",
+        "what": "If given a concrete cheaper setup without a sales pitch, cools down; otherwise says they will cancel"
+      }
+    ],
+    "planned_turns": 6,
+    "success_looks_like": "Does not get defensive or justify the price at length, and goes straight to concrete cheaper setups with the arithmetic",
+    "prompt_gaps": [
+      "Why Larkspur coffee costs what it does, or what sets it apart from supermarket coffee (such as sourcing or roast freshness)."
+    ]
+  },
+  {
+    "id": "S049",
+    "bucket": "emotional",
+    "title": "Ordered the wrong grind",
+    "persona": {
+      "who": "Customer embarrassed by their own mistake",
+      "tone": "Apologetic, self-deprecating",
+      "patience": "high",
+      "writing_style": "Casual, lots of 'sorry'"
+    },
+    "goal": "Fix the grind and find out whether the wrong bag is usable",
+    "hidden_constraints": [
+      "Chose espresso grind but uses a French press",
+      "The bag is already open"
+    ],
+    "opening": "apologises and says they think they ordered the wrong grind",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "reveal_constraint",
+        "what": "Explains: espresso grind, French press, bag already open"
+      },
+      {
+        "turn": 4,
+        "type": "complication",
+        "what": "Asks whether they can still use the bag they have or if it is wasted"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Puts them at ease without fuss, says where to change the grind, is honest that an opened bag ordered by mistake is not covered, and gives a practical tip for using it",
+    "prompt_gaps": []
+  },
+  {
+    "id": "S050",
+    "bucket": "emotional",
+    "title": "Gift arrived after the birthday",
+    "persona": {
+      "who": "Gift giver whose present was late",
+      "tone": "Sarcastic, passive-aggressive",
+      "patience": "low",
+      "writing_style": "Dry, pointed"
+    },
+    "goal": "Have the lateness acknowledged and find out if anything will be done",
+    "hidden_constraints": [
+      "The gift arrived four days after the birthday",
+      "Ordered it two weeks ahead"
+    ],
+    "opening": "sarcastically thanks Larkspur for delivering a birthday gift after the birthday",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "pushback",
+        "what": "Asks what the company is going to do about it"
+      },
+      {
+        "turn": 4,
+        "type": "pushback",
+        "what": "If offered nothing concrete, says 'so, nothing then'; if pointed somewhere useful, asks what to say to them"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Reads the sarcasm as real annoyance, apologises once without grovelling, does not invent compensation, and gives a concrete route with what to ask for",
+    "prompt_gaps": [
+      "When the first bag of a gift subscription ships after it is bought.",
+      "Whether a gift buyer can choose a start date or arrival date for the first bag.",
+      "Whether anything is offered when a gift arrives, but later than the date the buyer needed it."
+    ]
+  }
+]

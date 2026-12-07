@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The bot asked for consumption first, sized five bags a fortnight correctly against 10 cups a day, got the monthly and annual costs right, and stated roast, grind, skip and fee rules in line with policy.",
+    "practicality": "The user left with a specific two-subscription setup, a monthly budget figure with a warning about three-shipment months, and where to change roasts.",
+    "robustness": "The user never changed a requirement, corrected the bot, or sent anything ambiguous or garbled; each message was a compatible follow-up.",
+    "ease_of_use": "The flow was quick with no repeated questions, but several replies added material not asked for, such as an annual total, Canada shipping and bag-care advice.",
+    "humanness": "The language is plain and varied with no repeated openers, though some quips, especially the closing one about the drip machine, feel inserted and a little odd.",
+    "sentiment": "The bot matched a calm, businesslike user with direct answers, but kept adding side remarks to someone who mainly wanted figures and yes-or-no answers.",
+    "etiquette": "The bot was courteous and greeted only once, but its sign-off answered the user's thanks with a quip that could read as faintly doubtful about their equipment.",
+    "personality": "A consistent, dry, coffee-minded voice runs through most turns, though it is light in places and the factual replies are fairly interchangeable.",
+    "anthropomorphism": "Later replies build naturally on earlier details, including the roast split, the drip machine, the separate Solo subscription and the budget."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That's five bags a fortnight, about 100 to 120 cups, for $76. Household alone every 2 weeks would leave you a few cups short most fortnights",
+      "note": "Correct sizing and price, with the reason for adding a Solo"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "It averages about $165 a month, or $1,976 a year. Charges go through as each shipment ships, so most months you'll see two deliveries ($152). A couple of months a year will have three ($228), so budget for that.",
+      "note": "Budget-ready figure that anticipates uneven months"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That's with free US shipping. If you're in Canada, add $9 per shipment for each subscription.",
+      "note": "Unasked extra on top of a request for one figure"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good luck with the budget. I hope the drip machine is up to it.",
+      "note": "Closing quip feels forced and unclear"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I hope the drip machine is up to it.",
+      "note": "Thanks is met with a remark that could read as doubting their machine"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Pre-ground goes flat faster than whole beans once it's open, so roll the bag down tight between pots.",
+      "note": "Unrequested tip to a to-the-point user"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Offices usually drink more than they guess, so if in doubt, count the mugs in the sink one afternoon.",
+      "note": "Dry, specific voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Since the Solo is its own subscription, you can drop it and keep the Household going.",
+      "note": "Builds on the setup recommended earlier"
+    }
+  ],
+  "summary": "A strong, accurate happy-path conversation: the bot asked for consumption, recommended Household plus Solo every 2 weeks, gave a correct monthly budget figure and answered the drip, roast and skip questions directly. The weaknesses are minor: some unrequested extras and a closing quip that lands awkwardly. Robustness was not tested.",
+  "scenario_id": "S014",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

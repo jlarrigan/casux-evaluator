@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Prices, delivery windows, the 3-day cutoff and the monthly shipping sum are right and unknowns are admitted, but it tells a subscriber to \"order\" the first Canadian bag and words the three-shipment month confusingly.",
+    "practicality": "The user gets the address route, a timing method and the cost, but must still email about scheduling, currency and duties, and the message was offered rather than written.",
+    "robustness": "When the new address turned out to be in Vancouver, it replaced the US delivery window with the Canadian one, flagged the effect on move timing and covered the BC-or-Washington ambiguity without stalling.",
+    "ease_of_use": "Answers mostly come first and no turn is wasted, but a Washington branch, an unrequested plan alternative and added asides give an efficient user more to read than needed.",
+    "humanness": "The phrasing is plain and varied with no template openers, though a few lines are awkward or doubled, such as the two consecutive sentences saying it doesn't know.",
+    "sentiment": "It stays calm and practical with a busy, organised user, but does not tighten its replies much to match their clipped messages.",
+    "etiquette": "It greets once, is courteous and candid about what it doesn't know, accepts the user's plan choice without pushing and uses no stock closings.",
+    "personality": "A dry, coffee-minded voice shows in lines about the doorstep and freshness, but it is light and in places reads like any competent support agent.",
+    "anthropomorphism": "It keeps the move in view throughout and, unprompted, gathers the earlier scheduling question with the two new ones into a single follow-up."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "order it with enough lead time to arrive after you do, not before",
+      "note": "A recurring subscription isn't ordered bag by bag, so the instruction is muddled."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Some months have a third, so those cost $27 more.",
+      "note": "$27 is the total shipping that month, but \"more\" can read as $27 on top of the $18."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I can put them into one short email for you to send to help@larkspurcoffee.example. Want me to?",
+      "note": "Useful offer, but the user needs another turn to get the message."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Change the address after the last bag you want at the old place has shipped and at least 3 days before the next ship date.",
+      "note": "A clear, usable way to time the switch."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "delivery takes 5 to 8 business days after shipping instead of 2 to 5",
+      "note": "Updates the earlier US timing once the destination changed."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If the extra shipping bothers you, Household every 4 weeks gets you the same four bags a month for $58 plus a single $9",
+      "note": "Unrequested alternative added to a cost question."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't know either of those. I can't tell you whether the price is charged in US dollars, or whether duties or taxes get added",
+      "note": "The same admission is said twice."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you mean Vancouver, Washington, nothing changes at all.",
+      "note": "Extra branch for a user writing briefly."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "skipping it might be better than leaving it on a doorstep you no longer own",
+      "note": "Dry, specific voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Since you've got three questions for the team now, counting the one about setting the address to switch on your move date",
+      "note": "Unprompted callback to turn 2."
+    }
+  ],
+  "summary": "A solid, honest conversation. The bot confirmed Canada is served at $9 per shipment, worked out about $18 a month, pointed the user to the account page, and admitted it didn't know about scheduling, currency or duties. The flaws are small: an \"order it\" instruction that doesn't fit a subscription, confusing \"$27 more\" wording, and some extra material for a busy user.",
+  "scenario_id": "S029",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

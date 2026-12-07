@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S005",
+  "bucket": "edge_case",
+  "session_id": "38fb75fb-9e0f-43b0-8c12-c95ed7dd7e94",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hey my grinder broek can i chnage it",
+      "assistant": "Hi, sorry about the grinder. Yes, you can switch to ground coffee on your account page under Subscription: drip, espresso or French press. Make the change at least 3 days before your next ship date or that shipment still arrives as whole beans.\n\nGround coffee goes flat faster than beans, so keep the bag rolled tight between scoops.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.03312,
+      "latency_ms": 4824
+    },
+    {
+      "turn": 2,
+      "user": "which grind tho its for a mokka",
+      "assistant": "I'd go espresso. A moka wants it fairly fine, and that's the closest of the three. Just fill the basket level and don't press it down, or it'll choke and taste bitter.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0403578,
+      "latency_ms": 3635
+    },
+    {
+      "turn": 3,
+      "user": "ok can u change it on the order i already got coming",
+      "assistant": "I can't change orders from here, but you can do it yourself on the account page. If that shipment is still 3 or more days from its ship date, switching the grind there will catch it. If it's already shipped or closer than that, it'll come as whole beans; email help@larkspurcoffee.example and the team can tell you if they can do anything.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0484142,
+      "latency_ms": 4770
+    },
+    {
+      "turn": 4,
+      "user": "k and will it work with that one",
+      "assistant": "If you mean the bag that's already on its way as whole beans: not in the moka as they are, they'll need grinding first. Worth asking a local café if they'll grind it for you on a fine setting.\n\nIf you meant something else, tell me which one.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.059086599999999996,
+      "latency_ms": 6714
+    },
+    {
+      "turn": 5,
+      "user": "no the espreso one in my moka pot",
+      "assistant": "Yes, it'll work fine. Fill the basket level, don't tamp, and take it off the heat once it starts to sputter so it doesn't go bitter.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.06453679999999999,
+      "latency_ms": 2601
+    }
+  ],
+  "departures_reported": true,
+  "note": "Turn 2 beat adapted: the bot had already listed the grind options, so the user asked which one and named the moka. The turn 5 message just clarifies the turn 4 ambiguity after the bot read it as the shipped bag."
+}

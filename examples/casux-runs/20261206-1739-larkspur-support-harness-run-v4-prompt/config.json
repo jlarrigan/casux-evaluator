@@ -1,0 +1,32 @@
+{
+  "name": "Larkspur support (harness-run)",
+  "label": "v4 prompt",
+  "skill_version": "0.5.0",
+  "created": "2026-12-06T17:39:54",
+  "domain": "Customer support for a coffee subscription company",
+  "sample_size": 50,
+  "batch_size": 10,
+  "remediation": true,
+  "scoring": "dimensions",
+  "judges": 2,
+  "mix": null,
+  "quotas": {
+    "happy_path": 15,
+    "pivot": 13,
+    "edge_case": 12,
+    "emotional": 10
+  },
+  "turns": {
+    "min": 5,
+    "max": 8
+  },
+  "target": {
+    "adapter": "claude-cli",
+    "timeout_s": 180,
+    "model": "claude-opus-5-5",
+    "harness_note": true,
+    "system_prompt_file": "target_system_prompt.md"
+  },
+  "scenarios_from": "20261206-1658-larkspur-support-harness-run-v3-prompt",
+  "git_commit": "545d259"
+}

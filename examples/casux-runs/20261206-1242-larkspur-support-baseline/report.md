@@ -29,32 +29,32 @@ Each judge reads one conversation at a time, so it cannot see a phrase the bot u
 |---|---|---|---|
 | Opens | Thank you for contacting Larkspur Coffee! | 232 of 263 replies | 46 of 50 |
 | Closes | Is there anything else I can help you with? | 242 of 263 replies | 50 of 50 |
-| Says | Is there anything else I can help you with? |  | 47 of 50 |
-| Says | Thank you for contacting Larkspur Coffee! |  | 43 of 50 |
-| Says | Changes need to be made **at least 3 days before your next ship date** to affect that shipment. |  | 11 of 50 |
-| Says | Solo:** one 12 oz bag, $18 per shipment |  | 10 of 50 |
-| Says | Morning Lark (light) |  | 8 of 50 |
-| Says | Field Day (medium) |  | 8 of 50 |
-| Says | Night Heron (dark) |  | 8 of 50 |
-| Says | Still Water (decaf, medium) |  | 8 of 50 |
+| Says | Changes need to be made at least 3 days before your next ship date to affect that shipment. |  | 11 of 50 |
+| Says | Solo: one 12 oz bag, $18 per shipment |  | 10 of 50 |
+| Says | Duo: two bags, $32 per shipment |  | 8 of 50 |
+| Says | Household: four bags, $58 per shipment |  | 8 of 50 |
+| Says | We don't ship outside the US and Canada. |  | 7 of 50 |
+| Says | Grinds: whole bean, drip, espresso, or French press. |  | 7 of 50 |
+| Says | If a bag arrives damaged or stale, we'll refund or replace it, your choice, within 30 days of delivery. |  | 6 of 50 |
+| Says | Roasts: Morning Lark (light), Field Day (medium), Night Heron (dark), and Still Water (decaf, medium). |  | 6 of 50 |
 
 ### What the prompt does not tell the bot
 
 Facts the simulated users asked about that the bot's prompt does not give. The bot can only guess or refer the customer on, so these limit Proficiency and Practicality whatever its wording.
 
-- How and where to buy a gift subscription (2 conversations: S025, S032)
-- Bulk or volume pricing for about 40 bags a month (1 conversation: S042)
-- Gift subscription prices for 3, 6 and 12 months (1 conversation: S015)
-- Gift subscription prices for 3, 6 or 12 months (1 conversation: S025)
-- Gift subscription prices, and whether they match the per-shipment plan prices (1 conversation: S006)
-- Gift subscription prices, including what a 3-month Solo gift costs (1 conversation: S032)
-- Gift subscription prices, including whether they match the regular per-shipment plan prices (1 conversation: S003)
-- How a customer changes the grind on an existing subscription, including whether it can be done on the account page (1 conversation: S049)
-- How a customer claims a damaged-bag refund or replacement, and what proof such as photos or an order number is needed (1 conversation: S007)
-- How a frequency change affects the already scheduled shipment, such as whether it still ships on the same date or moves, and so whether it also needs to be skipped (1 conversation: S031)
-- How a gift subscription is bought and paid for, including whether it is charged up front (1 conversation: S003)
-- How a gift subscription's first ship date is set, and whether a buyer can choose an arrival date (1 conversation: S050)
-- ...and 149 more, each needed by fewer conversations (all are in summary.json).
+- How to change the grind on an existing subscription (6 conversations: S005, S016, S020, S026, S028, S049)
+- Whether and how delivery frequency can be changed (6 conversations: S004, S009, S021, S022, S031, S037)
+- Cutoff deadline for roast changes (5 conversations: S012, S013, S024, S041, S047)
+- Gift subscription prices (5 conversations: S003, S006, S015, S025, S032)
+- How to change the roast on an existing subscription (5 conversations: S012, S024, S041, S044, S047)
+- How long a pause lasts and whether it ends automatically (4 conversations: S004, S017, S024, S045)
+- How to buy and pay for a gift subscription, and how the recipient gets it (4 conversations: S003, S015, S025, S032)
+- Whether and how the plan size can be changed (4 conversations: S004, S012, S022, S048)
+- Gift subscription plan sizes, shipping frequency and number of shipments (3 conversations: S003, S015, S032)
+- How quickly support replies to email (3 conversations: S007, S039, S043)
+- How to sign up for a new subscription or order (3 conversations: S010, S026, S027)
+- Normal delivery time after a shipment is sent (3 conversations: S034, S037, S050)
+- ...and 82 more, each needed by fewer conversations (all are in summary.json).
 
 ## 2. Dimension-by-Dimension Diagnosis
 

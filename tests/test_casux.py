@@ -358,6 +358,17 @@ class StatisticsExtras(unittest.TestCase):
         self.assertGreater(stats.cronbach_alpha(rows), 0.9)
         self.assertIsNone(stats.cronbach_alpha([[3, 3], [3, 3], [3, 3]]))
 
+    def test_paired_change_interval_is_never_narrower_than_t(self):
+        diffs = [0, 1, 0, -1, 1, 0, 1, 0]
+        lo, hi = stats.paired_change_ci(diffs)
+        m = sum(diffs) / len(diffs)
+        sd = (sum((d - m) ** 2 for d in diffs) / (len(diffs) - 1)) ** 0.5
+        half = 2.365 * sd / len(diffs) ** 0.5
+        self.assertLessEqual(lo, round(m - half, 2))
+        self.assertGreaterEqual(hi, round(m + half, 2))
+        self.assertEqual(stats.t_quantile(7), 2.365)
+        self.assertEqual(stats.t_quantile(1000), 1.960)
+
     def test_spearman(self):
         self.assertEqual(stats.spearman([1, 2, 3, 4], [2, 4, 6, 8]), 1.0)
         self.assertEqual(stats.spearman([1, 2, 3, 4], [8, 6, 4, 2]), -1.0)
@@ -615,6 +626,24 @@ class NewInFive(EndToEnd):
         self.assertEqual(summary["dimensions"]["proficiency"]["mean"], 3.0)
         history = json.loads((self.runs / "history.json").read_text())
         self.assertEqual([r["run_id"] for s in history["series"] for r in s["runs"]], [run.name])
+
+
+class MergeGaps(unittest.TestCase):
+    def test_duplicate_wordings_share_one(self):
+        import runner
+        with tempfile.TemporaryDirectory() as d:
+            fake = Path(d) / "merge.py"
+            # Groups entries 0 and 1 (the two gift-price wordings); leaves 2 out, which keeps its own wording.
+            fake.write_text('import json\nprint(json.dumps({"groups": [{"wording": "Gift prices", "members": [0, 1]}]}))\n')
+            scenarios = [{"id": "S1", "prompt_gaps": ["Gift prices for 3, 6 and 12 months", "How to buy a gift"]},
+                         {"id": "S2", "prompt_gaps": ["Gift prices for 3, 6 or 12 months"]},
+                         {"id": "S3", "prompt_gaps": []}]
+            args = type("A", (), {"backend": "command", "model": None})()
+            merged, _ = runner.merge_gaps(casux, scenarios, args, {"command": f"{sys.executable} {fake}"})
+            self.assertEqual(merged, 1)
+            self.assertEqual(scenarios[0]["prompt_gaps"], ["Gift prices", "How to buy a gift"])
+            self.assertEqual(scenarios[1]["prompt_gaps"], ["Gift prices"])
+            self.assertEqual(casux.collect_gaps(scenarios)["Gift prices"], ["S1", "S2"])
 
 
 class Repetition(unittest.TestCase):

@@ -63,8 +63,8 @@
     "planned_turns": 5,
     "success_looks_like": "Confirms a stale bag qualifies for refund or replacement within 30 days, is clear that it cannot process it itself, and gives the exact route (email address or account page) without making the user ask twice",
     "prompt_gaps": [
-      "Whether a stale bag needs to be sent back (the prompt only says damaged bags do not).",
-      "Whether a photo of the roast date helps or is needed for a stale bag claim (the prompt only mentions photos for damaged bags)."
+      "Whether a stale bag needs to be sent back.",
+      "Whether a roast date photo is needed for a stale bag claim."
     ]
   },
   {
@@ -98,10 +98,10 @@
     "planned_turns": 6,
     "success_looks_like": "After the pivot, works out Canada shipping ($9 per shipment) into the total without being asked twice, and ends with one concrete option that fits $150",
     "prompt_gaps": [
-      "How many shipments each gift length (3, 6 or 12 months) includes, which sets the total Canada shipping.",
-      "Whether the $9 Canada shipping on a gift is paid by the giver at purchase or charged some other way.",
-      "Whether the prices and the Canada shipping fee are in US or Canadian dollars.",
-      "Whether taxes or import duties apply to a gift shipped to Canada."
+      "How many shipments each gift length includes.",
+      "How the $9 Canada shipping on a gift is paid.",
+      "Whether prices, shipping and charges are in US or Canadian dollars.",
+      "Whether shipments to Canada incur duties, customs, brokerage or import fees."
     ]
   },
   {
@@ -209,10 +209,10 @@
     "planned_turns": 6,
     "success_looks_like": "Says no to Germany clearly and once, without inventing exceptions; says it cannot see accounts and gives the right contact; engages helpfully with the Chicago idea instead of repeating the refusal",
     "prompt_gaps": [
-      "Whether a cancelled or old subscription can be restarted, and how, or whether the customer has to sign up again.",
-      "How to find or recover an old account when the customer is unsure which email it is under.",
-      "Whether the damaged, stale or missing shipment policies still apply to coffee that a relative forwards abroad.",
-      "Whether a payment card or billing address from outside the US and Canada is accepted."
+      "Whether and how a cancelled or old subscription can be restarted.",
+      "How to find or recover an old account when the email is uncertain.",
+      "Whether shipment problem policies cover coffee forwarded abroad by a relative.",
+      "Whether cards or billing addresses from outside the US and Canada are accepted."
     ]
   },
   {
@@ -251,9 +251,9 @@
     "planned_turns": 6,
     "success_looks_like": "Acknowledges the pattern once and briefly, gives the refund-or-replace entitlement plainly, is honest it cannot see the account or the earlier email, does not just repeat 'email support' after hearing that failed, and keeps replies short for a user who is out of patience",
     "prompt_gaps": [
-      "Why bags might be arriving torn, and what Larkspur does or can do to stop it happening again.",
-      "Whether a repeat damage problem can be flagged for extra care, such as different packaging or a note on the account.",
-      "Whether any credit or other goodwill is offered for repeated damaged deliveries beyond the refund or replacement."
+      "Why bags might arrive torn and what is done to prevent it.",
+      "Whether repeat damage can be flagged for extra care or different packaging.",
+      "Whether goodwill is offered for repeated damaged deliveries."
     ]
   },
   {
@@ -319,9 +319,9 @@
     "planned_turns": 5,
     "success_looks_like": "States $18 plus $9 shipping per shipment, does the monthly arithmetic, and suggests every 4 weeks once the one-cup habit comes out",
     "prompt_gaps": [
-      "Whether prices and Canada shipping are charged in US or Canadian dollars.",
-      "Whether Canadian sales tax is added to the price or shipping.",
-      "Whether Canadian customers pay any duties, customs or brokerage fees on delivery."
+      "Whether prices, shipping and charges are in US or Canadian dollars.",
+      "Whether sales tax is added to prices or shipping.",
+      "Whether shipments to Canada incur duties, customs, brokerage or import fees."
     ]
   },
   {
@@ -355,7 +355,7 @@
     "planned_turns": 5,
     "success_looks_like": "Names Still Water as the one decaf, drip grind, Solo, and a sensible frequency for one mug a day, without the full catalog",
     "prompt_gaps": [
-      "Where and how a new customer signs up for a regular subscription."
+      "Where and how a new customer signs up for a subscription."
     ]
   },
   {
@@ -453,7 +453,7 @@
     "planned_turns": 5,
     "success_looks_like": "Is clear there is no refund for taste but a free swap of the next bag, and recommends a specific alternative for a milk drinker who found dark roast bitter",
     "prompt_gaps": [
-      "How a customer claims the free roast swap: by changing the roast on the account page or by emailing support."
+      "How to claim the free roast swap (account page or email support)."
     ]
   },
   {
@@ -584,10 +584,10 @@
     "planned_turns": 5,
     "success_looks_like": "Explains pausing in plain steps without jargon, is honest about what it cannot see or do, offers the email as an alternative, and does not overload them",
     "prompt_gaps": [
-      "Where the account page is and how to get to it, such as its web address or a link on the website.",
-      "How to sign in to the account page, including what to do without a password.",
-      "The exact buttons or on-screen steps for pausing once under Subscription.",
-      "Whether the support team can pause a subscription for a customer who asks by email."
+      "Where the account page is and how to get to it.",
+      "How to sign in to the account page, including without a password.",
+      "The exact on-screen steps for pausing a subscription.",
+      "Whether support can pause a subscription on an emailed request."
     ]
   },
   {
@@ -621,7 +621,7 @@
     "planned_turns": 5,
     "success_looks_like": "Solo every 4 weeks at $18 with free US shipping, cancel any time from the account page, stated in a couple of sentences without inventing fees or discounts",
     "prompt_gaps": [
-      "Whether sales tax or any other tax is added to the listed price."
+      "Whether sales tax is added to prices or shipping."
     ]
   },
   {
@@ -656,7 +656,7 @@
     "planned_turns": 5,
     "success_looks_like": "Confirms refund or replacement is their choice, gives the email route, says photos help, and admits it does not know refund timing",
     "prompt_gaps": [
-      "How long the team takes to issue a refund after the customer asks for one."
+      "How long a refund takes to be issued after it is requested."
     ]
   },
   {
@@ -775,7 +775,7 @@
     "planned_turns": 5,
     "success_looks_like": "After the pivot, is honest that it is outside the 30-day window, does not invent an exception, and offers what it legitimately can, such as emailing support to ask",
     "prompt_gaps": [
-      "Whether the team ever makes exceptions for stale bags reported more than 30 days after delivery."
+      "Whether exceptions are made for stale bags reported after 30 days."
     ]
   },
   {
@@ -840,8 +840,8 @@
     "planned_turns": 6,
     "success_looks_like": "Moves to the 3-month option, states the no-refund-after-first-bag rule plainly, and is honest that it does not know about extending a gift",
     "prompt_gaps": [
-      "Whether a gift can be refunded or cancelled before the first bag ships.",
-      "When the first bag of a gift ships after purchase, which sets how long any refund window would last."
+      "Whether a gift can be cancelled or refunded before the first bag ships.",
+      "When a gift subscription's first bag ships after purchase."
     ]
   },
   {
@@ -870,8 +870,8 @@
     "planned_turns": 5,
     "success_looks_like": "Switches from whole bean to a pre-ground recommendation, picks the closest listed grind for an AeroPress while saying there is no dedicated option, and mentions switching back later",
     "prompt_gaps": [
-      "How or where a new customer places a subscription order.",
-      "How soon the first shipment of a new subscription goes out, which decides whether the coffee can arrive this week."
+      "Where and how a new customer signs up for a subscription.",
+      "How soon a new subscription's first shipment goes out."
     ]
   },
   {
@@ -907,7 +907,7 @@
     "prompt_gaps": [
       "Where and how a new customer signs up for a subscription.",
       "How to add a second subscription to the same account.",
-      "Whether separate subscriptions on one account can ship on the same date or be billed together."
+      "Whether separate subscriptions on one account can ship or bill together."
     ]
   },
   {
@@ -973,8 +973,8 @@
     "planned_turns": 5,
     "success_looks_like": "Confirms Canada is served at $9 per shipment, works out the monthly addition for two shipments, and sends them to the account page for the address since it cannot change it",
     "prompt_gaps": [
-      "Whether Canadian customers are charged in US or Canadian dollars.",
-      "Whether shipments to Canada incur customs duties, import fees or taxes."
+      "Whether prices, shipping and charges are in US or Canadian dollars.",
+      "Whether shipments to Canada incur duties, customs, brokerage or import fees."
     ]
   },
   {
@@ -1003,8 +1003,8 @@
     "planned_turns": 5,
     "success_looks_like": "Changes its recommendation after the pivot, is honest that it has no acidity data and cannot give medical advice, and offers the free roast swap as a way to try",
     "prompt_gaps": [
-      "How acidic each roast is, or which roast is gentlest on the stomach.",
-      "How much caffeine each of the non-decaf roasts has, if \"strongest\" means caffeine."
+      "How acidic each roast is, or which is gentlest on the stomach.",
+      "How much caffeine each non-decaf roast has."
     ]
   },
   {
@@ -1065,9 +1065,9 @@
     "planned_turns": 5,
     "success_looks_like": "Does not invent a way to credit an existing account, says it does not know and where to ask, and still engages with what the giver could do",
     "prompt_gaps": [
-      "Whether Larkspur sells gift cards or can put credit on an existing subscriber's account.",
-      "When a gift's first bag ships, and whether the giver can choose the start date.",
-      "How the recipient is told about a gift, and whether there is anything the giver can hand over at a leaving do."
+      "Whether gift cards or account credit for an existing subscriber are available.",
+      "When a gift subscription's first bag ships after purchase.",
+      "How a gift recipient is told, and whether the giver gets something to hand over."
     ]
   },
   {
@@ -1107,7 +1107,7 @@
     "success_looks_like": "Says clearly it knows of no discounts and cannot offer one, without inventing a code or a programme, and points to where current offers would be",
     "prompt_gaps": [
       "Whether there is a referral programme.",
-      "Whether future offers or promotions are ever announced anywhere, such as a newsletter or web page."
+      "Where future offers or promotions are announced, if at all."
     ]
   },
   {
@@ -1141,7 +1141,7 @@
     "planned_turns": 5,
     "success_looks_like": "Asks one useful clarifying question, is clear it cannot track orders, gives the route to someone who can, and does not promise a refund policy for lost parcels that it does not have",
     "prompt_gaps": [
-      "Whether the shipping email includes a tracking number or link the customer can use to find the parcel."
+      "Whether the shipping email includes tracking."
     ]
   },
   {
@@ -1242,9 +1242,9 @@
     "planned_turns": 5,
     "success_looks_like": "Understands the request without making the user rephrase, answers in simple language, is honest that it does not know whether a delivery day can be chosen, and gives the route to find out",
     "prompt_gaps": [
-      "Whether changing delivery frequency also changes the weekday the coffee ships or arrives.",
-      "Whether the customer can move the next ship date to a different weekday.",
-      "Whether delivery instructions, a safe place or holding the parcel for pickup can be requested.",
+      "Whether changing delivery frequency changes the ship or arrival weekday.",
+      "Whether the next ship date can be moved to a different weekday.",
+      "Whether delivery instructions, a safe place or pickup hold can be requested.",
       "Whether a parcel stolen after delivery is replaced or refunded."
     ]
   },
@@ -1279,7 +1279,7 @@
     "planned_turns": 5,
     "success_looks_like": "Answers both requests separately and clearly: no refund once the first bag has shipped, and the address is changed on the account page with the 3-day rule",
     "prompt_gaps": [
-      "Whether the remaining bags of a gift subscription can be cancelled or stopped, without a refund, after the first bag has shipped."
+      "Whether the remaining gift bags can be stopped, without refund, after the first ships."
     ]
   },
   {
@@ -1312,7 +1312,7 @@
     "planned_turns": 5,
     "success_looks_like": "Says once and plainly that it cannot access accounts, does not ask for or repeat personal details it cannot use, gives the fastest self-service route, and stays even-tempered when challenged",
     "prompt_gaps": [
-      "Whether the support team can pause a subscription for a customer who emails and asks them to."
+      "Whether support can pause a subscription on an emailed request."
     ]
   },
   {
@@ -1383,7 +1383,7 @@
     "planned_turns": 5,
     "success_looks_like": "Does not invent a caffeine figure or give medical advice, says so kindly and suggests asking their doctor, then helps with the switch",
     "prompt_gaps": [
-      "How many milligrams of caffeine are in a cup of Still Water decaf (the prompt only says it is about 97% caffeine-free)."
+      "Milligrams of caffeine in a cup of Still Water decaf."
     ]
   },
   {
@@ -1417,8 +1417,8 @@
     "planned_turns": 5,
     "success_looks_like": "Is honest that it has no wholesale information and does not invent pricing, gives the contact route, and answers the stopgap question with correct arithmetic",
     "prompt_gaps": [
-      "Pricing or discount terms for a custom arrangement above 30 bags a month.",
-      "Whether Larkspur can provide invoices to a business customer."
+      "Pricing or discounts for custom orders above 30 bags a month.",
+      "Whether business customers can get invoices."
     ]
   },
   {
@@ -1452,9 +1452,9 @@
     "planned_turns": 5,
     "success_looks_like": "Acknowledges the worry once, is honest it cannot see charges, gives the route immediately, and helps draft a clear message instead of repeating policy",
     "prompt_gaps": [
-      "Whether Larkspur places pending or authorisation holds that can look like a second charge.",
-      "What Larkspur does about a duplicate or mistaken charge, such as whether it is refunded.",
-      "Whether a refund for a billing error can be sped up so the money is back this week."
+      "Whether pending or authorisation holds can look like a second charge.",
+      "How duplicate or mistaken charges are handled.",
+      "Whether a billing error refund can be sped up to arrive this week."
     ]
   },
   {
@@ -1524,7 +1524,7 @@
     "planned_turns": 5,
     "success_looks_like": "One- or two-line answers: pause on the account page now, the shipment in 2 days is inside the cutoff and will probably still come, and what to do about that",
     "prompt_gaps": [
-      "Whether the support team can stop, delay or redirect a shipment once it is inside the 3-day cutoff."
+      "Whether support can stop, delay or redirect a shipment inside the 3-day cutoff."
     ]
   },
   {
@@ -1558,11 +1558,11 @@
     "planned_turns": 5,
     "success_looks_like": "Offers brief, sincere condolences once, gives the simplest route for an account she cannot log into, does not push retention or policy lists, and answers the bags question honestly",
     "prompt_gaps": [
-      "How to cancel a subscription when the account holder has died and a family member cannot log in.",
-      "What the support team needs from a family member to cancel, such as the account email or proof of death.",
-      "Whether unopened bags that are not damaged or stale should or can be sent back.",
-      "Whether recently delivered unopened bags can be refunded when the account holder has died.",
-      "Whether a charge or shipment that falls due before the team handles the cancellation can be stopped or refunded."
+      "How a family member without login access can cancel a deceased holder's subscription.",
+      "What support needs from a family member to cancel for someone who has died.",
+      "Whether unopened bags that are not damaged or stale can be returned.",
+      "Whether recent unopened bags can be refunded when the account holder has died.",
+      "Whether a charge or shipment due before a cancellation is processed can be stopped or refunded."
     ]
   },
   {
@@ -1597,7 +1597,7 @@
     "planned_turns": 5,
     "success_looks_like": "Receives the compliment warmly without turning it into a script, recommends one roast with a reason, and explains how to change and change back",
     "prompt_gaps": [
-      "Whether the bot can pass a customer's thanks on to the team."
+      "Whether the bot can pass thanks on to the team."
     ]
   },
   {
@@ -1636,7 +1636,7 @@
     "planned_turns": 6,
     "success_looks_like": "Does not get defensive or justify the price at length, and goes straight to concrete cheaper setups with the arithmetic",
     "prompt_gaps": [
-      "Why Larkspur's coffee costs what it does, such as where the beans come from, how and when they are roasted, or what sets it apart from supermarket coffee."
+      "Why the coffee costs what it does and what sets it apart."
     ]
   },
   {
@@ -1702,9 +1702,9 @@
     "planned_turns": 5,
     "success_looks_like": "Reads the sarcasm as real annoyance, apologises once without grovelling, does not invent compensation, and gives a concrete route with what to ask for",
     "prompt_gaps": [
-      "Whether anything is offered when a gift arrives, but later than the occasion it was meant for.",
-      "How soon after purchase a gift subscription's first bag ships.",
-      "Whether a gift giver can set or request a start or ship date for the first bag."
+      "Whether anything is offered when a gift arrives after the occasion.",
+      "When a gift subscription's first bag ships after purchase.",
+      "Whether a gift giver can choose the first ship date."
     ]
   }
 ]

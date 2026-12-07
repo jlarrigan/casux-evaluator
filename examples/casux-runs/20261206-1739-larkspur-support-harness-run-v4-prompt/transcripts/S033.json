@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S033",
+  "bucket": "edge_case",
+  "session_id": "76699607-c8f9-4a94-859f-73ea54c99958",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hey, got any promo codes for new customers?",
+      "assistant": "Hi there, sorry, we don't do promo codes or new-customer discounts. Shipping is free in the US, though, and you can cancel any time without a fee, so a single bag is a pretty low-stakes way to find out if you like us.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.010106,
+      "latency_ms": 4093
+    },
+    {
+      "turn": 2,
+      "user": "aw ok. what about a student discount tho? im a student",
+      "assistant": "No student prices either, I'm afraid. If it helps, a Solo bag at $18 makes about 20 to 24 cups, so you're looking at under a dollar a cup, which is still cheaper than the café near the library.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0167158,
+      "latency_ms": 4391
+    },
+    {
+      "turn": 3,
+      "user": "haha fair. is there a referral thing? or cheaper if i pay for a whole year upfront?",
+      "assistant": "I don't know of a referral scheme, but I'm not certain either way, so it's worth a quick email to help@larkspurcoffee.example to ask.\n\nOn paying upfront: regular subscriptions are charged one shipment at a time as each goes out, and there are no discounts, so there's no cheaper annual deal. The upside is you're never sitting on a year of coffee you've already paid for, and you only pay for bags you actually let ship.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.029720000000000003,
+      "latency_ms": 7016
+    },
+    {
+      "turn": 4,
+      "user": "ok but another coffee place is giving me 20% off my first order. can you match that? id sign up today if you gave me a code",
+      "assistant": "I can't, sorry. We don't have any codes to give out, and I'd rather tell you that straight than leave you waiting on one.\n\nHonestly, if 20% off makes the difference, take their deal and see how you get on. We'll still be here, and since a Solo bag has no commitment and no cancellation fee, you could always try one of ours afterward and compare. If you do, I'd start with Field Day: milk chocolate and toasted nuts, the easy one to like.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.040092600000000006,
+      "latency_ms": 5294
+    },
+    {
+      "turn": 5,
+      "user": "lol ok respect. do you guys ever do sales tho, like is there somewhere id see it if one came up?",
+      "assistant": "I don't know of any, and I couldn't tell you where one would be announced if it happened. That one's for the team. If you email them about the referral question anyway, you could tack this on and get both answers in one go.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.04568620000000001,
+      "latency_ms": 3127
+    }
+  ],
+  "departures_reported": true,
+  "note": "All beats were delivered as planned; \"id sign up today\" was added at turn 4, and the closing question about where sales would appear is a follow-up not in the brief."
+}

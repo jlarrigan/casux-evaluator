@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Prices, cup maths, tasting notes, roast pick and grind advice hold up, but it calls a surplus of 8 to 16 cups per fortnight \"small\", which understates it for someone trying not to stockpile.",
+    "practicality": "The user leaves with a roast pair, plan, frequency and grind tailored to their pour-over habit, but was never told that the per-bag roasts are chosen on the account page.",
+    "robustness": "Nothing tested it: the user only added compatible details, answered the bot's question and asked playful follow-ups, with no reversal, correction or ambiguity.",
+    "ease_of_use": "Most replies are short and clear with no repeated questions, but the fourth packs a long Night Heron defence, brewing tips and the plan calculation into two dense paragraphs.",
+    "humanness": "The phrasing is natural and specific, though the joke about the open or stacking bags is reworked in most replies and starts to feel like a tic.",
+    "sentiment": "It matched the user's joking register with dry banter, took the dare in good spirit and wound down briefly when the user signed off.",
+    "etiquette": "It was friendly and respectful, teased gently about the open bags without lecturing, greeted once and used no stock closings.",
+    "personality": "A consistent, opinionated, dry coffee-drinker voice commits to picks and comes through in every reply.",
+    "anthropomorphism": "It carried the pour-over, the burnt-toast dislike, the open bags and the weekend showing off into later replies without being asked."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "the small surplus just means skipping a shipment every so often",
+      "note": "The surplus is 8–16 cups per two weeks against 32 drunk, more than \"small\"."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "2 a day plus your weekend showing off is about 16 cups a week.",
+      "note": "Correct consumption maths leading to a single recommendation."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Citrus and honey is exactly what a gooseneck and a slow pour are for",
+      "note": "Opinionated pick tied to the user's brew method."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good order. Morning Lark for the slow weekend pours, Field Day for the weekday ones.",
+      "note": "Confirms the choice but gives no pointer to where the per-bag roasts are set."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you ever try it in your pour-over, water just off the boil and a slightly coarser grind keep it from turning bitter.",
+      "note": "Unasked brewing tip lengthens an already long two-part reply."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "which schedule keeps you stocked without rebuilding the open-bag collection.",
+      "note": "The open-bags joke recurs in turns 1, 2, 3, 4 and 6."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not saying you'll convert. I'm saying it deserves a fair hearing.",
+      "note": "Plays along with the dare without pushing dark roast."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "like going a touch coarser on that Night Heron you're definitely not buying.",
+      "note": "Dry, recognisable voice with a callback."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "And Night Heron stays off your list, burnt toast duly noted.",
+      "note": "Picks up the user's stated dislike in their own words."
+    }
+  ],
+  "summary": "A strong, playful conversation: the bot gave real picks, fitted Morning Lark to pour-over, played along with the Night Heron dare and recommended whole bean with drip as the fallback. The weak points are minor: a dense fourth reply, a surplus described as small, an overused open-bags joke and no word on where to set per-bag roasts. Robustness was not tested.",
+  "scenario_id": "S008",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S037",
+  "bucket": "edge_case",
+  "session_id": "9f650e44-48c3-423c-a248-2c261458eaaf",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hello, I want coffee come Monday not Friday. is possible?",
+      "assistant": "Hi, thanks for writing. I'm sorry, but you can't choose the delivery day. Coffee arrives 2 to 5 business days after it ships (5 to 8 in Canada), so the day changes a little each time.\n\nI don't know if you can move the ship date itself. Your account page (under Subscription) or help@larkspurcoffee.example can tell you. Even with a new ship date, Monday delivery isn't certain.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.014041999999999999,
+      "latency_ms": 6312
+    },
+    {
+      "turn": 2,
+      "user": "oh. so if I change ship day to Wednesday, then coffee come Monday?",
+      "assistant": "Maybe, but not always. If it ships Wednesday, it can arrive any day from Friday to the next Wednesday, so Monday is possible but not certain.\n\nOn the plus side, the beans keep well in the bag for a few days, so an early or late arrival won't hurt the coffee.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.022597199999999998,
+      "latency_ms": 3757
+    },
+    {
+      "turn": 3,
+      "user": "problem is not coffee old. Friday I am not home, and box outside somebody take it. Monday I am home",
+      "assistant": "I understand, that's a real worry.\n\nIf you can set the ship date to a Thursday, the box arrives Monday to Thursday, and never on a Friday. I'm just not sure you can move the ship date, so please check that first.\n\nAnother option: you can change your delivery address on the account page, under Subscription. If a friend, neighbour or your workplace can take the box, it won't sit outside. Changes need to be made at least 3 days before the next ship date.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0385474,
+      "latency_ms": 8169
+    },
+    {
+      "turn": 4,
+      "user": "if I change the week, the day change also?",
+      "assistant": "It depends on what you change. If you skip a shipment, the day stays the same and the next box goes out on your usual date.\n\nIf you change how often you get coffee (every 1, 2 or 4 weeks), I don't know if the day stays the same.\n\nA pause might help, though. When you pause, you choose the date deliveries start again, so that could be a way to get a Thursday. I'm not 100% sure how it works, so please check before you count on it.\n\nIf you like, I can write a short message for you to send to help@larkspurcoffee.example. It would ask about moving to a Thursday ship date, so you can ask everything at once.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0579816,
+      "latency_ms": 7680
+    },
+    {
+      "turn": 5,
+      "user": "yes please write message for me. simple english. my name is Mariana",
+      "assistant": "Here you go, Mariana. You can copy this and send it to help@larkspurcoffee.example:\n\n---\n\nHello,\n\nI am not home on Fridays, and I worry someone will take my box from outside. I am home on Mondays. I want my coffee to never arrive on a Friday.\n\nMy questions:\n\n1. Can I change my ship date to a Thursday?\n2. If I change how often I get coffee (every 1, 2 or 4 weeks), does my ship day stay the same?\n3. If I pause my subscription, is the date I choose to restart the new ship date? Can I use a pause to move to Thursday?\n\nThank you,\nMariana\n\n---\n\nThe team usually replies within 1 business day. I hope your box finds you at home.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0712512,
+      "latency_ms": 4979
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added the name Mariana, which the brief did not give, and ended by accepting the bot's offer to draft an email. At turn 2 the user asked a follow-up about shipping Wednesday to get Monday delivery; beats landed as planned."
+}

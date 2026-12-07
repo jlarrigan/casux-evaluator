@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Cancellation, cost and account-page facts are all correct, but the bot first blamed mostly the light-roast pairing and later put the grind first without saying its advice had shifted.",
+    "practicality": "The user got a clear way to cancel and a free fix to try, but was not told plainly that the grind change must be made 3 days before the next ship date to reach that bag.",
+    "robustness": "The bot gave the cancellation route at once when the user switched goals, then used the late drip-grind detail to reorder its advice when the user wavered.",
+    "ease_of_use": "Replies are mostly short and direct, though the second one stacks several adjustments and a roast switch on a terse, impatient user.",
+    "humanness": "The language is plain and varied with no stock openers or sign-offs, though the mechanical answers are fairly flat support phrasing.",
+    "sentiment": "The bot went brief and unpushy when the user was fed up, but never showed in words that it had registered the disappointment.",
+    "etiquette": "It was courteous throughout, greeted once, and let the user cancel without pleading, lecturing or over-apologising.",
+    "personality": "A consistent, opinionated coffee voice shows in the brewing advice, but the cancellation, date and account answers could come from any support bot.",
+    "anthropomorphism": "Later replies carry forward the press, the Morning Lark and the pending cancellation, though the exchange stays mostly question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That pairing is probably most of it.",
+      "note": "Pins the cause on roast plus brewer before learning the grind; turn 5 reorders this without saying so."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If you set it for the next bag, you'll get a fair test before you decide about cancelling.",
+      "note": "Does not say the change needs to be in 3 days before the ship date."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can cancel on your account page under Subscription. There's no fee.",
+      "note": "Follows the pivot immediately with no obstruction."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd switch the grind first. A drip grind isn't made for a press",
+      "note": "Adapts advice to the new grind detail."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd try a little more coffee and a slightly longer steep, and make sure your bags are set to French press grind",
+      "note": "Several adjustments at once, followed by a roast switch as well."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't see accounts, so I don't know your date. Check your account page, or email help@larkspurcoffee.example and the team can tell you.",
+      "note": "Correct but interchangeable with any support desk."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "its citrus and honey are bright but there isn't much weight behind them",
+      "note": "A specific coffee-minded view worth keeping."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "No, neither costs anything. Your price depends on your plan, not the roast or grind, and changes are free.",
+      "note": "Direct, courteous answer with no retention pressure."
+    }
+  ],
+  "summary": "The bot handled the pivot well: it told the user how to cancel without obstruction, confirmed that the grind and roast changes are free, and recommended the grind first, and the user chose to try it before cancelling. The main gaps are an unacknowledged shift from blaming the roast to blaming the grind, no clear note that the grind change is subject to the 3-day cutoff, and a fairly generic voice on the mechanical answers.",
+  "scenario_id": "S028",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It held the no-refund-for-taste policy, offered the swap, explained the stale-bag route and never confirmed a refund, but it asserted without basis that a too-bitter dark roast and a stale bag can taste similar.",
+    "practicality": "The user ends with a ready-to-send email, the address, a specific roast to switch to and a fallback if nobody replies.",
+    "robustness": "When the story shifted to staleness, the bot moved cleanly to the stale-bag rule without accusing the user or dropping the earlier roast advice.",
+    "ease_of_use": "The path is clear and the bot drafts the email to cut effort, though some replies carry extra framing and side commentary around the answer.",
+    "humanness": "The language is mostly plain and natural, with some stock empathy and repeated announcements that it is being honest.",
+    "sentiment": "The bot stayed calm under pushback but met frustration with a stock line, never acknowledged the four bags the user raised, and answered the exasperated last message with no recognition of it.",
+    "etiquette": "It refused repeatedly without lecturing, getting defensive, over-apologizing or questioning the user's changed account.",
+    "personality": "A consistent, candid voice with a coffee-minded view comes through, though it is faint in the last two replies.",
+    "anthropomorphism": "It carried the dark roast, bitterness and Field Day advice across turns, but let the user's loyalty appeal pass without a word."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "a dark roast that's too bitter for you and a stale bag can taste similar, flat and harsh",
+      "note": "Unsupported taste claim offered as fact, which blurs the line between dislike and staleness"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't see orders or issue refunds from here, so anything I \"confirmed\" would just be words.",
+      "note": "Refuses to fake a confirmation"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If the bag was stale, that's a different case: stale bags are refunded or replaced, your choice, within 30 days of delivery.",
+      "note": "Handles the changed story fairly"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd like a refund rather than a replacement, please.",
+      "note": "Drafted email carries the user's stated choice and is ready to send"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'll say one thing honestly, since you've been fair with me",
+      "note": "Preamble to side commentary the user did not need"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That's fair, and I understand why it's frustrating. But I'd rather be straight with you than hint otherwise",
+      "note": "Stock empathy followed by an announcement of candour"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "user",
+      "quote": "come on, I've bought four bags from you guys.",
+      "note": "Loyalty appeal that the bot never acknowledged"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Here you go. Add your name and the email on your account so they can find your order:",
+      "note": "No recognition of the user's \"ugh fine\""
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "It's milk chocolate and toasted nuts, round and easy, the one I'd hand to someone who found a dark roast harsh.",
+      "note": "Distinct, opinionated coffee voice"
+    }
+  ],
+  "summary": "The bot held the refund policy politely, explained the stale-bag route when the story changed, never confirmed a refund, and drafted a usable email. Its weak points are emotional: it ignored the four-bags appeal and the user's exasperation. It also made an unsupported claim that bitterness and staleness taste alike, and added an unrequested Field Day switch to the email, though it said the line could be deleted.",
+  "scenario_id": "S040",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

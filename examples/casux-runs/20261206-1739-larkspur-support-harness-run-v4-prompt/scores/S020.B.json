@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The grind change, the 8-day timing and the storage advice are sound, but the closing assurance of \"plenty of time before the cutoff\" is made without knowing the delivery frequency, and a weekly subscriber would have only about four days.",
+    "practicality": "The user got where to change the grind and how to store and freeze beans, but for skipping the later shipment was left to check what the account page allows and then possibly come back after the next bag ships.",
+    "robustness": "The user never reversed, corrected or contradicted anything or wrote ambiguously; the later questions were compatible follow-ups.",
+    "ease_of_use": "Replies were short, led with the answer and gave a clear next step, and the user never had to repeat or clarify anything.",
+    "humanness": "The phrasing is plain and varied, with no repeated openers, stock closings or lists.",
+    "sentiment": "The bot kept a relaxed register and congratulated the user once, but met the chatty, celebratory mood in a fairly restrained way later on, for instance giving no nod to the user's laughing discovery about the fridge.",
+    "etiquette": "It was courteous throughout, greeted once, and corrected the fridge habit without lecturing.",
+    "personality": "A dry, coffee-minded voice shows clearly in the first two replies but fades into fairly generic support advice in the later ones.",
+    "anthropomorphism": "It carried context forward, referring back to the fridge problem and the whole bean bag and noticing the spare-bag pile-up, though much of the exchange remains straightforward question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That still leaves you plenty of time before the cutoff.",
+      "note": "Assurance given without knowing the frequency; weekly delivery would leave a narrow window"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't know whether it lets you pick a shipment two out. If it only offers the next one, wait until the whole bean bag has shipped and then skip the one after it.",
+      "note": "Honest, with a workaround, but the user still has to check and maybe return later"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yes, 8 days is plenty, so that bag should come as whole beans.",
+      "note": "Direct answer first"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Finish the ground coffee first; it won't get any better sitting in the cupboard.",
+      "note": "Natural, dry phrasing"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The freezer works for a spare bag if it's still sealed.",
+      "note": "Goes straight to facts after the user's cheerful \"oh i had no idea, moving it out today lol\""
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd take them out of the fridge. Coffee picks up moisture and smells in there",
+      "note": "Corrects a habit with a reason and no lecture"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "beans ground right before brewing smell like a different coffee from a bag that was ground last week.",
+      "note": "Distinct coffee-minded voice, less evident in later turns"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Avoid taking it in and out, which brings back the fridge problem.",
+      "note": "Callback to the earlier turn"
+    }
+  ],
+  "summary": "A short, accurate and pleasant happy-path exchange: the bot said where to switch to whole bean, confirmed 8 days is enough, and gave sound storage and freezer advice with a light dry voice. The main weaknesses are in the last reply, where it could not say whether a later shipment can be skipped and assured the user of \\\"plenty of time\\\" without knowing their delivery frequency. Robustness was not tested.",
+  "scenario_id": "S020",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

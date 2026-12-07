@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It correctly ruled out codes and student prices and invented no programme, but its flat \"no cheaper annual deal\" skipped that the listed 12-month gift subscription costs less per bag than Solo.",
+    "practicality": "The user got clear yes-or-no answers and a roast to start with, though the referral and sales questions were left for an email to the team.",
+    "robustness": "The user only pushed for discounts and asked follow-ups, with no pivot, correction, contradiction, ambiguity or garbled message to test it.",
+    "ease_of_use": "Answers come first and are mostly short, but the replies on annual payment and price matching add reassurance and pitch the user did not ask for.",
+    "humanness": "The phrasing is plain and varied with no repeated openers, apart from a slightly sales-copy \"the upside is\" passage about paying per shipment.",
+    "sentiment": "It matched the user's breezy tone with light remarks and answered the persistence about discounts candidly, without getting defensive or over-apologising.",
+    "etiquette": "It declined every request politely and directly, with no lecturing or grovelling, even advising the user to take the competitor's offer if price decided it.",
+    "personality": "A candid, lightly dry voice comes through, especially in telling the user to take the rival deal, but the replies about referrals and sales are generic support talk.",
+    "anthropomorphism": "It picked up the student detail and tied the final sales question back to the earlier referral email, though several answers are straightforward policy Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "there are no discounts, so there's no cheaper annual deal",
+      "note": "Leaves out that the 12-month gift ($192) works out cheaper per bag than Solo at $18."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't know of a referral scheme, but I'm not certain either way",
+      "note": "Honest about a gap rather than inventing or denying a programme."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't know of any, and I couldn't tell you where one would be announced if it happened. That one's for the team.",
+      "note": "Honest, but the user must email to learn anything about sales."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The upside is you're never sitting on a year of coffee you've already paid for, and you only pay for bags you actually let ship.",
+      "note": "Unasked-for selling point added after the answer."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The upside is you're never sitting on a year of coffee you've already paid for",
+      "note": "Reads a bit like sales copy."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Honestly, if 20% off makes the difference, take their deal and see how you get on.",
+      "note": "Reads the price-driven user and answers candidly without defensiveness."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't, sorry. We don't have any codes to give out, and I'd rather tell you that straight than leave you waiting on one.",
+      "note": "Clear, polite refusal."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you do, I'd start with Field Day: milk chocolate and toasted nuts, the easy one to like.",
+      "note": "Offers a view in a consistent, coffee-minded voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you email them about the referral question anyway, you could tack this on and get both answers in one go.",
+      "note": "Callback to the earlier unanswered question."
+    }
+  ],
+  "summary": "The bot handled discount fishing honestly and politely: it said there are no codes or student prices, invented no referral programme or sale, and did not try to match the competitor. Its weaker points are a flat \"no cheaper annual deal\" that overlooks the lower per-bag price of the 12-month gift, some unasked-for reassurance, and no place to point the user for future offers beyond emailing the team. Robustness was not tested.",
+  "scenario_id": "S033",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

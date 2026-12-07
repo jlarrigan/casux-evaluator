@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S021",
+  "bucket": "happy_path",
+  "session_id": "6910c0d6-63b6-4de6-b8a4-4e5ad8c43d56",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, we're looking at the Duo plan for the two of us. Two questions:\n1. What delivery frequencies can we choose from?\n2. What would Duo cost per month at each one?",
+      "assistant": "Hi, and good choice to look at Duo for two.\n\nYou can have it every 1, 2 or 4 weeks. Duo is $32 a shipment, charged when each one goes out, so the monthly cost depends on how many ship dates fall in that month:\n\n- **Every week:** about $139 a month on average ($128 in a four-shipment month, $160 in a five)\n- **Every 2 weeks:** about $69 a month on average (usually $64, $96 in the occasional month with three)\n- **Every 4 weeks:** about $35 a month on average (usually $32, $64 in the one month a year that gets two)\n\nUS shipping is free; Canada adds $9 a shipment.\n\nA Duo is roughly 40 to 48 cups, so every 2 weeks works out to about three cups a day between you. If you tell me how much you two actually drink, I'll tell you which one I'd pick.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.023126,
+      "latency_ms": 9648
+    },
+    {
+      "turn": 2,
+      "user": "Thanks, that's helpful. We're in the US. Before I work out how much we drink:\n1. How many bags come in one Duo shipment, and how big are they?\n2. Is the $32 the full price, or is there tax or any other fee on top?",
+      "assistant": "Two bags, 12 oz each, and on Duo each bag can be a different roast if you two don't drink the same thing.\n\nThere's no shipping charge in the US, and no fees for pausing, skipping, changing or cancelling. Whether sales tax is added on top I don't know; help@larkspurcoffee.example can tell you for your state.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0356888,
+      "latency_ms": 4006
+    },
+    {
+      "turn": 3,
+      "user": "OK. I checked, and between us we get through about one bag a week.\n1. Which frequency would fit that?",
+      "assistant": "Every 2 weeks. That's two bags a fortnight, exactly your bag a week, and it comes out cheaper than Solo weekly ($64 versus $72 per four weeks). The second bag just waits sealed until the first is done, which is where you want it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0441766,
+      "latency_ms": 4843
+    },
+    {
+      "turn": 4,
+      "user": "That makes sense. \n1. If every 2 weeks turns out to be too much or too little, can we change it later?\n2. If so, how, and is there a deadline before a shipment?",
+      "assistant": "Yes, you can change it whenever you like, free. It's on your account page under Subscription, and it needs to be done at least 3 days before the next ship date to affect that shipment; any later and that one goes out as planned and the change starts with the one after.\n\nIf you're ever just a bag ahead, skipping one shipment is the lighter fix.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.049997200000000006,
+      "latency_ms": 2829
+    },
+    {
+      "turn": 5,
+      "user": "Great, that covers it. We'll go with Duo every 2 weeks and I'll budget $64 a month, with $96 for the odd three-shipment month. Thanks.",
+      "assistant": "That budget's right, give or take whatever tax turns out to be. Enjoy the first pair of bags.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.05407820000000001,
+      "latency_ms": 2810
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added that the couple is in the US and asked an extra turn-2 question about bag count/size and tax; otherwise followed the brief."
+}

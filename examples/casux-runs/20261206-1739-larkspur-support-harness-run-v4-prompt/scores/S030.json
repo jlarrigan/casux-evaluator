@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, policies and the limits of what it knows about caffeine and acidity are stated correctly, but the closing claim that the user would be out at most one bag ignores that a missed 3-day cutoff would send another.",
+    "practicality": "The user leaves with a decaf to try, a plan size and a free swap as a fallback, but gets no route for finding out how acidic the roasts are.",
+    "robustness": "When the user revealed acid reflux, the bot dropped the strength-based pick at once, declined to invent acidity data and offered a conditional decaf suggestion without the old goal leaking back.",
+    "ease_of_use": "Replies are short and in plain prose with no wasted turns, though the price answer adds unasked plan and frequency detail and the reflux answer takes a while to reach its suggestion.",
+    "humanness": "The language is mostly natural and varied, with small repeats such as \"I'd rather not guess\" and a muddled ending to the reflux reply.",
+    "sentiment": "It matched the casual register early on and, on hearing about the reflux, acknowledged it once in plain words, dropped the coffee enthusiasm and got to what it could offer.",
+    "etiquette": "It greeted once, stayed courteous without over-apologizing or lecturing, and raised the doctor briefly and appropriately.",
+    "personality": "A steady, dry, coffee-minded voice with opinions shows in the first two replies and the sympathy line, but the price and swap answers could come from many support bots.",
+    "anthropomorphism": "The exchange flows as a real back-and-forth and answers each message directly, but the later replies make little use of earlier details such as the French press or the taste for a bold cup."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If by kick you mean caffeine, I don't know how the roasts compare on that, so I'd rather not guess.",
+      "note": "Honest about a gap instead of inventing caffeine levels"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "So the most you'd be out is one bag, and starting on Solo keeps that to a single 12 oz bag.",
+      "note": "Slight overpromise: a missed cutoff, e.g. on weekly delivery, could send a second bag"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Honestly, I don't know how our roasts compare on acidity or how easy they are on the stomach, so I can't tell you which is gentlest",
+      "note": "Adapts to the pivot without fabricating"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "We don't refund a bag you didn't get on with, but we'll swap your next one for a different roast at no cost.",
+      "note": "Clear, usable fallback if the decaf does not suit"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you get through it quickly, Duo is two bags for $32 and Household is four for $58, and they ship every 1, 2 or 4 weeks, whichever you pick.",
+      "note": "Unasked extra on a one-line price question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If caffeine is part of what's bothering you, that's the one I'd try, and your doctor is the best person to say whether it is.",
+      "note": "Tangled ending; \"whether it is\" has to be re-read"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Sorry to hear it, that takes the fun out of a morning cup.",
+      "note": "Single plain acknowledgement, then moves on"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A French press keeps the body and oils, so Night Heron comes out heavy and chocolatey, which is how I like a dark roast.",
+      "note": "Opinionated, coffee-minded voice"
+    }
+  ],
+  "summary": "A concise, honest conversation that handled the acid reflux pivot well: no invented acidity data, a conditional decaf suggestion, a pointer to a doctor and the free roast swap. The weaknesses are minor: a slightly overconfident \"most you'd be out is one bag\", no route for getting acidity information, some unasked plan detail and a tangled sentence in the reflux reply.",
+  "scenario_id": "S030",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

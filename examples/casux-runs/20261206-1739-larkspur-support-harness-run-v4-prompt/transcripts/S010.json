@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S010",
+  "bucket": "happy_path",
+  "session_id": "b025a729-437b-4e26-b8da-17dc929a79cb",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hey do you have a decaf? and how does the subscription thing work",
+      "assistant": "Hi there. Yes, we do: **Still Water** is our decaf, a medium roast done by the Swiss Water process (about 97% caffeine-free), with cocoa and caramel notes. It's the one I'd hand someone who swears decaf can't taste like anything.\n\nThe subscription is simple: you pick a plan, a roast and grind, and how often it ships (every 1, 2 or 4 weeks).\n\n- **Solo**: one 12 oz bag, $18 a shipment\n- **Duo**: two bags, $32\n- **Household**: four bags, $58\n\nShipping is free in the US. You're charged when each shipment goes out, and you can pause, skip or cancel any time from your account page.\n\nA bag makes about 20 to 24 cups, so if you tell me roughly how much you drink, I'll tell you which plan I'd pick.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.013293999999999999,
+      "latency_ms": 5277
+    },
+    {
+      "turn": 2,
+      "user": "nice. just me, usually a mug in the evening. I've got a regular drip machine, what grind do i pick?",
+      "assistant": "Drip grind is the one for a drip machine.\n\nAt a mug a night, a bag lasts you about three weeks, so I'd go Solo every 4 weeks. That leaves you roughly a week without coffee at the end of each cycle. If that's a week too long, set it to every 2 weeks and skip a shipment now and then, which costs nothing. Better a short gap than bags piling up in the cupboard going flat.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.030785,
+      "latency_ms": 8336
+    },
+    {
+      "turn": 3,
+      "user": "hmm dont really want a week with nothing. no every 3 weeks option?",
+      "assistant": "No, it's every 1, 2 or 4 weeks. But you can get to three weeks: set Solo to every 2 weeks and skip every third shipment. That works out to two bags every six weeks, 40 to 48 cups against your 42 or so, which is about right. Skips have to be made at least 3 days before the ship date, so it's worth putting them on your calendar.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0417014,
+      "latency_ms": 4071
+    },
+    {
+      "turn": 4,
+      "user": "my mug is pretty big tho, like a 16oz one. how long is a bag actually gonna last me?",
+      "assistant": "That changes things, and I may have steered you wrong with the skip plan. The 20 to 24 cups is per bag, but I don't know what cup size that figure assumes, so I can't honestly tell you how many of your 16 oz mugs it comes to.\n\nSo I'd start on Solo every 2 weeks with no skips and let the first bag tell you. If it runs out early, move to every week; if there's coffee left when the next one lands, start skipping. You'll know within a bag, which is more than any figure on a page will tell you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0558276,
+      "latency_ms": 7546
+    },
+    {
+      "turn": 5,
+      "user": "ok fair. i'll do solo, still water, drip, every 2 weeks and see how it goes. thanks",
+      "assistant": "Good choice. Still Water in a big evening mug is about as nice as decaf gets. Enjoy the first bag.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.06275939999999999,
+      "latency_ms": 2717
+    }
+  ],
+  "departures_reported": true,
+  "note": "The turn 4 callback was adapted because the bot had already estimated bag life at turn 2; I added that the mug is 16 oz (not in the brief) and re-asked. At turn 3 I also pushed back on the one-week gap and asked for an every-3-weeks option."
+}

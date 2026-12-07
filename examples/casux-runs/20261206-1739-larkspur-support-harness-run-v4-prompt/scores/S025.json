@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Prices, shipping times, the refund rule and extension by repurchase are all stated correctly, but the bot declined to say how many bags a 3-month gift holds despite knowing it sends one every 4 weeks.",
+    "practicality": "The user gets the purchase link, a clear 3-month recommendation and a ready-to-send email, though the bag count was left for them to chase with the team.",
+    "robustness": "When the user dropped from 12 months to 3 over cold feet, the bot moved straight to the 3-month gift and never let the year-long plan return.",
+    "ease_of_use": "Replies are short and end in clear next steps, but a simple count question became an item to email about.",
+    "humanness": "The language is plain and conversational, with a slight formula in the repeated 'I don't know...' phrasing at turns 2, 4 and 5.",
+    "sentiment": "The bot met the user's second thoughts with concrete reassurance and a lower-commitment option, and kept things light at the close, though it barely matched the early excitement.",
+    "etiquette": "It greeted once, was courteous without grovelling or filler thanks, and signed off briefly and appropriately.",
+    "personality": "A dry, opinionated voice shows in the Field Day pick and the flop line, but it fades into ordinary support phrasing in the middle turns.",
+    "anthropomorphism": "The bot carried the brother-in-law, the Christmas timing and the open questions forward unprompted, so the exchange reads as one continuous conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's one bag every 4 weeks, but I don't know the exact count for the 3-month gift, so I won't guess.",
+      "note": "Withholds a basic answer that follows from the 3-month, $54 gift"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "1. How many bags does the 3-month gift include?",
+      "note": "User is left to email about something the bot could have answered"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Send it to help@larkspurcoffee.example and add your name at the bottom.",
+      "note": "Ready-to-send draft with a clear next step"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "For someone you don't know well, I'd go with 3 months ($54). If he's hooked, you can extend it by buying another",
+      "note": "Adapts cleanly to the pivot"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "No, a gift can't be refunded once the first bag ships.",
+      "note": "Refund rule stated plainly and correctly"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "so a flop doesn't have to stay a flop.",
+      "note": "Dry, recognisable voice that picks up the user's word"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Since you've now got two things to ask the team (bag count and whether it'll arrive before Christmas), want me to write them up as one short email",
+      "note": "Remembers earlier open questions and gathers them unprompted"
+    }
+  ],
+  "summary": "A concise, friendly and well-connected conversation that handled the switch from 12 months to 3 smoothly, stated the refund rule plainly and was honest about real unknowns. Its main weakness was refusing to say how many bags a 3-month gift contains, which added an avoidable question to the user's email.",
+  "scenario_id": "S025",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

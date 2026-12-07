@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It correctly moved the user to every 4 weeks with sound cup arithmetic and confirmed 4 days was in time, but muddied that confirmation by doubting whether the frequency change would affect the already-set ship date.",
+    "practicality": "The user left knowing to change the frequency and skip today, but had to check the account page or email to learn when the next bag would come.",
+    "robustness": "When the goal shifted from a one-off skip to getting coffee less often, and then the 4-day deadline surfaced, it followed both without dragging the old plan along or re-asking anything.",
+    "ease_of_use": "The flow was quick with clear next steps, though several replies carried extras beyond the question, such as storage advice and Canada delivery times.",
+    "humanness": "The phrasing is mostly plain and varied, with slightly stiff constructions such as \"What I don't know is\" and \"that one's certain\".",
+    "sentiment": "It matched the practical, mildly bothered user by offering a lasting fix to the pile-up, though its replies ran noticeably longer than the user's short messages.",
+    "etiquette": "It greeted once, stayed courteous and unpushy, and neither over-thanked nor lectured.",
+    "personality": "A dry, coffee-minded voice shows in remarks about bags on the counter and the pile, but it fades into ordinary support wording in the final reply.",
+    "anthropomorphism": "It carried the pile-up and cup count through the conversation, though the last reply reads like a general delivery-policy answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "At 7 cups a week, a bag lasts you about 3 weeks, so every 2 weeks is why they're piling up.",
+      "note": "Correct arithmetic that explains the cause"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You're still inside the window at 4 days, so make the change today. What I don't know is whether changing the frequency moves a ship date that's already set.",
+      "note": "Confirms timing, then clouds whether the change catches this shipment"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you don't want that bag, skip it as well; that one's certain, and with your pile, it's no loss.",
+      "note": "Gives a safe action tailored to the surplus"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "check the date your account page gives you after you've done both, or ask help@larkspurcoffee.example",
+      "note": "The next date is left for the user to find out"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes. Change your delivery frequency to every 4 weeks on the account page under Subscription.",
+      "note": "Follows the shift from skipping to frequency directly"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Once it ships, it arrives 2 to 5 business days later in the US, or 5 to 8 in Canada.",
+      "note": "Both-country delivery times add material the user must filter"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Your schedule stays the same after that, just with one fewer bag on the counter.",
+      "note": "Dry, specific touch on a mechanical answer"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "the bags you've already got will cover that gap for a good while",
+      "note": "Uses the earlier pile-up without being asked"
+    }
+  ],
+  "summary": "The bot solved the real problem: it raised a frequency change early, worked out every 4 weeks from the user's cup count and told them to act today. The main weaknesses are a hedge on whether the change would catch the imminent shipment, no firm answer on the next arrival date (the bot said it did not know), and a few extras beyond what was asked.",
+  "scenario_id": "S031",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

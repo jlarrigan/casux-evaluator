@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The skip route, 3-day cutoff, charging, resumption and ship-versus-arrival distinction all match the bot's policies, and it admitted not knowing about confirmation emails.",
+    "practicality": "The user got a clear route and a date to check, but for confirmation that the skip worked was offered only an email to support.",
+    "robustness": "When \"next one is in 6 days\" could have meant ship date or arrival date, the bot caught the ambiguity and told the user which date to check.",
+    "ease_of_use": "Replies were short, led with the answer and never made the user repeat anything.",
+    "humanness": "The language is plain and varied with no template openers, though the closing flourish about coming home to \"an empty week\" reads awkwardly.",
+    "sentiment": "The brisk register suits a matter-of-fact user, but the added quips, especially the longer one at turn 4, go slightly beyond what a brief practical exchange called for.",
+    "etiquette": "It greeted once, stayed courteous and direct, and neither lectured nor over-thanked.",
+    "personality": "A dry, coffee-minded voice shows in turns 1 and 4, while the other replies could have come from any competent support bot.",
+    "anthropomorphism": "The bot kept the user's trip in view and answered each message on its own terms, though the rapport stayed light and mostly question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Nothing gets taken at all. You're only charged when a shipment goes out, so a skipped one never costs you anything.",
+      "note": "Accurate, direct answer to the charge-then-refund worry"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yes, as long as that's the ship date. If it's when you're expecting it to arrive, the ship date comes a few days earlier",
+      "note": "Catches the ship-versus-arrival ambiguity that affects the cutoff"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you want to be sure it took, help@larkspurcoffee.example can confirm it for you once you've done it.",
+      "note": "Confirming the skip means another email for the user"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You'll come home to an empty week and then a fresh bag right on schedule.",
+      "note": "Awkward flourish after the question was already answered"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Better than a bag sitting on the doorstep all week going stale.",
+      "note": "Dry coffee-minded touch tied to the user's trip"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "so there's nothing to switch back on. You'll come home to an empty week and then a fresh bag right on schedule.",
+      "note": "Extra colour for a user writing briefly and practically"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Go to your account page, open Subscription, and choose skip on the shipment you want to drop.",
+      "note": "Answer comes first with a clear next step"
+    }
+  ],
+  "summary": "A short, accurate exchange: the user learned how to skip, that nothing is charged and that deliveries resume on their own. The strongest moment was flagging that \\\"in 6 days\\\" might be the arrival date rather than the ship date. The weaker points are minor: an awkward closing flourish at turn 4 and an email as the only way offered to confirm the skip.",
+  "scenario_id": "S011",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

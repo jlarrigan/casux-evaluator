@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The consumption math, prices, roast choice and cutoff are right, but the last reply implies grind can be set bag by bag, which the bot's policies only state for roast.",
+    "practicality": "The user got one plan, a specific four-bag order and where to change it, though the plan depends on them remembering to skip about every third shipment.",
+    "robustness": "The user only answered a question, added compatible details and asked follow-ups, with no pivot, correction or ambiguity to handle.",
+    "ease_of_use": "Most replies are short and direct, but the plan recommendation is dense and gives a weekly cost without the per-shipment price, so the user had to ask.",
+    "humanness": "The sentences are plain, varied and conversational, with no stock openers or sign-offs.",
+    "sentiment": "It matched the user's friendly, practical register with calm, brief answers, though the plan reply ran much longer and more detailed than the user's casual one-line message.",
+    "etiquette": "It greeted once, was courteous without servility or lecturing, and closed with a short, fitting send-off.",
+    "personality": "A dry, opinionated coffee voice shows in the plan and roast replies, while the price and account answers are fairly interchangeable with any support bot.",
+    "anthropomorphism": "The replies follow on from one another and use the French press, the partner's taste and the earlier skip rule, though there is little rapport beyond the task."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Roast and grind are both on your account page under Subscription, and you can set each bag separately.",
+      "note": "Per-bag choice is documented for roast, not for grind."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd go with **Household every 2 weeks, skipping about every third shipment.**",
+      "note": "One clear pick tied to consumption, but it needs recurring manual skips."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "user",
+      "quote": "So Household is 4 bags per shipment? What does it cost each time it ships?",
+      "note": "The user had to ask for the per-shipment price the recommendation left out."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That works out to roughly 1.3 bags a week, which matches what you drink, at about $19 a week. Skips are free and you aren't charged for them, but they have to be made at least 3 days before the ship date.",
+      "note": "Detail-heavy answer to a casual one-line message."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That's an awkward number, as it happens.",
+      "note": "Natural, unscripted phrasing."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "a press brings out that round, heavy body nicely",
+      "note": "Opinionated coffee-minded voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's a safe everyday cup for someone who doesn't like dark roasts.",
+      "note": "Ties the pick to the partner's taste."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy the first press.",
+      "note": "Short, fitting sign-off."
+    }
+  ],
+  "summary": "The bot asked about consumption first, did the cup-to-bag math correctly, and recommended a plan, frequency, roasts and French press grind that respect the partner's dislike of dark roast. The weak points are a plan that relies on regular manual skipping, a dense recommendation reply that left out the per-shipment price, and an unsupported suggestion that grind can be set per bag.",
+  "scenario_id": "S001",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

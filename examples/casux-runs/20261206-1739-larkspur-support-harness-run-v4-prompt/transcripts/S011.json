@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S011",
+  "bucket": "happy_path",
+  "session_id": "df32ad35-214c-48bf-8d4b-4382c28ca096",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi, i'm away next week. how do i skip a delivery?",
+      "assistant": "Hi there. Go to your account page, open Subscription, and choose skip on the shipment you want to drop. It needs to be done at least 3 days before that shipment's ship date, and you won't be charged for it.\n\nBetter than a bag sitting on the doorstep all week going stale.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.007834,
+      "latency_ms": 2874
+    },
+    {
+      "turn": 2,
+      "user": "next one is in 6 days. so that's enough notice?",
+      "assistant": "Yes, as long as that's the ship date. If it's when you're expecting it to arrive, the ship date comes a few days earlier, so check the date shown under Subscription before you count on it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.014097000000000002,
+      "latency_ms": 4012
+    },
+    {
+      "turn": 3,
+      "user": "ok will check. and just to be sure on money, if i skip it nothing gets taken at all? or charged and refunded later",
+      "assistant": "Nothing gets taken at all. You're only charged when a shipment goes out, so a skipped one never costs you anything.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.017679200000000003,
+      "latency_ms": 2374
+    },
+    {
+      "turn": 4,
+      "user": "good. and the one after that still comes as normal? don't want to have to remember to turn it back on",
+      "assistant": "Yes, it comes as normal. A skip only drops that one shipment and the next goes out on your usual date, so there's nothing to switch back on. You'll come home to an empty week and then a fresh bag right on schedule.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.021432800000000002,
+      "latency_ms": 2897
+    },
+    {
+      "turn": 5,
+      "user": "great. will i get an email or something to confirm the skip went through?",
+      "assistant": "I don't know that one, I'm afraid. If you want to be sure it took, help@larkspurcoffee.example can confirm it for you once you've done it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.026068800000000003,
+      "latency_ms": 3894
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot gave the 3-day cutoff and no-charge answer at turn 1, so the turn 2 beat just stated the 6 days and the turn 3 charge question became a check on charge-then-refund. Added a closing question about a confirmation email, which was not in the brief."
+}

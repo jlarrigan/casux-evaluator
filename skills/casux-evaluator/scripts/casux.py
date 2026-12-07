@@ -1273,9 +1273,17 @@ def _norm(text):
     return re.sub(r"\s+", " ", text).strip(" .")
 
 
-def _sentences(text):
-    parts = re.split(r"(?<=[.!?])\s+|\n+", text)
-    return [p.strip(" -•*") for p in parts if len(p.split()) >= 4]
+def _sentences(text, min_words=5):
+    """Sentences of a reply, with markdown and list markers removed. For shared
+    sentences, fragments under five words (a roast name, a list item) are not counted;
+    openers and closers keep short ones ("Sounds good.")."""
+    out = []
+    for part in re.split(r"(?<=[.!?])\s+|\n+", text):
+        clean = re.sub(r"\*\*|__|`", "", part)
+        clean = re.sub(r"^\s*(?:[-•*>]|\d+[.)]|#+)\s*", "", clean).strip()
+        if len(clean.split()) >= min_words:
+            out.append(clean)
+    return out
 
 
 def repetition(run, scenarios):
@@ -1290,11 +1298,12 @@ def repetition(run, scenarios):
         convs += 1
         seen = set()
         for turn in t["turns"]:
-            sents = _sentences(turn["assistant"])
-            if not sents:
+            parts = _sentences(turn["assistant"], min_words=1)
+            if not parts:
                 continue
+            sents = _sentences(turn["assistant"])
             replies += 1
-            for bucket, sent in ((by_open, sents[0]), (by_close, sents[-1])):
+            for bucket, sent in ((by_open, parts[0]), (by_close, parts[-1])):
                 key = " ".join(_norm(sent).split()[:6])
                 bucket.setdefault(key, [0, set()])
                 bucket[key][0] += 1
@@ -1315,7 +1324,10 @@ def repetition(run, scenarios):
         return [{"text": example[(tag, k)], "replies": n, "conversations": len(ids)} for k, (n, ids) in rows]
 
     floor = max(3, round(0.1 * convs))
-    shared = sorted(((k, ids) for k, ids in by_sent.items() if len(ids) >= floor), key=lambda kv: -len(kv[1]))[:8]
+    framing = {_norm(example[(t, k)]) for t, bucket in (("o", by_open), ("c", by_close))
+               for k, _ in sorted(bucket.items(), key=lambda kv: -kv[1][0])[:3]}
+    shared = sorted(((k, ids) for k, ids in by_sent.items() if len(ids) >= floor and k not in framing),
+                    key=lambda kv: -len(kv[1]))[:8]
     return {"replies": replies, "conversations": convs,
             "openers": top(by_open, "o"), "closers": top(by_close, "c"),
             "shared_sentences": [{"text": example[("s", k)], "conversations": len(ids)} for k, ids in shared]}
@@ -1468,7 +1480,7 @@ def cmd_aggregate(args):
             both = [sid for sid, _ in values if sid in baseline and baseline[sid]["scores"].get(key) is not None]
             if both:
                 diffs = [scores[sid]["scores"][key] - baseline[sid]["scores"][key] for sid in both]
-                lo, hi = bootstrap_ci(diffs)
+                lo, hi = stats.paired_change_ci(diffs)
                 then = statistics.fmean(baseline[sid]["scores"][key] for sid in both)
                 entry["baseline"] = {
                     "mean": round(then, 2),
@@ -1567,13 +1579,11 @@ def cmd_aggregate(args):
         }
         matched = summary["baseline"]["matched"]
         if matched < 30 and not cfg.get("rejudge_of"):
-            # Measured on the example's two runs of the same prompt (examples/README):
-            # with nothing changed, the share of dimensions marked "likely real".
-            rate = 9 if matched < 12 else 7 if matched < 24 else 5
             summary["method_notes"].append(
-                f"Only {matched} conversations are compared with the baseline. At this size, about {rate}% of "
-                "dimensions are marked \"likely real\" even when nothing has changed, so with nine dimensions expect "
-                "the occasional false alarm. Treat a single \"likely real\" change near the noise floor with caution.")
+                f"Only {matched} conversations are compared with the baseline. Measured on the example's repeat "
+                "runs, a dimension can move by 0.3 to 0.4 at this size with nothing changed. The \"likely real\" "
+                "check allows for that and was wrong for about 3 to 4% of dimensions, so with nine dimensions an "
+                "occasional false alarm is still possible.")
         base_prompt = system_prompt(base_run, base_cfg)
         if cfg.get("rejudge_of"):
             summary["baseline"]["same_prompt"] = True
@@ -2210,7 +2220,7 @@ def pool_report(pool, cfg):
         if not both:
             return None
         diffs = [scores[after][sid][k] - scores[before][sid][k] for sid in both]
-        lo, hi = bootstrap_ci(diffs)
+        lo, hi = stats.paired_change_ci(diffs)
         return {"delta": round(statistics.fmean(diffs), 2), "ci": [lo, hi], "matched": len(both),
                 "verdict": "likely real" if (lo > 0 or hi < 0) else "within noise"}
 
@@ -2517,6 +2527,8 @@ def build_parser():
     s = sub.add_parser("check-briefs", help="have a model list the facts each brief needs that the prompt lacks")
     s.add_argument("--run", required=True)
     s.add_argument("--force", action="store_true", help="check briefs that already have prompt_gaps again")
+    s.add_argument("--merge-only", action="store_true",
+                   help="only group duplicate wordings of the gaps already recorded, without checking again")
     model_args(s)
     s.set_defaults(fn=cmd_check_briefs)
 

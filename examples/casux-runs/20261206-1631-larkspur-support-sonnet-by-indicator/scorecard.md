@@ -2,7 +2,7 @@
 |---|---|---|---|---|
 | Proficiency | 4.30 | +0.03 (was 4.27; within noise) | Mid-Conversation Pivot (4.16) | PASS |
 | Practicality Perception | 4.25 | +0.02 (was 4.23; within noise) | Edge Case & Ambiguity (4.13) | PASS |
-| Robustness | 4.89 | +0.16 (was 4.73; likely real) | Emotional & Social Nuance (4.78) | PASS |
+| Robustness | 4.89 | +0.16 (was 4.73; within noise) | Emotional & Social Nuance (4.78) | PASS |
 | Ease of Use | 4.49 | +0.11 (was 4.38; within noise) | Edge Case & Ambiguity (4.44) / Emotional & Social Nuance (4.44) | PASS |
 | Humanness | 4.48 | +0.07 (was 4.41; within noise) | Edge Case & Ambiguity (4.31) | PASS |
 | Sentiment | 4.21 | -0.40 (was 4.61; likely real) | Edge Case & Ambiguity (4.00) | PASS |

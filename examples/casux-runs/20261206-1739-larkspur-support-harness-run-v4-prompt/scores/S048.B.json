@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, cup counts and savings are all correct and it admits not knowing how prices are set, but it suggests without any basis that the support email can explain pricing further.",
+    "practicality": "The user got one specific change matched to their three cups a day, with the weekly saving and the Household alternative priced, and had been told where and by when to make it.",
+    "robustness": "Nothing tested it: the user added compatible details and answered the bot's question, with no reversal, correction, real ambiguity or obscuring typos.",
+    "ease_of_use": "The later replies are crisp, but the first two carry extra material before anything usable, and the cups question is put three times before the user answers.",
+    "humanness": "The language is plain and conversational, with a few self-conscious candour lines in the first two replies that sound slightly rehearsed.",
+    "sentiment": "It never gets defensive and goes quieter and drier as the user cools, though the first two replies to an irritated, blunt user run longer than that mood called for.",
+    "etiquette": "It took a confrontational opening courteously, without lecturing, grovelling or pushing the user to stay.",
+    "personality": "A dry, opinionated, customer-side voice holds throughout and shows clearly in the later turns, while the earlier replies are more ordinary support talk.",
+    "anthropomorphism": "It picks up the user's grudging liking for the coffee and their own consumption figure, though the second and third replies are closer to a plan-and-price rundown."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "At 3 a day you drink about 21 cups a week, which is roughly one bag. Duo every week sends you two, so you're paying for twice what you drink.",
+      "note": "Correct arithmetic from the user's own figure"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you'd like a proper answer on pricing, help@larkspurcoffee.example can tell you more than I can.",
+      "note": "No basis that the team can explain pricing"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Switch to Duo every 2 weeks: same coffee, about one bag a week, and $16 a week instead of $32.",
+      "note": "One concrete cheaper setup with the saving"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "What I can tell you is what's in the price: US shipping is free, and there are no fees for pausing, skipping, changing or cancelling.",
+      "note": "Material that does not answer why it costs so much"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Which one actually fits depends on how many cups you drink in a week. Tell me that and I'll pick one for you.",
+      "note": "Third time the cups question is put (turns 1, 2, 3)"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd rather say that than make something up.",
+      "note": "Self-conscious candour line"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd still take the fresher bags for six dollars, but it's your money.",
+      "note": "Relaxed, no sales pressure as the user cools"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Whether that's worth it over the supermarket is your call, and it's a fair question to ask.",
+      "note": "Respects the complaint without defending the price"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Liking it is the annoying part, I know.",
+      "note": "Dry, recognisable voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good call. Same coffee, half the bill. Enjoy it.",
+      "note": "Short, natural close that fits the conversation"
+    }
+  ],
+  "summary": "The bot handled an irritated price complaint well: it did not argue, admitted it could not explain the pricing, and landed the user on Duo every 2 weeks with correct arithmetic, halving the bill. The main weaknesses are somewhat padded first two replies and repeating the cups question until the user answered. Robustness was not tested.",
+  "scenario_id": "S048",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

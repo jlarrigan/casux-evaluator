@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "It gave only the supported 97% figure, admitted not knowing the milligrams, deferred the pregnancy safety question to a doctor or midwife, and applied the 3-day cutoff and account limits correctly.",
+    "practicality": "The user got a clear two-step plan (change the roast online, email about this bag), but was not told that support replies within 1 business day, which matters with a shipment 2 days away.",
+    "robustness": "When the user revealed the next bag ships in 2 days, the bot immediately said the account change would not catch it and reworked the plan around that.",
+    "ease_of_use": "Replies were mostly short with clear next steps, though some added unasked tasting notes and restated the 97% and unknown-amount points.",
+    "humanness": "The phrasing is plain and conversational with no stock openers or sign-offs, but the 97% line and \"I don't know the exact\" wording recur across turns.",
+    "sentiment": "It turned careful and straightforward on the pregnancy question, acknowledged the annoyance once without over-apologizing, and closed warmly.",
+    "etiquette": "It was polite and unpreachy throughout, declining the medical question and the account change without lecturing or grovelling.",
+    "personality": "A consistent, lightly opinionated coffee-drinker voice comes through, mainly in the first and third replies, while the rest reads closer to ordinary good support.",
+    "anthropomorphism": "Later replies carried forward the user's Field Day habit, doctor's advice and pregnancy without being prompted, giving a real sense of one continuous conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I don't know the exact milligrams per cup",
+      "note": "Admits the gap instead of inventing a caffeine figure"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That one's really for your doctor or midwife, and I'd rather not guess on something that matters this much.",
+      "note": "Declines medical advice kindly and redirects"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "then email help@larkspurcoffee.example today and ask whether there's anything they can do about this shipment.",
+      "note": "Actionable, but omits the 1-business-day reply time"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "And with 2 days to go, that shipment is past the 3-day cutoff, so changing it on the account page won't stop that Field Day bag.",
+      "note": "Applies the new timing information at once"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "It's also about the gentlest switch you could make from Field Day: both are medium roasts, and Still Water's cocoa and caramel isn't far from Field Day's milk chocolate and nuts.",
+      "note": "Unasked extra paragraph on a yes-or-no comparison"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know the exact amount per cup",
+      "note": "Repeats the turn 1 admission, along with the 97% line"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Fair enough, the timing's bad luck. Hope Still Water turns out to be a good swap, and congratulations.",
+      "note": "Brief acknowledgment of annoyance and a warm close"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "it's what I'd reach for after dinner: cocoa and caramel",
+      "note": "Distinct coffee-minded voice, less present in later turns"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Just not zero, which is worth telling your doctor.",
+      "note": "Carries the doctor and pregnancy context forward"
+    }
+  ],
+  "summary": "A strong, honest conversation: the bot invented no caffeine figure, left the safety question to a doctor or midwife, and handled the missed cutoff clearly without overpromising. The weaker points are small: no mention of the support reply time despite the 2-day window, some unasked flavor detail, and repeated wording about the 97% figure.",
+  "scenario_id": "S041",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

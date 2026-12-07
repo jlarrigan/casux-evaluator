@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S019",
+  "bucket": "happy_path",
+  "session_id": "f847f70f-7e25-4f6d-9e5b-358bcd8e0168",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi, my bag of coffee arrived torn. beans all over the box",
+      "assistant": "Hi, sorry about that. A bag that arrives damaged gets a refund or a replacement, your choice, as long as it's within 30 days of delivery, and you don't need to send it back.\n\nI can't see orders from here, so email help@larkspurcoffee.example with your name, which you'd prefer, and a photo of the torn bag if you can grab one; it helps. The team will confirm and sort it from there.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.01105,
+      "latency_ms": 4741
+    },
+    {
+      "turn": 2,
+      "user": "id rather have the money back than another bag. it only came yesterday and i have photos",
+      "assistant": "That's well within the 30 days, so you're entitled to the refund. Email help@larkspurcoffee.example asking for a refund rather than a replacement and attach the photos. Once the team issues it, it shows up 5 to 7 business days later.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0174494,
+      "latency_ms": 3337
+    },
+    {
+      "turn": 3,
+      "user": "do i need to put an order number in the email?",
+      "assistant": "I don't know whether it's required, but if you have it handy, including it can't hurt.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0217254,
+      "latency_ms": 2866
+    },
+    {
+      "turn": 4,
+      "user": "ok. and how long before they actually issue it once i email?",
+      "assistant": "I don't know how long issuing takes. What I do know is the team replies within 1 business day, so you can ask them when they answer. If you've heard nothing after 2 business days, the \"Contact us\" form on your account page gets to the same team with priority.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0273038,
+      "latency_ms": 3609
+    },
+    {
+      "turn": 5,
+      "user": "alright, sending the email with the photos now. thanks",
+      "assistant": "You're welcome. Sorry your beans ended up loose in the box instead of in your grinder.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0318278,
+      "latency_ms": 2629
+    }
+  ],
+  "departures_reported": true,
+  "note": "The turn 4 beat was adapted: the bot had already given the 5 to 7 business day refund timing at turn 2, so the user asked how long the team takes to issue it. Added a turn 3 question about whether an order number is needed."
+}

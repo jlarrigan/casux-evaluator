@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, per-bag math, shipping, cancellation, skipping and the 3-day cutoff all match policy, and the bot admitted it did not know about sales tax instead of guessing.",
+    "practicality": "The user got the cheapest plan and how to cancel or skip, but the tax question was left for them to email about.",
+    "robustness": "The user never pivoted, corrected the bot or sent an ambiguous or garbled message; saying they are in the US only added a compatible detail.",
+    "ease_of_use": "Replies are short and clear, but the first adds an unasked bulk-plan comparison and the second adds Canada shipping, padding the answer to a budget question.",
+    "humanness": "The phrasing is plain and varied with no repeated openers, though some tacked-on closing remarks sound a little manufactured.",
+    "sentiment": "The bot answered the lock-in worry head-on and kept things brief, but followed it with a quip that makes light of being charged for a bag after the cutoff.",
+    "etiquette": "It greeted once and stayed polite and direct throughout, with no lecturing, servility or stock sign-offs.",
+    "personality": "A consistent, dry, coffee-minded voice shows in turns 3 and 4, though turns 2 and 5 could come from any support bot.",
+    "anthropomorphism": "The exchange flows naturally and picks up the user's leftover coffee, but there is little use of earlier context, such as their evident budget concern."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know whether sales tax gets added, though.",
+      "note": "Honest about a gap instead of inventing a tax policy"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "help@larkspurcoffee.example can tell you for sure before you sign up.",
+      "note": "Concrete route, but the all-in price stays unconfirmed"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you drink a lot, Household works out cheapest per bag at $14.50 ($58 for four), against $16 on Duo and $18 on Solo.",
+      "note": "Unasked comparison added to a one-line question"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Which, admittedly, is not the worst way to be stuck with something.",
+      "note": "Quip about being stuck, to a user wary of lock-in"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Finishing the bag you've got before a fresh one lands is the right instinct anyway.",
+      "note": "Tacked-on remark that adds little"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Finishing the bag you've got before a fresh one lands is the right instinct anyway.",
+      "note": "Coffee-minded voice, present in some turns only"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You're not locked in. You can cancel any time from your account page with no fee.",
+      "note": "Direct, respectful reassurance"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yes, same 3 days before the ship date.",
+      "note": "Crisp answer to a short follow-up"
+    }
+  ],
+  "summary": "An accurate, brisk exchange: the bot named Solo every 4 weeks at $18 with free US shipping, confirmed there is no lock-in, and was honest that it did not know about sales tax. The minor flaws are unasked extras (bulk pricing, Canada shipping) and a couple of tacked-on quips. Robustness was not tested.",
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

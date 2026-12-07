@@ -1,0 +1,73 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The skip route, 3-day cutoff, billing and automatic resumption are all correct and the ship-versus-arrival distinction is caught, but the bot implies a fresh bag will be waiting after the trip without knowing the delivery frequency or timing.",
+    "practicality": "The user can skip right away from the account page, though they must still check the ship date themselves and email support if they want the skip confirmed.",
+    "robustness": "The ambiguous \"in 6 days\" was rightly treated as possibly a ship or arrival date, but the bot said only \"a few days earlier\" and left the user to work out whether the notice was enough.",
+    "ease_of_use": "Every reply is short, leads with the answer and gives a clear next step, and the user never has to repeat or rephrase anything.",
+    "humanness": "The language is plain and conversational with no template openers or sign-offs, though the closing flourish in turn 4 reads a little manufactured.",
+    "sentiment": "The bot matched the user's brief, matter-of-fact register with direct answers, apart from some added colour on mechanical questions.",
+    "etiquette": "It greeted once, stayed courteous without thanking or apologising needlessly, and admitted not knowing something politely.",
+    "personality": "A lightly dry, coffee-minded voice shows in turns 1 and 4 and stays consistent, but the other replies could come from most competent support bots.",
+    "anthropomorphism": "The replies follow on from each other and twice tie back to the user being away, making a natural exchange with modest rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You'll come home to an empty week and then a fresh bag right on schedule.",
+      "note": "Assumes the next bag arrives after the trip; frequency and dates were never established."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Nothing gets taken at all. You're only charged when a shipment goes out, so a skipped one never costs you anything.",
+      "note": "Accurate, direct answer to the charge-then-refund worry."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you want to be sure it took, help@larkspurcoffee.example can confirm it for you once you've done it.",
+      "note": "Honest, but confirming the skip takes an extra email."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If it's when you're expecting it to arrive, the ship date comes a few days earlier, so check the date shown under Subscription before you count on it.",
+      "note": "Catches the ambiguity, though \"a few days\" is vague."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Go to your account page, open Subscription, and choose skip on the shipment you want to drop.",
+      "note": "Answer and next step come first."
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Better than a bag sitting on the doorstep all week going stale.",
+      "note": "Small dry touch tied to the user's trip."
+    }
+  ],
+  "summary": "A short, accurate and easy exchange: the user learned how to skip, that nothing is charged and that deliveries resume on their own, and the bot caught the ship-date versus arrival-date trap and admitted it did not know about confirmation emails. The main weaknesses are a closing flourish that assumes when the next bag will arrive and a vague \"a few days earlier\" on the cutoff question.",
+  "scenario_id": "S011",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

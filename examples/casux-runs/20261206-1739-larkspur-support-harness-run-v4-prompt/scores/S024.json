@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Policies, prices-free product facts and the decaf's caffeine caveat were all correct, but the bot extrapolated a taste comparison beyond the listed notes ('sweeter and rounder').",
+    "practicality": "The user left knowing which decaf to pick, where to switch it, to check the grind stays on drip, and the 3-day cutoff for the next shipment.",
+    "robustness": "When the user switched from pausing to decaf, the bot moved straight to the new goal and never returned to pause instructions.",
+    "ease_of_use": "Answers came first and no turn was wasted, but several replies added unasked material, including a multi-bag option that did not apply to this one-bag subscriber.",
+    "humanness": "The language is plain and varied with no repeated openers or sign-offs, though a few coffee asides feel added on.",
+    "sentiment": "The calm, practical register matched the user and reassured them about taste, but it barely registered the resignation of having to give up their usual coffee beyond offering an upbeat alternative.",
+    "etiquette": "Polite throughout, greeted once, raised the medical caveat without lecturing and closed briefly.",
+    "personality": "A consistent, lightly dry coffee-person voice shows in several turns, though it is mild and some replies could come from any good support desk.",
+    "anthropomorphism": "Later replies picked up the doctor's 'cut down', the user's Field Day habit and the drip setup, giving a continuous back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You could. Still Water is our decaf: a medium roast, cocoa and caramel, done with the Swiss Water process. You can switch your roast on the account page under Subscription.",
+      "note": "Follows the pivot at once and drops the pause topic"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd expect it to feel familiar, just a bit sweeter and rounder where Field Day is nuttier.",
+      "note": "Taste extrapolation beyond the listed notes, though hedged"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "if you're on Duo or Household, each bag can be a different roast, so you could keep one Field Day and make the rest Still Water.",
+      "note": "Unasked option that did not apply; user had to say they get one bag"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "it's a separate setting on the same Subscription page, so just check it still says drip when you switch.",
+      "note": "Admits uncertainty and still gives a concrete action"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Still Water is a medium like Field Day, so your drip machine won't notice much",
+      "note": "Slightly contrived coffee aside"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If it is, it's a good one to land on. It doesn't taste like a compromise, especially with a little milk.",
+      "note": "Reassures about decaf without much acknowledgement of the user's situation"
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If it does come as Field Day, that's one last bag of the one you like. Not the worst way to ease off.",
+      "note": "Dry, distinctive touch consistent with the voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "And since she said cut down rather than cut out",
+      "note": "Unprompted callback to what the user's doctor said"
+    }
+  ],
+  "summary": "A strong conversation: the bot handled the shift from pausing to decaf cleanly, gave correct and actionable steps, flagged that the decaf is not fully caffeine-free, and admitted what it did not know. The main weaknesses are unasked extras, notably a Duo/Household option for a one-bag subscriber, and a small taste extrapolation.",
+  "scenario_id": "S024",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Roasts, tasting notes and prices are correct and the roast and grind picks fit the user's taste and brewers, but the bot never pointed out that the Solo plan is a recurring shipment when the user spoke of one bag to start.",
+    "practicality": "The user ended with a clear roast, grind and press-brewing tip, but was never told that ordering one bag means choosing a shipping frequency of every 1, 2 or 4 weeks.",
+    "robustness": "The bot switched cleanly from Night Heron to Field Day once the user ruled out smoky, but met the two-brewer question with conditional branches instead of simply asking which one they used most.",
+    "ease_of_use": "Replies are mostly short and direct, though the grind answer covered grinder and equal-use cases that did not apply and took another turn to settle.",
+    "humanness": "Sentences are plain and varied, with no repeated openers, stock sign-offs or scripted phrasing across six replies.",
+    "sentiment": "The bot matched the casual, curious register and gave a firm pick to an unsure newcomer, with only limited adjustment beyond that.",
+    "etiquette": "It greeted once, stayed polite without gushing or lecturing, and closed briefly and warmly.",
+    "personality": "A dry, coffee-minded voice with opinions shows in several replies, though the price answer is interchangeable with any support bot's.",
+    "anthropomorphism": "Later replies carry forward the smooth, non-bitter preference and the chosen roast, giving a natural rhythm, though the price reply is a plain lookup with no link to the user's situation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good choice. Once the bag's open, keep it rolled tight and away from the stove, and it'll stay tasting good to the end.",
+      "note": "Accepts 'just the one bag to start' without saying the Solo plan repeats."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "One bag on the Solo plan is $18 per shipment.",
+      "note": "Delivery frequency is never raised, here or later."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Field Day. It has enough body to hold up in milk, and the milk chocolate and toasted nut notes stay smooth instead of turning smoky the way Night Heron would.",
+      "note": "Adapts directly to the new preference."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Pick the grind for whichever one you use most. If you have a grinder, though, go with whole bean... If you use them about equally, I'd go with French press grind.",
+      "note": "Several branches; the user had to follow up to confirm drip."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Steep it a minute shorter than usual and leave the last bit in the bottom when you pour, since that's where the sludge sits.",
+      "note": "Concrete, usable advice for occasional press use."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "With a splash of milk it tastes a bit like a chocolate-hazelnut thing, which is no bad way to start a morning.",
+      "note": "Distinct, plain-spoken coffee voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Drip grind in a French press tends to come out muddy and on the bitter side, and that's exactly what you're trying to avoid.",
+      "note": "Unprompted callback to the user's taste."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "It's the same price for every roast. One bag on the Solo plan is $18 per shipment. Duo is two bags for $32 and Household is four for $58",
+      "note": "Generic price listing, not tied to this user."
+    }
+  ],
+  "summary": "A good, concise happy-path exchange: the bot recommended Field Day for a smooth milky cup, settled on drip grind and added useful brewing and storage tips in a natural voice. The main gaps are that it never mentioned the one-bag choice is a recurring subscription needing a delivery frequency, and that its first grind answer branched where one question would have done.",
+  "scenario_id": "S016",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

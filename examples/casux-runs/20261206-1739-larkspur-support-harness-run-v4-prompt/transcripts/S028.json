@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S028",
+  "bucket": "pivot",
+  "session_id": "02096a61-4e85-48a4-b01e-78f8d0cc535f",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "coffee's been tasting weak. kind of watery",
+      "assistant": "Hi. Watery usually means the water isn't picking up enough from the grounds, either because there's too little coffee for the amount of water or because the grind is too coarse for your brewer.\n\nHow are you brewing it, and which grind are you getting from us?",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.017981999999999998,
+      "latency_ms": 7957
+    },
+    {
+      "turn": 2,
+      "user": "french press. its the morning lark one",
+      "assistant": "That pairing is probably most of it. A light roast like Morning Lark tends to come out thin in a French press, where its citrus and honey are bright but there isn't much weight behind them. I'd try a little more coffee and a slightly longer steep, and make sure your bags are set to French press grind, since anything finer or coarser will work against you.\n\nIf you'd rather have a heavier cup without fussing, I'd switch to Field Day. Its milk chocolate and toasted nut flavours sit nicely in a press. You can change the roast on your account page under Subscription.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0334202,
+      "latency_ms": 6535
+    },
+    {
+      "turn": 3,
+      "user": "nah forget it. i just want to cancel. how do i do that",
+      "assistant": "You can cancel on your account page under Subscription. There's no fee. If your next ship date is less than 3 days away, that shipment will still go out.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.040642,
+      "latency_ms": 2902
+    },
+    {
+      "turn": 4,
+      "user": "when is my next shipment then",
+      "assistant": "I can't see accounts, so I don't know your date. Check your account page, or email help@larkspurcoffee.example and the team can tell you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0474712,
+      "latency_ms": 3927
+    },
+    {
+      "turn": 5,
+      "user": "hm. i think mine's been coming as drip grind actually. if i changed that or got the field day one, does it cost anything?",
+      "assistant": "No, neither costs anything. Your price depends on your plan, not the roast or grind, and changes are free.\n\nI'd switch the grind first. A drip grind isn't made for a press, so you may find Morning Lark tastes like a different coffee once it's ground right. If it still seems thin after that, switch to Field Day.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.056655,
+      "latency_ms": 4849
+    },
+    {
+      "turn": 6,
+      "user": "ok ill try the grind before cancelling. is that on the same subscription page?",
+      "assistant": "Yes, grind is under Subscription on your account page too. If you set it for the next bag, you'll get a fair test before you decide about cancelling.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0612316,
+      "latency_ms": 2131
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a turn-4 question about the next shipment date, which the brief did not have. The drip-grind fact came out at turn 5, after the bot had mentioned checking the French press grind setting."
+}

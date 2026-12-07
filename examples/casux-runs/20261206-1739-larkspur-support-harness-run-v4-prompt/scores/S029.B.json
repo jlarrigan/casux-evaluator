@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, delivery times, the Canada fee and the unknowns are all stated correctly, but the first-bag advice tells a subscriber to \"order\" a bag and the third-shipment cost is worded confusingly.",
+    "practicality": "The user gets the account-page route, a timing workaround and the monthly cost, though the move-date, currency and duties questions still need an email that the bot offered to draft but had not yet written.",
+    "robustness": "When the destination turned out to be Vancouver, the bot switched to Canadian fees and delivery times at once, but added an unneeded Washington branch and gave muddled first-shipment timing.",
+    "ease_of_use": "No turn was wasted and the answers come first, but several replies carry extras such as the Washington case, an unasked plan alternative and a restated \"I don't know\".",
+    "humanness": "The language is plain and varied with no repeated openers or sign-offs, apart from a redundant restatement in the last reply and a slightly awkward cost sentence.",
+    "sentiment": "The calm, dry register suits a busy, organised user, though replies run somewhat longer than their brisk messages call for.",
+    "etiquette": "The bot greets once, is courteous without grovelling or stock closings, and accepts the user's plan choice without pushing.",
+    "personality": "A steady, dry, coffee-minded voice with small touches about mornings, doorsteps and freshness is recognisable, though lightly drawn in places.",
+    "anthropomorphism": "The bot carries the move through the conversation and gathers the earlier unanswered question at the end, though the Vancouver reply does not tie back to the five-week timeline."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "order it with enough lead time to arrive after you do, not before",
+      "note": "A subscriber does not order bags, so the timing advice is muddled"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Some months have a third, so those cost $27 more.",
+      "note": "Can read as $27 on top of the $18, when $27 is the total shipping"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Change the address after the last bag you want at the old place has shipped and at least 3 days before the next ship date.",
+      "note": "Usable workaround when scheduling is unknown"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "we ship to Canada; it just adds $9 per shipment, and delivery takes 5 to 8 business days after shipping instead of 2 to 5",
+      "note": "Adapts to the new destination and updates the earlier delivery window"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you mean Vancouver, Washington, nothing changes at all.",
+      "note": "Extra branch the user did not need"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't know either of those. I can't tell you whether the price is charged in US dollars, or whether duties or taxes get added",
+      "note": "Says the same thing twice"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "skipping it might be better than leaving it on a doorstep you no longer own",
+      "note": "Dry, particular voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Since you've got three questions for the team now, counting the one about setting the address to switch on your move date",
+      "note": "Remembers the earlier open question unprompted"
+    }
+  ],
+  "summary": "A good, accurate conversation: the bot handled the move to Vancouver cleanly, gave the $9 per shipment and about $18 a month figures, and was honest about what it did not know, collecting the three open questions into one offered email. The weaknesses are minor: muddled first-shipment advice, a confusing line about three-shipment months, and some extra material for a busy user.",
+  "scenario_id": "S029",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

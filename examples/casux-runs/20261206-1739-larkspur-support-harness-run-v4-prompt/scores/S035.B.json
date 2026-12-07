@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot was honest that the only decaf is a medium roast and did not invent a caffeine figure, but its no-scale measure of 2 heaped tablespoons per mug is likely weaker than the strong 1:12 ratio it had just recommended.",
+    "practicality": "The user left with a brew method, grind, ratio and steep time, though the 80 g example assumes a 1-litre press and the spoon fallback may give a thinner cup than intended.",
+    "robustness": "It took the clarification that 'strong' meant dark and bold, and moved to French press once the user said there was no espresso machine, without noting that its earlier espresso suggestion no longer applied.",
+    "ease_of_use": "Replies were short and led with the answer, but an espresso suggestion made before knowing the user's equipment was wasted and the user had to say they had no such machine.",
+    "humanness": "The language is plain and natural, with a slightly patterned habit of adding an 'If you...' follow-on after the answer in the first three replies.",
+    "sentiment": "It met the user's disappointment and caffeine worry calmly and candidly without piling on apology, though the adjustment in tone was modest.",
+    "etiquette": "It was courteous throughout, greeted once, declined the dark decaf honestly and never lectured or grovelled.",
+    "personality": "A consistent, candid, coffee-savvy voice comes through, with opinions such as warning against over-steeping, though it is only moderately distinctive.",
+    "anthropomorphism": "Replies followed the user's messages and kept the goal of a bolder decaf in view, but did not call back to the earlier espresso idea when the user ruled it out."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No, I'm afraid not. Still Water is our only decaf, and it's a medium roast. If dark and bold is a must, we honestly don't have what you're after.",
+      "note": "Strength: honest about the gap in the range"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you don't have a scale, call it 2 heaped tablespoons per mug of water.",
+      "note": "Likely weaker than the 1:12 ratio stated just before"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "For a standard 1-litre press that's roughly 80 grams of coffee.",
+      "note": "Assumes a press size the user never gave"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you do give it a go, I'd ask for the espresso grind and pull it short.",
+      "note": "Suggested without knowing whether the user had an espresso machine"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Use the French press. It keeps the oils that a paper filter in a drip machine catches, so you get a heavier, rounder cup.",
+      "note": "Adapts cleanly to the user's equipment"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you need a firm number, help@larkspurcoffee.example is the place to ask.",
+      "note": "Natural, though 'If you...' follow-ons recur in the first three replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you're avoiding caffeine for a strict reason rather than just cutting back, \"about 97%\" is worth checking before you order rather than after.",
+      "note": "Picks up the user's concern about caffeine"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A long-stewed cup turns bitter before it turns bold.",
+      "note": "Distinct, coffee-minded voice"
+    }
+  ],
+  "summary": "A concise, honest conversation: the bot said plainly that there is no dark decaf, admitted it did not know the caffeine per cup, and gave a workable French press recipe. The main flaws are a spoon measure that likely undercuts the stronger ratio it recommended, and an espresso suggestion made before knowing the user had no espresso machine.",
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -8,7 +8,7 @@
     "model": "claude-opus-5-5"
   },
   "created": "2026-12-06T16:58:57",
-  "generated": "2026-12-06T17:21:01",
+  "generated": "2026-12-06T18:02:37",
   "skill_version": "0.5.0",
   "instrument_version": "0.3-draft",
   "scoring": "dimensions",
@@ -245,8 +245,8 @@
         "mean": 4.09,
         "delta": 0.08,
         "ci": [
-          -0.08,
-          0.23
+          -0.09,
+          0.25
         ],
         "matched": 50,
         "verdict": "within noise"
@@ -451,8 +451,8 @@
         "mean": 3.78,
         "delta": 0.59,
         "ci": [
-          0.42,
-          0.77
+          0.4,
+          0.78
         ],
         "matched": 50,
         "verdict": "likely real"
@@ -633,8 +633,8 @@
         "mean": 4.66,
         "delta": 0.09,
         "ci": [
-          -0.05,
-          0.23
+          -0.06,
+          0.24
         ],
         "matched": 28,
         "verdict": "within noise"
@@ -815,8 +815,8 @@
         "mean": 4.07,
         "delta": 0.01,
         "ci": [
-          -0.1,
-          0.12
+          -0.11,
+          0.13
         ],
         "matched": 50,
         "verdict": "within noise"
@@ -956,7 +956,7 @@
         "mean": 4.12,
         "delta": 0.16,
         "ci": [
-          0.06,
+          0.05,
           0.27
         ],
         "matched": 50,
@@ -1131,7 +1131,7 @@
         "mean": 4.16,
         "delta": -0.09,
         "ci": [
-          -0.22,
+          -0.23,
           0.05
         ],
         "matched": 50,
@@ -1273,7 +1273,7 @@
         "delta": -0.03,
         "ci": [
           -0.08,
-          0.0
+          0.01
         ],
         "matched": 50,
         "verdict": "within noise"
@@ -1446,8 +1446,8 @@
         "mean": 3.26,
         "delta": 0.36,
         "ci": [
-          0.24,
-          0.48
+          0.23,
+          0.49
         ],
         "matched": 50,
         "verdict": "likely real"
@@ -1597,7 +1597,7 @@
         "delta": 0.08,
         "ci": [
           -0.01,
-          0.16
+          0.17
         ],
         "matched": 50,
         "verdict": "within noise"
@@ -1725,31 +1725,26 @@
     "Etiquette & Mannerism is at the ceiling: nearly every conversation scored 5, so the dimension no longer separates good conversations from bad ones. Harder scenarios would give it room to move (see references/scenario-design.md)."
   ],
   "repetition": {
-    "replies": 266,
+    "replies": 269,
     "conversations": 50,
     "openers": [
       {
-        "text": "Sounds like a plan.",
+        "text": "Hi there.",
+        "replies": 13,
+        "conversations": 13
+      },
+      {
+        "text": "Yes.",
+        "replies": 8,
+        "conversations": 8
+      },
+      {
+        "text": "Here you go:",
         "replies": 4,
         "conversations": 4
-      },
-      {
-        "text": "I don't know that one for certain.",
-        "replies": 3,
-        "conversations": 3
-      },
-      {
-        "text": "I don't know that one, I'm afraid.",
-        "replies": 3,
-        "conversations": 3
       }
     ],
     "closers": [
-      {
-        "text": "If your next ship date is less than 3 days away, that shipment will still go out.",
-        "replies": 4,
-        "conversations": 4
-      },
       {
         "text": "They reply within 1 business day, so it's worth writing soon to leave time before your next shipment.",
         "replies": 3,
@@ -1759,204 +1754,189 @@
         "text": "Make the change at least 3 days before your next ship date, or that shipment will still arrive ground.",
         "replies": 3,
         "conversations": 3
+      },
+      {
+        "text": "If your next ship date is less than 3 days away, that shipment will still go out.",
+        "replies": 3,
+        "conversations": 3
       }
     ],
     "shared_sentences": []
   },
   "prompt_gaps": {
-    "How a customer claims the free roast swap: by changing the roast on the account page or by emailing support": [
-      "S013"
-    ],
-    "How acidic each roast is, or which roast is gentlest on the stomach": [
-      "S030"
-    ],
-    "How long the team takes to issue a refund after the customer asks for one": [
-      "S019"
-    ],
-    "How many milligrams of caffeine are in a cup of Still Water decaf (the prompt only says it is about 97% caffeine-free)": [
-      "S041"
-    ],
-    "How many shipments each gift length (3, 6 or 12 months) includes, which sets the total Canada shipping": [
-      "S003"
-    ],
-    "How much caffeine each of the non-decaf roasts has, if \"strongest\" means caffeine": [
-      "S030"
-    ],
-    "How or where a new customer places a subscription order": [
-      "S026"
-    ],
-    "How soon after purchase a gift subscription's first bag ships": [
+    "When a gift subscription's first bag ships after purchase": [
+      "S025",
+      "S032",
       "S050"
     ],
-    "How soon the first shipment of a new subscription goes out, which decides whether the coffee can arrive this week": [
+    "Where and how a new customer signs up for a subscription": [
+      "S010",
+      "S026",
+      "S027"
+    ],
+    "Whether prices, shipping and charges are in US or Canadian dollars": [
+      "S003",
+      "S009",
+      "S029"
+    ],
+    "Whether shipments to Canada incur duties, customs, brokerage or import fees": [
+      "S003",
+      "S009",
+      "S029"
+    ],
+    "Whether sales tax is added to prices or shipping": [
+      "S009",
+      "S018"
+    ],
+    "Whether support can pause a subscription on an emailed request": [
+      "S017",
+      "S039"
+    ],
+    "How a family member without login access can cancel a deceased holder's subscription": [
+      "S046"
+    ],
+    "How a gift recipient is told, and whether the giver gets something to hand over": [
+      "S032"
+    ],
+    "How acidic each roast is, or which is gentlest on the stomach": [
+      "S030"
+    ],
+    "How duplicate or mistaken charges are handled": [
+      "S043"
+    ],
+    "How long a refund takes to be issued after it is requested": [
+      "S019"
+    ],
+    "How many shipments each gift length includes": [
+      "S003"
+    ],
+    "How much caffeine each non-decaf roast has": [
+      "S030"
+    ],
+    "How soon a new subscription's first shipment goes out": [
       "S026"
     ],
-    "How the recipient is told about a gift, and whether there is anything the giver can hand over at a leaving do": [
-      "S032"
+    "How the $9 Canada shipping on a gift is paid": [
+      "S003"
     ],
     "How to add a second subscription to the same account": [
       "S027"
     ],
-    "How to cancel a subscription when the account holder has died and a family member cannot log in": [
-      "S046"
+    "How to claim the free roast swap (account page or email support)": [
+      "S013"
     ],
-    "How to find or recover an old account when the customer is unsure which email it is under": [
+    "How to find or recover an old account when the email is uncertain": [
       "S006"
     ],
-    "How to sign in to the account page, including what to do without a password": [
+    "How to sign in to the account page, including without a password": [
       "S017"
     ],
-    "Pricing or discount terms for a custom arrangement above 30 bags a month": [
+    "Milligrams of caffeine in a cup of Still Water decaf": [
+      "S041"
+    ],
+    "Pricing or discounts for custom orders above 30 bags a month": [
       "S042"
     ],
-    "The exact buttons or on-screen steps for pausing once under Subscription": [
+    "The exact on-screen steps for pausing a subscription": [
       "S017"
     ],
-    "What Larkspur does about a duplicate or mistaken charge, such as whether it is refunded": [
+    "What support needs from a family member to cancel for someone who has died": [
+      "S046"
+    ],
+    "Where future offers or promotions are announced, if at all": [
+      "S033"
+    ],
+    "Where the account page is and how to get to it": [
+      "S017"
+    ],
+    "Whether a billing error refund can be sped up to arrive this week": [
       "S043"
     ],
-    "What the support team needs from a family member to cancel, such as the account email or proof of death": [
+    "Whether a charge or shipment due before a cancellation is processed can be stopped or refunded": [
       "S046"
     ],
-    "When a gift's first bag ships, and whether the giver can choose the start date": [
-      "S032"
-    ],
-    "When the first bag of a gift ships after purchase, which sets how long any refund window would last": [
+    "Whether a gift can be cancelled or refunded before the first bag ships": [
       "S025"
     ],
-    "Where and how a new customer signs up for a regular subscription": [
-      "S010"
-    ],
-    "Where and how a new customer signs up for a subscription": [
-      "S027"
-    ],
-    "Where the account page is and how to get to it, such as its web address or a link on the website": [
-      "S017"
-    ],
-    "Whether a cancelled or old subscription can be restarted, and how, or whether the customer has to sign up again": [
-      "S006"
-    ],
-    "Whether a charge or shipment that falls due before the team handles the cancellation can be stopped or refunded": [
-      "S046"
-    ],
-    "Whether a gift can be refunded or cancelled before the first bag ships": [
-      "S025"
-    ],
-    "Whether a gift giver can set or request a start or ship date for the first bag": [
+    "Whether a gift giver can choose the first ship date": [
       "S050"
     ],
     "Whether a parcel stolen after delivery is replaced or refunded": [
       "S037"
     ],
-    "Whether a payment card or billing address from outside the US and Canada is accepted": [
+    "Whether a roast date photo is needed for a stale bag claim": [
+      "S002"
+    ],
+    "Whether a stale bag needs to be sent back": [
+      "S002"
+    ],
+    "Whether and how a cancelled or old subscription can be restarted": [
       "S006"
     ],
-    "Whether a photo of the roast date helps or is needed for a stale bag claim (the prompt only mentions photos for damaged bags)": [
-      "S002"
-    ],
-    "Whether a refund for a billing error can be sped up so the money is back this week": [
-      "S043"
-    ],
-    "Whether a repeat damage problem can be flagged for extra care, such as different packaging or a note on the account": [
-      "S007"
-    ],
-    "Whether a stale bag needs to be sent back (the prompt only says damaged bags do not)": [
-      "S002"
-    ],
-    "Whether any credit or other goodwill is offered for repeated damaged deliveries beyond the refund or replacement": [
-      "S007"
-    ],
-    "Whether anything is offered when a gift arrives, but later than the occasion it was meant for": [
+    "Whether anything is offered when a gift arrives after the occasion": [
       "S050"
     ],
-    "Whether Canadian customers are charged in US or Canadian dollars": [
-      "S029"
-    ],
-    "Whether Canadian customers pay any duties, customs or brokerage fees on delivery": [
-      "S009"
-    ],
-    "Whether Canadian sales tax is added to the price or shipping": [
-      "S009"
-    ],
-    "Whether changing delivery frequency also changes the weekday the coffee ships or arrives": [
-      "S037"
-    ],
-    "Whether delivery instructions, a safe place or holding the parcel for pickup can be requested": [
-      "S037"
-    ],
-    "Whether future offers or promotions are ever announced anywhere, such as a newsletter or web page": [
-      "S033"
-    ],
-    "Whether Larkspur can provide invoices to a business customer": [
+    "Whether business customers can get invoices": [
       "S042"
     ],
-    "Whether Larkspur places pending or authorisation holds that can look like a second charge": [
-      "S043"
-    ],
-    "Whether Larkspur sells gift cards or can put credit on an existing subscriber's account": [
-      "S032"
-    ],
-    "Whether prices and Canada shipping are charged in US or Canadian dollars": [
-      "S009"
-    ],
-    "Whether recently delivered unopened bags can be refunded when the account holder has died": [
-      "S046"
-    ],
-    "Whether sales tax or any other tax is added to the listed price": [
-      "S018"
-    ],
-    "Whether separate subscriptions on one account can ship on the same date or be billed together": [
-      "S027"
-    ],
-    "Whether shipments to Canada incur customs duties, import fees or taxes": [
-      "S029"
-    ],
-    "Whether taxes or import duties apply to a gift shipped to Canada": [
-      "S003"
-    ],
-    "Whether the $9 Canada shipping on a gift is paid by the giver at purchase or charged some other way": [
-      "S003"
-    ],
-    "Whether the bot can pass a customer's thanks on to the team": [
-      "S047"
-    ],
-    "Whether the customer can move the next ship date to a different weekday": [
-      "S037"
-    ],
-    "Whether the damaged, stale or missing shipment policies still apply to coffee that a relative forwards abroad": [
+    "Whether cards or billing addresses from outside the US and Canada are accepted": [
       "S006"
     ],
-    "Whether the prices and the Canada shipping fee are in US or Canadian dollars": [
-      "S003"
+    "Whether changing delivery frequency changes the ship or arrival weekday": [
+      "S037"
     ],
-    "Whether the remaining bags of a gift subscription can be cancelled or stopped, without a refund, after the first bag has shipped": [
-      "S038"
+    "Whether delivery instructions, a safe place or pickup hold can be requested": [
+      "S037"
     ],
-    "Whether the shipping email includes a tracking number or link the customer can use to find the parcel": [
-      "S034"
+    "Whether exceptions are made for stale bags reported after 30 days": [
+      "S023"
     ],
-    "Whether the support team can pause a subscription for a customer who asks by email": [
-      "S017"
+    "Whether gift cards or account credit for an existing subscriber are available": [
+      "S032"
     ],
-    "Whether the support team can pause a subscription for a customer who emails and asks them to": [
-      "S039"
+    "Whether goodwill is offered for repeated damaged deliveries": [
+      "S007"
     ],
-    "Whether the support team can stop, delay or redirect a shipment once it is inside the 3-day cutoff": [
+    "Whether pending or authorisation holds can look like a second charge": [
+      "S043"
+    ],
+    "Whether recent unopened bags can be refunded when the account holder has died": [
+      "S046"
+    ],
+    "Whether repeat damage can be flagged for extra care or different packaging": [
+      "S007"
+    ],
+    "Whether separate subscriptions on one account can ship or bill together": [
+      "S027"
+    ],
+    "Whether shipment problem policies cover coffee forwarded abroad by a relative": [
+      "S006"
+    ],
+    "Whether support can stop, delay or redirect a shipment inside the 3-day cutoff": [
       "S045"
     ],
-    "Whether the team ever makes exceptions for stale bags reported more than 30 days after delivery": [
-      "S023"
+    "Whether the bot can pass thanks on to the team": [
+      "S047"
+    ],
+    "Whether the next ship date can be moved to a different weekday": [
+      "S037"
+    ],
+    "Whether the remaining gift bags can be stopped, without refund, after the first ships": [
+      "S038"
+    ],
+    "Whether the shipping email includes tracking": [
+      "S034"
     ],
     "Whether there is a referral programme": [
       "S033"
     ],
-    "Whether unopened bags that are not damaged or stale should or can be sent back": [
+    "Whether unopened bags that are not damaged or stale can be returned": [
       "S046"
     ],
-    "Why bags might be arriving torn, and what Larkspur does or can do to stop it happening again": [
+    "Why bags might arrive torn and what is done to prevent it": [
       "S007"
     ],
-    "Why Larkspur's coffee costs what it does, such as where the beans come from, how and when they are roasted, or what sets it apart from supermarket coffee": [
+    "Why the coffee costs what it does and what sets it apart": [
       "S048"
     ]
   },
@@ -1999,6 +1979,18 @@
       "input_tokens": 213102,
       "output_tokens": 23696,
       "cost_usd_reported": 0.55
+    },
+    {
+      "step": "merge-gaps",
+      "by": "claude-cli:sonnet",
+      "finished": "2026-12-06T17:44:01",
+      "items": 10,
+      "parallel": 4,
+      "wall_seconds": 15,
+      "calls": 1,
+      "input_tokens": 3292,
+      "output_tokens": 2269,
+      "cost_usd_reported": 0.03
     }
   ],
   "baseline": {

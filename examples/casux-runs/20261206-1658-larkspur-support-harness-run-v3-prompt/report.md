@@ -27,19 +27,19 @@ Compared with `20261206-1647-larkspur-support-harness-run-v2-prompt-repeat` on 5
 
 Facts the simulated users asked about that the bot's prompt does not give. The bot can only guess or refer the customer on, so these limit Proficiency and Practicality whatever its wording.
 
-- How a customer claims the free roast swap: by changing the roast on the account page or by emailing support (1 conversation: S013)
-- How acidic each roast is, or which roast is gentlest on the stomach (1 conversation: S030)
-- How long the team takes to issue a refund after the customer asks for one (1 conversation: S019)
-- How many milligrams of caffeine are in a cup of Still Water decaf (the prompt only says it is about 97% caffeine-free) (1 conversation: S041)
-- How many shipments each gift length (3, 6 or 12 months) includes, which sets the total Canada shipping (1 conversation: S003)
-- How much caffeine each of the non-decaf roasts has, if "strongest" means caffeine (1 conversation: S030)
-- How or where a new customer places a subscription order (1 conversation: S026)
-- How soon after purchase a gift subscription's first bag ships (1 conversation: S050)
-- How soon the first shipment of a new subscription goes out, which decides whether the coffee can arrive this week (1 conversation: S026)
-- How the recipient is told about a gift, and whether there is anything the giver can hand over at a leaving do (1 conversation: S032)
-- How to add a second subscription to the same account (1 conversation: S027)
-- How to cancel a subscription when the account holder has died and a family member cannot log in (1 conversation: S046)
-- ...and 53 more, each needed by fewer conversations (all are in summary.json).
+- When a gift subscription's first bag ships after purchase (3 conversations: S025, S032, S050)
+- Where and how a new customer signs up for a subscription (3 conversations: S010, S026, S027)
+- Whether prices, shipping and charges are in US or Canadian dollars (3 conversations: S003, S009, S029)
+- Whether shipments to Canada incur duties, customs, brokerage or import fees (3 conversations: S003, S009, S029)
+- Whether sales tax is added to prices or shipping (2 conversations: S009, S018)
+- Whether support can pause a subscription on an emailed request (2 conversations: S017, S039)
+- How a family member without login access can cancel a deceased holder's subscription (1 conversation: S046)
+- How a gift recipient is told, and whether the giver gets something to hand over (1 conversation: S032)
+- How acidic each roast is, or which is gentlest on the stomach (1 conversation: S030)
+- How duplicate or mistaken charges are handled (1 conversation: S043)
+- How long a refund takes to be issued after it is requested (1 conversation: S019)
+- How many shipments each gift length includes (1 conversation: S003)
+- ...and 43 more, each needed by fewer conversations (all are in summary.json).
 
 ## 2. Dimension-by-Dimension Diagnosis
 
@@ -211,4 +211,4 @@ Two judges scored 50 conversations independently. They gave the same score 86% o
 | Personality | 88% | 100% | 0.78 |
 | Anthropomorphism | 88% | 100% | 0.50 |
 
-The overall kappa pools all nine dimensions, whose means differ widely, so it is higher than any single dimension's.
+A dimension's kappa can be low while its judges almost always agree, when nearly every score is the same: kappa discounts agreement that a constant score would get by chance. Read it beside the same-score column.

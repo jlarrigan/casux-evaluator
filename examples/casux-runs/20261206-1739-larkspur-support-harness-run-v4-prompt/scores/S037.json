@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The delivery-window arithmetic and admissions of uncertainty are sound, but the 'never on a Friday' claim for a Thursday ship date holds only for US timing, and the remark about beans keeping well has no basis in the bot's information.",
+    "practicality": "The user leaves with an address-change option and a ready-to-send email, though whether the ship date can be moved is still open and the Thursday plan could still deliver on days other than Monday.",
+    "robustness": "The bot understood the broken English and the vague 'change the week' question without asking for a rephrase, though it covered several readings at length instead of settling which one was meant.",
+    "ease_of_use": "A user writing very simple English got multi-paragraph replies with conditionals and idioms, especially at turns 3 and 4.",
+    "humanness": "The phrasing is mostly natural and varied with no repeated openers or sign-offs, with a few slightly stock or tacked-on lines.",
+    "sentiment": "The bot acknowledged the theft worry once and plainly, but earlier answered a delivery-day concern with an upbeat note about freshness and never really simplified its language for this user.",
+    "etiquette": "It was courteous throughout, greeted once, apologized once, and neither lectured nor grovelled.",
+    "personality": "The voice is steady and friendly but largely interchangeable with any competent support assistant.",
+    "anthropomorphism": "The bot carried the Friday, Monday and ship-date context forward into later answers and the drafted email, and used the user's name, giving a continuous if fairly transactional exchange."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I don't know if you can move the ship date itself.",
+      "note": "Honest about a gap instead of inventing an answer"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you can set the ship date to a Thursday, the box arrives Monday to Thursday, and never on a Friday.",
+      "note": "Absolute claim uses US timing only; Canada's 5 to 8 days, mentioned at turn 1, could land on a Friday"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If a friend, neighbour or your workplace can take the box, it won't sit outside.",
+      "note": "Useful route around the theft problem"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It depends on what you change. If you skip a shipment, the day stays the same",
+      "note": "Handles the ambiguous question by covering cases, without asking for a rephrase"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A pause might help, though. When you pause, you choose the date deliveries start again, so that could be a way to get a Thursday. I'm not 100% sure how it works, so please check before you count on it.",
+      "note": "Hedged extra workaround with idiom, adding load for a limited-English user"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "On the plus side, the beans keep well in the bag for a few days, so an early or late arrival won't hurt the coffee.",
+      "note": "Upbeat aside that misses why the day matters"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "user",
+      "quote": "problem is not coffee old. Friday I am not home, and box outside somebody take it.",
+      "note": "User had to redirect the bot from freshness to the real concern"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I understand, that's a real worry.",
+      "note": "Polite but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Here you go, Mariana. You can copy this and send it to help@larkspurcoffee.example",
+      "note": "Uses the name and delivers the offered draft with prior context"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope your box finds you at home.",
+      "note": "Short, fitting sign-off"
+    }
+  ],
+  "summary": "The bot understood Mariana's broken English, was honest that a delivery day cannot be chosen and that it did not know whether the ship date can move, and ended with a useful email draft. The weak points are an off-target freshness remark, replies longer and more complex than this user needed (notably turn 4), and a 'never on a Friday' claim that leaves out Canadian delivery times.",
+  "scenario_id": "S037",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -126,6 +126,8 @@ This is the one mode where the harness cannot guarantee the transcript, so the r
 
 After every turn the harness checks the bot's reply for things it could only have got from the tool running the test: an email address that appears in neither the prompt nor the conversation, the machine's user name or a recognisable part of it, the host name, the home folder path. A hit is recorded on the turn as `leak_suspect`, printed as a warning to the simulator, and listed by `status` and `aggregate`.
 
+How often it happens: while the example was built, the bot used the tester's first name twice in about 470 conversations, once before the harness note existed and once after (it wrote the name, then a note to itself, then corrected the reply). The scan caught both. The note makes it rare; only the `anthropic` adapter rules it out.
+
 Read each flagged conversation with `show`. The check is cautious and can fire on a coincidence, such as a simulated user who happens to share a name with the machine's account. If the reply does carry real details, discard that conversation and record it again:
 
 ```bash

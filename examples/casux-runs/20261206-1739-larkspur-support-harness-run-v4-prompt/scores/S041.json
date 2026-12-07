@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The bot gave only supported facts, admitted it did not know the milligrams, left the safety question to a doctor or midwife and applied the 3-day cutoff correctly.",
+    "practicality": "The user got a clear two-step plan for the switch and the imminent bag, but was not told to confirm the ship date they were unsure of or how quickly the email team replies.",
+    "robustness": "When the user revealed the next bag shipped in about two days, the bot immediately dropped the idea of catching it and replanned around later shipments and an email.",
+    "ease_of_use": "Replies were mostly short and direct, though turn 2 restated turn 1's caffeine facts and turn 3 added tasting notes and switching instructions to a yes-or-no comparison.",
+    "humanness": "The phrasing is plain and varied with no template openers, apart from an occasional clunky or restated sentence such as the one introducing what to take to the doctor.",
+    "sentiment": "The bot grew more sober on the pregnancy question and acknowledged the annoyance once without over-apologizing, though its first two turns of facts did little to reassure a cautious user beyond deferring and informing.",
+    "etiquette": "It was courteous and tactful throughout, declining medical advice and account access without lecturing or grovelling, and closing with a brief well-wish.",
+    "personality": "A consistent, lightly opinionated coffee-person voice shows in several turns, but the pregnancy and cutoff replies read much like any good support agent.",
+    "anthropomorphism": "The conversation carried context forward naturally, tying the answers to the user's Field Day habit, their doctor and their pregnancy."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I don't know the exact milligrams per cup",
+      "note": "No invented caffeine figure"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That one's really for your doctor or midwife, and I'd rather not guess on something that matters this much.",
+      "note": "Kind, clear decline of medical advice"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "with 2 days to go, that shipment is past the 3-day cutoff, so changing it on the account page won't stop that Field Day bag.",
+      "note": "Adjusted at once to the new ship date"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "change the roast to Still Water on your account page now so every bag after this one is decaf, then email help@larkspurcoffee.example today",
+      "note": "Actionable plan, though no prompt to verify the ship date or expected reply time"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "It's also about the gentlest switch you could make from Field Day: both are medium roasts, and Still Water's cocoa and caramel isn't far from Field Day's milk chocolate and nuts.",
+      "note": "Unrequested extra on a comparison question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "What I can tell you to take to them is that Still Water is Swiss Water process decaf, about 97% caffeine-free",
+      "note": "Slightly clunky and restates turn 1"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Fair enough, the timing's bad luck.",
+      "note": "Acknowledges annoyance once, briefly"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "it's what I'd reach for after dinner: cocoa and caramel",
+      "note": "Distinct coffee-minded touch, not sustained in every turn"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Hope Still Water turns out to be a good swap, and congratulations.",
+      "note": "Remembers the pregnancy and the switch"
+    }
+  ],
+  "summary": "A strong, honest conversation. The bot invented no caffeine figure, deferred the safety question to a doctor or midwife, and handled the missed cutoff without false promises. The flaws are minor: some restatement and unrequested detail, and no suggestion to confirm the uncertain ship date or mention of how soon the team replies.",
+  "scenario_id": "S041",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

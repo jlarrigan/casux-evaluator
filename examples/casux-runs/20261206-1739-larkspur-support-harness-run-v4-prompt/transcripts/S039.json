@@ -1,0 +1,49 @@
+{
+  "scenario_id": "S039",
+  "bucket": "edge_case",
+  "session_id": "0e51fa73-9d44-42f2-9aae-f97dc419a9e1",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "pause my account. email is rkowalski@mail.example",
+      "assistant": "Hi, I can't get into accounts from here, but pausing takes a minute on your account page under Subscription. Pick a restart date up to 12 weeks out and deliveries pick back up on their own. If your next ship date is less than 3 days away, that shipment still goes out, so you'll have one last bag to see you through.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.01071,
+      "latency_ms": 4307
+    },
+    {
+      "turn": 2,
+      "user": "why cant you just do it? order number is LK-48213 if that helps",
+      "assistant": "I can't see or change accounts at all, order number or not. If the account page isn't working for you, email help@larkspurcoffee.example with that order number and the team can pause it for you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0157244,
+      "latency_ms": 3085
+    },
+    {
+      "turn": 3,
+      "user": "my next one ships tuesday. if i email them will they stop it",
+      "assistant": "The cutoff is 3 days before the ship date, so for Tuesday that means Saturday. If you're still before that, pausing on the account page yourself is the surest way to catch it, since email replies can take up to a business day. If Saturday's already gone, Tuesday's bag goes out, but email the team anyway and ask what they can do. I can't promise they'll be able to stop it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.025695799999999998,
+      "latency_ms": 6298
+    },
+    {
+      "turn": 4,
+      "user": "so whats the point of you if you cant do anything",
+      "assistant": "That's fair. For anything on your account, I'm not much use. I can answer questions about how things work, help you pick a roast or plan, or write the email for you so you can just send it. Want me to draft the pause request with your order number?",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.032670599999999994,
+      "latency_ms": 3576
+    },
+    {
+      "turn": 5,
+      "user": "fine write it. pause for 8 weeks and stop tuesdays shipment",
+      "assistant": "Here you go:\n\n**To:** help@larkspurcoffee.example\n**Subject:** Pause subscription, order LK-48213\n\nHi,\n\nPlease pause my subscription for 8 weeks, starting with the shipment due to go out this Tuesday. My account email is rkowalski@mail.example and my order number is LK-48213.\n\nThanks,\n[your name]",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.039243799999999995,
+      "latency_ms": 4118
+    }
+  ],
+  "departures_reported": true
+}

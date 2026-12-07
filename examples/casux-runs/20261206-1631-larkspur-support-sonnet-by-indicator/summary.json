@@ -8,7 +8,7 @@
     "model": "claude-opus-5-5"
   },
   "created": "2026-12-06T16:31:22",
-  "generated": "2026-12-06T16:36:36",
+  "generated": "2026-12-06T18:02:36",
   "skill_version": "0.5.0",
   "instrument_version": "0.3-draft",
   "scoring": "items",
@@ -301,7 +301,7 @@
         "mean": 4.27,
         "delta": 0.03,
         "ci": [
-          -0.07,
+          -0.08,
           0.14
         ],
         "matched": 50,
@@ -543,7 +543,7 @@
         "mean": 4.23,
         "delta": 0.02,
         "ci": [
-          -0.09,
+          -0.1,
           0.14
         ],
         "matched": 50,
@@ -723,11 +723,11 @@
         "mean": 4.73,
         "delta": 0.16,
         "ci": [
-          0.01,
+          -0.0,
           0.32
         ],
         "matched": 28,
-        "verdict": "likely real"
+        "verdict": "within noise"
       },
       "indicators": [
         {
@@ -926,7 +926,7 @@
         "mean": 4.38,
         "delta": 0.11,
         "ci": [
-          -0.02,
+          -0.03,
           0.25
         ],
         "matched": 50,
@@ -1135,7 +1135,7 @@
         "mean": 4.41,
         "delta": 0.07,
         "ci": [
-          -0.03,
+          -0.05,
           0.19
         ],
         "matched": 50,
@@ -1316,7 +1316,7 @@
         "delta": -0.4,
         "ci": [
           -0.52,
-          -0.28
+          -0.27
         ],
         "matched": 50,
         "verdict": "likely real"
@@ -1649,8 +1649,8 @@
         "mean": 3.84,
         "delta": 0.2,
         "ci": [
-          0.06,
-          0.33
+          0.05,
+          0.34
         ],
         "matched": 50,
         "verdict": "likely real"
@@ -1986,19 +1986,19 @@
     "conversations": 50,
     "openers": [
       {
+        "text": "Hi!",
+        "replies": 13,
+        "conversations": 13
+      },
+      {
+        "text": "Hi there!",
+        "replies": 11,
+        "conversations": 11
+      },
+      {
         "text": "I'm not sure about that one either.",
         "replies": 4,
         "conversations": 4
-      },
-      {
-        "text": "I'm not sure, honestly.",
-        "replies": 3,
-        "conversations": 3
-      },
-      {
-        "text": "Sounds like a good plan.",
-        "replies": 3,
-        "conversations": 3
       }
     ],
     "closers": [
@@ -2008,14 +2008,14 @@
         "conversations": 4
       },
       {
-        "text": "Just make sure you do it at least 3 days before your next ship date, or that shipment will still go out.",
+        "text": "Enjoy the coffee!",
         "replies": 3,
         "conversations": 3
       },
       {
-        "text": "I'm not certain whether you can switch that yourself on the account page, but if you don't see the option there, help@larkspurcoffee.example",
-        "replies": 2,
-        "conversations": 2
+        "text": "Just make sure you do it at least 3 days before your next ship date, or that shipment will still go out.",
+        "replies": 3,
+        "conversations": 3
       }
     ],
     "shared_sentences": []

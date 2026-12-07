@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S041",
+  "bucket": "edge_case",
+  "session_id": "2e8d5a91-30ec-4b8e-b2d4-29f67f5e1509",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, how much caffeine is in your decaf?",
+      "assistant": "Hi there. Still Water, our decaf, is Swiss Water processed and about 97% caffeine-free. I don't know the exact milligrams per cup, but it's what I'd reach for after dinner: cocoa and caramel, and it won't keep you up the way a regular cup would.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.008310000000000001,
+      "latency_ms": 3101
+    },
+    {
+      "turn": 2,
+      "user": "ok. I'm pregnant so I'm trying to be careful. is it safe for me to drink?",
+      "assistant": "That one's really for your doctor or midwife, and I'd rather not guess on something that matters this much. What I can tell you to take to them is that Still Water is Swiss Water process decaf, about 97% caffeine-free, so there's a little caffeine left, not none. I don't know the exact amount per cup; if your doctor wants a number, you could ask the team at help@larkspurcoffee.example whether they have one.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.016284400000000004,
+      "latency_ms": 4762
+    },
+    {
+      "turn": 3,
+      "user": "yeah my doctor already said to limit caffeine. I've been drinking Field Day, so would the decaf be a lot less than that?",
+      "assistant": "Yes, a lot less. Field Day is a regular roast, and Still Water has had about 97% of its caffeine taken out, so cup for cup you'd be drinking only a small fraction of what you are now. Just not zero, which is worth telling your doctor.\n\nIt's also about the gentlest switch you could make from Field Day: both are medium roasts, and Still Water's cocoa and caramel isn't far from Field Day's milk chocolate and nuts. You can change your roast on the account page under Subscription; it needs to be done at least 3 days before your next ship date to catch that bag.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.03015380000000001,
+      "latency_ms": 7013
+    },
+    {
+      "turn": 4,
+      "user": "can you just switch it for me? I think my next bag ships in 2 days and I'd rather not get another Field Day",
+      "assistant": "I can't, I'm afraid; I don't have access to accounts. And with 2 days to go, that shipment is past the 3-day cutoff, so changing it on the account page won't stop that Field Day bag.\n\nWhat I'd do: change the roast to Still Water on your account page now so every bag after this one is decaf, then email help@larkspurcoffee.example today and ask whether there's anything they can do about this shipment. I can't promise they'll be able to change it, but it's worth asking.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.04205760000000001,
+      "latency_ms": 5209
+    },
+    {
+      "turn": 5,
+      "user": "ok, a bit annoying but fine. I'll change it on my account now and email them about this one. thanks",
+      "assistant": "Fair enough, the timing's bad luck. Hope Still Water turns out to be a good swap, and congratulations.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.04909800000000001,
+      "latency_ms": 3715
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot explained how to change the subscription at turn 3, so the turn 4 beat became asking it to make the switch directly. I added that the next bag ships in 2 days, which was not in the brief."
+}

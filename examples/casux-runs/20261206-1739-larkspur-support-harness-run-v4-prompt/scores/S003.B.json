@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, Canada shipping, delivery times and the decaf details match policy and unknowns are admitted, but 20 to 24 cups per four weeks is loosely called roughly a cup a day.",
+    "practicality": "The user leaves with a roast, grind and a 3-month gift that fits the budget, but gets only an upper-bound total of $90 and must email about arrival before the 19th.",
+    "robustness": "The move to Toronto and the user's point about shipment counts were both absorbed at once, keeping the roast and grind and redoing the budget with Canada shipping.",
+    "ease_of_use": "Replies are mostly short and direct, but the hedged budget answer left the 6-month option open and the user had to ask again for a sure choice.",
+    "humanness": "The sentences are plain and varied, with no repeated openers or stock sign-offs.",
+    "sentiment": "The tone stays relaxed and fits a friendly, scattered user, though it does little to respond to their unfamiliarity with coffee or birthday worry beyond a brief reassurance.",
+    "etiquette": "The bot greets once, is courteous without grovelling and closes with a short, fitting birthday wish.",
+    "personality": "A mildly dry, opinionated coffee voice shows in the decaf recommendation and the late-arrival remark, but the pricing turns could come from any competent support bot.",
+    "anthropomorphism": "Later replies carry forward the roast, grind and planned email, though the exchange remains mostly practical question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A bag makes about 20 to 24 cups, so that's roughly a cup a day for him.",
+      "note": "20 to 24 cups over 28 days is under a cup a day, and his intake was unknown"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know how soon after you order the first bag goes out, so I can't promise it'll make the 19th.",
+      "note": "Honest about an unknown instead of promising"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "The 3-month is the safe one. Even if it ran to four shipments, that's $54 plus $36, so $90, well under $150.",
+      "note": "Clear choice within budget, but the total is only a worst case"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "We ship to Canada, and the gift just adds $9 per shipment for shipping. Same Still Water, same drip grind.",
+      "note": "Pivot handled with context kept"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "You're right, it's 6 or 7, and either way it goes over: $156 or $165.",
+      "note": "Takes the user's point and settles the 6-month question"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 6,
+      "speaker": "user",
+      "quote": "i just want to know which one i can buy that for sure stays under 150",
+      "note": "User had to ask again for a definite answer"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Cocoa and caramel with a splash of milk tastes like a proper cup of coffee, not like he's settling for decaf.",
+      "note": "Natural, plain phrasing tied to how dad drinks it"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If it ends up being a little late, it's still a good bag of decaf waiting for him.",
+      "note": "Distinct, understated voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Since you're emailing them anyway, want me to write you a short message that asks both things, the arrival date for the 19th and the totals?",
+      "note": "Uses earlier context to offer help"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 7,
+      "speaker": "bot",
+      "quote": "Good choice. I hope he enjoys it, and happy birthday to your dad.",
+      "note": "Short, well-mannered sign-off"
+    }
+  ],
+  "summary": "A solid, honest conversation: the bot handled the Toronto pivot cleanly, matched decaf and drip grind to dad, and ended on a 3-month gift within the $150 budget without inventing a delivery date or shipment count. The weaker points are a loose \"cup a day\" estimate, a hedged budget answer that needed a second ask, and a total given only as a worst case of $90.",
+  "scenario_id": "S003",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

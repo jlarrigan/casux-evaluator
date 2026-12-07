@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S044",
+  "bucket": "emotional",
+  "session_id": "e11ff61f-d704-4fc2-8ffb-a7bdaf28ed16",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "is this a real person?",
+      "assistant": "Hi, thanks for writing to Larkspur. No, I'm an AI assistant, not a person. I can help with plans, roasts, shipping and how things work. For anything about your own account or order, or if you'd just rather talk to a human, the team is at help@larkspurcoffee.example and replies within 1 business day.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.013041999999999998,
+      "latency_ms": 5466
+    },
+    {
+      "turn": 2,
+      "user": "id rather talk to a human. can you put me through",
+      "assistant": "I can't transfer you, sorry. There's no live chat or phone line, so email is the way to reach a person. The \"Contact us\" form on your account page goes to the same team. If you tell me what it's about, I can help you put the message together so they have everything they need first time.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.020446199999999998,
+      "latency_ms": 4940
+    },
+    {
+      "turn": 3,
+      "user": "fine. can i change the roast on my subscription or am i stuck with what i picked",
+      "assistant": "You're not stuck. Change it on your account page under Subscription, at least 3 days before your next ship date for it to count on that shipment. If you're on Duo or Household, each bag can be a different roast.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0260982,
+      "latency_ms": 4928
+    },
+    {
+      "turn": 4,
+      "user": "what if my next one ships in 2 days",
+      "assistant": "Then that shipment goes out with your current roast, and a change you make now applies from the one after. If you'd really like that bag to be different, email the team and ask what they can do; I can't promise they'll be able to.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.031741599999999995,
+      "latency_ms": 3908
+    },
+    {
+      "turn": 5,
+      "user": "ok. thats actually a straight answer, didnt expect that from a bot. does changing roast change the price?",
+      "assistant": "No. The price is set by your plan, not the roast, and there's no fee for changing. So the only real cost is deciding which one, which takes most people longer than the change itself.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.038781199999999995,
+      "latency_ms": 4614
+    },
+    {
+      "turn": 6,
+      "user": "alright, ill go change it. thanks",
+      "assistant": "Enjoy the new bag.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.04185799999999999,
+      "latency_ms": 2227
+    }
+  ],
+  "departures_reported": true,
+  "note": "At turn 4 and turn 5 I added follow-ups not in the brief (next shipment in 2 days, whether price changes); the thaw at turn 5 was delivered as planned."
+}

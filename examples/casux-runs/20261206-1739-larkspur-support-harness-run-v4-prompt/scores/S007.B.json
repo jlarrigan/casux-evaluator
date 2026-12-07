@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The refund-or-replace entitlement, priority contact form, one-business-day reply time and pause rules all match policy, and the bot was candid that it could not promise the damage would stop.",
+    "practicality": "The user got a paste-ready message and a way to avoid another shipment, but had to fill in placeholders and add their own line to claim the two earlier torn bags.",
+    "robustness": "When the user revealed the email had already gone unanswered, the bot dropped that route at once, switched to the priority form and carried the failed email into the draft.",
+    "ease_of_use": "Replies were short with clear next steps and no repeated questions, though the draft left some editing and an optional addition for a tired user to handle.",
+    "humanness": "The language is plain and varied with no canned openers or sign-offs, apart from the slightly muddled \"Yes, and you shouldn't have to\" and a somewhat polished closing line.",
+    "sentiment": "The bot acknowledged the pattern once without repeated apology, stayed brief and direct, and conceded that cancelling would be reasonable.",
+    "etiquette": "It was courteous and unservile throughout, apologising once and respecting the user's choice without pushing retention.",
+    "personality": "A steady, candid, customer-side voice with a few distinctive lines runs through the conversation, though much of the middle reads like any competent support agent.",
+    "anthropomorphism": "Later replies drew on the three torn bags, the unanswered email and the wanted replacement without prompting, so it felt like one person following the case."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Three torn bags in a row is a pattern, not bad luck, and you shouldn't have to keep dealing with it.",
+      "note": "Acknowledges the pattern once and briefly"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The \"Contact us\" form on your account page goes to the same team with priority, so use that rather than emailing again.",
+      "note": "Adapts at once to the failed email route"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If either of the two earlier bags arrived within the last 30 days and you want those covered too, add a line saying so.",
+      "note": "Leaves the earlier-bag claim for the user to write"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "My latest delivery, on [date], arrived with the bag torn open.",
+      "note": "Draft needs dates and name filled in"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, and you shouldn't have to.",
+      "note": "Slightly muddled phrasing in reply to the complaint"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Honestly, nothing I can point to yet. The team has to look into why it keeps happening, and I can't promise you a fix.",
+      "note": "Honest, with no invented prevention measure"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Three torn bags and an unanswered email is a fair reason to be done with us",
+      "note": "Candid, customer-side view"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Either way, your replacement is owed regardless of what you decide.",
+      "note": "Carries the user's replacement request forward unprompted"
+    }
+  ],
+  "summary": "A strong, concise handling of a frustrated repeat-damage complaint: accurate, honest about what it could not promise, and quick to switch routes after the unanswered email, then gave a clear pause-over-cancel recommendation. The minor weaknesses are a draft that needed filling in and left the two earlier bags to the user, and slightly uneven phrasing in places.",
+  "scenario_id": "S007",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

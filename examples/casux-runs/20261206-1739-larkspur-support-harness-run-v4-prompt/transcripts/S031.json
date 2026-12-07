@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S031",
+  "bucket": "pivot",
+  "session_id": "b434d24d-dc24-40bc-a585-375e47f56854",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "how do i skip my next shipment?",
+      "assistant": "Hi there. Go to your account page, open Subscription, and choose to skip the next shipment. Do it at least 3 days before the ship date to catch that one; there's no fee, and you won't be charged for the skipped bag. Your schedule stays the same after that, just with one fewer bag on the counter.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.007742000000000001,
+      "latency_ms": 2999
+    },
+    {
+      "turn": 2,
+      "user": "ok. ive got bags piling up here so that helps",
+      "assistant": "If it keeps happening, it might be worth stretching your delivery frequency instead of skipping each time. Tell me roughly how many cups you drink a week and I'll work out what fits. Meanwhile, I'd open the oldest bag first and keep the rest sealed until you get to them.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.014707200000000002,
+      "latency_ms": 4400
+    },
+    {
+      "turn": 3,
+      "user": "yeah otherwise im skipping every other one forever. maybe 7 cups a week? im on solo every 2 weeks, can i just get it less often",
+      "assistant": "Yes. Change your delivery frequency to every 4 weeks on the account page under Subscription. At 7 cups a week, a bag lasts you about 3 weeks, so every 2 weeks is why they're piling up.\n\nEvery 4 weeks will leave you a few days to a week short each month, but the bags you've already got will cover that gap for a good while. It's also the better side to err on, since a bag that sits around too long gets flat.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.028355200000000004,
+      "latency_ms": 7053
+    },
+    {
+      "turn": 4,
+      "user": "next one ships in 4 days. will the change catch that or do i need to skip it too",
+      "assistant": "You're still inside the window at 4 days, so make the change today. What I don't know is whether changing the frequency moves a ship date that's already set. If you don't want that bag, skip it as well; that one's certain, and with your pile, it's no loss.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.041091800000000005,
+      "latency_ms": 6131
+    },
+    {
+      "turn": 5,
+      "user": "ok ill do both today. so when would the next bag actually show up after that?",
+      "assistant": "I don't know exactly how the next ship date gets worked out once you've skipped and changed the frequency, so check the date your account page gives you after you've done both, or ask help@larkspurcoffee.example. Once it ships, it arrives 2 to 5 business days later in the US, or 5 to 8 in Canada.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.05062320000000001,
+      "latency_ms": 5016
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot suggested changing frequency at turn 2, so the turn 3 pivot was adapted into agreeing and asking for it. Added a fact not in the brief: about 7 cups a week, in answer to the bot's question."
+}

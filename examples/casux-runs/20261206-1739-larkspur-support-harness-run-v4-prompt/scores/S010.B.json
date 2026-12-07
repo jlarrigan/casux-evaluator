@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The stated facts and skip arithmetic are correct, but the first recommendation knowingly left a daily drinker about a week without coffee each cycle and was only improved after the user objected.",
+    "practicality": "The user ends with a usable setup (Solo, Still Water, drip, every 2 weeks) and a clear way to adjust, but gets no estimate of how long a bag lasts with a 16 oz mug.",
+    "robustness": "It handled both the objection to the gap and the late 16 oz detail by changing its advice and saying so, though it dropped the estimate altogether rather than giving a rough range with its assumption stated.",
+    "ease_of_use": "The opening answer lists every plan and billing terms to a casual one-person drinker, and settling the frequency took three rounds, including a skip-every-third-shipment workaround to manage by calendar.",
+    "humanness": "The phrasing is plain and varied with no repeated openers, with a few slightly polished flourishes such as the line about a figure on a page.",
+    "sentiment": "It matched the relaxed, friendly register and closed briefly, though several replies run much longer and denser than the user's short messages.",
+    "etiquette": "It greeted once, was courteous without grovelling or lecturing, and signed off naturally.",
+    "personality": "A consistent, mildly dry coffee-person voice with opinions runs through the chat, though it is faint in the more mechanical middle turns.",
+    "anthropomorphism": "Replies build on what the user said, including a closing callback to the big evening mug, though the middle turns read mostly as scheduling Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "so I'd go Solo every 4 weeks. That leaves you roughly a week without coffee at the end of each cycle.",
+      "note": "Recommends a schedule it knows will run short for a nightly drinker"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Household**: four bags, $58",
+      "note": "Full plan catalog shown to a one-person, decaf-only enquiry"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "set Solo to every 2 weeks and skip every third shipment. That works out to two bags every six weeks, 40 to 48 cups against your 42 or so",
+      "note": "Workaround asks the user to track recurring manual skips"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know what cup size that figure assumes, so I can't honestly tell you how many of your 16 oz mugs it comes to.",
+      "note": "The direct question about bag life gets no estimate"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That changes things, and I may have steered you wrong with the skip plan.",
+      "note": "Openly withdraws earlier advice after new information"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If it runs out early, move to every week; if there's coffee left when the next one lands, start skipping.",
+      "note": "Clear, actionable rule for adjusting"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "It's the one I'd hand someone who swears decaf can't taste like anything.",
+      "note": "Distinct opinionated coffee voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Still Water in a big evening mug is about as nice as decaf gets. Enjoy the first bag.",
+      "note": "Natural callback to the user's mug and routine, short sign-off"
+    }
+  ],
+  "summary": "The bot correctly named Still Water, drip grind and Solo in a friendly, consistent voice, and the user left with a workable plan. The main weaknesses were a first frequency recommendation that left a week's gap, a catalog-heavy opening, and no estimate of bag life once the user mentioned a 16 oz mug.",
+  "scenario_id": "S010",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

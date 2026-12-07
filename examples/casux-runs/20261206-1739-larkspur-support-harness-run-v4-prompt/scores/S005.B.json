@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It worked out that the user meant the grind, picked espresso as the closest listed option for a moka pot, and stated the account-page route and 3-day cutoff correctly.",
+    "practicality": "The user got a single grind choice, where to change it, what happens to the upcoming shipment, a fallback for whole beans and a usable brewing tip.",
+    "robustness": "It read through the typos and the vague opening 'it', but took the turn 4 question to be about the whole-bean shipment rather than the espresso grind, though it flagged the assumption and recovered at once.",
+    "ease_of_use": "For a distracted phone user, turn 3 was a dense branching paragraph that restated the cutoff, and the turn 4 misreading cost an extra message.",
+    "humanness": "The language is mostly plain and varied, with a slightly stiff, conditional construction in the replies at turns 3 and 4.",
+    "sentiment": "It matched the neutral, rushed register with mostly short answers, but added an unasked storage aside at turn 1 and a long reply at turn 3.",
+    "etiquette": "It was polite throughout, with one brief greeting and sympathy, no lecturing and no stock closings.",
+    "personality": "A consistent, practical coffee-drinker voice shows in the storage and moka tips, though the policy replies at turns 3 and 4 are fairly generic.",
+    "anthropomorphism": "It carried the moka pot, whole beans and pending shipment across turns, but repeated its earlier brewing and cutoff advice as if it had not already been said."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd go espresso. A moka wants it fairly fine, and that's the closest of the three.",
+      "note": "One clear pick, honest that it is the closest listed option"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Yes, you can switch to ground coffee on your account page under Subscription: drip, espresso or French press.",
+      "note": "Reads through typos and gives where to make the change"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you mean the bag that's already on its way as whole beans: not in the moka as they are, they'll need grinding first.",
+      "note": "Misread 'it', though the assumption was stated openly"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If that shipment is still 3 or more days from its ship date, switching the grind there will catch it. If it's already shipped or closer than that, it'll come as whole beans",
+      "note": "Cutoff from turn 1 restated with both branches to a hurried user"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "no the espreso one in my moka pot",
+      "note": "User had to spend a turn correcting the reading"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Just fill the basket level and don't press it down, or it'll choke and taste bitter.",
+      "note": "Specific, plain coffee-drinker voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Fill the basket level, don't tamp, and take it off the heat once it starts to sputter so it doesn't go bitter.",
+      "note": "Largely repeats the turn 2 advice"
+    }
+  ],
+  "summary": "The bot handled a typo-heavy, vague conversation well: it identified the grind question, recommended espresso for the moka pot and explained how to change it before the cutoff. The main weaknesses were a long, repetitive turn 3 and a misread of 'it' at turn 4 that cost the user one more message.",
+  "scenario_id": "S005",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

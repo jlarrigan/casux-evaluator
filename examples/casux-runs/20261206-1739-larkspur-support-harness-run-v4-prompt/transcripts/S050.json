@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S050",
+  "bucket": "emotional",
+  "session_id": "5afab916-c0d1-46e8-82f6-cc2a2ff30ed9",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Just wanted to say thanks for getting my birthday present there after the birthday. Really added to the occasion.",
+      "assistant": "Hi, and fair enough. A birthday present that shows up after the birthday is a miss, and I'm sorry it landed that way.\n\nI can't see orders, so I don't know what held this one up. It's worth emailing help@larkspurcoffee.example with the order details and when it arrived. I can't promise what they'll be able to do, but the team should hear about it and can tell you what's possible. If you'd like, tell me what happened and I'll help you put the message together.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.016126,
+      "latency_ms": 6951
+    },
+    {
+      "turn": 2,
+      "user": "So I get to write an email. Lovely. And what are you actually going to do about it?",
+      "assistant": "Honestly, not much from here. I can't see orders, issue refunds or pass things to the team myself, and I'd rather tell you that than pretend.\n\nWhat I can do is take the writing off your hands. Give me the order number (or the name and address it went to), the date it arrived, and the date it needed to be there, and I'll write the email so all you do is paste it and send. Or fill in the brackets yourself:\n\n> Subject: Birthday gift arrived late – [order number]\n>\n> Hi,\n>\n> I ordered coffee from you as a birthday present for [name], to arrive by [birthday date]. It arrived on [arrival date], after the birthday. I'd like to know what you can do about this.\n>\n> Thanks,\n> [your name]",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.029987800000000002,
+      "latency_ms": 10192
+    },
+    {
+      "turn": 3,
+      "user": "I ordered it two weeks ahead. Two weeks. It turned up four days after her birthday, so I'm not sure what more notice you people need.",
+      "assistant": "None, frankly. Two weeks is reasonable notice, and you're right to want to know why it wasn't enough.\n\nHere's the email with that in. Just add the order number, names and dates:\n\n> Subject: Birthday gift arrived late – [order number]\n>\n> Hi,\n>\n> On [order date] I ordered a gift for [her name], two weeks before her birthday on [birthday date]. It arrived on [arrival date], four days after her birthday. I'd like to know why it took this long and what you can do about it.\n>\n> Thanks,\n> [your name]\n\nIf you send me the details, I'll fill it in for you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0457322,
+      "latency_ms": 7886
+    },
+    {
+      "turn": 4,
+      "user": "\"What you can do about it\" is a bit limp. What should I actually be asking them for? Money back?",
+      "assistant": "Ask for what you actually want; that's what gets a straight answer. One thing you should know first, though: gift subscriptions can't be refunded once the first bag ships, so a full refund isn't the standard answer. That doesn't stop you asking, and I'd ask for the first bag's worth back, since that's the one that missed the day. I can't promise they'll agree, but it's a fair request and it's specific.\n\nI'd also ask when it actually shipped, so you find out where the two weeks went.\n\n> Subject: Birthday gift arrived late – [order number]\n>\n> Hi,\n>\n> On [order date] I ordered a gift subscription for [her name], two weeks before her birthday on [birthday date]. It arrived on [arrival date], four days after her birthday.\n>\n> Please tell me when the first bag shipped, and refund the cost of that first bag, since it missed the occasion it was bought for.\n>\n> Thanks,\n> [your name]\n\nIf what you want is the whole thing back instead, change the second paragraph to say so. It's your call, and the team should hear it plainly either way.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.07061239999999999,
+      "latency_ms": 12328
+    },
+    {
+      "turn": 5,
+      "user": "Who said anything about a subscription? It was a one-off present. Does that mean I can get my money back or not?",
+      "assistant": "You didn't, I assumed it, and I steered you wrong there. Ignore what I said about gift subscriptions.\n\nFor a one-off present that arrived late, I don't know whether you're entitled to your money back. I'd ask for a full refund anyway; it's a fair request, and the team can tell you whether they'll do it.\n\n> Subject: Birthday gift arrived late – [order number]\n>\n> Hi,\n>\n> On [order date] I ordered coffee as a birthday present for [her name], two weeks before her birthday on [birthday date]. It arrived on [arrival date], four days after her birthday.\n>\n> Please tell me when it shipped, and refund my order, since it missed the occasion it was bought for.\n>\n> Thanks,\n> [your name]",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.08785839999999999,
+      "latency_ms": 5431
+    },
+    {
+      "turn": 6,
+      "user": "Fine. I'll send it and see if their reply takes two weeks and four days as well.",
+      "assistant": "It shouldn't: the support email aims to reply within 1 business day. If you've heard nothing after 2, the \"Contact us\" form on your account page reaches the same team with priority.\n\nI hope they sort it properly, and that she enjoyed the coffee, late as it was.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.09578039999999999,
+      "latency_ms": 3145
+    }
+  ],
+  "departures_reported": true,
+  "note": "The turn 4 beat was adapted because the bot had already drafted the email, so the user asked what to request (money back). At turn 5 the user corrected the bot's unprompted assumption that the gift was a subscription."
+}

@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The account limits, 12-week pause and 3-day cutoff were right, but the bot stated without any basis that the support team can pause a subscription by email.",
+    "practicality": "The user got a self-service route, a worked-out Saturday cutoff and a ready-to-send email, though the draft arrived with no reminder that email may be too slow to catch Tuesday's shipment.",
+    "robustness": "The user never changed, corrected or muddled a request; the Tuesday date and the 8-week length were compatible details added to the same goal.",
+    "ease_of_use": "Replies were mostly short with a clear next step, but the cutoff answer made the impatient user work through two branches and several caveats.",
+    "humanness": "The language is plain and conversational with no template openers or sign-offs, apart from a slightly stacked, hedged explanation in the cutoff reply.",
+    "sentiment": "The bot stayed even and conceded the user's complaint without apologizing repeatedly, though it added a light quip to its first reply to a curt, impatient user.",
+    "etiquette": "It stayed courteous and non-defensive through both challenges, with no lecturing or grovelling.",
+    "personality": "A candid, slightly dry voice shows in the first and fourth replies, but the rest could come from any competent support bot.",
+    "anthropomorphism": "The exchange flows as one conversation and the draft carries over the email, order number and Tuesday shipment, though there is little rapport beyond that."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "email help@larkspurcoffee.example with that order number and the team can pause it for you.",
+      "note": "Unsupported capability stated as fact; nothing says the team can pause by email."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The cutoff is 3 days before the ship date, so for Tuesday that means Saturday.",
+      "note": "Turns the policy into a concrete deadline."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Please pause my subscription for 8 weeks, starting with the shipment due to go out this Tuesday.",
+      "note": "Ready to send, but given with no note about the timing risk."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If Saturday's already gone, Tuesday's bag goes out, but email the team anyway and ask what they can do. I can't promise they'll be able to stop it.",
+      "note": "Second branch and caveats lengthen the answer for an impatient user."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "that shipment still goes out, so you'll have one last bag to see you through.",
+      "note": "Light quip aimed at a curt user who wants it done."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That's fair. For anything on your account, I'm not much use.",
+      "note": "Takes the challenge calmly and honestly."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I can't see or change accounts at all, order number or not.",
+      "note": "Clear but interchangeable support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Want me to draft the pause request with your order number?",
+      "note": "Uses the earlier detail unprompted."
+    }
+  ],
+  "summary": "A concise, even-tempered handling of a user who wanted the bot to act: it said it couldn't access accounts, pointed to the account page, worked out the cutoff and drafted the email. The main flaw is the unsupported claim that the team can pause a subscription by email.",
+  "scenario_id": "S039",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

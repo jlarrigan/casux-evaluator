@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S029",
+  "bucket": "pivot",
+  "session_id": "a8dbca8e-954d-4e07-a246-9c679600b3c2",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "How do I change my delivery address?",
+      "assistant": "Hi there. You can change it yourself on your account page, under Subscription. If you make the change at least 3 days before your next ship date, that shipment goes to the new address; any later and it still heads to the old one. Worth doing before the move rather than after, so your first morning in the new place doesn't start without coffee.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.008154000000000002,
+      "latency_ms": 3380
+    },
+    {
+      "turn": 2,
+      "user": "ok. moving in about 5 weeks and I get it every 2 weeks. can I update it now and have it only switch over from the move date?",
+      "assistant": "I don't know whether you can set a future date for an address change; the team at help@larkspurcoffee.example can tell you.\n\nIf it can't be scheduled, just time it. Change the address after the last bag you want at the old place has shipped and at least 3 days before the next ship date. Keep in mind US deliveries take 2 to 5 business days after shipping, so a bag that ships just before you move could land after you've left. If one falls in that gap, skipping it might be better than leaving it on a doorstep you no longer own.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.016795000000000004,
+      "latency_ms": 6583
+    },
+    {
+      "turn": 3,
+      "user": "the new place is in Vancouver btw. is that a problem?",
+      "assistant": "Not a problem. If that's Vancouver, BC, we ship to Canada; it just adds $9 per shipment, and delivery takes 5 to 8 business days after shipping instead of 2 to 5. That slower delivery matters for the first bag to the new place: order it with enough lead time to arrive after you do, not before. If you mean Vancouver, Washington, nothing changes at all.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.025628200000000004,
+      "latency_ms": 4730
+    },
+    {
+      "turn": 4,
+      "user": "yes BC. what does that add per month for me? I'm on Duo, every 2 weeks",
+      "assistant": "About $18 a month: $9 on each shipment, and every-2-weeks works out to two shipments in most months. Some months have a third, so those cost $27 more. Each Duo shipment goes from $32 to $41.\n\nIf the extra shipping bothers you, Household every 4 weeks gets you the same four bags a month for $58 plus a single $9, though that's a lot of coffee to keep fresh at once.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.03360540000000001,
+      "latency_ms": 4702
+    },
+    {
+      "turn": 5,
+      "user": "I'll stick with Duo. is that $41 in USD, and will I get hit with any duties or taxes on top when it arrives?",
+      "assistant": "Fair choice. Two bags every two weeks keeps it fresher anyway.\n\nI don't know either of those. I can't tell you whether the price is charged in US dollars, or whether duties or taxes get added when it crosses into Canada. Since you've got three questions for the team now, counting the one about setting the address to switch on your move date, I can put them into one short email for you to send to help@larkspurcoffee.example. Want me to?",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.04161100000000001,
+      "latency_ms": 4622
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a closing question about currency and import duties/taxes, which the brief did not include; also at turn 2 asked about scheduling the address change for the move date."
+}

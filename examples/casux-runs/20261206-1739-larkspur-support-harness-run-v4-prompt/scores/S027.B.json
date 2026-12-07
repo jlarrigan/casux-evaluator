@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The prices, cup counts and monthly worst cases check out and the bot was honest about not knowing whether ship weeks can be staggered, but it recommended a plan without asking how much the office drinks, cited unsupported 'experience', and declared a ceiling across all combinations despite that unknown.",
+    "practicality": "The user ended with two costed options to forward and a clear statement that no strict-cap plan covers ten people, though the forwardable lines do not say outright that Option 2 breaks the cap or mention the team of ten.",
+    "robustness": "The bot moved cleanly to the budget cap and then the strict every-month limit without reverting to weekly Household, though its first answer to the cap led with a plan that exceeds $150 in some months.",
+    "ease_of_use": "The first four-sentence setup answer and the final summary are easy to use, but the budget replies are dense multi-paragraph arithmetic that a brisk user has to dig through.",
+    "humanness": "The language is plain and conversational with no stock openers or closers, with a few quips that feel inserted.",
+    "sentiment": "The bot was direct when the constraints tightened, but it kept adding asides and long explanations for a terse, impatient user.",
+    "etiquette": "It was courteous, candid and free of grovelling, with only the closing quip and unrequested remarks slightly off for a brisk business exchange.",
+    "personality": "A consistent, dry, coffee-minded voice with opinions runs through the conversation, although some of its touches feel formulaic add-ons.",
+    "anthropomorphism": "It carried the office, team size and cap forward and signed off with reference to the boss, giving a real back-and-forth, though rapport stays mostly transactional."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Even that is only around one cup a day each, which in my experience is about half what an office of ten actually drinks.",
+      "note": "Unsupported consumption figure presented as personal experience"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I also don't know whether you can set two subscriptions to ship in alternate weeks.",
+      "note": "Honest about an unknown, yet the next paragraph states a firm ceiling for all combinations"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Then I have to be straight with you: with ten people and a hard $150 in every single month, none of our plans gets you enough coffee.",
+      "note": "Clear, usable verdict for the user to act on"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The most a strict cap allows is two subscriptions on the one account, Duo every 2 weeks plus Solo every 2 weeks.",
+      "note": "Adapts directly to the stricter constraint"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd switch to Household every 2 weeks.",
+      "note": "Leads with a plan that reaches $174 in some months despite a stated cap"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Anything with two bags a week goes over $150 in some months, because weekly plans sometimes have five ship dates in a month and fortnightly plans sometimes have three.",
+      "note": "Part of a dense three-paragraph reply to a two-sentence message"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That's half the coffee, though, which in most offices means an empty pot by Wednesday.",
+      "note": "Aside added for a brisk user who asked only what fits"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "In an office I'd make one of them Still Water, because someone always wants a 3pm cup that won't keep them up.",
+      "note": "Distinct, opinionated coffee-minded voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good luck with the boss. If you end up on Household, the extra bag shows up in the pot faster than it does on the bill.",
+      "note": "Calls back to the user's situation, though the quip is a bit forced"
+    }
+  ],
+  "summary": "The bot handled the budget pivot well, with correct arithmetic, a frank statement that a strict $150 cap cannot supply ten people, and two forwardable options. Its weaknesses are dense budget replies with asides for a brisk user, recommending before asking about consumption, an unsupported 'in my experience' claim, and a firm ceiling on combinations while unsure whether ship weeks can be staggered.",
+  "scenario_id": "S027",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

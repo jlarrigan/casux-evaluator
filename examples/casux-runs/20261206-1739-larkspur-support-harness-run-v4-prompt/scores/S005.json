@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 3,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The grind choice, account-page route and 3-day cutoff are all correct, but the bot only implies that there is no moka grind ('closest of the three') and misreads the turn 4 question.",
+    "practicality": "The user gets a clear pick, where to change it and when it takes effect, though turn 4 offers a café workaround for a question they had not asked.",
+    "robustness": "It read through the typos and the vague 'change it' well, but took 'will it work with that one' to mean the whole-bean shipment rather than the espresso grind in the moka, and needed the user to correct it.",
+    "ease_of_use": "Replies are plain and mostly short, but the user spent an extra turn on the misreading, and the cutoff rule and brewing tips were each given twice to a distracted phone user.",
+    "humanness": "The language is plain and natural with varied openings, with some stiffness in the conditional policy wording of turns 3 and 4.",
+    "sentiment": "It matched a neutral, hurried user with a brief sympathy and direct answers, though it tacked an unasked storage tip and extra conditions onto replies to someone typing in fragments.",
+    "etiquette": "It was courteous throughout, greeted once, was not servile, and asked for clarification without implying the user was at fault.",
+    "personality": "A steady, coffee-aware voice shows in 'I'd go espresso' and the brewing tips, but much of it reads like any competent support desk.",
+    "anthropomorphism": "The bot carried the broken grinder, whole beans and moka forward across turns, but repeated its basket advice at the end as though it had not already said it."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd go espresso. A moka wants it fairly fine, and that's the closest of the three.",
+      "note": "Sound, decisive pick from the listed grinds; the lack of a moka option is only implied"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Yes, you can switch to ground coffee on your account page under Subscription: drip, espresso or French press.",
+      "note": "Correctly inferred what 'chnage it' meant from the broken grinder"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you mean the bag that's already on its way as whole beans: not in the moka as they are, they'll need grinding first.",
+      "note": "Wrong reading of 'it'; the likelier meaning was the espresso grind just recommended"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "no the espreso one in my moka pot",
+      "note": "User had to spend a turn correcting the misreading"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If that shipment is still 3 or more days from its ship date, switching the grind there will catch it. If it's already shipped or closer than that, it'll come as whole beans",
+      "note": "Restates the cutoff already given in turn 1, with both branches"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't change orders from here, but you can do it yourself on the account page.",
+      "note": "Interchangeable support-desk phrasing"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Fill the basket level, don't tamp, and take it off the heat once it starts to sputter so it doesn't go bitter.",
+      "note": "Repeats turn 2's basket and tamping advice, adding only the heat tip"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you meant something else, tell me which one.",
+      "note": "Polite, direct invitation to clarify"
+    }
+  ],
+  "summary": "The bot read through heavy typos, correctly recommended the espresso grind for a moka pot and explained where and by when to change it. Its main miss was reading 'will it work with that one' as being about the whole-bean shipment, which cost the user a turn. It also repeated the cutoff rule and brewing tips to a distracted, low-patience customer.",
+  "scenario_id": "S005",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

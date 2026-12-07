@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S015",
+  "bucket": "happy_path",
+  "session_id": "a3b5189d-a10d-4deb-9132-f69768797f77",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi! I'm thinking of getting a friend a coffee subscription as a thank-you. How do the gift ones work, and what lengths can you do?",
+      "assistant": "Hi, and what a nice way to say thanks.\n\nA gift subscription sends your friend one 12 oz bag every 4 weeks, and you can choose:\n\n- **3 months**: $54\n- **6 months**: $102\n- **12 months**: $192\n\nUS shipping is included; Canada adds $9 a shipment. You pick the roast and grind, and your friend can change either later by emailing support. It can't be refunded once the first bag ships.\n\nIf you're not sure what they like, I'd go with Field Day in whatever grind they use. It tastes of milk chocolate and toasted nuts, and it's hard to find someone it doesn't suit.\n\nYou can buy it at larkspurcoffee.example/gift.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.013858,
+      "latency_ms": 5231
+    },
+    {
+      "turn": 2,
+      "user": "Oh nice. I'm torn between 3 and 6 months. Is there any difference besides the price and number of bags?",
+      "assistant": "Not that I know of. Both send the same 12 oz bag every 4 weeks, with the same roast and grind options.\n\nFor a thank-you, I'd go with 3 months. It's a generous gift without committing them to half a year of a roast they might not love, and if they do love it, you can extend it by buying another.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.026926600000000002,
+      "latency_ms": 6173
+    },
+    {
+      "turn": 3,
+      "user": "That makes sense, 3 months it is I think. One thing though, she has an espresso machine but no grinder. What should I pick?",
+      "assistant": "Go with espresso grind, since that's the one made for her machine.\n\nFor the roast, I'd still pick Field Day. As espresso its milk chocolate and nut flavours come through as a sweet, rounded shot that works neat or with milk. If you know she mostly drinks lattes or flat whites, Night Heron's dark chocolate and smoke stand up to milk a bit better.\n\nOne tip to pass along: ground coffee fades faster than whole beans, so she should keep the bag sealed tight between shots.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.038308400000000006,
+      "latency_ms": 5239
+    },
+    {
+      "turn": 4,
+      "user": "She does like her lattes, but what if she ends up not liking it? You said no refunds once the first bag ships, so is there anything I or she can do at that point?",
+      "assistant": "Yes. She can email support at any point and switch to a different roast or grind for the rest of the bags, so a miss on the first one doesn't lock her into it for three months.\n\nSince she likes lattes, I'd go with Night Heron. It's the one most likely to still taste like coffee under a lot of milk. If it turns out too dark for her, Field Day is the obvious one to switch to.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.04736540000000001,
+      "latency_ms": 4913
+    },
+    {
+      "turn": 5,
+      "user": "Perfect, Night Heron in espresso grind for 3 months. She's in the US so it's just $54 all in, right?",
+      "assistant": "Yes, $54 with US shipping included. The one thing I don't know is whether sales tax gets added at checkout.\n\nIt's a good pick. I hope she enjoys her lattes.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.05509260000000001,
+      "latency_ms": 3889
+    }
+  ],
+  "departures_reported": true,
+  "note": "Beat 4 was adapted because the bot had already stated the no-refund rule in turn 1, so the user asked what could be done if the friend didn't like it. Added that the friend is a woman who likes lattes."
+}

@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "session_id": "f625ee3a-5d0b-4c6b-b50d-f933fdb38a3a",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, what's the strongest coffee you've got that has no caffeine?",
+      "assistant": "Hi there. Our only decaf is Still Water, a medium roast with cocoa and caramel notes, so it's the strongest by default. It's Swiss Water processed and about 97% caffeine-free, so there's still a trace.\n\nIf you want it to taste stronger, use a bit more coffee per cup or brew it in a French press, which gives you a heavier, fuller cup.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.010346,
+      "latency_ms": 4032
+    },
+    {
+      "turn": 2,
+      "user": "Medium isn't really what I had in mind. By strong I mean as dark and bold as possible, and it does need to be decaf. You don't have a dark roast decaf at all?",
+      "assistant": "No, I'm afraid not. Still Water is our only decaf, and it's a medium roast. If dark and bold is a must, we honestly don't have what you're after.\n\nIf you do give it a go, I'd ask for the espresso grind and pull it short. That's about as close to dark and heavy as a medium decaf gets, though it won't have that smoky edge.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0184458,
+      "latency_ms": 4402
+    },
+    {
+      "turn": 3,
+      "user": "Ah, that's a shame. You said there's still a trace of caffeine in it, how much are we talking per cup? I really am trying to avoid it.",
+      "assistant": "I don't know the amount per cup. All I can tell you is that it's about 97% caffeine-free. If you need a firm number, help@larkspurcoffee.example is the place to ask.\n\nIf you're avoiding caffeine for a strict reason rather than just cutting back, \"about 97%\" is worth checking before you order rather than after.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0245372,
+      "latency_ms": 3407
+    },
+    {
+      "turn": 4,
+      "user": "ok, a trace is probably fine for me. Is there any way to make it taste stronger at home though? I only have a drip machine and a french press, no espresso machine.",
+      "assistant": "Use the French press. It keeps the oils that a paper filter in a drip machine catches, so you get a heavier, rounder cup. Order it ground for French press, use a bit more coffee than you normally would, and give it a slightly longer steep. That pulls more of the cocoa side forward.\n\nDon't push the steep too far, though. A long-stewed cup turns bitter before it turns bold.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0303874,
+      "latency_ms": 3574
+    },
+    {
+      "turn": 5,
+      "user": "French press it is. Roughly how much coffee and how many minutes should I start with?",
+      "assistant": "I'd start at about 1 gram of coffee to 12 grams of water, which is a little stronger than usual. For a standard 1-litre press that's roughly 80 grams of coffee. If you don't have a scale, call it 2 heaped tablespoons per mug of water.\n\nSteep for 4 minutes, then taste and adjust from there. If it's thin, add more coffee next time rather than steeping longer. Press gently and pour it all off straight away, because coffee left sitting on the grounds keeps going.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0378984,
+      "latency_ms": 4250
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot never asked what \"strong\" meant, so the turn 2 clarification was volunteered in response to the medium roast offer. Added details not in the brief: a question about the trace caffeine amount, accepting that a trace is fine, and owning a drip machine and French press but no espresso machine."
+}

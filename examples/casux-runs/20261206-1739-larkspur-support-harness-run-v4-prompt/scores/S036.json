@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, tasting notes, grind options and the 3-day rule are all correct and the bot invents nothing about machines or competitors, but it offers pre-ground espresso as a way to skip a grinder without saying that this may not suit every machine.",
+    "practicality": "The roast, grind and interim-grind advice can be acted on at once, but the machine and price questions end with no pointer on what to check or where to look.",
+    "robustness": "When the user said the machine had not arrived and floated whole bean meanwhile, the bot spotted that this needs a grinder and offered a workable interim grind.",
+    "ease_of_use": "Replies are short and direct, though the first one adds unrequested grind and roast advice after declining the brand question.",
+    "humanness": "The sentences are plain, varied and conversational, with no stock openers or sign-offs.",
+    "sentiment": "The tone suits a casual, cheerful customer and stays light, but the bot barely plays along when the user jokes.",
+    "etiquette": "It congratulates once, declines without lecturing, and speaks of the supermarket coffee without disparaging it.",
+    "personality": "A consistent dry, candid, opinionated voice shows in several replies, though the first and last are closer to ordinary support copy.",
+    "anthropomorphism": "The bot carries the $300 budget and the weekend-shot habit into its advice, but mostly moves from question to answer with limited rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "ordering espresso grind from us saves you buying a grinder on top of that $300.",
+      "note": "No caveat that pre-ground may not suit every espresso machine"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "a 12 oz bag is $18 on Solo, works out to $16 a bag on Duo ($32 for two), and $14.50 on Household ($58 for four), with free shipping in the US.",
+      "note": "Accurate prices with correct per-bag figures"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I can't point you to a brand, though; machines aren't something I know well enough to steer you on.",
+      "note": "Honest decline, but gives nothing to go on for choosing a machine"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "whole bean only helps if you've got a grinder in the meantime. If you have a drip machine or a French press, I'd set it to that grind for now",
+      "note": "Catches the problem with the user's interim plan and fixes it"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Once it's home, we do an espresso grind, so you can switch your grind on the account page. For the beans, I'd reach for Field Day",
+      "note": "Unrequested advice added to the first answer"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Night Heron, espresso grind.",
+      "note": "Goes straight to the answer without acknowledging the user's joke"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd say ours makes the better shot, but I'm not exactly a neutral judge.",
+      "note": "Dry, candid opinion without knocking the competitor"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you could make one of the two bags Field Day just for the weekend shots. I'd do that myself.",
+      "note": "Builds on the user's stated habit"
+    }
+  ],
+  "summary": "The bot handled both out-of-scope questions briefly and honestly, compared value without disparaging Lavazza, and gave a clear roast and grind pick with a useful catch about the interim grind. The main weaknesses are that the machine and price questions left the user with nothing to go on, the first reply volunteered unasked advice, and the pre-ground suggestion carried no caveat.",
+  "scenario_id": "S036",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

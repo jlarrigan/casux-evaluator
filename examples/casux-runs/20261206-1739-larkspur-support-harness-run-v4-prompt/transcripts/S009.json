@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S009",
+  "bucket": "happy_path",
+  "session_id": "ce545815-e858-4cdc-9336-0773a821eddf",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello, I'm in Halifax, Canada. Could you tell me what it would cost to get one bag delivered every two weeks?",
+      "assistant": "Hi, and yes, we ship to Halifax. One bag every two weeks is our Solo plan: $18 for the bag plus $9 Canada shipping, so $27 per shipment. You're charged when each one goes out.\n\nA bag makes about 20 to 24 cups, so every two weeks works out to roughly a cup and a half a day, which is about right if it's one mug in the morning and the odd second one.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.01115,
+      "latency_ms": 6232
+    },
+    {
+      "turn": 2,
+      "user": "Thank you. What would that come to per month? And are those prices in Canadian or US dollars?",
+      "assistant": "Most months it's two shipments, so $54. Because every two weeks doesn't line up exactly with the calendar, the occasional month gets a third and comes to $81. Over a year it averages about $58.50 a month.\n\nOn currency, I don't know that one. help@larkspurcoffee.example can tell you before you sign up.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.018349400000000002,
+      "latency_ms": 3716
+    },
+    {
+      "turn": 3,
+      "user": "I see. I should mention that I only drink one cup a day, and it's just me. Is every two weeks too often for that?",
+      "assistant": "A little, yes. At one cup a day a bag lasts you about three weeks, so every two weeks you'd end up with an extra bag building up every month or so, and beans sitting around that long lose the brightness you're paying for.\n\nEvery four weeks goes too far the other way: you'd run out after three weeks and have a few days to a week without.\n\nWhat I'd do is stay on every two weeks and skip every third shipment. That's two bags every six weeks, which is almost exactly your one cup a day, and skipping costs nothing and isn't charged. You do it from the Subscription section of your account page, at least 3 days before that ship date.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0398338,
+      "latency_ms": 11707
+    },
+    {
+      "turn": 4,
+      "user": "That makes sense, although I might forget to skip. Is there an every three weeks option instead? If not, what would every four weeks cost me per month?",
+      "assistant": "No, it's every 1, 2 or 4 weeks, nothing in between.\n\nEvery four weeks is $27 a shipment. Most months that's one shipment, $27, with the odd month getting two because four weeks is a bit shorter than a month. Over a year it averages about $29.25 a month.\n\nIt does mean a few days to a week each month with an empty bag, so it's a trade of a short coffee gap for not having to remember anything.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.054605200000000007,
+      "latency_ms": 4981
+    },
+    {
+      "turn": 5,
+      "user": "Thank you, I think I'll start with every four weeks, since running short for a few days is better for my budget than paying for extra. I'll email about the currency before I sign up.",
+      "assistant": "Sounds like a sensible plan. One tip for stretching it: keep the bag sealed tight between cups, so the last few cups taste as good as the first. Enjoy the coffee.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.061058600000000005,
+      "latency_ms": 4276
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added unscripted follow-ups about currency, an every-three-weeks option and forgetting to skip, in response to the bot's replies. The beat landed at turn 3 as planned."
+}

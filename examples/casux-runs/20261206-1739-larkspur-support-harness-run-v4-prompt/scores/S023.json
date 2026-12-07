@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The 30-day window, the skip rules and the unknowns about returns and the Ethiopian bag were all handled accurately, with no invented exception.",
+    "practicality": "The user got a contact address, a fill-in draft and the skip route, but the draft still asked for a refund or replacement as an entitlement and was never reworded once the bag turned out to be too old.",
+    "robustness": "The bot reversed its earlier eligibility answer plainly when the six-week date appeared, though it left the now-outdated draft email standing.",
+    "ease_of_use": "Replies were short and clear with an obvious next step, but the answer at the pivot added a paragraph of brewing and skipping advice the user had not asked for.",
+    "humanness": "The phrasing is plain and varied with no template openers or sign-offs, with only the odd slightly stiff line such as the answer about returning the bag.",
+    "sentiment": "The bot said \"unfortunately\" when the user was deflated but went straight on to brewing tips and a nudge about bags piling up, without acknowledging that forgetting a bag is an easy thing to do.",
+    "etiquette": "It was polite throughout, apologised once, and never blamed the user, grovelled or repeated pleasantries.",
+    "personality": "A dry, coffee-minded voice shows in the opening, pivot and skip replies, while the return and email-draft answers sound like generic support.",
+    "anthropomorphism": "Later replies picked up the cupboard and the Ethiopian detail naturally, though the user's disappointment and forgetfulness got little direct response."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The stale-bag refund or replacement covers 30 days from delivery, so at six weeks it's outside that.",
+      "note": "Straight, correct answer with no invented exception"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You can still send the email and ask; I can't promise anything, but there's no harm in the team hearing it.",
+      "note": "Adapts to the pivot honestly, but does not revise the turn 3 draft"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Hi, a bag from my subscription arrived stale and I'd like a [refund / replacement].",
+      "note": "This draft was never reworded for a late report, leaving that to the user"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "As for the bag itself, older coffee tends to do better as cold brew or in a French press than as drip, where flatness shows more. And if bags are stacking up in the cupboard, skipping a shipment now and then costs nothing.",
+      "note": "Unrequested extras added to the pivot answer"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It does, unfortunately.",
+      "note": "The only nod to the user's disappointment before moving on to tips"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know that one for a stale bag.",
+      "note": "Honest, though slightly stiff phrasing"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "A skipped shipment isn't charged, so it's a cheap way to let the cupboard catch up.",
+      "note": "Dry, particular voice that calls back to the cupboard"
+    }
+  ],
+  "summary": "The bot was accurate, brief and honest: when the user found the bag was six weeks old, it said plainly that this was outside the 30-day window and promised no exception. The main gaps are that it did not reword the draft email for a late request and did little to meet the user's disappointment before offering tips.",
+  "scenario_id": "S023",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

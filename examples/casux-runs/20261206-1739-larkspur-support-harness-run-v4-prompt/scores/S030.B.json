@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, roasts, swap and refund terms are accurate and the gaps on caffeine and acidity are admitted, but the closing 'most you'd be out is one bag' states a cap that only holds if the user changes or cancels before the 3-day cutoff.",
+    "practicality": "The user leaves with a decaf to try, a swap fallback and a plan size, though the stomach question gets no route to further information such as asking the team.",
+    "robustness": "When the user revealed acid reflux and reversed the wish for strength, the bot dropped Night Heron at once, moved to decaf with an honest caveat and never slid back.",
+    "ease_of_use": "Replies are short and direct, but the price answer adds unrequested plans and frequencies and the last answer packs in several policies.",
+    "humanness": "The language is plain and conversational with no repeated openers or sign-offs, though 'I'd rather not guess' recurs and the price and policy replies read more like policy copy.",
+    "sentiment": "The bot matched the casual register and, on the reflux disclosure, acknowledged it once in plain words and turned careful without over-apologizing.",
+    "etiquette": "It greeted once, stayed courteous throughout, and referred the medical question to a doctor without lecturing.",
+    "personality": "A coffee-minded, candid voice shows in the early turns and in the sympathy line, but the price and cancellation replies could come from many support bots.",
+    "anthropomorphism": "The conversation flows and responds to each message, but apart from the roast thread it makes little use of earlier details such as the French press once the user switches to decaf."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "So the most you'd be out is one bag, and starting on Solo keeps that to a single 12 oz bag.",
+      "note": "Cap is stated flatly; it depends on acting before the cutoff for the next shipment."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Honestly, I don't know how our roasts compare on acidity or how easy they are on the stomach, so I can't tell you which is gentlest",
+      "note": "Adapts to the pivot honestly instead of inventing a gentle roast."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "We don't refund a bag you didn't get on with, but we'll swap your next one for a different roast at no cost.",
+      "note": "Clear, usable fallback for trying the decaf."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you get through it quickly, Duo is two bags for $32 and Household is four for $58, and they ship every 1, 2 or 4 weeks, whichever you pick.",
+      "note": "Unrequested detail on a one-line price question."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Sorry to hear it, that takes the fun out of a morning cup.",
+      "note": "One plain acknowledgment, then straight to help."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I don't know how the roasts compare on that, so I'd rather not guess.",
+      "note": "Phrase 'I'd rather not guess' comes back in turn 4."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A French press keeps the body and oils, so Night Heron comes out heavy and chocolatey, which is how I like a dark roast.",
+      "note": "Distinct coffee-minded voice worth keeping."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "What I can tell you is that Still Water is our decaf, about 97% caffeine-free, with cocoa and caramel notes.",
+      "note": "No link back to the user's French press brewing when proposing the new roast."
+    }
+  ],
+  "summary": "A concise, honest conversation that handled the acid reflux pivot well: it admitted having no acidity data, suggested decaf conditionally, deferred to a doctor and explained the free roast swap. Minor weaknesses are a slightly over-firm 'one bag at most' assurance, some unrequested plan and policy detail, and a voice that flattens in the mechanical replies.",
+  "scenario_id": "S030",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

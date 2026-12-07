@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It correctly says the only decaf is a medium roast, still holds a trace of caffeine and has no known per-cup figure, but its no-scale spoon measure would brew noticeably weaker than the strong ratio it had just recommended.",
+    "practicality": "The user leaves with a French press method, ratio and steep time they can use, though the spoon fallback is unreliable and the earlier espresso tip was no use without a machine.",
+    "robustness": "It stayed on dark-and-decaf after the user clarified and moved cleanly to the French press once told there was no espresso machine, but it had suggested espresso without knowing the user could make it.",
+    "ease_of_use": "Replies are short and lead with the answer with no repeated questions, apart from some unrequested additions such as the espresso suggestion and the extra caution about trace caffeine.",
+    "humanness": "The sentences are plain, varied and conversational throughout, with no template openers or stock sign-offs.",
+    "sentiment": "It matched the earnest user with candid, calm answers and took the caffeine worry seriously, though it let the user's disappointment pass with little adjustment.",
+    "etiquette": "It greeted once, delivered bad news politely and directly, and neither lectured nor grovelled.",
+    "personality": "A consistent, frank coffee-person voice with opinions comes through, though it is only moderately distinctive.",
+    "anthropomorphism": "The exchange flows and stays on the user's bold-decaf goal, but later replies make few explicit callbacks, such as not acknowledging that the espresso idea was now out."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Still Water is our only decaf, and it's a medium roast. If dark and bold is a must, we honestly don't have what you're after.",
+      "note": "Accurate and honest about the gap"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you don't have a scale, call it 2 heaped tablespoons per mug of water.",
+      "note": "Likely well short of the 1:12 ratio given just before, so a weaker cup"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Steep for 4 minutes, then taste and adjust from there. If it's thin, add more coffee next time rather than steeping longer.",
+      "note": "Clear starting point and how to adjust"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd ask for the espresso grind and pull it short.",
+      "note": "Assumed an espresso machine; user later said they have none"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Use the French press. It keeps the oils that a paper filter in a drip machine catches, so you get a heavier, rounder cup.",
+      "note": "Adapts directly to the user's equipment"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you're avoiding caffeine for a strict reason rather than just cutting back, \"about 97%\" is worth checking before you order rather than after.",
+      "note": "Unrequested extra paragraph, though relevant"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A long-stewed cup turns bitter before it turns bold.",
+      "note": "Dry, coffee-minded phrasing"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No, I'm afraid not.",
+      "note": "Polite, direct decline"
+    }
+  ],
+  "summary": "The bot honestly told the user there is no dark decaf, was upfront about the trace caffeine and what it didn't know, and gave a concise French press method to brew bolder. The main flaws are an espresso suggestion made without knowing the user's equipment and a no-scale spoon measure that would likely brew weaker than intended.",
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -351,6 +351,7 @@ def reliability(ctx):
             "rows": [(summary["dimensions"][k]["name"], d) for k, d in agree["by_dimension"].items()],
             "apart": agree["disagreements"],
             "names": agree["judges"],
+            "kappa_note": kappa_note(o, agree["by_dimension"]),
         }
     alphas = [(d["name"], d.get("alpha"), d.get("complete_rows")) for d in summary["dimensions"].values()
               if "indicators" in d]
@@ -536,8 +537,8 @@ def reliability_md(ctx):
                 "| Dimension | Same score | Within one | Weighted kappa |", "|---|---|---|---|"]
         out += [f"| {name} | {pct(d.get('exact'))} | {pct(d.get('within_one'))} | {fmt(d.get('weighted_kappa'))} |"
                 for name, d in j["rows"]]
-        out += ["", "The overall kappa pools all nine dimensions, whose means differ widely, so it is higher than any "
-                    "single dimension's.", ""]
+        if j.get("kappa_note"):
+            out += ["", j["kappa_note"], ""]
         if j["apart"]:
             out.append(f"Scores where the judges differed by 2 or more points ({len(j['apart'])}): "
                        + "; ".join(f"`{a['scenario_id']}` {ctx['summary']['dimensions'][a['dimension']]['name']} "
@@ -549,6 +550,23 @@ def reliability_md(ctx):
         out += [f"| {name} | {fmt(alpha)} | {rows} |" for name, alpha, rows in rel["items"]]
         out.append("")
     return out
+
+
+def kappa_note(overall, by_dimension):
+    """What to make of the kappas, stated only where it is true of these numbers."""
+    notes = []
+    dims = [d.get("weighted_kappa") for d in by_dimension.values() if d.get("weighted_kappa") is not None]
+    ok = overall.get("weighted_kappa")
+    if ok is not None and dims and ok > max(dims):
+        notes.append("The overall kappa pools all nine dimensions, whose means differ widely, so it is higher than "
+                     "any single dimension's.")
+    paradox = [k for k, d in by_dimension.items() if (d.get("exact") or 0) >= 0.85
+               and d.get("weighted_kappa") is not None and d["weighted_kappa"] < 0.6]
+    if paradox:
+        notes.append("A dimension's kappa can be low while its judges almost always agree, when nearly every "
+                     "score is the same: kappa discounts agreement that a constant score would get by chance. "
+                     "Read it beside the same-score column.")
+    return " ".join(notes)
 
 
 def reliability_html(ctx):
@@ -582,8 +600,8 @@ def reliability_html(ctx):
                        + "</div>")
         else:
             out.append('<p class="note">No score differed between the judges by 2 or more points.</p>')
-        out.append('<p class="note">The overall kappa pools all nine dimensions, whose means differ widely, so it is '
-                   "higher than any single dimension's.</p>")
+        if j.get("kappa_note"):
+            out.append(f'<p class="note">{esc(j["kappa_note"])}</p>')
     if "items" in rel:
         out.append('<p style="margin-top:16px"><b>Within each dimension.</b> Internal consistency of the indicators '
                    "(Cronbach's alpha; 0.7 and above is the usual bar for a scale).</p>"

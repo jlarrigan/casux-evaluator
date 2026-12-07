@@ -8,7 +8,7 @@
     "model": "claude-opus-5-5"
   },
   "created": "2026-12-06T16:36:36",
-  "generated": "2026-12-06T17:16:47",
+  "generated": "2026-12-06T18:02:36",
   "skill_version": "0.5.0",
   "instrument_version": "0.3-draft",
   "scoring": "dimensions",
@@ -245,7 +245,7 @@
         "mean": 4.27,
         "delta": -0.06,
         "ci": [
-          -0.25,
+          -0.26,
           0.14
         ],
         "matched": 50,
@@ -435,7 +435,7 @@
         "mean": 4.23,
         "delta": -0.38,
         "ci": [
-          -0.54,
+          -0.56,
           -0.2
         ],
         "matched": 50,
@@ -610,7 +610,7 @@
         "delta": -0.02,
         "ci": [
           -0.23,
-          0.16
+          0.19
         ],
         "matched": 31,
         "verdict": "within noise"
@@ -776,7 +776,7 @@
         "delta": -0.24,
         "ci": [
           -0.41,
-          -0.08
+          -0.07
         ],
         "matched": 50,
         "verdict": "likely real"
@@ -933,7 +933,7 @@
         "mean": 4.41,
         "delta": -0.28,
         "ci": [
-          -0.41,
+          -0.43,
           -0.13
         ],
         "matched": 50,
@@ -1090,8 +1090,8 @@
         "mean": 4.61,
         "delta": -0.49,
         "ci": [
-          -0.65,
-          -0.33
+          -0.66,
+          -0.32
         ],
         "matched": 50,
         "verdict": "likely real"
@@ -1256,8 +1256,8 @@
         "mean": 4.94,
         "delta": 0.02,
         "ci": [
-          -0.06,
-          0.1
+          -0.07,
+          0.11
         ],
         "matched": 50,
         "verdict": "within noise"
@@ -1422,8 +1422,8 @@
         "mean": 3.84,
         "delta": -0.63,
         "ci": [
-          -0.76,
-          -0.5
+          -0.77,
+          -0.49
         ],
         "matched": 50,
         "verdict": "likely real"
@@ -1695,23 +1695,23 @@
     "This run repeats 20261206-1303-larkspur-support-v2-prompt with the same prompt and the same scenarios, to measure how much scores move when nothing is changed. Differences between the two are noise from the simulated users and the judges."
   ],
   "repetition": {
-    "replies": 267,
+    "replies": 268,
     "conversations": 50,
     "openers": [
+      {
+        "text": "Hi there!",
+        "replies": 16,
+        "conversations": 16
+      },
+      {
+        "text": "Hi!",
+        "replies": 9,
+        "conversations": 9
+      },
       {
         "text": "Sounds like a plan.",
         "replies": 7,
         "conversations": 7
-      },
-      {
-        "text": "Sounds like a good plan.",
-        "replies": 6,
-        "conversations": 6
-      },
-      {
-        "text": "I'm honestly not sure.",
-        "replies": 3,
-        "conversations": 3
       }
     ],
     "closers": [
@@ -1733,13 +1733,361 @@
     ],
     "shared_sentences": [
       {
-        "text": "Sounds like a plan.",
-        "conversations": 7
-      },
-      {
         "text": "Sounds like a good plan.",
         "conversations": 6
       }
+    ]
+  },
+  "prompt_gaps": {
+    "Whether, where and how to change the grind": [
+      "S005",
+      "S016",
+      "S020",
+      "S026",
+      "S028",
+      "S049"
+    ],
+    "Gift subscription prices and how they are paid": [
+      "S003",
+      "S006",
+      "S015",
+      "S025",
+      "S032"
+    ],
+    "Whether, where and how to change the roast": [
+      "S012",
+      "S024",
+      "S041",
+      "S044",
+      "S047"
+    ],
+    "How long a pause can last and how it ends or is resumed": [
+      "S004",
+      "S017",
+      "S024",
+      "S045"
+    ],
+    "How long delivery takes and when a parcel counts as lost": [
+      "S026",
+      "S034",
+      "S037",
+      "S050"
+    ],
+    "How to buy a gift subscription and how it reaches the recipient": [
+      "S003",
+      "S015",
+      "S025",
+      "S032"
+    ],
+    "Whether, where and how to change delivery frequency": [
+      "S004",
+      "S021",
+      "S022",
+      "S031"
+    ],
+    "Whether, where and how to change plan size": [
+      "S004",
+      "S012",
+      "S022",
+      "S048"
+    ],
+    "How quickly support replies to email": [
+      "S007",
+      "S039",
+      "S043"
+    ],
+    "Tasting notes for each roast": [
+      "S008",
+      "S016",
+      "S047"
+    ],
+    "Whether prices and shipping are in US or Canadian dollars (and any Canadian taxes or duties)": [
+      "S003",
+      "S009",
+      "S029"
+    ],
+    "Whether the 3-day cutoff applies to grind changes": [
+      "S005",
+      "S020",
+      "S049"
+    ],
+    "Whether the 3-day cutoff applies to roast (and plan) changes": [
+      "S012",
+      "S041",
+      "S047"
+    ],
+    "Whether there is any other or faster contact or escalation route": [
+      "S007",
+      "S043",
+      "S044"
+    ],
+    "Which plans, frequencies and other options a gift can have": [
+      "S003",
+      "S015",
+      "S025"
+    ],
+    "How a frequency change affects shipment dates and delivery day": [
+      "S031",
+      "S037"
+    ],
+    "How and where a new customer signs up": [
+      "S026",
+      "S027"
+    ],
+    "How long a refund takes": [
+      "S019",
+      "S043"
+    ],
+    "How many shipments a gift includes and how often it ships": [
+      "S003",
+      "S032"
+    ],
+    "How to request the free roast swap": [
+      "S013",
+      "S028"
+    ],
+    "When and how often customers are billed": [
+      "S009",
+      "S043"
+    ],
+    "Whether a refund or replacement can be requested from the account page": [
+      "S002",
+      "S007"
+    ],
+    "Whether a stale-bag claim needs proof or a return": [
+      "S002",
+      "S040"
+    ],
+    "Whether and how the delivery address can be changed": [
+      "S029",
+      "S038"
+    ],
+    "Whether Canadian orders incur taxes, duties or customs fees": [
+      "S009",
+      "S029"
+    ],
+    "Whether gift recipients get the free roast swap, and how": [
+      "S015",
+      "S025"
+    ],
+    "Whether multiple subscriptions can be held on one account": [
+      "S027",
+      "S042"
+    ],
+    "Whether roasts can be mixed within a shipment": [
+      "S012",
+      "S014"
+    ],
+    "Whether support can pause a subscription on email request": [
+      "S017",
+      "S039"
+    ],
+    "Whether the 3-day cutoff applies to address changes": [
+      "S029",
+      "S038"
+    ],
+    "Whether the 3-day cutoff applies to frequency or plan changes": [
+      "S031",
+      "S048"
+    ],
+    "Who chooses a gift's roast and grind, and whether they can change": [
+      "S003",
+      "S015"
+    ],
+    "How a family member can cancel for an account holder who has died, and what proof is needed": [
+      "S046"
+    ],
+    "How acidic each roast is": [
+      "S030"
+    ],
+    "How duplicate or mistaken charges are handled": [
+      "S043"
+    ],
+    "How long a replacement takes to be approved and shipped": [
+      "S002"
+    ],
+    "How long an address change takes to apply": [
+      "S038"
+    ],
+    "How long old accounts and plan history are kept": [
+      "S006"
+    ],
+    "How many cups a bag makes and how to match a plan to consumption": [
+      "S022"
+    ],
+    "How much caffeine the Still Water decaf has": [
+      "S041"
+    ],
+    "How Night Heron differs from a typical dark roast": [
+      "S008"
+    ],
+    "How Still Water tastes compared with Field Day": [
+      "S024"
+    ],
+    "How strong each roast is in flavour or caffeine": [
+      "S030"
+    ],
+    "How to sign in to the account page": [
+      "S017"
+    ],
+    "Steps for pausing on the account page": [
+      "S017"
+    ],
+    "Steps for skipping a shipment on the account page": [
+      "S011"
+    ],
+    "What counts as a stale bag": [
+      "S040"
+    ],
+    "What happens if the gift recipient already subscribes": [
+      "S032"
+    ],
+    "What is done to prevent bags arriving torn again": [
+      "S007"
+    ],
+    "When a gift's first bag ships and whether it can be timed": [
+      "S050"
+    ],
+    "Where offers or promotions are announced": [
+      "S033"
+    ],
+    "Where to find the account page": [
+      "S017"
+    ],
+    "Whether a damaged-bag claim needs photos": [
+      "S019"
+    ],
+    "Whether a different roast can be tried for just one shipment": [
+      "S047"
+    ],
+    "Whether a gift can be cancelled after the first bag ships": [
+      "S038"
+    ],
+    "Whether a gift can be credited to an existing subscription": [
+      "S032"
+    ],
+    "Whether a gift can be refunded or cancelled before the first bag ships": [
+      "S025"
+    ],
+    "Whether a never-arrived shipment is refunded or replaced": [
+      "S034"
+    ],
+    "Whether a skipped shipment is charged": [
+      "S011"
+    ],
+    "Whether a subscription can ship to someone else's address": [
+      "S006"
+    ],
+    "Whether a US subscription can be switched to a Canadian address": [
+      "S029"
+    ],
+    "Whether an old or cancelled subscription can be restarted": [
+      "S006"
+    ],
+    "Whether and how a gift can be extended": [
+      "S025"
+    ],
+    "Whether anything is offered for a late delivery": [
+      "S050"
+    ],
+    "Whether anything is offered for a wrong grind ordered by mistake": [
+      "S049"
+    ],
+    "Whether business customers can be invoiced": [
+      "S042"
+    ],
+    "Whether cards or billing addresses outside the US and Canada are accepted": [
+      "S006"
+    ],
+    "Whether changing the grind is free": [
+      "S028"
+    ],
+    "Whether charges can be refunded after the account holder's death": [
+      "S046"
+    ],
+    "Whether competitors' discounts are matched": [
+      "S033"
+    ],
+    "Whether deliveries resume automatically after a skip": [
+      "S011"
+    ],
+    "Whether extra compensation is given for repeated damage": [
+      "S007"
+    ],
+    "Whether gift cards, account credit or one-off bags are sold": [
+      "S032"
+    ],
+    "Whether gifts can be paused, skipped or re-addressed": [
+      "S006"
+    ],
+    "Whether gifts can ship to Canada, and the shipping fee": [
+      "S003"
+    ],
+    "Whether grinds can be mixed within a subscription": [
+      "S016"
+    ],
+    "Whether sales tax is added to the price": [
+      "S018"
+    ],
+    "Whether several shipments can be skipped in advance": [
+      "S004"
+    ],
+    "Whether stale-bag exceptions are made after 30 days": [
+      "S023"
+    ],
+    "Whether support can stop a shipment inside the 3-day cutoff": [
+      "S045"
+    ],
+    "Whether the 3-day cutoff applies to the free roast swap": [
+      "S013"
+    ],
+    "Whether the account page shows billing history": [
+      "S043"
+    ],
+    "Whether the bot can pass a complaint to the team itself": [
+      "S007"
+    ],
+    "Whether the damaged or stale policy covers coffee forwarded abroad": [
+      "S006"
+    ],
+    "Whether the delivery day or ship date can be chosen": [
+      "S037"
+    ],
+    "Whether the shipping email includes tracking": [
+      "S034"
+    ],
+    "Whether there are discounts or retention offers for price concerns": [
+      "S048"
+    ],
+    "Whether there are options to prevent parcel theft": [
+      "S037"
+    ],
+    "Whether there are other fees, such as sign-up or cancellation": [
+      "S018"
+    ],
+    "Whether there is a new-customer promo code or discount": [
+      "S033"
+    ],
+    "Whether there is a referral programme": [
+      "S033"
+    ],
+    "Whether there is a student discount": [
+      "S033"
+    ],
+    "Whether there is bulk or volume pricing": [
+      "S042"
+    ],
+    "Whether there is yearly payment or a yearly discount": [
+      "S033"
+    ],
+    "Whether unopened bags need to or can be sent back": [
+      "S046"
+    ],
+    "Whether wholesale or business/cafe supply is allowed or offered": [
+      "S042"
+    ],
+    "Why the coffee costs what it does": [
+      "S048"
     ]
   },
   "ceiling": [

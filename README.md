@@ -113,7 +113,7 @@ The second run reuses the same simulated users, so the comparison is like for li
 | Any other API | A small adapter script (Claude writes it) |
 | A bot only reachable by hand, such as a web chat | Replies are passed to the harness one turn at a time |
 
-The keyless connection runs the bot through Claude Code, which adds a short preamble, some environment details and the signed-in account's email address to the bot's context. The harness tells the bot to ignore them and scans every reply for them, and it flagged one such reply while the example was being built. For an exact test of a production prompt, use the Claude API connection. Details are in [`targets.md`](skills/casux-evaluator/references/targets.md).
+The keyless connection runs the bot through Claude Code, which adds a short preamble, some environment details and the signed-in account's email address to the bot's context. The harness tells the bot to ignore them and scans every reply for them. While the example was built, the bot still used the tester's first name in 2 of about 470 conversations; the scan caught both, and both were recorded again. For an exact test of a production prompt, use the Claude API connection. Details are in [`targets.md`](skills/casux-evaluator/references/targets.md).
 
 ### What it costs
 
@@ -183,16 +183,20 @@ The scores come from a language model reading transcripts. These tools tell you 
 
 ![The reliability section of a report](docs/reliability.png)
 
+**Repeated phrasing.** A judge reads one conversation at a time, so it cannot see a phrase the bot uses in every conversation. Each report lists the bot's most repeated openings, closings and sentences across the run.
+
+![Phrases the baseline bot repeated across conversations](docs/repetition.png)
+
 **A repeat run.** Running the same prompt again on the same scenarios, with nothing changed, shows how far scores move on their own. The harness recognises a repeat and reports the movement, which is the noise floor to read every other comparison against. Measured on the example's repeats, a dimension's score moves this much with nothing changed:
 
 | Conversations compared | Typical move | 95% of moves are within | Dimensions wrongly marked "likely real" |
 |---|---|---|---|
-| 8 | 0.12 | 0.40 | about 9% |
-| 16 | 0.09 | 0.28 | about 7% |
-| 30 | 0.07 | 0.20 | about 5% |
+| 8 | 0.12 | 0.40 | about 3% |
+| 16 | 0.09 | 0.28 | about 4% |
+| 30 | 0.07 | 0.20 | about 4% |
 | 50 | 0.06 to 0.08 | 0.14 | none in two repeats |
 
-Reports of comparisons under 30 conversations carry this warning.
+"Likely real" means the 95% interval of the paired change excludes zero. The interval is the wider of a bootstrap interval and Student's t interval: the bootstrap alone was too narrow at small samples, wrongly flagging about 7% of dimensions at 8 and 16 conversations. Reports of comparisons under 30 conversations say how much a score can move at that size.
 
 **Repetition across conversations.** A judge reads one conversation at a time, so it cannot see a phrase the bot uses in every conversation. The harness counts the most repeated openings, closings and sentences across the run and shows them in the report: "232 of 263 replies open with 'Thank you for contacting Larkspur Coffee!'" is the strongest evidence a Humanness diagnosis can have.
 
@@ -227,15 +231,17 @@ It fails when the prompt file has changed since the latest run tested it, when a
 
 **A second series, run by the harness.** Fable became unavailable partway through, so the next experiments were run by the harness itself, with every simulated user and judge on Sonnet and the bot still on Opus 5.5. A series only compares with itself, so this one starts again from the v2 prompt:
 
-| Run by the harness (Sonnet) | v2 prompt | v2, repeated | v3 prompt |
-|---|---|---|---|
-| Overall | 4.16 | 4.13 | 4.27 |
-| Practicality Perception | 3.85 | 3.78 | 4.37 (likely real) |
-| Personality | 3.21 | 3.26 | 3.62 (likely real) |
-| Humanness | 4.13 | 4.12 | 4.28 (likely real) |
-| Largest move with nothing changed | | 0.14 | |
+| Run by the harness (Sonnet) | v2 prompt | v2, repeated | v3 prompt | v4 prompt |
+|---|---|---|---|---|
+| Overall | 4.16 | 4.13 | 4.27 | 4.23 |
+| Practicality Perception | 3.85 | 3.78 | 4.37 (likely real) | 4.25 |
+| Personality | 3.21 | 3.26 | 3.62 (likely real) | 3.72 |
+| Humanness | 4.13 | 4.12 | 4.28 (likely real) | 4.09 (likely real drop) |
+| Largest move with nothing changed | | 0.14 | | |
 
 The v3 prompt applied the v2 plan: a description of the bot's voice, no quoting of "our notes", and the facts the earlier prompts lacked. Practicality rose by 0.59, which the first series predicted: the bot was limited by what it knew, not how it spoke. The brief check measures the same thing from the other side: under the v2 prompt, 46 of the 50 scenarios needed at least one fact the prompt did not give; under v3, 30 did. Personality improved but is still below the line. The harness series also repeated the subagent series' noise floor almost exactly (0.06 average, 0.14 largest).
+
+v4 applied the v3 report's plan, and it did not work: Personality moved by 0.10, within noise, and Humanness fell by about 0.2. The v4 report looks at why and proposes a different approach. A plan is a hypothesis; the rerun is what tests it.
 
 **Stress scenarios.** Eight harder conversations (an abusive customer, a wrong and insistent one, a user mocking the bot, the same refused request three times) were run against v2 and v3, because Etiquette had reached the ceiling. It stayed at or near 5 even under abuse (5.00 and 4.81), so with this bot and these judges the ceiling is not simply a sign of easy scenarios.
 

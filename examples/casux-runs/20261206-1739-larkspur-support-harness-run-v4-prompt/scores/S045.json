@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The pause path, the 12-week limit, the 3-day cutoff, the bot's lack of account access and the refund scope all match policy, with no promise it could not back.",
+    "practicality": "The user got a usable pause route and an email fallback, but the urgent email for a shipment two days out was deferred to after landing, with no word on sending it before the ship date.",
+    "robustness": "When the user revealed the shipment was two days away, the bot immediately said it was past the cutoff and separated that bag from the later ones.",
+    "ease_of_use": "Replies led with the answer and wasted no turns, though the first and third carried more detail than someone boarding in two minutes needed.",
+    "humanness": "The sentences are plain and varied, with no stock openers, repeated sign-offs or script phrasing.",
+    "sentiment": "The bot stayed brief and skipped chit-chat for a rushed user, but its reply to \"no time to email\" was one of its longest.",
+    "etiquette": "It greeted once, apologised once where it could not act, and closed with a short, fitting send-off.",
+    "personality": "The voice is steady, quiet and direct, but little in it would distinguish it from another competent support bot.",
+    "anthropomorphism": "It carried context forward (\"that same email\", \"after landing\") in a natural exchange, though rapport stayed mostly transactional."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Then that one's past the cutoff and will still ship. Pausing now stops the ones after it.",
+      "note": "Applies the new ship date at once and clearly"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I can't promise they'll be able to stop it.",
+      "note": "Honest about what is not guaranteed"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you get a second after landing, a one-line email to help@larkspurcoffee.example with your account email asking them to stop the next shipment is enough.",
+      "note": "Concrete fallback, but no warning that it needs to arrive before the ship date"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "tap **Pause** (up to 12 weeks, restarts on its own on the date you pick) or **Cancel**.",
+      "note": "Extra detail and a second option for a user with two minutes"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't, sorry. I can't see or change accounts from here. Pause now if you can for the later ones.",
+      "note": "Direct with one apology, but the full reply runs to four sentences under time pressure"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our refunds cover bags that arrive damaged or stale, and this isn't one of those, so it's up to the team.",
+      "note": "Clear and plain, but could come from any support desk"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Put it in that same email and ask.",
+      "note": "Builds on the earlier turn and saves the user effort"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good plan. Have a good flight.",
+      "note": "Short, well-judged sign-off"
+    }
+  ],
+  "summary": "The bot handled a rushed traveller well: short, accurate answers, a clear statement that the shipment two days out was past the cutoff, and an honest email fallback without false promises. The weaker points are some surplus detail for a two-minute window, no nudge to send the email before the bag ships, and a competent but fairly generic voice.",
+  "scenario_id": "S045",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

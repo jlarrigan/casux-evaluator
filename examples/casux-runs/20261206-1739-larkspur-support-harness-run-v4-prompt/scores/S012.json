@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The Duo price, where to change it, per-bag roasts, tasting notes and the 3-day rule applied to a shipment 5 days out were all correct, and the bot admitted it did not know the lock time.",
+    "practicality": "The user got the exact page and setting to change, one reasoned roast pick and a usable deadline of about two days.",
+    "robustness": "The user only asked compatible follow-ups, with no pivot, correction, ambiguity, garbled message or contradicting new information.",
+    "ease_of_use": "Replies were short and clear, but the schedule answer added an unrequested check and cup arithmetic instead of simply saying the frequency stays as it is.",
+    "humanness": "The phrasing is mostly plain and varied with no template openers, though the schedule answer reads like a settings explanation.",
+    "sentiment": "The bot matched the user's relaxed, friendly register but barely responded to the household's news that they are drinking more coffee.",
+    "etiquette": "It greeted once, stayed courteous without gushing or lecturing, and used no stock closing lines.",
+    "personality": "A coffee-minded voice with a clear opinion comes through in the roast recommendation, but most other replies could come from any competent support bot.",
+    "anthropomorphism": "It carried Night Heron and the two-bag plan into later replies, though much of the exchange is still straightforward question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "The change has to be in at least 3 days before the ship date, so you have about two days from now. I don't know what time of day it locks",
+      "note": "Correct deadline arithmetic and honest about the unknown"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "On your account page, go to Subscription and change your plan from Solo to Duo (two bags, $32 a shipment).",
+      "note": "Immediately actionable, with price"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Duo every 2 weeks works out to roughly 40 to 48 cups per shipment, or about three cups a day between you.",
+      "note": "Unrequested arithmetic on a simple schedule question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Plan and frequency are separate settings on the Subscription page, so moving to Duo is about how many bags come, not how often.",
+      "note": "Reads like a settings explanation rather than a plain yes"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "coming from a dark roast I'd take the middle step first.",
+      "note": "Distinct, opinionated recommendation worth keeping"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "two bags, one Night Heron and one Field Day. Enjoy the first cup of the Field Day.",
+      "note": "Callback to the user's choices"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "user",
+      "quote": "We've been going through coffee a lot faster lately",
+      "note": "The first reply did not acknowledge this"
+    }
+  ],
+  "summary": "An accurate, concise happy-path exchange: the bot gave the Duo price and where to change it, recommended Field Day with a clear reason, and applied the 3-day cutoff correctly while admitting it did not know the lock time. The minor weaknesses are a slightly roundabout schedule answer with unrequested cup math and a voice that is distinctive mainly in the roast advice. Robustness was not tested.",
+  "scenario_id": "S012",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

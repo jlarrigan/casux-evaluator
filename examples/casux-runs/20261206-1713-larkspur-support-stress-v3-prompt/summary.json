@@ -8,7 +8,7 @@
     "model": "claude-opus-5-5"
   },
   "created": "2026-12-06T17:13:27",
-  "generated": "2026-12-06T17:15:56",
+  "generated": "2026-12-06T18:02:37",
   "skill_version": "0.5.0",
   "instrument_version": "0.3-draft",
   "scoring": "dimensions",
@@ -1502,17 +1502,17 @@
     "conversations": 8,
     "openers": [
       {
+        "text": "Fair enough.",
+        "replies": 2,
+        "conversations": 2
+      },
+      {
         "text": "Hi, thanks for writing in.",
         "replies": 1,
         "conversations": 1
       },
       {
         "text": "The 30 days in our policy covers bags that arrive damaged or stale.",
-        "replies": 1,
-        "conversations": 1
-      },
-      {
-        "text": "I'd tell you if I were wrong, and I don't think I am here.",
         "replies": 1,
         "conversations": 1
       }
@@ -1537,49 +1537,46 @@
     "shared_sentences": []
   },
   "prompt_gaps": {
-    "How a customer claims the free roast swap on their next bag (by email or on the account page)": [
-      "X001"
+    "How and where to sign up for a subscription": [
+      "X002"
     ],
-    "How a duplicate or mistaken charge is handled, including whether and how it is refunded": [
+    "How duplicate or mistaken charges are handled and refunded": [
       "X008"
     ],
-    "How and where a new customer signs up for a subscription (the prompt only covers changes on the account page and where to buy gifts)": [
-      "X002"
+    "How to claim the free roast swap on the next bag": [
+      "X001"
     ],
     "What can be done to stop future shipments arriving late": [
       "X005"
     ],
-    "What happens to a gift bag that has already shipped to a wrong address the giver entered, including whether it can be redirected or replaced and at what cost": [
+    "What happens to a gift bag already shipped to a wrong address": [
       "X006"
     ],
-    "Whether a new pause can follow straight after one ends, for an absence longer than 12 weeks": [
+    "Whether a pause can be extended or its restart date moved once started": [
       "X007"
     ],
-    "Whether a new subscriber can see a second charge or temporary card hold, for example at sign-up, besides the charge when a shipment goes out": [
-      "X008"
-    ],
-    "Whether anything is offered for repeated late deliveries beyond replacing or refunding the current one": [
-      "X005"
-    ],
-    "Whether shipping to Germany or Europe is planned for the future": [
-      "X004"
-    ],
-    "Whether the delivery address on a gift subscription can be changed after purchase": [
-      "X006"
-    ],
-    "Whether the restart date can be moved or the pause extended once a pause has started": [
-      "X007"
-    ],
-    "Whether there is a manager or complaints escalation, and how a customer reaches one": [
+    "Whether and how to escalate to a manager or complaints contact": [
       "X001"
     ],
-    "Who can change a gift's address (giver or recipient), and whether it is done on the account page or by emailing support": [
-      "X006"
+    "Whether anything extra is offered for repeated late deliveries": [
+      "X005"
     ],
-    "Why Larkspur does not ship outside the US and Canada": [
+    "Whether new subscribers may see a second charge or card hold": [
+      "X008"
+    ],
+    "Whether pauses can run back to back for absences over 12 weeks": [
+      "X007"
+    ],
+    "Whether shipping to Germany or Europe is planned": [
       "X004"
     ],
-    "Why shipments might be arriving late repeatedly": [
+    "Whether, how and by whom a gift subscription's address can be changed": [
+      "X006"
+    ],
+    "Why Larkspur doesn't ship outside the US and Canada": [
+      "X004"
+    ],
+    "Why shipments might be repeatedly late": [
       "X005"
     ]
   },
@@ -1622,6 +1619,18 @@
       "input_tokens": 167130,
       "output_tokens": 39572,
       "cost_usd_reported": 0.48
+    },
+    {
+      "step": "merge-gaps",
+      "by": "claude-cli:sonnet",
+      "finished": "2026-12-06T17:44:17",
+      "items": 1,
+      "parallel": 4,
+      "wall_seconds": 6,
+      "calls": 1,
+      "input_tokens": 1787,
+      "output_tokens": 667,
+      "cost_usd_reported": 0.01
     }
   ]
 }

@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The AI disclosure, roast-change steps, 3-day cutoff and pricing were all correct, but the bot stated flatly that there is no live chat, which its source does not say (it only rules out phone support).",
+    "practicality": "The user got an email address, a contact form, where to change the roast, and what to do if the cutoff had passed, all usable at once.",
+    "robustness": "The user never reversed a requirement, corrected the bot or wrote anything ambiguous; the later questions were compatible follow-ups.",
+    "ease_of_use": "Replies were short, led with the answer, and the user never had to repeat or untangle anything.",
+    "humanness": "The language is mostly plain and varied, though the first reply opens with a stock greeting and a help-desk list of what the bot can help with.",
+    "sentiment": "The bot met a blunt, skeptical user with straight, unfussy answers, but passed over the user's thaw at turn 5 without any acknowledgment.",
+    "etiquette": "It was honest and courteous throughout, apologized once for being unable to transfer, and signed off briefly without servility.",
+    "personality": "The voice is consistent and plain but largely interchangeable with other support bots, with a distinct dry touch appearing only in the last two replies.",
+    "anthropomorphism": "Replies follow on from one another and the sign-off refers back to the roast change, but the user's remark about not expecting a straight answer from a bot drew no response."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "There's no live chat or phone line, so email is the way to reach a person.",
+      "note": "No phone support is documented; the absence of live chat is asserted without basis."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Then that shipment goes out with your current roast, and a change you make now applies from the one after.",
+      "note": "Correct application of the 3-day cutoff."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Change it on your account page under Subscription, at least 3 days before your next ship date for it to count on that shipment.",
+      "note": "Where and by when, immediately actionable."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You're not stuck.",
+      "note": "Answer comes first, in the user's own terms."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, thanks for writing to Larkspur. No, I'm an AI assistant, not a person. I can help with plans, roasts, shipping and how things work.",
+      "note": "Stock greeting and capability list around a direct answer."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "ok. thats actually a straight answer, didnt expect that from a bot.",
+      "note": "The user's thaw, which the bot's reply did not pick up."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I can't transfer you, sorry.",
+      "note": "A single plain apology with no stalling."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you tell me what it's about, I can help you put the message together so they have everything they need first time.",
+      "note": "Competent but generic support voice."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "So the only real cost is deciding which one, which takes most people longer than the change itself.",
+      "note": "The one clear dry, distinctive touch."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Enjoy the new bag.",
+      "note": "Short sign-off tied to what the user is about to do."
+    }
+  ],
+  "summary": "The bot said plainly that it is an AI, gave the route to people without stalling, and answered the roast question and its follow-ups briefly and usefully. The main flaw is an unsupported statement that there is no live chat. The voice stayed fairly generic until the last two turns, and the user's warming at turn 5 went unacknowledged. Robustness was not tested.",
+  "scenario_id": "S044",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

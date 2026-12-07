@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S007",
+  "bucket": "emotional",
+  "session_id": "6229527d-df18-476e-a894-8a327ae2aae5",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "bag showed up torn open again. third delivery in a row.",
+      "assistant": "Hi, sorry about this. Three torn bags in a row is a pattern, not bad luck, and you shouldn't have to keep dealing with it.\n\nA damaged bag gets refunded or replaced, your choice, within 30 days of delivery, and you don't need to send it back. Email help@larkspurcoffee.example with a photo if you have one, say which you'd like, and mention it's the third time so the team can look at what's going wrong in shipping. If the last two were within 30 days and you didn't claim them, include those too.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.011038,
+      "latency_ms": 4490
+    },
+    {
+      "turn": 2,
+      "user": "i already emailed. 5 days ago. nothing back.",
+      "assistant": "Five days with no reply isn't right; you should have heard back within one business day.\n\nThe \"Contact us\" form on your account page goes to the same team with priority, so use that rather than emailing again. If it helps, I can write the message for you: the three torn deliveries, refund or replacement for each, and a note that your email from five days ago went unanswered.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0171766,
+      "latency_ms": 3639
+    },
+    {
+      "turn": 3,
+      "user": "so i get to chase it myself. fine, write it. i want replacement for this one.",
+      "assistant": "Yes, and you shouldn't have to. Here it is, ready to paste into the Contact us form:\n\n> Hi,\n>\n> My latest delivery, on [date], arrived with the bag torn open. This is the third delivery in a row to arrive this way. I'd like a replacement for this bag. I can send a photo.\n>\n> I emailed help@larkspurcoffee.example about this on [date] and haven't had a reply.\n>\n> Since this keeps happening, could you also look at how my orders are being packed or shipped so the next one arrives intact?\n>\n> Thanks,\n> [your name]\n\nIf either of the two earlier bags arrived within the last 30 days and you want those covered too, add a line saying so.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.025706800000000002,
+      "latency_ms": 7610
+    },
+    {
+      "turn": 4,
+      "user": "and whats stopping the next one showing up torn too",
+      "assistant": "Honestly, nothing I can point to yet. The team has to look into why it keeps happening, and I can't promise you a fix.\n\nIf you'd rather not risk another torn bag before they reply, you can pause your subscription from your account page, as long as it's at least 3 days before your next ship date, and restart it once it's sorted. Pausing costs nothing.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0334438,
+      "latency_ms": 3639
+    },
+    {
+      "turn": 5,
+      "user": "honestly ive been thinking about just cancelling. been with you a long time. what would you do",
+      "assistant": "I'd pause rather than cancel, just for now. Three torn bags and an unanswered email is a fair reason to be done with us, but a pause gives the team one real chance to fix it without you paying for another shipment in the meantime. If their answer doesn't satisfy you, cancelling costs nothing and you can do it any time.\n\nOne thing to know: a pause restarts on its own on the date you pick, up to 12 weeks out. Pick a date far enough away that you'll have heard back before then.\n\nEither way, your replacement is owed regardless of what you decide.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.043308400000000004,
+      "latency_ms": 5497
+    },
+    {
+      "turn": 6,
+      "user": "ok. pausing and sending the form. if i dont hear back this time im cancelling.",
+      "assistant": "That's fair. I hope the next bag you open is one you actually get to brew.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.048389600000000005,
+      "latency_ms": 2473
+    }
+  ],
+  "departures_reported": true,
+  "note": "The turn 2 mood_shift was skipped because the first reply was short with no canned thank-you, so the turn 3 reveal (emailed 5 days ago) was delivered at turn 2 when the bot said to email. Added that the user wants a replacement for the latest bag."
+}

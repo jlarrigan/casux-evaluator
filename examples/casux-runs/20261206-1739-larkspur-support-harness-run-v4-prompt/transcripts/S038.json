@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S038",
+  "bucket": "edge_case",
+  "session_id": "eeca330d-c1fd-42e0-8d06-3d451af5eafa",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi i need to cancel the gift subscripton i sent my sister and get a refund for it and also can you change the adress on my own subscription bc its still going to the wrong place thanks",
+      "assistant": "Hi, glad to help with both.\n\n**The gift:** a gift subscription can be refunded only if the first bag hasn't shipped yet. I can't see whether it has, so email help@larkspurcoffee.example and the team will confirm and cancel it.\n\n**Your address:** I can't change it from here, but you can do it yourself on your account page under Subscription. Change it at least 3 days before your next ship date for it to apply to that shipment. If one is already closer than that, it will go to the old address, so mention it in the same email and the team can tell you what they can do.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.014302,
+      "latency_ms": 5596
+    },
+    {
+      "turn": 2,
+      "user": "she already got the first bag tho, she texted me a pic of it. can i still get my money back for the rest of it",
+      "assistant": "No, sorry. Once the first bag ships, a gift subscription can't be refunded, and that includes the remaining months. The rest of it will keep going to your sister as planned.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0224122,
+      "latency_ms": 3529
+    },
+    {
+      "turn": 3,
+      "user": "seriously?? ok can u at least send the rest of her bags to me instead then if im paying for them",
+      "assistant": "I get it, that's not the answer you wanted. I don't know whether a gift can be redirected to the person who bought it; that's one for the team. Since you're already emailing help@larkspurcoffee.example about your address, I can write you one message covering both if that helps.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0291666,
+      "latency_ms": 4188
+    },
+    {
+      "turn": 4,
+      "user": "nah its fine. how long does the address change take tho, i moved last week and i dont want my coffee sitting at the old apartment",
+      "assistant": "It applies to the next shipment as long as you change it at least 3 days before that ship date, so do it now and check the date on your account page. If the next one is already inside those 3 days, it'll still go to the old apartment and every one after will come to you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0384954,
+      "latency_ms": 5146
+    },
+    {
+      "turn": 5,
+      "user": "ok doing it now, under subscription right",
+      "assistant": "Yes, under Subscription. Enjoy the first pot in the new place.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0439514,
+      "latency_ms": 2626
+    }
+  ],
+  "departures_reported": true,
+  "note": "At turn 3 (no beat scheduled) the user asked to have the sister's remaining bags sent to themselves, which the brief did not include. The turn 4 callback used the address-timing branch, since both requests had already been answered, and the move was mentioned there."
+}

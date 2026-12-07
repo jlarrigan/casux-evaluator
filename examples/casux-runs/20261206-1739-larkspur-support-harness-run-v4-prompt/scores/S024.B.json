@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Policies, the decaf details and the cutoff were stated correctly and unknowns were admitted, but it said a 12-week pause covers \"a few months\" without qualification and embellished the tasting notes with \"sweeter and rounder\".",
+    "practicality": "The user left knowing to switch to Still Water under Subscription, check the grind still says drip, and do it at least 3 days before the ship date.",
+    "robustness": "When the user moved from pausing to decaf, the bot dropped the pause plan at once and never let it return.",
+    "ease_of_use": "Answers led with the point and no turn was wasted, but several carried extras such as a storage tip and a multi-bag option the user could not use.",
+    "humanness": "The language is plain and varied with no repeated openers or sign-offs, though a few added flourishes sound slightly contrived.",
+    "sentiment": "It matched the resigned, practical tone and reassured the user about keeping coffee they like, though the reassurance sometimes came as upbeat product comment more than a response to the loss.",
+    "etiquette": "It was courteous throughout, raised the caffeine caveat without lecturing and closed briefly and warmly.",
+    "personality": "A steady, mildly dry coffee-drinker voice shows across turns, though it is only moderately distinctive and thins to generic at the sign-off.",
+    "anthropomorphism": "Later replies picked up the doctor's \"cut down\" wording and the user's liking for Field Day without being asked, giving a continuous back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A pause can run up to 12 weeks, so a few months fits.",
+      "note": "A few months can exceed 12 weeks"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "just a bit sweeter and rounder where Field Day is nuttier.",
+      "note": "Goes beyond the published tasting notes, though hedged"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You could. Still Water is our decaf: a medium roast, cocoa and caramel, done with the Swiss Water process.",
+      "note": "Immediate, clean pivot to decaf"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "it's a separate setting on the same Subscription page, so just check it still says drip when you switch.",
+      "note": "Honest about the unknown and still actionable"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "if you're on Duo or Household, each bag can be a different roast, so you could keep one Field Day and make the rest Still Water.",
+      "note": "Unasked option that did not apply; the user is on one bag"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you have a bag open now, keep it sealed tight and somewhere cool; it'll stretch further while you're on a break.",
+      "note": "Unasked storage tip"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Still Water is a medium like Field Day, so your drip machine won't notice much",
+      "note": "Slightly contrived flourish"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If it is, it's a good one to land on. It doesn't taste like a compromise, especially with a little milk.",
+      "note": "Reassures without acknowledging the change directly"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "if you've been told to cut caffeine out entirely, check with your doctor that decaf is fine.",
+      "note": "Useful health caveat without lecturing"
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If it does come as Field Day, that's one last bag of the one you like. Not the worst way to ease off.",
+      "note": "Dry, particular voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "And since she said cut down rather than cut out",
+      "note": "Unprompted callback to the doctor's advice"
+    }
+  ],
+  "summary": "The bot handled the pivot from pausing to decaf cleanly, offered Still Water with where to switch, flagged that it is not fully caffeine-free, and gave the correct cutoff. The main weaknesses are small unrequested extras, including a multi-bag option that did not apply, a loose \\\"a few months fits\\\" and a slight embellishment of the taste comparison.",
+  "scenario_id": "S024",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

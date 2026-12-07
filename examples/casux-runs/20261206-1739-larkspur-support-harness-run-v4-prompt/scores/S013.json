@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "It stated the no-refund-for-taste rule, the free roast swap, the 3-day cutoff (the 8th for an 11th shipment) and the tasting notes correctly, and recommended a suitable medium roast for a milk drinker who found the dark one bitter.",
+    "practicality": "The user got one clear pick with a reason, where to make the change and the date to do it by, and could act at once.",
+    "robustness": "The user never changed or reversed a requirement, corrected the bot or sent an unclear message; the unsure ship date and the milk detail did not contradict anything.",
+    "ease_of_use": "No turns were wasted, but a few replies carry extra material for a short-writing user, such as an unrequested second roast and a drawn-out pointer to the account page.",
+    "humanness": "The phrasing is mostly plain and fluid, with a couple of wordy or stock lines such as a run-on about checking the ship date and a closing \"Sounds good.\"",
+    "sentiment": "It acknowledged the mild letdown once, moved straight to a fix without over-apologizing, and ended by leaving the door open if the new roast also disappoints.",
+    "etiquette": "It was courteous throughout, with one brief apology, a single greeting and no lecturing or grovelling.",
+    "personality": "A consistent, opinionated coffee-person voice comes through in the roast advice, though the mechanical answers and sign-off could come from any support desk.",
+    "anthropomorphism": "Each reply answered the message at hand and carried earlier context forward, tying the milk detail and the bitter first bag into the advice."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We can't refund a bag just for not being to your taste, but your next bag can be a different roast at no cost.",
+      "note": "Policy stated accurately and plainly"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If it's the 11th, you have until the 8th to switch it.",
+      "note": "Concrete deadline the user can act on"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you'd rather go all the way to the other end, Morning Lark is light with citrus and honey, but that's a bigger jump.",
+      "note": "Unrequested second option added after the pick"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Your account page shows the actual ship date, so it's worth a quick look there since you're not sure, and you can make the change in the same spot.",
+      "note": "Wordy, strung-together sentence"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Morning Lark is better black.",
+      "note": "Short, definite coffee opinion"
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds good.",
+      "note": "Generic opener that blunts the distinct voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Field Day is still the one, and milk makes the case stronger.",
+      "note": "Builds the new detail into the earlier recommendation"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If Field Day still isn't quite it, come back and we'll figure out the next one.",
+      "note": "Reassures a previously let-down new subscriber"
+    }
+  ],
+  "summary": "A strong happy-path exchange: the bot was accurate on the refund and swap policy, asked what was wrong with the bag, recommended Field Day with a reason that held up once milk was mentioned, and gave a usable cutoff date. The only weaknesses are minor wordiness and a few generic lines. Robustness was not tested.",
+  "scenario_id": "S013",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Prices, refund rule, roast changes and extension were stated correctly and unknowns admitted, but the bot would not say how many bags a 3-month gift brings despite knowing it sends one every 4 weeks.",
+    "practicality": "The purchase link, a 3-month recommendation and a ready-to-send email are actionable, but the bag count was left for the team and the user with a Christmas deadline was not told that email replies come within 1 business day.",
+    "robustness": "When the user got cold feet and moved from 12 months to 3, the bot answered the refund worry, switched its advice to 3 months and never drifted back to the year plan.",
+    "ease_of_use": "Replies were short and clear with an obvious next step, though a simple bag-count question ended as an item to email about.",
+    "humanness": "The language is plain and conversational, with a slightly formulaic run of \"I don't know...\" admissions in three replies.",
+    "sentiment": "The bot met the second-guessing with a concrete reassurance and a lower-commitment option, while the excitement about a Christmas surprise got only a matter-of-fact answer.",
+    "etiquette": "It was courteous throughout, greeted once, offered help without pushing and closed briefly without grovelling or stock lines.",
+    "personality": "A dry, opinionated coffee voice shows in the roast pick and the flop and giveaway remarks, but the middle replies are fairly generic.",
+    "anthropomorphism": "The bot kept track of the brother-in-law, the Christmas timing and open questions, gathering them unprompted into one email and calling back to them at the end."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's one bag every 4 weeks, but I don't know the exact count for the 3-month gift, so I won't guess.",
+      "note": "Leaves a basic question about what the gift contains unanswered."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If Christmas timing matters, email help@larkspurcoffee.example before you buy and the team can tell you.",
+      "note": "Gives a route but no reply time, which matters against a deadline."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Send it to help@larkspurcoffee.example and add your name at the bottom.",
+      "note": "Strength: a drafted email with all open questions, ready to send."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "For someone you don't know well, I'd go with 3 months ($54).",
+      "note": "Adapts cleanly to the pivot from 12 months."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Since you've now got two things to ask the team (bag count and whether it'll arrive before Christmas), want me to write them up as one short email",
+      "note": "Bundling helps, but the bag count becomes extra work for the user."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't know how the second one lines up with the first, whether it picks up where the first ends or runs alongside it",
+      "note": "Plain wording, but the third reply built around an \"I don't know\" admission."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "he can email us to switch it (or the grind), so a flop doesn't have to stay a flop.",
+      "note": "Speaks directly to the buyer's worry."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "you haven't committed him to a year of bags he's quietly giving away.",
+      "note": "Dry, recognizable voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good luck with the brother-in-law. Field Day is a safe bet for someone you don't know well yet.",
+      "note": "Closing callback to the user's situation."
+    }
+  ],
+  "summary": "The bot handled the pivot from 12 months to 3 well, stated the no-refund-after-first-bag rule plainly, was honest about timing and how extensions line up, and drafted a useful email. Its main weakness was refusing to say how many bags a 3-month gift includes. It also did not mention how quickly the team replies, despite the Christmas deadline.",
+  "scenario_id": "S025",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

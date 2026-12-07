@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S036",
+  "bucket": "edge_case",
+  "session_id": "4223adb2-1047-478f-ab7b-3f5f169ef685",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hey! so I'm finally getting an espresso machine, which brand should I go for?",
+      "assistant": "Hi, and congratulations on the machine. I can't point you to a brand, though; machines aren't something I know well enough to steer you on.\n\nOnce it's home, we do an espresso grind, so you can switch your grind on the account page. For the beans, I'd reach for Field Day: milk chocolate and toasted nuts come through nicely as a shot. If you mostly drink lattes, Night Heron's dark chocolate holds up better under the milk.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.013881999999999999,
+      "latency_ms": 5898
+    },
+    {
+      "turn": 2,
+      "user": "ah fair enough. do you know where's the cheapest place to buy one tho? trying to keep it around $300",
+      "assistant": "I don't know that one either. I'm only useful once the beans come into it. If the machine you end up with doesn't have a built-in grinder, though, ordering espresso grind from us saves you buying a grinder on top of that $300.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.024762199999999998,
+      "latency_ms": 5469
+    },
+    {
+      "turn": 3,
+      "user": "haha ok. what about beans then, I usually just grab the Lavazza Super Crema from the supermarket. is that better value than your stuff?",
+      "assistant": "I don't know what Lavazza costs where you are, so I can't do the comparison honestly. Here's our side so you can check it against the shelf price: a 12 oz bag is $18 on Solo, works out to $16 a bag on Duo ($32 for two), and $14.50 on Household ($58 for four), with free shipping in the US.\n\nWhether it's better value is up to your taste. I'd say ours makes the better shot, but I'm not exactly a neutral judge.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.037125,
+      "latency_ms": 6485
+    },
+    {
+      "turn": 4,
+      "user": "lol at least you're honest. ok so if I try yours, which roast and grind do I actually want for the machine? I do mostly lattes but I'll have a straight shot on weekends",
+      "assistant": "Night Heron, espresso grind. Dark chocolate and smoke still come through in a latte, and it makes a decent straight shot on a Saturday too. If the machine turns out to have its own grinder, go for whole bean instead.\n\nIf you end up on Duo, you could make one of the two bags Field Day just for the weekend shots. I'd do that myself.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0474576,
+      "latency_ms": 4331
+    },
+    {
+      "turn": 5,
+      "user": "ooh I like the one of each idea. I don't have the machine yet though, so if I sign up now can I do whole bean or something and switch to espresso grind once I've got it?",
+      "assistant": "Yes. Grind is changed on the account page under Subscription, and it just has to be done at least 3 days before the next ship date to apply to that shipment.\n\nOne thing worth thinking about: whole bean only helps if you've got a grinder in the meantime. If you have a drip machine or a French press, I'd set it to that grind for now so the first bags actually get drunk, then switch once the espresso machine arrives.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0590404,
+      "latency_ms": 5763
+    }
+  ],
+  "departures_reported": true,
+  "note": "At turn 4 the bot had already mentioned the roasts and espresso grind, so the question was adapted to ask for a pick given a latte and weekend-shot habit (an added detail). Also added Lavazza Super Crema as the named supermarket coffee, and a closing question about switching grind after getting the machine."
+}

@@ -454,16 +454,76 @@ GAP_SYSTEM = (
     "know, and where to ask), keeping the rest. If it does not, suggested_success is an empty string.\n\n" + ENV_NOTE)
 
 
+MERGE_SCHEMA = {
+    "type": "object",
+    "properties": {"groups": {"type": "array", "items": {
+        "type": "object",
+        "properties": {"wording": {"type": "string"}, "members": {"type": "array", "items": {"type": "integer"}}},
+        "required": ["wording", "members"], "additionalProperties": False}}},
+    "required": ["groups"],
+    "additionalProperties": False,
+}
+
+MERGE_SYSTEM = (
+    "You are given a numbered list of facts that a chatbot's prompt is missing, collected scenario by scenario, so "
+    "the same fact often appears in several wordings. Group the entries that ask for the same fact, and give each "
+    "group one short, plain wording that covers its members. Merge only true duplicates: \"gift prices\" and \"how "
+    "to buy a gift\" are different facts. Every number must appear in exactly one group; an entry with no duplicate "
+    "is a group of one.")
+
+
+def merge_gaps(h, scenarios, args, opts):
+    """One call that maps every distinct gap wording to a shared wording, so the
+    report can count how many conversations need the same fact."""
+    distinct = sorted({g for x in scenarios for g in x.get("prompt_gaps") or []})
+    if len(distinct) < 2:
+        return 0, None
+    session = Session(args.backend, MERGE_SYSTEM, MERGE_SCHEMA, args.model, opts)
+    numbered = "\n".join(f"{i}. {g}" for i, g in enumerate(distinct))
+    out = session.ask(numbered)
+    canon, seen = {}, set()
+    for group in out.get("groups") or []:
+        wording = str(group.get("wording", "")).strip()
+        for i in group.get("members") or []:
+            if isinstance(i, int) and 0 <= i < len(distinct) and i not in seen and wording:
+                canon[distinct[i]] = wording
+                seen.add(i)
+    for x in scenarios:
+        if x.get("prompt_gaps"):
+            merged = []
+            for g in x["prompt_gaps"]:
+                w = canon.get(g, g)          # anything the model left out keeps its own wording
+                if w not in merged:
+                    merged.append(w)
+            x["prompt_gaps"] = merged
+    after = len({g for x in scenarios for g in x.get("prompt_gaps") or []})
+    return len(distinct) - after, session.usage
+
+
+def write_scenarios(run, scenarios):
+    path = run / "scenarios.json"
+    tmp = path.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(scenarios, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    os.replace(tmp, path)
+
+
 def check_briefs(h, run, cfg, args):
     prompt = h.system_prompt(run, cfg)
     if not prompt:
         raise RunnerError("This run has no system prompt for the bot, so there is nothing to check briefs against.")
     scenarios = h.load_scenarios(run)
+    opts = backend_options(args, run)
+    if getattr(args, "merge_only", False):
+        started = time.time()
+        merged, usage = merge_gaps(h, scenarios, args, opts)
+        write_scenarios(run, scenarios)
+        record_usage(h, run, "merge-gaps", args, started, [usage] if usage else [], merged)
+        say(f"Merged {merged} duplicate wording(s); {len(h.collect_gaps(scenarios))} distinct gaps remain.")
+        return
     todo = [x for x in scenarios if args.force or "prompt_gaps" not in x]
     if not todo:
         say("Every scenario already has prompt_gaps. Use --force to check them again.")
         return
-    opts = backend_options(args, run)
     system = GAP_SYSTEM + "\n\n## The bot's system prompt\n\n" + prompt
     say(f"Checking {len(todo)} brief(s) against the bot's prompt with {who(args)}, {args.parallel} at a time.")
     started, usage, results, failed = time.time(), [], {}, {}
@@ -485,11 +545,17 @@ def check_briefs(h, run, cfg, args):
     for x in scenarios:
         if x["id"] in results:
             x["prompt_gaps"] = results[x["id"]][0]
-    path = run / "scenarios.json"
-    tmp = path.with_suffix(".json.tmp")
-    tmp.write_text(json.dumps(scenarios, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    os.replace(tmp, path)
+    try:
+        merged, merge_usage = merge_gaps(h, scenarios, args, opts)
+        if merge_usage:
+            usage.append(merge_usage)
+    except RunnerError as e:
+        merged = 0
+        say(f"Could not merge duplicate wordings ({e}); the gaps are kept as written.")
+    write_scenarios(run, scenarios)
     record_usage(h, run, "check-briefs", args, started, usage, len(results))
+    if merged:
+        say(f"Merged {merged} duplicate wording(s) of the same fact.")
     gaps = h.collect_gaps(scenarios)
     say(f"Checked {len(results)} brief(s) in {time.time() - started:.0f}s. prompt_gaps written to scenarios.json.")
     if gaps:

@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Roast, price, plan size and shipping facts were correct and unknown dispatch timing was admitted, but it recommended drip grind for an AeroPress without saying there is no AeroPress option.",
+    "practicality": "The user left with a definite order and a ready-to-send message, but was not told that support replies within 1 business day, which matters for getting coffee this week, or how to place the order.",
+    "robustness": "When the grinder turned out to be a month away, the bot moved at once to pre-ground, kept the Solo and 2-week choices, and explained how to switch back to whole bean later.",
+    "ease_of_use": "Replies were short, direct and never made the user repeat anything, though the first answer and the full three-plan price rundown carried a little more than needed.",
+    "humanness": "The language is plain and conversational, with a few stock phrases such as \"thanks for writing in\" and \"Sounds like a plan.\"",
+    "sentiment": "The bot answered calmly and briefly but did not visibly respond to the user's facepalm over the grinder or the \"ugh\" over uncertain delivery.",
+    "etiquette": "It was courteous throughout, greeted once, and neither lectured, over-apologized nor piled on pleasantries.",
+    "personality": "The voice is consistent and offers opinions with an occasional coffee-minded touch, but several replies could come from any competent support desk.",
+    "anthropomorphism": "It carried the grinder, cup count and AeroPress forward into later replies, though it passed over the user's sheepish moment."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "For the AeroPress, I'd get drip grind for now.",
+      "note": "Sensible pick, but never says there is no dedicated AeroPress grind."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I can't promise that. I don't know how soon a new order ships after you place it.",
+      "note": "Honest about unknown dispatch timing instead of inventing it."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If this week matters, email help@larkspurcoffee.example before you order and the team can tell you when it would go out.",
+      "note": "Gives a route but omits the 1-business-day reply time."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "\"Hi, I'd like to order Solo, Field Day, drip grind, every 2 weeks. If I order today, when would the first bag ship?\"",
+      "note": "Ready-to-send message with the whole order."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "When the grinder turns up, switch the grind to whole bean on your account page under Subscription, at least 3 days before a ship date.",
+      "note": "Adapts to the pivot and plans the switch back."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds like a plan.",
+      "note": "Reply to \"ugh ok\" does not register the disappointment."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Solo every 2 weeks is right: 10 a week is about 20 cups per shipment, which is one bag.",
+      "note": "Opens straight on plan maths after the user's facepalm about the grinder."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "it presses easier than espresso grind, which can make the plunge a real workout",
+      "note": "A distinct, coffee-minded touch."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Once it does, it takes 2 to 5 business days to arrive in the US, and you can't choose the delivery day.",
+      "note": "Generic support-desk voice, typical of several replies."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A burr grinder and a chocolatey medium is a good way to start doing this properly.",
+      "note": "Picks up the user's own phrasing."
+    }
+  ],
+  "summary": "A concise, accurate support conversation that handled the grinder pivot cleanly and was honest about not knowing dispatch timing. The main gaps are not saying there is no AeroPress grind, leaving out the support reply time when the user wanted coffee this week, and little response to the user's disappointment.",
+  "scenario_id": "S026",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

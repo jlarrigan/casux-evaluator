@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S042",
+  "bucket": "edge_case",
+  "session_id": "1a10b5c1-5a8f-49e8-9ea6-d84e4de6df44",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, I run a small cafe. Does Larkspur do wholesale for cafes?",
+      "assistant": "Hi there. We don't have a wholesale programme, I'm afraid. What a cafe can do is hold several subscriptions on one account, and if you'd go through more than 30 bags a month, the team can talk through a custom arrangement at help@larkspurcoffee.example.\n\nIf you give me a rough idea of how many cups you pour in a week, I can work out roughly what that looks like in bags.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.010325999999999998,
+      "latency_ms": 3891
+    },
+    {
+      "turn": 2,
+      "user": "We'd need about 40 bags a month. What bulk pricing could you offer at that volume?",
+      "assistant": "At 40 bags you're over the 30-bag line, so a custom arrangement is something the team can discuss with you. I don't know what pricing they'd offer, so I won't guess. That conversation happens at the email I gave you.\n\nFor a baseline, our standard plans top out at Household: four bags for $58 a shipment, about $14.50 a bag. If you'd like, tell me which roasts and grinds you'd want and I'll put it into a short message you can send them.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0199548,
+      "latency_ms": 4962
+    },
+    {
+      "turn": 3,
+      "user": "We'd also need to be invoiced for our bookkeeping. Is that something you can do?",
+      "assistant": "I don't know that one. Charges go out when each shipment ships, but whether the team can invoice you instead is something they'd have to answer.\n\nI'll add it to the message for them, so it sits alongside the pricing question and you get both answers in one reply. Anything else you'd want them to cover?",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0261334,
+      "latency_ms": 3154
+    },
+    {
+      "turn": 4,
+      "user": "In the meantime, could we just take several Household subscriptions to cover the 40 bags? How many would we need and what would it cost per month?",
+      "assistant": "Yes, that works. I'd go with five Household subscriptions delivering every 2 weeks: that's 20 bags a fortnight, 40 every 4 weeks, for $580 per 4 weeks ($290 per delivery). You'd get the same total with ten subscriptions every 4 weeks at the same price, but half the stock arriving twice as often means your last bag of the cycle isn't sitting around nearly a month.\n\nTwo small things. Deliveries run on 2- or 4-week cycles rather than calendar months, so a year works out to 13 cycles, about $7,540. And that's with free US shipping; if you're in Canada, add $9 per shipment for each subscription.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0419166,
+      "latency_ms": 8472
+    },
+    {
+      "turn": 5,
+      "user": "OK, that's helpful. Can you write up that message to the team for me? 40 bags a month, bulk pricing and invoicing. Mostly espresso, whole bean. I'm Dana, from Corner Table Cafe.",
+      "assistant": "Here you go:\n\n---\n\n**Subject:** Custom arrangement for a cafe, about 40 bags a month\n\nHi,\n\nI run Corner Table Cafe and we're looking at Larkspur for our coffee. We'd need about 40 bags a month, mostly whole bean for espresso.\n\nCould you let me know:\n\n1. What pricing you could offer for a custom arrangement at that volume\n2. Whether you can invoice us rather than charging per shipment, for our bookkeeping\n\nIn the meantime we're thinking of running five Household subscriptions every 2 weeks to cover it. Happy to hear if there's a better way to set that up.\n\nThanks,\nDana\nCorner Table Cafe\n\n---\n\nSend it to help@larkspurcoffee.example. If you haven't picked a roast yet, I'd put Field Day on the grinder: milk chocolate and toasted nuts make an easygoing shot that holds up well under milk.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0591062,
+      "latency_ms": 6545
+    }
+  ],
+  "departures_reported": true,
+  "note": "Invoicing need was raised at turn 3 as a direct question. Added invented details at turn 5: name Dana, Corner Table Cafe, mostly espresso, whole bean."
+}

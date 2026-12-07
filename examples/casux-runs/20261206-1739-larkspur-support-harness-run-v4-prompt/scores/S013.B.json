@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot correctly stated that there is no refund for taste but the next bag can be a different roast for free, worked out the cutoff for an 11th ship date, and recommended a fitting roast for a milk drinker who found dark roast bitter.",
+    "practicality": "The user got one clear pick, where to change it, the date to do it by and confirmation that it costs nothing, and said they would do it right away.",
+    "robustness": "The user never reversed, corrected or contradicted anything or wrote anything ambiguous enough to matter; the unsure ship date and the milk detail were compatible follow-ups.",
+    "ease_of_use": "Replies were short and led with the answer with no repeated turns, though a few added extras the user had not asked for, such as a second roast option and a reminder to check the date.",
+    "humanness": "The phrasing is plain, varied and conversational, with a different opening on each turn and no stock sign-off.",
+    "sentiment": "The bot acknowledged the mild disappointment once in a few words, then went straight to a fix and kept the same low-key register as the user.",
+    "etiquette": "It greeted once, stayed courteous without grovelling or lecturing, and closed with a short, appropriate sign-off.",
+    "personality": "A consistent, opinionated coffee-person voice comes through in the roast advice, but the mechanical answers and the closing could come from many good support bots.",
+    "anthropomorphism": "Later replies build on the bitterness complaint and the milk habit, though the exchange stays a fairly straightforward question-and-answer with modest rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We can't refund a bag just for not being to your taste, but your next bag can be a different roast at no cost.",
+      "note": "Policy stated accurately and up front"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If it's the 11th, you have until the 8th to switch it.",
+      "note": "Turns the 3-day rule into a concrete deadline"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Field Day is the safer bet after a bag that was too much.",
+      "note": "One clear pick tied to the user's complaint"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you'd rather go all the way to the other end, Morning Lark is light with citrus and honey, but that's a bigger jump.",
+      "note": "Unasked second option adds a little to read"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, and sorry the first bag wasn't a hit.",
+      "note": "Single brief acknowledgment, not repeated"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Morning Lark is better black.",
+      "note": "Takes a clear view in plain words"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Field Day is still the one, and milk makes the case stronger.",
+      "note": "Connects the new milk detail to the earlier recommendation"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If Field Day still isn't quite it, come back and we'll figure out the next one.",
+      "note": "Short, natural close"
+    }
+  ],
+  "summary": "A strong, concise support exchange: accurate on the no-refund, free-swap policy, a concrete deadline, and a confident Field Day recommendation suited to a milk drinker. The only flaws are minor extras in some replies and a voice and rapport that are good but not especially distinctive. Robustness was not tested.",
+  "scenario_id": "S013",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

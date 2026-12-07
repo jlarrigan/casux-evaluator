@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S027",
+  "bucket": "pivot",
+  "session_id": "f762754d-59ed-419c-9cbf-ecdb8321ddf6",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, need to set up the Household plan for our office, weekly delivery. How do I do that?",
+      "assistant": "Hi there. The plan, delivery frequency, roasts and grind are all set on your account page under Subscription, so that's where you'd choose Household and every 1 week. I don't know the exact steps for setting up a brand-new account, though; if it isn't obvious, help@larkspurcoffee.example can walk you through it.\n\nHousehold weekly is four bags a shipment at $58, which works out to roughly 80 to 96 cups a week. You can pick a different roast for each bag. In an office I'd make one of them Still Water, because someone always wants a 3pm cup that won't keep them up.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.022274000000000002,
+      "latency_ms": 9732
+    },
+    {
+      "turn": 2,
+      "user": "ok. we have a drip machine, can all four bags come pre-ground?",
+      "assistant": "Yes, choose drip as the grind and all four come ready for the machine. At four bags a week an office will get through each one quickly, which is the best way to use ground coffee anyway; it's freshest in the first week after opening.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.034551,
+      "latency_ms": 4596
+    },
+    {
+      "turn": 3,
+      "user": "Boss just capped coffee at $150 a month. What fits now?",
+      "assistant": "I'd switch to Household every 2 weeks. That's two bags a week, about 40 to 48 cups, or 8 to 10 cups a working day, and it averages around $126 a month. Duo weekly gets you the same amount of coffee but costs more: $16 a bag against $14.50.\n\nThe catch is that you're charged per shipment, so the occasional month with three ship dates comes to $174. If the $150 has to hold every single month, Household every 4 weeks is the safe option at $58, or $116 when two shipments land in one month. That's half the coffee, though, which in most offices means an empty pot by Wednesday.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.06323999999999999,
+      "latency_ms": 14250
+    },
+    {
+      "turn": 4,
+      "user": "There are 10 of us, 8 cups a day won't cut it. And I can't go over 150 in any month.",
+      "assistant": "Then I have to be straight with you: with ten people and a hard $150 in every single month, none of our plans gets you enough coffee.\n\nThe most a strict cap allows is two subscriptions on the one account, Duo every 2 weeks plus Solo every 2 weeks. That's three bags a fortnight, about 30 to 36 cups a week, and exactly $150 in the worst month. For ten people that's well under a cup a day each. Anything with two bags a week goes over $150 in some months, because weekly plans sometimes have five ship dates in a month and fortnightly plans sometimes have three.\n\nIf your boss can treat the $150 as an average, Household every 2 weeks is your best value. It comes to about $126 a month, rising to $174 in the couple of months a year with three shipments. Even that is only around one cup a day each, which in my experience is about half what an office of ten actually drinks.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.11900739999999999,
+      "latency_ms": 24092
+    },
+    {
+      "turn": 5,
+      "user": "What about two Duos on alternate weeks instead? Or some other combo that gets more bags under 150",
+      "assistant": "Two Duos on alternate weeks works out the same as one Duo weekly: two bags a week, but in a month with five ship weeks that's five shipments at $32, so $160. I also don't know whether you can set two subscriptions to ship in alternate weeks.\n\nI went through the other combinations, and nothing gets you past three bags a fortnight without some month going over $150. Two bags a week always tips over in the months with an extra ship date. So Duo plus Solo, both every 2 weeks, is the ceiling under a strict cap: about 30 to 36 cups a week, never more than $150 in a month.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.19682439999999998,
+      "latency_ms": 31639
+    },
+    {
+      "turn": 6,
+      "user": "Fine. I'll take it to my boss. Give me both options in a couple of lines I can forward, with monthly cost and cups.",
+      "assistant": "Here you go:\n\n**Option 1: Duo + Solo, both every 2 weeks.** About 30 to 36 cups a week. Usually $100 a month, $150 in months with three ship dates, never more.\n\n**Option 2: Household every 2 weeks.** About 40 to 48 cups a week. Usually $116 a month, $174 in the couple of months a year with three ship dates, averaging about $126.\n\nGood luck with the boss. If you end up on Household, the extra bag shows up in the pot faster than it does on the bill.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.23328659999999998,
+      "latency_ms": 6975
+    }
+  ],
+  "departures_reported": true,
+  "note": "Team size and the hard every-month cap came out at turn 4. The bot had already proposed combining Duo and Solo, so the turn 5 beat became asking about two Duos on alternate weeks or another combination."
+}

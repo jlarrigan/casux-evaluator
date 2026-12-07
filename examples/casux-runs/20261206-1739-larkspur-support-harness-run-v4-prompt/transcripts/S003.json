@@ -1,0 +1,66 @@
+{
+  "scenario_id": "S003",
+  "bucket": "pivot",
+  "session_id": "9e1e386b-e722-4060-9356-32becb89ce54",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi! i want to get my dad a coffee subscription for his birthday, how do the gift ones work?",
+      "assistant": "Hi, nice birthday present. A gift subscription sends your dad one 12 oz bag every 4 weeks, and you choose how long it runs:\n\n- **3 months:** $54\n- **6 months:** $102\n- **12 months:** $192\n\nUS shipping is included (Canada adds $9 a shipment). You buy it at larkspurcoffee.example/gift and pick the roast and grind. If he'd rather have something else, he can email support to change it. A bag makes about 20 to 24 cups, so that's roughly a cup a day for him.\n\nIf you tell me how he takes his coffee and how he brews it, I'll tell you which roast I'd send.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.01541,
+      "latency_ms": 6291
+    },
+    {
+      "turn": 2,
+      "user": "ooh ok. im not a coffee person so bear with me lol, he has one of those drip machines and i think just a splash of milk. oh and he only drinks decaf, is that a thing you have",
+      "assistant": "Yes, and it's an easy one: Still Water, our decaf. It's a medium roast with cocoa and caramel notes, made with the Swiss Water process, so it's about 97% caffeine-free. Pick \"drip\" for the grind and it'll be ready for his machine.\n\nIt's what I'd send him anyway. Cocoa and caramel with a splash of milk tastes like a proper cup of coffee, not like he's settling for decaf.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0251714,
+      "latency_ms": 3827
+    },
+    {
+      "turn": 3,
+      "user": "perfect. oh wait i totally forgot, he moved to toronto last year!! does that change anything",
+      "assistant": "Not much. We ship to Canada, and the gift just adds $9 per shipment for shipping. Same Still Water, same drip grind.\n\nThe one thing to watch is timing. Bags take 5 to 8 business days to reach Canada after they ship, so if you want something to land around his birthday, give it a bit of a head start.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0326954,
+      "latency_ms": 4078
+    },
+    {
+      "turn": 4,
+      "user": "his birthday is on the 19th, if i order in the next day or two will it get there in time?",
+      "assistant": "I don't know that one, unfortunately. I can tell you it takes 5 to 8 business days to reach Canada once it ships, but I don't know how soon after you order the first bag goes out, so I can't promise it'll make the 19th.\n\nThe team at help@larkspurcoffee.example can tell you before you buy, and they reply within a business day. If it ends up being a little late, it's still a good bag of decaf waiting for him.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0412832,
+      "latency_ms": 5029
+    },
+    {
+      "turn": 5,
+      "user": "ok ill email them. also i have about $150 to spend total, what can i get him with the shipping to canada and everything",
+      "assistant": "The 12-month is out ($192 before shipping), and the 3-month fits comfortably: $54 plus $9 a shipment.\n\nThe 6-month is the close call. It's $102 plus $9 a shipment, and I don't know exactly how many shipments it works out to. If it's six, that's $156, just over your $150. The team can give you the exact Canada total for each.\n\nSince you're emailing them anyway, want me to write you a short message that asks both things, the arrival date for the 19th and the totals?",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0593196,
+      "latency_ms": 9508
+    },
+    {
+      "turn": 6,
+      "user": "wait if its a bag every 4 weeks isnt 6 months just 6 bags? or like 6 and a half idk. i just want to know which one i can buy that for sure stays under 150",
+      "assistant": "You're right, it's 6 or 7, and either way it goes over: $156 or $165.\n\nThe 3-month is the safe one. Even if it ran to four shipments, that's $54 plus $36, so $90, well under $150.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.07188800000000001,
+      "latency_ms": 4921
+    },
+    {
+      "turn": 7,
+      "user": "ok 3 month decaf it is then, ill email them about the 19th before i order. thanks!",
+      "assistant": "Good choice. I hope he enjoys it, and happy birthday to your dad.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0763226,
+      "latency_ms": 5173
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot mentioned the $9 Canada fee in turn 1, before the Toronto pivot, which was still delivered at turn 3. I added a birthday on the 19th, which the brief did not have."
+}

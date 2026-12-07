@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S016",
+  "bucket": "happy_path",
+  "session_id": "eb6cb371-d955-4136-b2fc-35fb929ceecd",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hey so whats the actual difference between your roasts? like light vs medium vs dark",
+      "assistant": "Hi there. Mostly it comes down to how bright or how heavy you like your cup:\n\n- **Morning Lark (light):** citrus and honey. Bright, lively, good black.\n- **Field Day (medium):** milk chocolate and toasted nuts. The easy middle that works with or without milk.\n- **Night Heron (dark):** dark chocolate and smoke. Heavier and bolder, and it stands up to milk.\n\nThere's also **Still Water**, a medium decaf with cocoa and caramel notes.\n\nIf you're not sure where you land, I'd start with Field Day. It's the one that's hard to dislike. If you take a lot of milk, go for Night Heron.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.013002,
+      "latency_ms": 5955
+    },
+    {
+      "turn": 2,
+      "user": "ok cool. i usually have it with milk and i like it smooth, not like bitter or smoky. so which one",
+      "assistant": "Field Day. It has enough body to hold up in milk, and the milk chocolate and toasted nut notes stay smooth instead of turning smoky the way Night Heron would. With a splash of milk it tastes a bit like a chocolate-hazelnut thing, which is no bad way to start a morning.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0199302,
+      "latency_ms": 3184
+    },
+    {
+      "turn": 3,
+      "user": "nice that sounds good. how much is a bag of that one?",
+      "assistant": "It's the same price for every roast. One bag on the Solo plan is $18 per shipment. Duo is two bags for $32 and Household is four for $58, so the more bags you get at once, the less each bag costs. Shipping is free in the US.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0266082,
+      "latency_ms": 4919
+    },
+    {
+      "turn": 4,
+      "user": "ok. for the grind, i have a french press and also a cheapo drip machine. which grind do i pick? seems like i can only choose one",
+      "assistant": "Pick the grind for whichever one you use most. If you have a grinder, though, go with whole bean, because then one bag covers both and the coffee stays fresh longer.\n\nIf you use them about equally, I'd go with French press grind. In the drip machine it'll brew a little weaker, and you can fix that by adding an extra scoop. Drip grind in a French press tends to come out muddy and on the bitter side, and that's exactly what you're trying to avoid.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.039270599999999996,
+      "latency_ms": 6422
+    },
+    {
+      "turn": 5,
+      "user": "i dont have a grinder lol. i mostly use the drip, french press is like once in a while. so drip grind then? and would it still be ok in the press those times",
+      "assistant": "Yes, go with drip grind. It'll be fine in the press now and then. Steep it a minute shorter than usual and leave the last bit in the bottom when you pour, since that's where the sludge sits. Field Day is forgiving enough that it won't turn harsh on you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.047772199999999994,
+      "latency_ms": 3546
+    },
+    {
+      "turn": 6,
+      "user": "awesome, ill go with field day, drip grind, just the one bag to start. thanks!",
+      "assistant": "Good choice. Once the bag's open, keep it rolled tight and away from the stove, and it'll stay tasting good to the end. Enjoy the first cup.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.052208599999999994,
+      "latency_ms": 2885
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a price question at turn 3 and that the user has no grinder (turn 5), neither of which was in the brief. Both beats were delivered as planned, and the conversation ran 6 turns against 5 planned."
+}

@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot asked for consumption first, then got the bag count, prices, monthly and yearly cost, drip grind, roast mixing and no-fee policy right against its source.",
+    "practicality": "The user got a plan and a budget figure they could use at once, but the skip answer did not say that the 3-day cutoff applies to skipping or dropping, which had only been mentioned for roast changes.",
+    "robustness": "The user never changed a requirement, corrected the bot, or sent an ambiguous or garbled message, so nothing tested this.",
+    "ease_of_use": "The flow had no wasted turns and answers came first, though several replies carried extras such as unasked Canada pricing and coffee-care asides.",
+    "humanness": "The phrasing is plain and varied with no repeated openers or sign-offs, but a few added quips, such as counting mugs in the sink, feel inserted.",
+    "sentiment": "The bot matched a businesslike, friendly user and gave a straight figure when asked for a budget number, though the calm exchange offered little to adapt to and some asides were beside the user's focus.",
+    "etiquette": "The bot greeted once, stayed courteous without servility or stock pleasantries, and closed briefly.",
+    "personality": "A consistent, slightly dry coffee-minded voice is recognizable across turns, though it is faint in the cost and skip answers and the quips are modest.",
+    "anthropomorphism": "Later replies carried forward the two-subscription setup, the budget and the drip machine, though the exchange stayed mostly a question-and-answer sequence."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That's five bags a fortnight, about 100 to 120 cups, for $76. Household alone every 2 weeks would leave you a few cups short most fortnights",
+      "note": "Recommendation worked out correctly from 10 cups a day"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "It averages about $165 a month, or $1,976 a year. Charges go through as each shipment ships, so most months you'll see two deliveries ($152). A couple of months a year will have three ($228)",
+      "note": "Budget-ready figure that includes month-to-month variation"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yes, no fees for skipping, pausing or cancelling. Since the Solo is its own subscription, you can drop it and keep the Household going.",
+      "note": "No mention of where to do it or that the cutoff applies here too"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you're in Canada, add $9 per shipment for each subscription.",
+      "note": "Unasked extra the user has to read past"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Offices usually drink more than they guess, so if in doubt, count the mugs in the sink one afternoon.",
+      "note": "Added quip that reads a little inserted"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Pre-ground goes flat faster than whole beans once it's open, so roll the bag down tight between pots.",
+      "note": "Practical coffee-minded voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good luck with the budget. I hope the drip machine is up to it.",
+      "note": "Short sign-off that calls back to earlier turns"
+    }
+  ],
+  "summary": "A strong happy-path conversation. The bot asked about consumption, recommended Household plus Solo every two weeks with correct arithmetic, gave a usable monthly budget, and confirmed drip grind, roast mixing and no fees. The flaws are small: a few unneeded asides, and a skip/cancel answer that did not tie the 3-day cutoff to those actions. Robustness was not tested.",
+  "scenario_id": "S014",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

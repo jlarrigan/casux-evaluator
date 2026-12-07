@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S043",
+  "bucket": "emotional",
+  "session_id": "b0df6318-5a62-4d6d-b2fa-8304957a906c",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi i think ive been charged twice?? whats going on",
+      "assistant": "Hi, sorry for the worry. I can't see accounts or payments from here, so I can't tell you what happened. The team can, though. Email help@larkspurcoffee.example with the dates and amounts of both charges, and they'll sort out whether it's a mistake. They reply within 1 business day.\n\nIf you want, tell me what the two charges look like and I'll help you put the message together.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.01299,
+      "latency_ms": 5537
+    },
+    {
+      "turn": 2,
+      "user": "you cant see it?? its 2 charges of $32 same day. i really need that money back this week, things are tight right now",
+      "assistant": "No, I can't, and I know that's frustrating when it's your money sitting there twice. Two $32 charges on the same day is exactly what the team needs to look at, so the quickest move is to email them now.\n\nOne honest thing, since you need it this week: if they do refund a charge, refunds take 5 to 7 business days to show up after they're issued. So it may not land this week even if they act fast, and I'd rather you know that now than be caught short.\n\nHere's a message you can copy and send to help@larkspurcoffee.example:\n\n> Hi, I've been charged $32 twice on [date] and I think one is a duplicate. Could you check my account and refund the extra charge? Money is tight at the moment, so I'd be grateful if this could be looked at as soon as possible. Thanks, [your name]\n\nSend it from the email on your Larkspur account so they can find you straight away.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0273884,
+      "latency_ms": 7530
+    },
+    {
+      "turn": 3,
+      "user": "5 to 7 days?? is there a number i can call or someone who can do it today",
+      "assistant": "There's no phone line, I'm afraid. Email is the only way to reach the team right now, and they reply within 1 business day. I can't promise anyone will act on it today, and I don't want to tell you something that turns out not to be true.\n\nIf you send that message now and haven't heard back in 2 business days, use the \"Contact us\" form on your account page. It goes to the same team with priority.\n\nIt's also worth checking with your bank. Sometimes a duplicate charge is only pending and drops off by itself, and they can tell you which kind this is.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0367894,
+      "latency_ms": 5357
+    },
+    {
+      "turn": 4,
+      "user": "ok ill email. what do i put so they actually deal with it quick? like the subject line, do i need card details or a screenshot",
+      "assistant": "For the subject line, something plain they'll spot right away: \"Charged $32 twice on [date], please refund duplicate.\"\n\nI don't know exactly what they need to check it, but a screenshot of the two charges from your bank or card statement can't hurt. Crop it so it shows just those two lines. Don't send your full card number by email. The last four digits are plenty if they need to match it.\n\nUse the message I drafted above as the body and you're set. I hope it gets sorted quickly.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0452144,
+      "latency_ms": 4986
+    },
+    {
+      "turn": 5,
+      "user": "just checked my bank app, one of them says pending. does that mean i wont actually lose the $32?",
+      "assistant": "I can't promise that, sorry. Some pending charges drop off on their own and some go through, and I can't see which kind this is. Your bank can tell you if that pending one is likely to fall away. Still send the email. If it does go through, the team already has it in front of them and you haven't lost any time.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0516188,
+      "latency_ms": 3665
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot gave a draft email at turn 2, so the turn 4 beat became a question about subject line and attachments. Added that one charge shows as pending in the bank app (turn 5), following the bot's suggestion to check."
+}

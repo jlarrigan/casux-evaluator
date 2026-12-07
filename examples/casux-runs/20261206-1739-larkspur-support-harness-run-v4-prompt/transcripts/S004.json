@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S004",
+  "bucket": "pivot",
+  "session_id": "801e1195-d579-4187-b474-d5c9661025da",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, I need to cancel my subscription. How do I do that?",
+      "assistant": "Hi there. You can cancel any time from your account page, under Subscription. If it's at least 3 days before your next ship date, that shipment won't go out; any closer and that last bag will still arrive. There's no fee for cancelling.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.031416,
+      "latency_ms": 3387
+    },
+    {
+      "turn": 2,
+      "user": "ok thanks. sorry, it's nothing wrong with the coffee, I've just got bags piling up and can't drink it fast enough",
+      "assistant": "Nothing to apologise for. If you'd still like some coffee, just less of it, you could switch to a smaller plan or every 4 weeks on the same page, or pause for up to 12 weeks while you work through the backlog. Tell me roughly how many cups you drink a week and I'll say what would fit. Otherwise cancelling is fine, and coffee you're rushing to finish before the next bag lands isn't much fun anyway.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.040427199999999996,
+      "latency_ms": 5150
+    },
+    {
+      "turn": 3,
+      "user": "actually I don't want to cancel then, didn't know I could pause. I'm on the Duo, is pausing or getting less the better option? I probably drink about 8 cups a week",
+      "assistant": "Both, really. At 8 cups a week a bag lasts you nearly three weeks, so I'd pause until the pile's down, then restart on Duo every 4 weeks. That's 40 to 48 cups a month against the 32 or so you drink, still a little over, so skip a shipment now and then if bags start stacking up again. Solo every 2 weeks gets you the same amount but costs $36 a month instead of $32. Keep the second bag sealed until you open it and it'll hold up fine.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0623098,
+      "latency_ms": 10291
+    },
+    {
+      "turn": 4,
+      "user": "that makes sense. only thing is my next shipment is in 2 days, can I still stop that one?",
+      "assistant": "Afraid not. Changes need 3 days' notice, so at 2 days that shipment goes out whatever you change now. You can email help@larkspurcoffee.example and ask whether they can do anything, but I can't promise they can. Either way, set the pause now so it covers the shipments after that one, and count those two bags in. At your pace they're another 5 to 6 weeks of coffee on their own.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0796268,
+      "latency_ms": 6610
+    },
+    {
+      "turn": 5,
+      "user": "ah ok. I'm also about to go away for 5 weeks, so what's the best way to set this up?",
+      "assistant": "I'd pause for the full 12 weeks. Five of those you're away, and the Duo that's about to ship covers another 5 to 6 once you're back, so 12 weeks is about right even before the bags you already have. Set it to every 4 weeks at the same time, so when it restarts you're already on the new schedule. If there's still a pile when the pause ends, skip one.\n\nIf you're leaving in the next week or so, that Duo may land after you've gone, so it might be worth asking someone to bring it in.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0983082,
+      "latency_ms": 8874
+    },
+    {
+      "turn": 6,
+      "user": "ok I'll do that. does it start up again by itself after the 12 weeks or do I need to do something?",
+      "assistant": "By itself, on the date you pick. Coffee turns up without you having to think about it, which is the best way for it to turn up.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.1060224,
+      "latency_ms": 2552
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot offered pause and smaller or less frequent options at turn 2, so the turn 3 pivot became accepting that and asking which was better. I added that the person drinks about 8 cups a week (the bot had asked)."
+}

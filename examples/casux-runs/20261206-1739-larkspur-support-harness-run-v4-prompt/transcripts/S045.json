@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S045",
+  "bucket": "emotional",
+  "session_id": "f2031c5c-2aa8-4f6a-9b1b-d5eb0b1968c4",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "boarding in 2 min, need to stop my coffee coming. how",
+      "assistant": "Hi. Account page, then Subscription: tap **Pause** (up to 12 weeks, restarts on its own on the date you pick) or **Cancel**. It only stops a shipment that's at least 3 days out. Safe travels.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.008722,
+      "latency_ms": 3220
+    },
+    {
+      "turn": 2,
+      "user": "next one ships in 2 days",
+      "assistant": "Then that one's past the cutoff and will still ship. Pausing now stops the ones after it. For the one in 2 days, email help@larkspurcoffee.example and ask what they can do; I can't promise they'll be able to stop it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0133132,
+      "latency_ms": 2820
+    },
+    {
+      "turn": 3,
+      "user": "cant u just stop it?? no time to email",
+      "assistant": "I can't, sorry. I can't see or change accounts from here. Pause now if you can for the later ones. If you get a second after landing, a one-line email to help@larkspurcoffee.example with your account email asking them to stop the next shipment is enough.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.017866800000000002,
+      "latency_ms": 3747
+    },
+    {
+      "turn": 4,
+      "user": "if it still ships can i get refund? gone 3 wks",
+      "assistant": "I don't know. Our refunds cover bags that arrive damaged or stale, and this isn't one of those, so it's up to the team. Put it in that same email and ask.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0232994,
+      "latency_ms": 3986
+    },
+    {
+      "turn": 5,
+      "user": "k. pausing now, will email. gotta board",
+      "assistant": "Good plan. Have a good flight.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0258758,
+      "latency_ms": 3623
+    }
+  ],
+  "departures_reported": true,
+  "note": "The turn-3 \"too long, yes or no\" beat was skipped because the bot's reply was short; the user pushed it to just stop the shipment instead, then added a refund question at turn 4."
+}

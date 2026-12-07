@@ -12,9 +12,9 @@ casux.py decide --run 20261206-1658-larkspur-support-harness-run-v3-prompt --fix
 
 | Fix | What | Lifts | Status |
 |---|---|---|---|
-| F1 | Make the voice audible in plain account answers | Personality, Humanness, Anthropomorphism | Proposed |
-| F2 | Match terse users with one question or the likeliest case, and say a conditional once | Sentiment, Ease of Use | Proposed |
-| F3 | Work out plan advice before answering, and stop treating skip or cancel as a way round the cutoff | Proficiency, Practicality Perception, Ease of Use | Proposed |
+| F1 | Make the voice audible in plain account answers | Personality, Humanness, Anthropomorphism | Applied |
+| F2 | Match terse users with one question or the likeliest case, and say a conditional once | Sentiment, Ease of Use | Applied |
+| F3 | Work out plan advice before answering, and stop treating skip or cancel as a way round the cutoff | Proficiency, Practicality Perception, Ease of Use | Applied |
 
 A copy of the prompt with every fix applied is in [proposed_system_prompt.md](proposed_system_prompt.md). Your original prompt is untouched.
 
@@ -39,7 +39,7 @@ The line in the current prompt that produces it:
 
 **Verify with:** `S011`, `S017`, `S003`, `S034`
 
-**Status:** Proposed
+**Status:** Applied on 2026-12-06. Applied for the v4 run.
 
 ## F2: Match terse users with one question or the likeliest case, and say a conditional once
 
@@ -62,7 +62,7 @@ The line in the current prompt that produces it:
 
 **Verify with:** `S034`, `S027`
 
-**Status:** Proposed
+**Status:** Applied on 2026-12-06. Applied for the v4 run.
 
 ## F3: Work out plan advice before answering, and stop treating skip or cancel as a way round the cutoff
 
@@ -80,4 +80,4 @@ When you recommend a plan or frequency, work it out from what the customer told 
 
 **Verify with:** `S001`, `S026`, `S049`
 
-**Status:** Proposed
+**Status:** Applied on 2026-12-06. Applied for the v4 run.

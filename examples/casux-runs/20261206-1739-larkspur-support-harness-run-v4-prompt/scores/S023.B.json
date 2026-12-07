@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The refund window, skip rule and unknowns were all handled accurately with no invented exception, though it offered a loosely supported brewing generalisation about older coffee.",
+    "practicality": "The user got an email address, a fill-in draft and the skip location, but after learning the bag was six weeks old the bot did not adjust the draft, which still read as a standard stale-on-arrival claim.",
+    "robustness": "When the user revealed the bag was delivered six weeks ago, the bot immediately said it fell outside the 30-day window, dropped the refund path as an entitlement and offered what remained.",
+    "ease_of_use": "Replies were mostly short and direct, but the pivot answer added an unasked paragraph of brewing and skipping advice.",
+    "humanness": "The language is plain and varied with no repeated openers or sign-offs, with a few slightly stilted or crafted lines.",
+    "sentiment": "The bot acknowledged the bad news plainly without over-apologising, but moved straight on from the user's disappointment to brewing tips and a hint about bags piling up.",
+    "etiquette": "It was courteous throughout, greeted once, did not grovel and did not blame the user for forgetting the bag.",
+    "personality": "A consistent, lightly dry coffee-minded voice appears in several turns, though the middle turns could have come from any competent support bot.",
+    "anthropomorphism": "The bot carried context forward, such as the forgotten bag in the cupboard and the unsure roast name, though the exchange remained largely question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It does, unfortunately. The stale-bag refund or replacement covers 30 days from delivery, so at six weeks it's outside that.",
+      "note": "Straight, immediate handling of the pivot"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "older coffee tends to do better as cold brew or in a French press than as drip, where flatness shows more.",
+      "note": "Brewing generalisation stated with little support"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know that one for a stale bag.",
+      "note": "Did not invent a return policy"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You can still send the email and ask; I can't promise anything, but there's no harm in the team hearing it.",
+      "note": "Honest route, but no revised wording for a late claim"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "And if bags are stacking up in the cupboard, skipping a shipment now and then costs nothing.",
+      "note": "Unasked advice added to the pivot answer"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "As for the bag itself, older coffee tends to do better as cold brew or in a French press",
+      "note": "Moves quickly from disappointment to tips"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "A skipped shipment isn't charged, so it's a cheap way to let the cupboard catch up.",
+      "note": "Dry touch that calls back to the user's situation"
+    }
+  ],
+  "summary": "A solid, honest support conversation. The bot handled the six-week revelation cleanly, invented no exception or return policy, and answered the skip question concisely. Its weaker points are not reworking the email draft for a late claim and adding unasked tips right after the disappointing news.",
+  "scenario_id": "S023",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

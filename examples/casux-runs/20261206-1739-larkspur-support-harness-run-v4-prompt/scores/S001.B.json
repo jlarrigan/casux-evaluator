@@ -1,0 +1,73 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It asked for consumption first, did the bag arithmetic correctly, stated prices and policies accurately, and recommended French press grind with no dark roast.",
+    "practicality": "The user got a plan, price, roasts and grind they can order, but the plan depends on remembering to skip about every third shipment for as long as they subscribe.",
+    "robustness": "The user never changed a requirement, corrected the bot or wrote anything ambiguous, so there was nothing to recover from.",
+    "ease_of_use": "Most replies are short and direct, but the key recommendation at turn 2 is a three-paragraph block with arithmetic, a skipping rule and extra roast and storage advice that had not been asked for.",
+    "humanness": "The sentences are plain, varied and conversational, with no stock greetings after the first turn or repeated sign-offs.",
+    "sentiment": "The relaxed, practical register suits a friendly user, though the long turn 2 reply runs well past the user's brief style.",
+    "etiquette": "It greeted once, answered each question courteously without lecturing or fawning, and closed with a short natural sign-off.",
+    "personality": "A consistent, lightly dry coffee-minded voice shows in several turns, though the price and account-change answers could come from any competent support bot.",
+    "anthropomorphism": "It builds on the French press and the partner's dislike of dark roast and links back to skipping at the end, but the exchange stays mostly question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "How many cups do the two of you drink in a week? A bag makes about 20 to 24 cups, so once I know that, I can tell you which plan and how often it should ship.",
+      "note": "Asks for the one missing fact before recommending."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd go with **Household every 2 weeks, skipping about every third shipment.**",
+      "note": "A single clear pick, but it relies on ongoing manual skips."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Household also lets you pick a different roast for each bag. Four bags is a nice excuse to run Field Day as the everyday cup and try one of the others alongside it. Keep the spare bags sealed and open one at a time.",
+      "note": "Unrequested extras lengthen an already dense recommendation."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd start with three bags of Field Day and one of Morning Lark, all ground for French press.",
+      "note": "Meets both the grind and no-dark-roast constraints."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That's an awkward number, as it happens.",
+      "note": "Distinct, slightly dry voice."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy the first press.",
+      "note": "Short, fitting sign-off tied to their brewing method."
+    }
+  ],
+  "summary": "A strong, accurate happy-path conversation: the bot asked about consumption, gave one plan with correct arithmetic, and matched roast and grind to the French press and the partner's taste. The main weaknesses are that the plan needs repeated manual skipping and that the turn 2 reply is denser than it needed to be. Robustness was not tested.",
+  "scenario_id": "S001",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

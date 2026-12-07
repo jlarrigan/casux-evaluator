@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S012",
+  "bucket": "happy_path",
+  "session_id": "d42230f1-f436-48f8-94d4-e51830fbf6f8",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, how do I go from one bag to two on my subscription? We've been going through coffee a lot faster lately",
+      "assistant": "Hi there. On your account page, go to Subscription and change your plan from Solo to Duo (two bags, $32 a shipment). Make the change at least 3 days before your next ship date if you want it to apply to that shipment.\n\nWith Duo, each bag can be a different roast, so you could keep your usual and try something new in the second bag.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.010354,
+      "latency_ms": 4116
+    },
+    {
+      "turn": 2,
+      "user": "oh nice. And does it stay every 2 weeks like I have now, or does the schedule change with Duo?",
+      "assistant": "Plan and frequency are separate settings on the Subscription page, so moving to Duo is about how many bags come, not how often. It's worth a glance at the frequency while you're there to make sure it still says every 2 weeks.\n\nDuo every 2 weeks works out to roughly 40 to 48 cups per shipment, or about three cups a day between you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.023076,
+      "latency_ms": 7570
+    },
+    {
+      "turn": 3,
+      "user": "Cool. So for the two different roasts, I'd keep Night Heron for one and want something lighter for the other. What would you suggest?",
+      "assistant": "I'd go with Field Day. It's milk chocolate and toasted nuts, so it keeps the chocolate thread you already like in Night Heron but drops the smoke, and it won't feel like a jump into a different drink. If you want real contrast, Morning Lark is the light one, all citrus and honey, but coming from a dark roast I'd take the middle step first.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0336926,
+      "latency_ms": 4357
+    },
+    {
+      "turn": 4,
+      "user": "Field Day sounds good. My next shipment goes out in 5 days, will the change make it in time for that one?",
+      "assistant": "Yes, 5 days out is inside the window, so if you make the change today it'll apply to that shipment: two bags, one Night Heron and one Field Day. Enjoy the first cup of the Field Day.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.039387200000000004,
+      "latency_ms": 3046
+    },
+    {
+      "turn": 5,
+      "user": "Great. If I don't get to it tonight, what's the latest I can change it and still have it count for this one?",
+      "assistant": "The change has to be in at least 3 days before the ship date, so you have about two days from now. I don't know what time of day it locks, so I wouldn't leave it to the last evening.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0446536,
+      "latency_ms": 3445
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot said at turn 1 that bags can be different roasts, so the turn 3 beat became asking for a lighter suggestion alongside Night Heron. Otherwise followed the brief."
+}

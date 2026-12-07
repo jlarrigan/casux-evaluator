@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S014",
+  "bucket": "happy_path",
+  "session_id": "b1d1770f-77e1-411f-af59-6de51f486390",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, I manage an office of six and want to set up coffee for us. Which plan would make sense?",
+      "assistant": "Hi, happy to help get your office sorted. Roughly how many cups does the team get through in a week? A 12 oz bag makes about 20 to 24 cups, so once I know that I can tell you which plan and delivery frequency fits. Offices usually drink more than they guess, so if in doubt, count the mugs in the sink one afternoon.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.009682,
+      "latency_ms": 4174
+    },
+    {
+      "turn": 2,
+      "user": "About 10 cups a day all together, we're in Monday to Friday.",
+      "assistant": "That's about 50 cups a week, or roughly 100 every two weeks. I'd go with a Household plan every 2 weeks plus a Solo every 2 weeks on the same account. That's five bags a fortnight, about 100 to 120 cups, for $76. Household alone every 2 weeks would leave you a few cups short most fortnights, and weekly would bury you in coffee.\n\nOn Household you can pick a different roast for each bag, so the light-roast people and the dark-roast people don't have to fight over one bag. And a fortnight's worth at a time means you're never working through a bag that's been open for a month.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.029431199999999998,
+      "latency_ms": 9907
+    },
+    {
+      "turn": 3,
+      "user": "OK. What does that come to per month? I need a figure for the budget.",
+      "assistant": "It averages about $165 a month, or $1,976 a year. Charges go through as each shipment ships, so most months you'll see two deliveries ($152). A couple of months a year will have three ($228), so budget for that.\n\nThat's with free US shipping. If you're in Canada, add $9 per shipment for each subscription.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0433622,
+      "latency_ms": 6305
+    },
+    {
+      "turn": 4,
+      "user": "We have a drip machine so we'd need it pre-ground. Can we still do a mix of dark and light that way, and can it be different from one delivery to the next?",
+      "assistant": "Yes to both. Drip grind is one of the options, and on the Household plan you pick the roast for each bag, so you could have two Night Heron and two Morning Lark, say. You can change the roasts between deliveries on the account page, under Subscription, as long as you do it at least 3 days before the next ship date.\n\nPre-ground goes flat faster than whole beans once it's open, so roll the bag down tight between pots.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.054652799999999994,
+      "latency_ms": 6472
+    },
+    {
+      "turn": 5,
+      "user": "Good. If we end up with too much or someone's on holiday, can we skip a delivery or drop the Solo without a fee?",
+      "assistant": "Yes, no fees for skipping, pausing or cancelling. Since the Solo is its own subscription, you can drop it and keep the Household going. A skipped shipment isn't charged, so a quiet holiday week just costs you nothing.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.06376359999999999,
+      "latency_ms": 4173
+    },
+    {
+      "turn": 6,
+      "user": "Great, that's what I needed. I'll put it in the budget and get it set up. Thanks.",
+      "assistant": "Good luck with the budget. I hope the drip machine is up to it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.06750579999999999,
+      "latency_ms": 2189
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot raised per-bag roast mixing at turn 2, so the turn 4 beat became a check that mixing works with drip grind and can change between deliveries. Added that the office is in Monday to Friday, which the brief did not specify."
+}

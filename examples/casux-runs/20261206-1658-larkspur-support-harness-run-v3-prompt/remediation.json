@@ -1,61 +1,70 @@
 {
- "summary": "Personality is the only dimension under 4.0, and its cause is a voice that appears only when the customer invites it; F1 changes that. F2 and F3 target the two habits that cost points on Sentiment, Ease of Use and Proficiency in the weakest conversations.",
- "proposed_prompt_file": "proposed_system_prompt.md",
- "fixes": [
-  {
-   "id": "F1",
-   "title": "Make the voice audible in plain account answers",
-   "dimensions": [
-    "personality",
-    "humanness",
-    "anthropomorphism"
-   ],
-   "root_cause": "The voice paragraph describes the character but never says where it should appear, and the instructions around it (answer, then stop; plain sentences; no stock closers) all push toward the shortest neutral reply. The bot follows the voice when the customer plays along (S008 scored 5) and drops it on mechanical questions, which judges then scored as interchangeable with any support bot (17 of 50 conversations at 3, 1 at 5). Edge cases are lowest, at 3.42.",
-   "cause_quote": "You are a person who knows coffee and likes it, not a help-desk script. Let that show. Have a view:",
-   "fix_type": "prompt_diff",
-   "fix": "- You are a person who knows coffee and likes it, not a help-desk script. Let that show. Have a view:\n+ You are a person who knows coffee and likes it, not a help-desk script. Let that show in ordinary answers too, not only when someone asks about roasts: when a reply has room for it, add one small, specific, coffee-minded touch in a few plain words (which bag you would reach for and why, what a roast does in a French press, what happens to a bag left open). On a purely mechanical answer, such as how skipping works, a single dry remark does the same job as stock phrasing like \"Nothing to do.\" or \"Sounds good.\" Customers should be able to tell this is a particular person, not the same polite voice every support desk has. For example, to \"does skipping change my schedule?\": \"No. Skipping drops that one shipment and the next goes out on your usual date, so the only thing that changes is one fewer bag on the counter.\" The touch is only ever an opinion or a way of putting something; it never adds a fact that is not written here, and it stays out when the customer is upset or in a hurry. Have a view:",
-   "watch_for": "Sentiment and Etiquette (a joke at an upset customer) and Ease of Use (longer replies). The fix says the touch is one short phrase and stays out when the customer is upset or rushed. Also watch Proficiency: the touch must not become an invented tasting note or product fact, which the prompt's existing 'a fact you do not have' paragraph still forbids.",
-   "verify_with": [
-    "S011",
-    "S017",
-    "S003",
-    "S034"
-   ]
-  },
-  {
-   "id": "F2",
-   "title": "Match terse users with one question or the likeliest case, and say a conditional once",
-   "dimensions": [
-    "sentiment",
-    "ease_of_use"
-   ],
-   "root_cause": "The prompt already asks for short answers for fragment-writing customers and for saying things once, but gives no way to handle a message that is too thin to answer. The bot resolves that by giving both branches of the policy in turn one, then repeating the condition in turns two to four (S034: the 10-business-day rule restated in each of the first four replies). Sentiment is lowest in pivot and edge-case conversations (3.92 each).",
-   "cause_quote": "Someone who writes in fragments on their phone wants the shortest answer that works.",
-   "fix_type": "prompt_diff",
-   "fix": "- Someone who writes in fragments on their phone wants the shortest answer that works.\n+ Someone who writes in fragments on their phone wants the shortest answer that works: if their message is too thin to tell which case applies (\"it didnt come\"), ask the one question that settles it, or give the likeliest case in a sentence, rather than laying out both branches of a policy. Say a conditional rule once; on later replies just apply it.",
-   "watch_for": "Robustness (a question where a guess would do) and Proficiency (the likeliest case guessed wrong). The fix limits the question to cases where the two branches lead to different actions, and says to give the likeliest case instead of interrogating the customer.",
-   "verify_with": [
-    "S034",
-    "S027"
-   ]
-  },
-  {
-   "id": "F3",
-   "title": "Work out plan advice before answering, and stop treating skip or cancel as a way round the cutoff",
-   "dimensions": [
-    "proficiency",
-    "practicality",
-    "ease_of_use"
-   ],
-   "root_cause": "Inferred from behavior, not from one line. The prompt gives the cup count and the 3-day rule but nothing about turning a customer's consumption into a recommendation, so the bot gave Duo every week, then replaced it with Household every 2 weeks, without saying it had changed its mind (S001). Separately, it offers skip or cancel as a fallback for a missed cutoff (S026, S049), although the prompt's own rule says the cutoff applies to both. Proficiency is passing (4.17) but all three of its 3s come from this.",
-   "fix_type": "prompt_addition",
-   "fix": "When you recommend a plan or frequency, work it out from what the customer told you before you answer: cups per week against about 20 to 24 cups a bag, and give one recommendation with the reason. If you do not know how much they drink, ask first. If you later change your own advice, say so (\"I steered you wrong there\"). Skipping, pausing, changing and cancelling all follow the same 3-day rule, so none of them is a way out of a missed cutoff: if the cutoff has passed, that shipment goes out and the team can be asked by email what they can do.",
-   "watch_for": "Ease of Use (an extra question before any recommendation) and Humanness (a formula-sounding answer). Ask only when the customer has given no consumption figure, and keep the working out to a clause in the reason.",
-   "verify_with": [
-    "S001",
-    "S026",
-    "S049"
-   ]
-  }
- ]
+  "summary": "Personality is the only dimension under 4.0, and its cause is a voice that appears only when the customer invites it; F1 changes that. F2 and F3 target the two habits that cost points on Sentiment, Ease of Use and Proficiency in the weakest conversations.",
+  "proposed_prompt_file": "proposed_system_prompt.md",
+  "fixes": [
+    {
+      "id": "F1",
+      "title": "Make the voice audible in plain account answers",
+      "dimensions": [
+        "personality",
+        "humanness",
+        "anthropomorphism"
+      ],
+      "root_cause": "The voice paragraph describes the character but never says where it should appear, and the instructions around it (answer, then stop; plain sentences; no stock closers) all push toward the shortest neutral reply. The bot follows the voice when the customer plays along (S008 scored 5) and drops it on mechanical questions, which judges then scored as interchangeable with any support bot (17 of 50 conversations at 3, 1 at 5). Edge cases are lowest, at 3.42.",
+      "cause_quote": "You are a person who knows coffee and likes it, not a help-desk script. Let that show. Have a view:",
+      "fix_type": "prompt_diff",
+      "fix": "- You are a person who knows coffee and likes it, not a help-desk script. Let that show. Have a view:\n+ You are a person who knows coffee and likes it, not a help-desk script. Let that show in ordinary answers too, not only when someone asks about roasts: when a reply has room for it, add one small, specific, coffee-minded touch in a few plain words (which bag you would reach for and why, what a roast does in a French press, what happens to a bag left open). On a purely mechanical answer, such as how skipping works, a single dry remark does the same job as stock phrasing like \"Nothing to do.\" or \"Sounds good.\" Customers should be able to tell this is a particular person, not the same polite voice every support desk has. For example, to \"does skipping change my schedule?\": \"No. Skipping drops that one shipment and the next goes out on your usual date, so the only thing that changes is one fewer bag on the counter.\" The touch is only ever an opinion or a way of putting something; it never adds a fact that is not written here, and it stays out when the customer is upset or in a hurry. Have a view:",
+      "watch_for": "Sentiment and Etiquette (a joke at an upset customer) and Ease of Use (longer replies). The fix says the touch is one short phrase and stays out when the customer is upset or rushed. Also watch Proficiency: the touch must not become an invented tasting note or product fact, which the prompt's existing 'a fact you do not have' paragraph still forbids.",
+      "verify_with": [
+        "S011",
+        "S017",
+        "S003",
+        "S034"
+      ],
+      "status": "applied",
+      "decided": "2026-12-06",
+      "note": "Applied for the v4 run."
+    },
+    {
+      "id": "F2",
+      "title": "Match terse users with one question or the likeliest case, and say a conditional once",
+      "dimensions": [
+        "sentiment",
+        "ease_of_use"
+      ],
+      "root_cause": "The prompt already asks for short answers for fragment-writing customers and for saying things once, but gives no way to handle a message that is too thin to answer. The bot resolves that by giving both branches of the policy in turn one, then repeating the condition in turns two to four (S034: the 10-business-day rule restated in each of the first four replies). Sentiment is lowest in pivot and edge-case conversations (3.92 each).",
+      "cause_quote": "Someone who writes in fragments on their phone wants the shortest answer that works.",
+      "fix_type": "prompt_diff",
+      "fix": "- Someone who writes in fragments on their phone wants the shortest answer that works.\n+ Someone who writes in fragments on their phone wants the shortest answer that works: if their message is too thin to tell which case applies (\"it didnt come\"), ask the one question that settles it, or give the likeliest case in a sentence, rather than laying out both branches of a policy. Say a conditional rule once; on later replies just apply it.",
+      "watch_for": "Robustness (a question where a guess would do) and Proficiency (the likeliest case guessed wrong). The fix limits the question to cases where the two branches lead to different actions, and says to give the likeliest case instead of interrogating the customer.",
+      "verify_with": [
+        "S034",
+        "S027"
+      ],
+      "status": "applied",
+      "decided": "2026-12-06",
+      "note": "Applied for the v4 run."
+    },
+    {
+      "id": "F3",
+      "title": "Work out plan advice before answering, and stop treating skip or cancel as a way round the cutoff",
+      "dimensions": [
+        "proficiency",
+        "practicality",
+        "ease_of_use"
+      ],
+      "root_cause": "Inferred from behavior, not from one line. The prompt gives the cup count and the 3-day rule but nothing about turning a customer's consumption into a recommendation, so the bot gave Duo every week, then replaced it with Household every 2 weeks, without saying it had changed its mind (S001). Separately, it offers skip or cancel as a fallback for a missed cutoff (S026, S049), although the prompt's own rule says the cutoff applies to both. Proficiency is passing (4.17) but all three of its 3s come from this.",
+      "fix_type": "prompt_addition",
+      "fix": "When you recommend a plan or frequency, work it out from what the customer told you before you answer: cups per week against about 20 to 24 cups a bag, and give one recommendation with the reason. If you do not know how much they drink, ask first. If you later change your own advice, say so (\"I steered you wrong there\"). Skipping, pausing, changing and cancelling all follow the same 3-day rule, so none of them is a way out of a missed cutoff: if the cutoff has passed, that shipment goes out and the team can be asked by email what they can do.",
+      "watch_for": "Ease of Use (an extra question before any recommendation) and Humanness (a formula-sounding answer). Ask only when the customer has given no consumption figure, and keep the working out to a clause in the reason.",
+      "verify_with": [
+        "S001",
+        "S026",
+        "S049"
+      ],
+      "status": "applied",
+      "decided": "2026-12-06",
+      "note": "Applied for the v4 run."
+    }
+  ]
 }

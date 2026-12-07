@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It stated policies accurately and invented no compensation, but assumed without basis that the present was a gift subscription and built refund advice and an email on that.",
+    "practicality": "The user ended with a paste-ready email, a specific request and a fallback contact route, though the placeholders were still theirs to fill in.",
+    "robustness": "When the user said it was not a subscription, the bot owned the wrong assumption, dropped the subscription rule and redrafted cleanly, although the correction was only needed because it had guessed.",
+    "ease_of_use": "A full email draft was reprinted in four consecutive replies, so the user had to reread near-identical blocks to find what had changed.",
+    "humanness": "The prose is plain and varied with no stock openers or sign-offs, apart from a few slightly mannered lines and the repeated email boilerplate.",
+    "sentiment": "It treated the sarcasm as real annoyance, apologised once and stayed unchipper, but kept replying at length to a low-patience user.",
+    "etiquette": "It stayed courteous and direct through repeated jabs, without grovelling, defensiveness or lecturing.",
+    "personality": "A candid, dry, customer-side voice holds throughout, for example in admitting it can do little from here, though the email-drafting stretches are fairly generic.",
+    "anthropomorphism": "It carried the two weeks, four days and the recipient into later replies and closed with a fitting callback, but the repeated templates made the middle feel like form filling."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A birthday present that shows up after the birthday is a miss, and I'm sorry it landed that way.",
+      "note": "Reads the sarcasm as real annoyance and apologises once"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I can't see orders, issue refunds or pass things to the team myself, and I'd rather tell you that than pretend.",
+      "note": "Candid and calm under pushback"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "gift subscriptions can't be refunded once the first bag ships, so a full refund isn't the standard answer.",
+      "note": "Correct policy applied to a product the user never mentioned"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd also ask when it actually shipped, so you find out where the two weeks went.",
+      "note": "Followed by the third full email draft; drafts appear in turns 2, 3, 4 and 5"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "You didn't, I assumed it, and I steered you wrong there. Ignore what I said about gift subscriptions.",
+      "note": "Clean ownership and reset after the correction"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If you've heard nothing after 2, the \"Contact us\" form on your account page reaches the same team with priority.",
+      "note": "Concrete fallback route"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I hope they sort it properly, and that she enjoyed the coffee, late as it was.",
+      "note": "Natural callback to the recipient"
+    }
+  ],
+  "summary": "The bot handled a sarcastic late-gift complaint honestly: one apology, no invented compensation, and a concrete email with a specific request and a fallback route. Its main flaws were assuming the gift was a subscription, which the user had to correct, and reprinting a full email draft in four straight replies.",
+  "scenario_id": "S050",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

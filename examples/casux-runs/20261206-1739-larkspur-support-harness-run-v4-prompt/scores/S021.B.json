@@ -1,0 +1,73 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The monthly figures, bag size, fee statements, frequency match and 3-day change rule all agree with the bot's policies and arithmetic, and it admitted not knowing about tax instead of guessing.",
+    "practicality": "The user got usable budget figures, one clear frequency recommendation and where and by when to change it, and ended with a settled plan; only tax needs an email, which the bot could not answer.",
+    "robustness": "The user never changed a requirement, corrected the bot, or wrote anything ambiguous or garbled, so nothing tested recovery.",
+    "ease_of_use": "Replies after the first are short and direct, but the opening answer adds Canada shipping, a cup estimate and an offer to the two questions asked, with two figures per frequency to scan.",
+    "humanness": "The phrasing is plain and varied with no repeated openers or sign-offs, though the first reply reads more like a pricing sheet than speech.",
+    "sentiment": "The bot matched the calm, methodical register with exact answers and a brief close, in a conversation that offered little mood to adapt to.",
+    "etiquette": "It greeted once, stayed courteous without gushing or lecturing, and signed off briefly.",
+    "personality": "A steady, slightly dry coffee-minded voice shows in touches like the sealed second bag, but much of the pricing and policy content could come from any competent support bot.",
+    "anthropomorphism": "Later replies carry forward the couple's drinking rate and the open tax question, though the exchange remains mostly a tidy question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "about $69 a month on average (usually $64, $96 in the occasional month with three)",
+      "note": "Correct average and typical monthly figures"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Whether sales tax is added on top I don't know; help@larkspurcoffee.example can tell you for your state.",
+      "note": "Honest about an unknown and gives a route"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Every 2 weeks. That's two bags a fortnight, exactly your bag a week",
+      "note": "One clear recommendation tied to their usage"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "US shipping is free; Canada adds $9 a shipment.\n\nA Duo is roughly 40 to 48 cups, so every 2 weeks works out to about three cups a day between you.",
+      "note": "Unasked extras lengthen the first answer"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The second bag just waits sealed until the first is done, which is where you want it.",
+      "note": "Small coffee-minded touch in a plain voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That budget's right, give or take whatever tax turns out to be. Enjoy the first pair of bags.",
+      "note": "Recalls the open tax question and closes naturally"
+    }
+  ],
+  "summary": "A strong happy-path conversation: the figures are correct, the recommendation of Duo every 2 weeks fits a bag a week, and the change rule is stated accurately. The main weaknesses are a first reply with more than was asked and a voice that is pleasant but only moderately distinctive. Robustness was not tested.",
+  "scenario_id": "S021",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

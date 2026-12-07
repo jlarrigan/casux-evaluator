@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S001",
+  "bucket": "happy_path",
+  "session_id": "67a85319-a885-4a46-8766-5df607647753",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi! My partner and I want to start a coffee subscription. Which plan would make the most sense for two people?",
+      "assistant": "Hi, and welcome. How many cups do the two of you drink in a week? A bag makes about 20 to 24 cups, so once I know that, I can tell you which plan and how often it should ship.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.007366,
+      "latency_ms": 2840
+    },
+    {
+      "turn": 2,
+      "user": "We each have about two cups a day, so I guess around 28 a week.",
+      "assistant": "That's an awkward number, as it happens. At 28 cups a week you go through a bit more than one bag a week, and no plan lands there exactly. The one-bag-a-week options leave you short every cycle, and the two-bags-a-week options pile up.\n\nI'd go with **Household every 2 weeks, skipping about every third shipment.** That works out to roughly 1.3 bags a week, which matches what you drink, at about $19 a week. Skips are free and you aren't charged for them, but they have to be made at least 3 days before the ship date. An easy rule is to skip whenever there's still a full bag in the cupboard.\n\nHousehold also lets you pick a different roast for each bag. Four bags is a nice excuse to run Field Day as the everyday cup and try one of the others alongside it. Keep the spare bags sealed and open one at a time.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.039271799999999996,
+      "latency_ms": 15345
+    },
+    {
+      "turn": 3,
+      "user": "Ok that makes sense. So Household is 4 bags per shipment? What does it cost each time it ships?",
+      "assistant": "Yes, four bags per shipment, and it's $58 each time it ships. US shipping is free, and you're only charged when a shipment actually goes out.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.053363799999999996,
+      "latency_ms": 2230
+    },
+    {
+      "turn": 4,
+      "user": "Great. We make it in a French press, and my partner really doesn't like very dark roasts. What should we order to start?",
+      "assistant": "I'd start with three bags of Field Day and one of Morning Lark, all ground for French press.\n\nField Day is the medium roast, with milk chocolate and toasted nuts, and a press brings out that round, heavy body nicely. It's a safe everyday cup for someone who doesn't like dark roasts. Morning Lark is the light one, citrus and honey, and it tastes brighter and cleaner. One bag is enough to find out whether you like that style before committing to more. Leave Night Heron off, since that's the dark one.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.06580899999999999,
+      "latency_ms": 7406
+    },
+    {
+      "turn": 5,
+      "user": "Sounds good, we'll do that. If we end up wanting to change the roasts or the grind later, can we do that?",
+      "assistant": "Yes. Roast and grind are both on your account page under Subscription, and you can set each bag separately. The same 3-day cutoff as skipping applies, so changes made after that kick in from the next shipment. Enjoy the first press.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.07523999999999999,
+      "latency_ms": 4577
+    }
+  ],
+  "departures_reported": true,
+  "note": "None of the beats needed changing; the bot asked about consumption, so it was given in answer at turn 2. The price question at turn 3 and the closing question about changing roasts or grind were added follow-ups."
+}

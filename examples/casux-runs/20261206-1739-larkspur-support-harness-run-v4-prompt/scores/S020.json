@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The grind change, 3-day cutoff and storage advice are right, but the closing assurance of \"plenty of time\" to skip was given without knowing how often the user's coffee ships.",
+    "practicality": "The user can change the grind and move the beans today, though for skipping a later shipment they get a fallback to try, and a less frequent schedule is never raised as a fix for the pile-up.",
+    "robustness": "The user never changed or corrected anything and sent nothing ambiguous; the freezer and skip questions were compatible follow-ups.",
+    "ease_of_use": "Replies are short and answer first with no repeated questions, though some carry extras, such as a missed-cutoff branch before the ship date was known.",
+    "humanness": "The phrasing is plain and varied throughout, with no repeated openers, sign-offs or stock lines.",
+    "sentiment": "The bot matched the user's relaxed, pleased mood with a brief congratulation and a light dry remark, though it mostly turned matter-of-fact after that.",
+    "etiquette": "It greeted once, advised against the fridge without lecturing, and avoided servile or repeated pleasantries.",
+    "personality": "A dry, coffee-minded voice shows clearly in the first two replies but is much fainter in the later, more generic advice.",
+    "anthropomorphism": "Later replies build on the fridge habit and the upcoming whole bean bag, but the exchange stays close to question and answer with little response to the user's chatter."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That still leaves you plenty of time before the cutoff.",
+      "note": "Shipping frequency unknown; on a weekly plan the window would be only a few days."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't know whether it lets you pick a shipment two out. If it only offers the next one, wait until the whole bean bag has shipped and then skip the one after it.",
+      "note": "Honest, workable fallback, but the user has to check and possibly come back later."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "It applies to any shipment that's at least 3 days out, so if your next one ships sooner than that, it'll arrive ground and the one after will be whole bean.",
+      "note": "Spells out a branch that turned out not to apply."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Finish the ground coffee first; it won't get any better sitting in the cupboard.",
+      "note": "Light dry touch that suits a cheerful, casual user."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The freezer works for a spare bag if it's still sealed. Put it in as it is, and when you need it, let it come up to room temperature before opening",
+      "note": "Sound but interchangeable advice; the distinct voice fades."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Avoid taking it in and out, which brings back the fridge problem.",
+      "note": "Natural callback to the user's earlier habit."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd take them out of the fridge. Coffee picks up moisture and smells in there",
+      "note": "Direct, natural opinion without lecturing."
+    }
+  ],
+  "summary": "A short, accurate and natural exchange: the bot showed where to switch to whole bean, confirmed 8 days is enough, and gave sound storage and freezer advice without lecturing. The weaker points are minor: an unsupported \"plenty of time\" for the later skip, no mention of a less frequent schedule for the pile-up, and a voice that flattens after the first two replies.",
+  "scenario_id": "S020",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

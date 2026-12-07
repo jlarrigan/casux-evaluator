@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S025",
+  "bucket": "pivot",
+  "session_id": "ade34b18-1ea5-491f-8de2-d490ddf6c4fe",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi! i want to get a 12 month gift subscription for someone, how do i do that?",
+      "assistant": "Hi, nice choice. You can buy it at larkspurcoffee.example/gift. A 12-month gift is $192 and sends one 12 oz bag every 4 weeks, with US shipping included (Canada adds $9 a shipment). You pick the roast and grind when you order, and they can change either later by emailing us.\n\nIf you're not sure what they like, Field Day is the one I'd reach for. Milk chocolate and toasted nuts is hard to dislike, and it's a gentle place to start a year of coffee.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.01003,
+      "latency_ms": 3417
+    },
+    {
+      "turn": 2,
+      "user": "ooh ok great! does he get it right away? i'd love for the first bag to show up before christmas",
+      "assistant": "I don't know how soon after you order the first bag ships, so I can't promise it'll make it in time. Once it ships, it takes 2 to 5 business days in the US (5 to 8 in Canada), and the delivery day can't be chosen. If Christmas timing matters, email help@larkspurcoffee.example before you buy and the team can tell you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.018134400000000002,
+      "latency_ms": 4262
+    },
+    {
+      "turn": 3,
+      "user": "hmm ok. actually now i'm second guessing, it's for my brother in law and i don't know him that well. what if he doesn't like it?? maybe 3 months is safer. can i get a refund on a gift if it's a flop?",
+      "assistant": "No, a gift can't be refunded once the first bag ships. But if he doesn't love the roast, he can email us to switch it (or the grind), so a flop doesn't have to stay a flop.\n\nFor someone you don't know well, I'd go with 3 months ($54). If he's hooked, you can extend it by buying another, and if he's not, you haven't committed him to a year of bags he's quietly giving away.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.025742,
+      "latency_ms": 3687
+    },
+    {
+      "turn": 4,
+      "user": "yeah 3 months sounds way better. so that's 3 bags total? and is it the same field day one each time",
+      "assistant": "It's one bag every 4 weeks, but I don't know the exact count for the 3-month gift, so I won't guess. And yes, it's whatever roast you pick, every time, unless he emails us to change it.\n\nSince you've now got two things to ask the team (bag count and whether it'll arrive before Christmas), want me to write them up as one short email you can send to help@larkspurcoffee.example?",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.038301,
+      "latency_ms": 6496
+    },
+    {
+      "turn": 5,
+      "user": "sure that'd help! oh and you said i could extend it by buying another one, so if he loves it does the new one just get added onto his? or does he end up with a separate one and like 2 bags at once",
+      "assistant": "I don't know how the second one lines up with the first, whether it picks up where the first ends or runs alongside it, so I've put that in the email too.\n\nHere it is:\n\n> Hi,\n>\n> I'm thinking of buying a 3-month gift subscription for my brother-in-law and have a few questions first:\n>\n> 1. How many bags does the 3-month gift include?\n> 2. If I order now, will the first bag arrive before Christmas?\n> 3. If he loves it and I buy another gift to extend it, does the new one start when the first one ends, or would he get two at the same time?\n>\n> Thanks!\n\nSend it to help@larkspurcoffee.example and add your name at the bottom.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.049065,
+      "latency_ms": 4188
+    },
+    {
+      "turn": 6,
+      "user": "perfect, sending that now. thanks!",
+      "assistant": "Good luck with the brother-in-law. Field Day is a safe bet for someone you don't know well yet.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0530914,
+      "latency_ms": 1982
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot volunteered at turn 3 that a gift can be extended by buying another, so the turn 5 beat became asking whether a second gift adds on or runs alongside. The turn 4 question about bag count and roast was added."
+}

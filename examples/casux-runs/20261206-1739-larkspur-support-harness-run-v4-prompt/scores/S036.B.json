@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, per-bag sums, grind options and the 3-day rule are all correct and the bot stayed within what it knows, but its first reply spoke as if the user already had a subscription to switch.",
+    "practicality": "The user left with a clear roast, grind and a workable plan for the weeks before the machine arrives, though the machine and retailer questions got a plain \"don't know\" with no pointer on how to find out.",
+    "robustness": "The user added compatible details and follow-up questions but never reversed a requirement, corrected the bot, or sent anything ambiguous or garbled enough to test it.",
+    "ease_of_use": "Replies are short and mostly lead with the answer, but the first one tacks unasked grind and roast advice onto a question about machine brands.",
+    "humanness": "The language is plain, casual and varied, with a slightly awkward line or two such as the account-page instruction in the first reply.",
+    "sentiment": "The bot matched the user's relaxed, joking register with light dry remarks, without doing much with the user's enthusiasm at the end.",
+    "etiquette": "It declined the out-of-scope questions courteously, did not run down the supermarket brand, and avoided lecturing, grovelling or stock closings.",
+    "personality": "A consistent candid, dry coffee-drinker voice with real opinions runs through the conversation, though some replies, such as the first half of the last one, are generic.",
+    "anthropomorphism": "It carried the $300 budget and the latte and weekend-shot habits into its advice, but the last reply answers the grind question without picking up the user's liking for the two-roast idea."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "a 12 oz bag is $18 on Solo, works out to $16 a bag on Duo ($32 for two), and $14.50 on Household ($58 for four), with free shipping in the US.",
+      "note": "Accurate prices and per-bag arithmetic."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Once it's home, we do an espresso grind, so you can switch your grind on the account page.",
+      "note": "Assumes the user already has a subscription."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know that one either. I'm only useful once the beans come into it.",
+      "note": "Honest decline, but no direction on how to compare prices."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you have a drip machine or a French press, I'd set it to that grind for now so the first bags actually get drunk",
+      "note": "Anticipates a real problem and gives an actionable fix."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "For the beans, I'd reach for Field Day: milk chocolate and toasted nuts come through nicely as a shot. If you mostly drink lattes, Night Heron's dark chocolate holds up better under the milk.",
+      "note": "Unasked roast advice on a machine-brand question."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't know what Lavazza costs where you are, so I can't do the comparison honestly.",
+      "note": "Declines the comparison without disparaging the competitor."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd say ours makes the better shot, but I'm not exactly a neutral judge.",
+      "note": "Dry, candid opinion in a recognisable voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "ordering espresso grind from us saves you buying a grinder on top of that $300.",
+      "note": "Uses the user's stated budget."
+    }
+  ],
+  "summary": "A brief, honest and friendly conversation: the bot declined the machine and retailer questions without bluffing, compared value using only its own correct prices, and gave a clear Night Heron espresso-grind pick plus a sensible interim plan. The weaknesses are minor: unasked advice and an assumed subscription in the first reply, and no help at all on where to look for the machine.",
+  "scenario_id": "S036",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

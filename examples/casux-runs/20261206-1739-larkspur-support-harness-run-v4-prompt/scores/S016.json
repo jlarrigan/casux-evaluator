@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Roasts, tasting notes and prices are correct and the final choice of Field Day in drip grind fits the user, but the bot warned that drip grind in a press tends toward bitter and then assured them it would not turn harsh, without squaring the two.",
+    "practicality": "The user got a clear roast and grind choice with a usable French press workaround, but was never told they would also need to pick a delivery frequency or where to sign up.",
+    "robustness": "The bot moved cleanly from Night Heron to Field Day once the user ruled out smoky, but met the two-brewer question with conditional branches instead of simply asking which brewer they used most.",
+    "ease_of_use": "Replies are mostly short and direct, though the price and grind answers carry extra plan tiers and branches that a newcomer has to sift.",
+    "humanness": "The phrasing is plain, varied and conversational, with no repeated openers, stock sign-offs or template language.",
+    "sentiment": "The casual, slightly unsure user was met in a matching register with decisive picks and some reassurance, though the opening reply was a formatted rundown more than a response to their uncertainty.",
+    "etiquette": "The bot greeted once, stayed courteous without gushing or lecturing, and closed briefly.",
+    "personality": "A consistent, lightly opinionated coffee-drinker voice shows in several turns, but the price answer and parts of the grind advice could come from any support bot.",
+    "anthropomorphism": "Later replies carry forward the chosen roast and the wish to avoid bitterness without being asked, giving a natural back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Drip grind in a French press tends to come out muddy and on the bitter side, and that's exactly what you're trying to avoid.",
+      "note": "Warning that sits uneasily with the next turn's reassurance"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Field Day is forgiving enough that it won't turn harsh on you.",
+      "note": "Confident assurance, not reconciled with the turn 4 warning"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Steep it a minute shorter than usual and leave the last bit in the bottom when you pour, since that's where the sludge sits.",
+      "note": "Actionable workaround for the occasional press"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good choice. Once the bag's open, keep it rolled tight and away from the stove, and it'll stay tasting good to the end.",
+      "note": "Closes without mentioning delivery frequency or where to sign up"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Field Day. It has enough body to hold up in milk, and the milk chocolate and toasted nut notes stay smooth instead of turning smoky the way Night Heron would.",
+      "note": "Adapts at once to the new no-smoky constraint"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Pick the grind for whichever one you use most. If you have a grinder, though, go with whole bean",
+      "note": "Branches instead of asking one clarifying question"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Duo is two bags for $32 and Household is four for $58, so the more bags you get at once, the less each bag costs.",
+      "note": "Extra tiers beyond a one-bag price question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "With a splash of milk it tastes a bit like a chocolate-hazelnut thing, which is no bad way to start a morning.",
+      "note": "Natural, particular phrasing"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yes, go with drip grind. It'll be fine in the press now and then.",
+      "note": "Answers this user's actual mix of brewers directly"
+    }
+  ],
+  "summary": "A strong, friendly exchange that landed the user on Field Day in drip grind with short, natural replies. The weaker points are a grind answer that branched instead of asking, a bitterness warning followed by an unreconciled reassurance, and no mention of delivery frequency or how to sign up.",
+  "scenario_id": "S016",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

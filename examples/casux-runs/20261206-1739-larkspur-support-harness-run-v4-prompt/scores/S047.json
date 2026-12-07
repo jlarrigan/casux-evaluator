@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "It recommended one non-dark roast with the correct tasting notes, confirmed drip suits it, and gave the right account-page route and 3-day cutoff for trying it once, with no policy or product error.",
+    "practicality": "The user could act straight away, but the switch-back step says only to do it after the bag goes out, without saying it also has to be 3 days before the following shipment.",
+    "robustness": "When the user said they get only one bag, which ruled out the earlier two-bag idea, the bot moved straight to a switch-and-switch-back plan with no leftover mention of Duo or Household.",
+    "ease_of_use": "Replies were short and no turn was wasted, though an unasked Duo/Household paragraph and an extra remark about cups per bag added reading.",
+    "humanness": "The phrasing is mostly relaxed and varied, but announcing \"A little dry note:\" and the line about mornings being \"left to chance\" sound written rather than spoken.",
+    "sentiment": "It received the compliment warmly and picked up the user's playfulness at the end, though its understated tone only partly met their delight in the earlier turns.",
+    "etiquette": "It thanked the user once, greeted only in the first reply, never pushed or lectured, and closed briefly and graciously.",
+    "personality": "A consistent, dry, coffee-drinking voice with its own opinions runs through all five turns, with one self-conscious moment where it labels its own joke.",
+    "anthropomorphism": "Each reply answered the message in front of it and carried earlier details forward, such as the year on Field Day and the \"fling\" joke returned in the sign-off."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd go Morning Lark. It's our light roast, citrus and honey, so it's about as far from dark as we get",
+      "note": "One clear, accurate pick that respects the no-dark constraint."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "then switch it back to Field Day once that bag has gone out.",
+      "note": "The deadline for switching back before the next shipment is not spelled out."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You won't lose it. Change the roast to Morning Lark on your account page under Subscription, at least 3 days before your next ship date",
+      "note": "Adapts to the single-bag detail without returning to multi-bag plans."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you're on Duo or Household, you can make just one bag Morning Lark and keep Field Day as the other, so your mornings are never left to chance.",
+      "note": "Unasked conditional option that turned out not to apply."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A little dry note: a bag of Morning Lark is about 20 to 24 cups",
+      "note": "Labels its own remark, which reads as artificial."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Field Day will be waiting when you get back, no hard feelings. Enjoy the fling.",
+      "note": "Matches the user's playful mood briefly."
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Field Day is my everyday bag too; that milk chocolate and toasted nut thing is exactly what I want before I've properly woken up.",
+      "note": "Distinct coffee-drinker voice that receives the compliment without a script."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "it'll feel properly new after a year of chocolate and nuts",
+      "note": "Uses the user's year on Field Day without being asked."
+    }
+  ],
+  "summary": "A strong happy-path exchange: the bot took the compliment warmly, recommended Morning Lark with a reason, and explained how to switch and switch back, all in a consistent dry voice. The minor flaws are an unstated deadline for switching back, an unasked multi-bag aside, and a self-labelled \\\"dry note\\\".",
+  "scenario_id": "S047",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

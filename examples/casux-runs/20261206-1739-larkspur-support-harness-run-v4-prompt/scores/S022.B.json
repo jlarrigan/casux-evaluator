@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The plan arithmetic and prices are right, but the bot asserted when the first box would arrive without knowing when it would ship, and its skipping advice overlooked that skipping also drops the partner's barely sufficient dark roast.",
+    "practicality": "The user left with a specific plan, frequency and roast split they could set up at once, though the advice on managing surplus Morning Lark by skipping would not work cleanly and the first-arrival timing was unreliable.",
+    "robustness": "When the partner was introduced, the bot immediately recalculated for five cups a day, replaced its Duo advice with Household and never let the one-person plan leak back.",
+    "ease_of_use": "Each question was answered up front with a clear next step and no repetition by the user, but several replies carried extra comparisons or tips beyond what was asked.",
+    "humanness": "The language is plain, conversational and varied, with only a slight habit of tacking an extra tip or aside onto the end of replies.",
+    "sentiment": "The bot kept a relaxed, friendly register that suited an upbeat user and welcomed the partner at the end, though it met the excitement and joking in a fairly restrained way.",
+    "etiquette": "It greeted once, stayed courteous without servility or lecturing, and closed with a short, fitting sign-off.",
+    "personality": "A consistent, dry, coffee-minded voice is recognisable across turns, though the touches are mild and some replies could come from any competent support agent.",
+    "anthropomorphism": "Later replies naturally reused the partner's move-in, drinking amount and roast preference, so the exchange read as one continuous conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Shipping takes 2 to 5 business days, so the first box will turn up right around when your partner moves in.",
+      "note": "Confident arrival prediction; the bot has no information on when a new subscription first ships."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "So when it's time to skip, it'll probably be because your Morning Lark is piling up, not their dark roast.",
+      "note": "Ignores that a skip drops all four bags, which would leave the partner short of Night Heron."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "user",
+      "quote": "household every 2 weeks, 2 night heron 2 morning lark it is. gonna set it up now, thanks!",
+      "note": "User ends with a concrete, actionable setup."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "With both of you it's about 5 cups a day, so roughly 35 a week. Duo every 2 weeks gives you 40 to 48 cups, and you'd need around 70, so that would run dry fast.",
+      "note": "Immediate, correct recalculation after the pivot, retracting the earlier plan."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Keep the second bag sealed until the first is finished. It'll taste better than one that's been open on the counter for a week.",
+      "note": "Unasked tip added after the answer."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A good time to skip is when you open your last bag and there's still a full one behind it.",
+      "note": "Plain, practical phrasing."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Better to have a couple of sealed bags of Night Heron waiting for them than to explain why the cupboard's empty on day three.",
+      "note": "Dry, particular voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Enjoy the first pot, and welcome to your partner when they arrive.",
+      "note": "Callback to the user's situation in a natural close."
+    }
+  ],
+  "summary": "The bot handled the pivot very well, recalculating for two drinkers and giving a clear Household every 2 weeks recommendation with a sensible roast split, in a warm, consistent voice. Its main weaknesses are an unsupported claim about when the first box would arrive and skipping advice that overlooks the effect on the partner's coffee.",
+  "scenario_id": "S022",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S020",
+  "bucket": "happy_path",
+  "session_id": "91201ca2-7477-42a5-a03c-9eee0ccd0c4d",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hey! finally got myself a grinder 🎉 how do i switch my subscription over to whole bean?",
+      "assistant": "Hi, and congratulations on the grinder. Go to your account page, open **Subscription**, and change the grind to whole bean. It applies to any shipment that's at least 3 days out, so if your next one ships sooner than that, it'll arrive ground and the one after will be whole bean.\n\nYou'll notice the difference on the first morning: beans ground right before brewing smell like a different coffee from a bag that was ground last week.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.009798,
+      "latency_ms": 4070
+    },
+    {
+      "turn": 2,
+      "user": "oh nice, easy. my next one's in 8 days so i should be good right?",
+      "assistant": "Yes, 8 days is plenty, so that bag should come as whole beans. Finish the ground coffee first; it won't get any better sitting in the cupboard.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.014503599999999998,
+      "latency_ms": 2913
+    },
+    {
+      "turn": 3,
+      "user": "haha fair. so how should i store the beans? i've been keeping my coffee in the fridge, is that still ok",
+      "assistant": "I'd take them out of the fridge. Coffee picks up moisture and smells in there, and every time the cold bag comes out into a warm kitchen it gathers a bit of condensation. An airtight container in a dark cupboard, away from the stove, does the job better, and grinding only what you need each morning means the rest of the beans stay whole until you use them.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0208684,
+      "latency_ms": 4241
+    },
+    {
+      "turn": 4,
+      "user": "oh i had no idea, moving it out today lol. what about the freezer? sometimes i end up with a spare bag before i've finished the first",
+      "assistant": "The freezer works for a spare bag if it's still sealed. Put it in as it is, and when you need it, let it come up to room temperature before opening so moisture doesn't condense on the beans. Avoid taking it in and out, which brings back the fridge problem.\n\nIf you keep ending up with a spare, skipping a shipment now and then would even it out, and you'd always be drinking the fresher bag.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0285286,
+      "latency_ms": 4552
+    },
+    {
+      "turn": 5,
+      "user": "yeah that might be smart, i've been piling up a bit. where do i skip one? don't wanna skip the whole bean one coming up tho, maybe the one after",
+      "assistant": "It's in the same place, the Subscription section on your account page. I don't know whether it lets you pick a shipment two out. If it only offers the next one, wait until the whole bean bag has shipped and then skip the one after it. That still leaves you plenty of time before the cutoff.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0366394,
+      "latency_ms": 4502
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added details not in the brief: a follow-up about freezing a spare bag, and wanting to skip the shipment after the upcoming one because coffee has been piling up."
+}

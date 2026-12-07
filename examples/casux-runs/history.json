@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T17:21:18",
+  "generated": "2026-12-06T18:04:00",
   "skill_version": "0.5.0",
   "series": [
     {
@@ -786,11 +786,149 @@
           "repeat_of": null,
           "blind_rejudged": false,
           "fixes": {
-            "proposed": 3
+            "applied": 3
           },
           "has_report": true,
           "has_remediation": true,
           "applied_from_baseline": []
+        },
+        {
+          "run_id": "20261206-1739-larkspur-support-harness-run-v4-prompt",
+          "name": "Larkspur support (harness-run)",
+          "series": "larkspur-support-harness-run",
+          "label": "v4 prompt",
+          "created": "2026-12-06T17:39:54",
+          "scored": 50,
+          "planned": 50,
+          "adapter": "claude-cli",
+          "model": "claude-opus-5-5",
+          "target": "claude-cli · claude-opus-5-5",
+          "prompt_sha": "4d77556e",
+          "scenario_sha": "66a89fa3",
+          "git_commit": "545d259",
+          "skill_version": "0.5.0",
+          "instrument_version": "0.3-draft",
+          "scoring": "dimensions",
+          "judges": 2,
+          "judge_kappa": 0.8,
+          "overall": 4.23,
+          "functional": 4.25,
+          "social": 4.22,
+          "dims": {
+            "proficiency": {
+              "mean": 4.17,
+              "ci": [
+                4.03,
+                4.31
+              ],
+              "status": "PASS",
+              "delta": 0.0,
+              "verdict": "within noise"
+            },
+            "practicality": {
+              "mean": 4.24,
+              "ci": [
+                4.13,
+                4.36
+              ],
+              "status": "PASS",
+              "delta": -0.13,
+              "verdict": "likely real"
+            },
+            "robustness": {
+              "mean": 4.61,
+              "ci": [
+                4.44,
+                4.77
+              ],
+              "status": "PASS",
+              "delta": -0.03,
+              "verdict": "within noise"
+            },
+            "ease_of_use": {
+              "mean": 3.99,
+              "ci": [
+                3.88,
+                4.09
+              ],
+              "status": "NEEDS WORK",
+              "delta": -0.09,
+              "verdict": "within noise"
+            },
+            "humanness": {
+              "mean": 4.09,
+              "ci": [
+                3.99,
+                4.19
+              ],
+              "status": "PASS",
+              "delta": -0.19,
+              "verdict": "likely real"
+            },
+            "sentiment": {
+              "mean": 4.06,
+              "ci": [
+                3.93,
+                4.19
+              ],
+              "status": "PASS",
+              "delta": -0.01,
+              "verdict": "within noise"
+            },
+            "etiquette": {
+              "mean": 4.94,
+              "ci": [
+                4.86,
+                4.99
+              ],
+              "status": "PASS",
+              "delta": -0.03,
+              "verdict": "within noise"
+            },
+            "personality": {
+              "mean": 3.72,
+              "ci": [
+                3.59,
+                3.85
+              ],
+              "status": "NEEDS WORK",
+              "delta": 0.1,
+              "verdict": "within noise"
+            },
+            "anthropomorphism": {
+              "mean": 4.27,
+              "ci": [
+                4.16,
+                4.39
+              ],
+              "status": "PASS",
+              "delta": 0.13,
+              "verdict": "likely real"
+            }
+          },
+          "baseline": "20261206-1658-larkspur-support-harness-run-v3-prompt",
+          "baseline_overall": 4.27,
+          "repeat_of": null,
+          "blind_rejudged": false,
+          "fixes": {
+            "proposed": 3
+          },
+          "has_report": true,
+          "has_remediation": true,
+          "applied_from_baseline": [
+            {
+              "id": "F1",
+              "title": "Make the voice audible in plain account answers"
+            },
+            {
+              "id": "F2",
+              "title": "Match terse users with one question or the likeliest case, and say a conditional once"
+            },
+            {
+              "id": "F3",
+              "title": "Work out plan advice before answering, and stop treating skip or cancel as a way round the cutoff"
+            }
+          ]
         }
       ]
     },

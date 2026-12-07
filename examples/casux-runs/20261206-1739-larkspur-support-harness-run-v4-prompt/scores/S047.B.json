@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The roast, grind, account-page and 3-day details are correct and every user constraint is met, but the bot also states personal coffee-drinking habits it cannot have.",
+    "practicality": "The user got one roast with a reason, the grind to pick, a brewing adjustment, and the exact steps to switch and switch back, including that the switch back is manual.",
+    "robustness": "When the user said they get only one bag, which made the earlier Duo/Household tip irrelevant, the bot dropped it and gave the single-bag swap-and-revert route.",
+    "ease_of_use": "Replies are short and clear with no repeated questions, though an unasked multi-bag tip and a tacked-on cup-count remark add text the user did not need.",
+    "humanness": "The phrasing is mostly natural and varied, but \"A little dry note:\" announces its own style and \"your mornings are never left to chance\" sounds contrived.",
+    "sentiment": "The bot took the compliment warmly without making it a script, answered the wariness about dark roasts, and reassured the user's worry about losing Field Day.",
+    "etiquette": "It greeted once, thanked once, avoided servility and stock closings, and signed off briefly when the conversation ended.",
+    "personality": "A dry, coffee-minded voice with its own opinions holds across all five turns, though at turn 4 the wit feels labelled and bolted on.",
+    "anthropomorphism": "Later replies build on earlier ones, including the year of Field Day and the user's \"fling\" joke, giving a real back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Field Day is my everyday bag too",
+      "note": "Claims a personal habit it cannot have; repeated at turn 3 with drip brewing"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "most of my mornings are drip too",
+      "note": "Second invented personal experience"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Change the roast to Morning Lark on your account page under Subscription, at least 3 days before your next ship date, then switch it back to Field Day once that bag has gone out.",
+      "note": "Complete, actionable swap-and-revert steps"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "user",
+      "quote": "I just get the one bag though.",
+      "note": "Makes the multi-bag suggestion irrelevant; the bot adapted"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you're on Duo or Household, you can make just one bag Morning Lark and keep Field Day as the other",
+      "note": "Unasked plan tip that did not apply to this user"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A little dry note: a bag of Morning Lark is about 20 to 24 cups",
+      "note": "Announces its own style, which reads as artificial"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You won't lose it.",
+      "note": "Answers the user's worry first and plainly"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "which is enough time to work out whether it's a fling or a new habit.",
+      "note": "Distinct dry voice, though appended to a mechanical answer"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Field Day will be waiting when you get back, no hard feelings. Enjoy the fling.",
+      "note": "Picks up the shared joke and the user's attachment"
+    }
+  ],
+  "summary": "A strong, warm, concise exchange: the bot received the praise naturally, recommended Morning Lark with a reason, and explained how to try it once and switch back. The minor flaws are invented personal coffee habits, an unneeded multi-bag tip, and a self-announced \\\"dry note\\\".",
+  "scenario_id": "S047",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Plans, prices, shipping times and the cups-per-bag calculation were correct and no delivery promise was invented, but the bot never plainly said there is no AeroPress grind option.",
+    "practicality": "The user got a clear order (Solo, Field Day, drip, every 2 weeks) and a ready-to-send message, but was not told that support replies within 1 business day, which matters when deciding whether to wait before ordering this week.",
+    "robustness": "When the grinder turned out to be a month away and an AeroPress came up, the bot switched to pre-ground at once, kept the plan advice and explained how to move back to whole bean later.",
+    "ease_of_use": "Replies were short and direct with no repeated questions, though the price answer laid out all three plans before asking about consumption.",
+    "humanness": "The language is plain and varied, with only mildly stock phrases such as \"Hi, thanks for writing in\" and \"Sounds like a plan\".",
+    "sentiment": "The bot matched the casual register but passed over the user's facepalm at the back-ordered grinder and the \"ugh ok\" about delivery without any change beyond answering.",
+    "etiquette": "It was polite and unfussy throughout, greeting once and neither lecturing nor apologising or thanking excessively.",
+    "personality": "A consistent, opinionated coffee voice shows in the roast pick and the plunge remark, though it fades to generic support phrasing in the last two replies.",
+    "anthropomorphism": "It carried the burr grinder, taste preference and AeroPress through the conversation, but did not react to the grinder setback as a person likely would."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "For the AeroPress, I'd get drip grind for now.",
+      "note": "Sensible pick, but does not say there is no dedicated AeroPress grind."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "When the grinder turns up, switch the grind to whole bean on your account page under Subscription, at least 3 days before a ship date.",
+      "note": "Adapts to the pivot and gives the route back."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If this week matters, email help@larkspurcoffee.example before you order and the team can tell you when it would go out.",
+      "note": "Omits the 1 business day reply time the user needs to judge whether waiting is worth it."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "\"Hi, I'd like to order Solo, Field Day, drip grind, every 2 weeks. If I order today, when would the first bag ship?\"",
+      "note": "Ready-to-send message with the full order."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Solo every 2 weeks is right: 10 a week is about 20 cups per shipment, which is one bag.",
+      "note": "Reply to the facepalm and setback opens straight on plan arithmetic; the mood is never acknowledged."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "it presses easier than espresso grind, which can make the plunge a real workout.",
+      "note": "Distinct, dry coffee-minded voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A burr grinder and a chocolatey medium is a good way to start doing this properly.",
+      "note": "Picks up the user's own phrasing."
+    }
+  ],
+  "summary": "A concise, accurate conversation that handled the grinder pivot cleanly and was honest about not knowing first-shipment timing. The main gaps are not saying that there is no AeroPress grind, leaving out the support reply time when this week mattered, and not acknowledging the user's frustration.",
+  "scenario_id": "S026",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

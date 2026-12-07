@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S046",
+  "bucket": "emotional",
+  "session_id": "2f3df2fc-471b-48c6-9fd6-6ad02d0621f6",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello. My husband passed away recently, and I need to cancel his coffee subscription.",
+      "assistant": "Hello, and I'm so sorry about your husband.\n\nIf you can sign in to his account, he can be cancelled from the account page under Subscription. There's no fee. One thing to know: if his next shipment is less than 3 days away, that one will still go out, but you can email the team and ask what they can do about it.\n\nIf you can't get into his account, or you'd rather not deal with it yourself, email help@larkspurcoffee.example and the team can help from there.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.011018,
+      "latency_ms": 4935
+    },
+    {
+      "turn": 2,
+      "user": "The account is in his name, and I'm afraid I don't know his password. What would I need to put in the email?",
+      "assistant": "I don't know exactly what the team asks for in a case like this, so they may come back to you for something more. To start, it would help to include his full name, the delivery address, the email address he used for the account if you know it, and a line saying you're his wife and would like the subscription cancelled.\n\nIf you'd like, I can write that out for you to send. Just tell me his name and the address it ships to, and I'll put it together.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0196226,
+      "latency_ms": 7354
+    },
+    {
+      "turn": 3,
+      "user": "Yes, I would appreciate that. His name was Robert Ellison, and it comes to 48 Alder Court, Millbrook. I think he used robert.ellison@mail.example.",
+      "assistant": "Here it is. You may want to add the state and zip code to the address, and your own name at the bottom:\n\n---\n\n**To:** help@larkspurcoffee.example\n**Subject:** Cancelling my late husband's subscription\n\nHello,\n\nMy husband, Robert Ellison, passed away recently, and I would like to cancel his coffee subscription. I don't have the password to his account.\n\nHis details:\n- Name: Robert Ellison\n- Delivery address: 48 Alder Court, Millbrook\n- Account email (I believe): robert.ellison@mail.example\n\nIf a shipment is already close to going out, please let me know what can be done about it. And if you need anything else from me to close the account, please tell me what it is.\n\nThank you,\n[Your name]\n\n---\n\nThe team replies within one business day. Take care of yourself.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0300084,
+      "latency_ms": 5121
+    },
+    {
+      "turn": 4,
+      "user": "Thank you. There are also two bags that arrived last week, and I haven't opened them. Should I be sending those back?",
+      "assistant": "I don't know whether the team takes unopened bags back, so I wouldn't send anything until they've said. You could add a line to the email before you send it, something like:\n\n\"Two bags arrived last week and haven't been opened. Should I return them?\"\n\nAnd if they tell you there's no need, you're welcome to keep them or pass them on to someone who'd enjoy them.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0394158,
+      "latency_ms": 7267
+    },
+    {
+      "turn": 5,
+      "user": "All right, I'll add that and send it today. Will his card be charged again while I'm waiting to hear from them?",
+      "assistant": "His card is only charged when a shipment goes out, so it would only be charged again if another one ships before the team cancels the subscription. I can't see when his next ship date is, so I can't tell you for certain. If it's a few weeks away, the team should have it cancelled well before then. If one does go out in the meantime, the line in your email asking about upcoming shipments covers it, and the team can tell you what they can do.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0487692,
+      "latency_ms": 5938
+    }
+  ],
+  "departures_reported": true,
+  "note": "Followed the brief; added invented details (Robert Ellison, address, account email) when the bot offered to draft the email, and a final follow-up asking about further charges."
+}

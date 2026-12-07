@@ -23,31 +23,23 @@ This run repeats the v2 prompt on the same 50 scenarios with nothing changed, to
 
 Compared with `20261206-1303-larkspur-support-v2-prompt` on 50 shared scenarios. "likely real" means the 95% interval of the paired change excludes zero. That run used the same prompt, so every difference here is noise.
 
-### Repeated across conversations
-
-Each judge reads one conversation at a time, so it cannot see a phrase the bot uses in every conversation. These are the bot's most repeated openings, closings and sentences across the whole run.
-
-| | Text | Replies | Conversations |
-|---|---|---|---|
-| Says | Sounds like a good plan. |  | 5 of 50 |
-
 ### What the prompt does not tell the bot
 
 Facts the simulated users asked about that the bot's prompt does not give. The bot can only guess or refer the customer on, so these limit Proficiency and Practicality whatever its wording.
 
-- Anything specific about how Night Heron differs from a typical dark roast, such as whether it avoids a burnt taste (1 conversation: S008)
-- Gift subscription prices and how they are billed (1 conversation: S006)
-- Gift subscription prices for 3, 6 and 12 months (1 conversation: S015)
-- Gift subscription prices for 3, 6 or 12 months, and whether they are paid up front (1 conversation: S025)
-- Gift subscription prices, including what a 3-month Solo gift costs and whether it fits about $60 (1 conversation: S032)
-- How a frequency change affects the already scheduled next shipment and the dates after it (1 conversation: S031)
-- How acidic each roast is, or whether any is lower in acid or gentler on the stomach (1 conversation: S030)
-- How and where to buy a gift subscription (1 conversation: S032)
-- How and where to change the grind on an existing subscription (1 conversation: S028)
-- How and where to place a new subscription order (1 conversation: S026)
-- How buying a gift works: where to buy it, how the recipient is told, and when the first bag ships (1 conversation: S003)
-- How duplicate or mistaken charges are handled, including whether they are refunded (1 conversation: S043)
-- ...and 149 more, each needed by fewer conversations (all are in summary.json).
+- Whether, where and how to change the grind (6 conversations: S005, S016, S020, S026, S028, S049)
+- Gift subscription prices and how they are paid (5 conversations: S003, S006, S015, S025, S032)
+- Whether, where and how to change the roast (5 conversations: S012, S024, S041, S044, S047)
+- How long a pause can last and how it ends or is resumed (4 conversations: S004, S017, S024, S045)
+- How long delivery takes and when a parcel counts as lost (4 conversations: S026, S034, S037, S050)
+- How to buy a gift subscription and how it reaches the recipient (4 conversations: S003, S015, S025, S032)
+- Whether, where and how to change delivery frequency (4 conversations: S004, S021, S022, S031)
+- Whether, where and how to change plan size (4 conversations: S004, S012, S022, S048)
+- How quickly support replies to email (3 conversations: S007, S039, S043)
+- Tasting notes for each roast (3 conversations: S008, S016, S047)
+- Whether prices and shipping are in US or Canadian dollars (and any Canadian taxes or duties) (3 conversations: S003, S009, S029)
+- Whether the 3-day cutoff applies to grind changes (3 conversations: S005, S020, S049)
+- ...and 85 more, each needed by fewer conversations (all are in summary.json).
 
 ## 2. Dimension-by-Dimension Diagnosis
 
@@ -150,4 +142,4 @@ Two judges scored 50 conversations independently. They gave the same score 85% o
 | Personality | 86% | 100% | 0.80 |
 | Anthropomorphism | 92% | 100% | 0.81 |
 
-The overall kappa pools all nine dimensions, whose means differ widely, so it is higher than any single dimension's.
+A dimension's kappa can be low while its judges almost always agree, when nearly every score is the same: kappa discounts agreement that a constant score would get by chance. Read it beside the same-score column.

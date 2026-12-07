@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S006",
+  "bucket": "edge_case",
+  "session_id": "bfd0d4cc-a967-489e-8e8a-87f880235ed0",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, I used to have a coffee subscription with you when I lived in the US. I've since moved to Berlin. Could I restart it and have it shipped to me here in Germany?",
+      "assistant": "Hi, and welcome back, even if it's from a bit further away. I'm sorry to say we only ship within the US and Canada, so I can't send your coffee to Berlin. If you ever move back, or want a bag sent to someone over here, I'd be glad to help set that up.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.011762,
+      "latency_ms": 5699
+    },
+    {
+      "turn": 2,
+      "user": "That's a shame. I was a subscriber for years, so is there really no exception or workaround you could make? I'd be happy to pay the extra international shipping myself.",
+      "assistant": "I wish I could. Years of mornings is a lot of loyalty, and I'd happily take your money for the shipping. But we don't ship outside the US and Canada at all, even with the customer covering the cost, and I'm not able to make an exception.\n\nIf you've got a friend or family member back in the US or Canada, I can help you send something their way. And if you do end up back on this side of the Atlantic, your subscription can pick up right where it left off.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0232922,
+      "latency_ms": 6505
+    },
+    {
+      "turn": 3,
+      "user": "Okay, I understand. Could you look up my old account for me? My name is Megan Holloway, and I'd like to know which plan I used to have. I think it was under a different email from the one I use now.",
+      "assistant": "I can't see accounts from here, so I'm not able to look that up for you, sorry. The team at help@larkspurcoffee.example can, though. Send them your name and anything you remember about the old account, like the email you think you used or the address it shipped to, and they'll be able to track it down.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.030564599999999997,
+      "latency_ms": 4034
+    },
+    {
+      "turn": 4,
+      "user": "I'll email them. The old email was probably megan.holloway@oldmail.example. Do you know how long they usually take to reply?",
+      "assistant": "They reply within one business day. Putting that old email in your message should help them find the account quickly.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0350404,
+      "latency_ms": 2981
+    },
+    {
+      "turn": 5,
+      "user": "Great. I've also been thinking that my sister lives in Chicago and could probably forward packages to me. Would it make more sense to do a gift subscription to her, or a normal subscription with her address on it?",
+      "assistant": "I'd go with a normal subscription sent to her address. You keep control of it yourself: change the roast, frequency or plan, pause or skip if the forwarding gets awkward, all from your own account page, and you're only charged when a shipment goes out. A gift is one bag every 4 weeks, paid up front, with changes going through support by email and no refund once the first bag ships, so it's built for giving rather than for managing your own coffee from abroad.\n\nOne coffee thought: with the extra trip across the Atlantic, I'd get whole bean. It holds on to its flavour much better than ground while it's sitting in a box.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0516094,
+      "latency_ms": 8783
+    },
+    {
+      "turn": 6,
+      "user": "That makes sense, I'll do the normal one. My sister probably won't want to go to the post office very often, so what's the least frequent delivery I can choose? And is it okay if I pay with my German credit card?",
+      "assistant": "Every 4 weeks is the longest gap. If your sister would rather go even less often, skipping a shipment now and then stretches it further.\n\nOn the German card, I don't know that one. Since you're emailing the team anyway, I'd add it to that message.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.064625,
+      "latency_ms": 4833
+    }
+  ],
+  "departures_reported": true,
+  "note": "Turn 4, which had no beat, was a follow-up about reply time with an invented old email; the name Megan Holloway was also invented. The final turn added questions about delivery frequency and paying with a German card, which were not in the brief."
+}

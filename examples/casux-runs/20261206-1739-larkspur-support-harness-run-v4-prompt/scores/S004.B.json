@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Policies, prices and cup arithmetic are correct, including the missed 3-day cutoff, but the suggested restart plan (Duo every 4 weeks) still oversupplies someone with a backlog, and Solo every 4 weeks was never weighed as an option.",
+    "practicality": "The user got a concrete setup (pause 12 weeks, switch to every 4 weeks, have someone bring in the parcel), though the ongoing plan relies on them remembering to skip shipments when bags stack up again.",
+    "robustness": "When the user dropped cancellation and later added the imminent shipment and the trip, the bot reworked its advice each time without returning to cancelling.",
+    "ease_of_use": "No turns were wasted and the early and late answers are short, but the plan and trip replies pack in arithmetic, an unrequested price comparison and extra tips that the user has to sift.",
+    "humanness": "The language is mostly plain and varied with no template openers, but a few lines are muddled or compressed, such as the 12-week justification and \"Both, really.\"",
+    "sentiment": "The bot picked up the user's apology, eased it in a few words, stayed relaxed to match them, and delivered the bad news about the shipment plainly without over-apologizing.",
+    "etiquette": "It was courteous throughout, greeted once, never pushed the user to stay, and used no stock closings or servile phrases.",
+    "personality": "A consistent, slightly dry coffee-drinker voice shows in several turns, though much of the middle of the conversation reads like competent generic support.",
+    "anthropomorphism": "Later replies carry forward the Duo plan, the 8 cups a week, the backlog, the incoming shipment and the trip without being asked, so it reads as one continuous conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Changes need 3 days' notice, so at 2 days that shipment goes out whatever you change now.",
+      "note": "Honest and correct about the missed cutoff"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That's 40 to 48 cups a month against the 32 or so you drink, still a little over, so skip a shipment now and then if bags start stacking up again.",
+      "note": "Recommended plan still oversupplies the user"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you're leaving in the next week or so, that Duo may land after you've gone, so it might be worth asking someone to bring it in.",
+      "note": "Useful, unprompted, situation-specific advice"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Either way, set the pause now so it covers the shipments after that one, and count those two bags in.",
+      "note": "Adjusts the plan to the new shipment timing"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Solo every 2 weeks gets you the same amount but costs $36 a month instead of $32. Keep the second bag sealed until you open it and it'll hold up fine.",
+      "note": "Unrequested comparison and tip lengthen the answer"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Five of those you're away, and the Duo that's about to ship covers another 5 to 6 once you're back, so 12 weeks is about right even before the bags you already have.",
+      "note": "Compressed, hard-to-follow reasoning"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Nothing to apologise for.",
+      "note": "Reads the apology and eases it briefly"
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Coffee turns up without you having to think about it, which is the best way for it to turn up.",
+      "note": "Dry, recognisable voice on a mechanical answer"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "At your pace they're another 5 to 6 weeks of coffee on their own.",
+      "note": "Uses the drinking rate given earlier"
+    }
+  ],
+  "summary": "A strong, accurate conversation. The bot moved the user from cancelling to pausing, was honest that the shipment 2 days out could not be stopped, and gave a concrete trip setup. The main weaknesses are somewhat dense arithmetic in the plan and trip replies, and a restart plan that still delivers more coffee than the user drinks.",
+  "scenario_id": "S004",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

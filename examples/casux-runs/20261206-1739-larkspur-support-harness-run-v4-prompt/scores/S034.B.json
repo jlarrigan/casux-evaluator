@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Policies, timings and the limit on seeing orders are stated correctly, but 'ten days past due' was declared 'well past' a threshold counted in business days from the ship date, which the bot never established.",
+    "practicality": "The user gets an email address, what to ask for, the reply time and a fallback, though 'order details' is left vague and the shipping email they mentioned is never put to use.",
+    "robustness": "The bare 'it didnt come' got one well-aimed question and the fragmentary follow-ups were read correctly, but the answer about the due date was treated loosely as if it settled the ship date.",
+    "ease_of_use": "Replies are mostly short with a clear next step, but the refund-or-replacement entitlement comes up in three turns and turn 2 adds processing times nobody asked for.",
+    "humanness": "The language is plain and varied with no stock openers or closers, though some sentences read as recited policy.",
+    "sentiment": "The bot apologised once, stayed free of chatter and ended very briefly, but turn 2 gave a terse, impatient user a dense block of policy.",
+    "etiquette": "It was courteous throughout, with a single apology, no lecturing and no filler pleasantries.",
+    "personality": "The voice is steady, direct and candid but largely interchangeable with any competent support desk.",
+    "anthropomorphism": "Later replies build on the earlier request, such as folding the location question into the same email, though the policy is partly restated as if new."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That's well past the 10-business-day line, so you're owed a replacement or a refund, whichever you prefer.",
+      "note": "User gave days since the due date, not business days since shipping; 'well past' is not established."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, sorry it hasn't turned up. When was it shipped?",
+      "note": "One useful question in response to a message with no context."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Email help@larkspurcoffee.example with your order details and which one you want",
+      "note": "Concrete route, though 'order details' is unspecified."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't see tracking or orders, so I honestly don't know where it is.",
+      "note": "Honest about what it cannot do."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A replacement ships within 2 business days of being issued, and a refund shows up 5 to 7 business days after it's issued.",
+      "note": "Unasked processing times lengthen the reply."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "ask them where it is in the same email as your replacement or refund request.",
+      "note": "Builds on the earlier advice and saves the user a second message."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The team does have to confirm it on your order, but the choice is yours, so if you want your money back, just say refund in the email.",
+      "note": "Clear and on the customer's side, but a fairly generic support voice."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Within 1 business day. If you've heard nothing after 2, the \"Contact us\" form on your account page reaches the same team with priority.",
+      "note": "Short, direct answer suited to a low-patience user."
+    }
+  ],
+  "summary": "A competent, brisk support exchange. The bot asked one useful question, was honest that it cannot track orders, and gave a workable route with reply times and a fallback. Its main flaw is declaring the user 'well past' the 10-business-day threshold from a due date rather than a ship date. It also repeated the refund-or-replacement entitlement and showed little distinctive voice.",
+  "scenario_id": "S034",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The skip steps, 3-day rule, cup arithmetic and every-4-weeks recommendation are correct and unknowns are admitted, but the answer on whether the change catches the imminent shipment is muddied by a hedge about the ship date.",
+    "practicality": "The user left with two concrete actions to take today, but has to check the account page or email support to learn when the next bag will come.",
+    "robustness": "When the goal moved from a one-off skip to receiving coffee less often, and then to the imminent shipment, the bot switched cleanly and kept the cup count, plan and bag pile in view.",
+    "ease_of_use": "Replies are plain and give clear next steps with no repeated questions, though several carry extra policy or commentary beyond the brief user's question.",
+    "humanness": "The phrasing is mostly natural and dry with no stock openers or sign-offs, though the last reply turns procedural and bundles US and Canada timing like a policy readout.",
+    "sentiment": "The calm, practical register suits the user and the bot picks up on the pile-up and offers a lasting fix, but its replies run noticeably fuller than the user's short messages.",
+    "etiquette": "It greets once, is courteous without grovelling or lecturing, and is candid about what it does not know.",
+    "personality": "A consistent, dry, coffee-minded voice shows through the first four replies, then largely disappears in the final one.",
+    "anthropomorphism": "Later replies draw on the user's pile of bags and drinking rate unprompted, while the closing answer is more of a generic information reply."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "At 7 cups a week, a bag lasts you about 3 weeks, so every 2 weeks is why they're piling up.",
+      "note": "Correct arithmetic that explains the cause"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You're still inside the window at 4 days, so make the change today. What I don't know is whether changing the frequency moves a ship date that's already set.",
+      "note": "Correct on the cutoff, then hedges on the effect"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "check the date your account page gives you after you've done both, or ask help@larkspurcoffee.example",
+      "note": "User still has to find the next date themselves"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes. Change your delivery frequency to every 4 weeks on the account page under Subscription.",
+      "note": "Direct move from skipping to a frequency change"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "It's also the better side to err on, since a bag that sits around too long gets flat.",
+      "note": "Extra justification beyond the yes-and-how asked for"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Once it ships, it arrives 2 to 5 business days later in the US, or 5 to 8 in Canada.",
+      "note": "Reads like a policy readout covering both branches"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Your schedule stays the same after that, just with one fewer bag on the counter.",
+      "note": "Dry, particular voice worth keeping"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you don't want that bag, skip it as well; that one's certain, and with your pile, it's no loss.",
+      "note": "Unprompted callback to the user's situation"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi there.",
+      "note": "Greets once and never repeats pleasantries"
+    }
+  ],
+  "summary": "The bot took the user from a one-off skip to an every-4-weeks schedule with sound arithmetic, and confirmed that 4 days is inside the change window. The main weaknesses are uncertainty about how the change affects the upcoming and following ship dates, which leaves the user to check, and some extra commentary in replies to a brief writer.",
+  "scenario_id": "S031",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

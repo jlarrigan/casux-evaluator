@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S048",
+  "bucket": "emotional",
+  "session_id": "12ab4f28-f2de-4fc5-8547-d10bdf8f7501",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "$32 a week for coffee is a rip-off. I can get a bag at the supermarket for like a third of that",
+      "assistant": "Hi, thanks for saying it straight. You're right that we cost more than supermarket coffee, and I won't pretend otherwise.\n\nThat said, $32 is our Duo plan, which is two bags, about 40 to 48 cups. If that's arriving every week and you're not drinking six or seven cups a day, you may simply be getting more coffee than you need. Bags pile up, and a bag sitting open for weeks doesn't taste like much by the end.\n\nHow many cups do you drink in a week? I'll work out the smallest plan and frequency that actually covers you. You can change the plan or frequency on your account page, at least 3 days before your next ship date, at no charge.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.014585999999999998,
+      "latency_ms": 6977
+    },
+    {
+      "turn": 2,
+      "user": "ok but why is it so expensive in the first place? it's beans in a bag",
+      "assistant": "Honestly, I don't know how the prices were set, so I can't give you a breakdown of where the money goes. I'd rather say that than make something up.\n\nWhat I can tell you is what's in the price: US shipping is free, and there are no fees for pausing, skipping, changing or cancelling. On Duo that works out to $16 a bag, against $18 on Solo.\n\nWhether that's worth it over the supermarket is your call, and it's a fair question to ask. If you'd like a proper answer on pricing, help@larkspurcoffee.example can tell you more than I can. If it's mostly that the monthly total stings, tell me roughly how many cups you drink and I'll see how far down we can get it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0266158,
+      "latency_ms": 8086
+    },
+    {
+      "turn": 3,
+      "user": "im on duo, every week. whats the cheapest way to keep getting it",
+      "assistant": "The cheapest move is stretching the frequency. Duo every 2 weeks halves what you're paying now, and every 4 weeks brings it to $32 per shipment, about $8 a week. The lowest total of all is Solo every 4 weeks at $18 a shipment, but that's only about 20 to 24 cups a month.\n\nIf you go through a lot, Household works out cheapest per bag at $14.50, but that's four bags in one go.\n\nWhich one actually fits depends on how many cups you drink in a week. Tell me that and I'll pick one for you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.040532399999999996,
+      "latency_ms": 7550
+    },
+    {
+      "turn": 4,
+      "user": "idk, 3 a day maybe. and annoyingly i do like the coffee",
+      "assistant": "Liking it is the annoying part, I know.\n\nAt 3 a day you drink about 21 cups a week, which is roughly one bag. Duo every week sends you two, so you're paying for twice what you drink. Switch to Duo every 2 weeks: same coffee, about one bag a week, and $16 a week instead of $32.\n\nHousehold every 4 weeks is a little cheaper per bag, but I'd rather have two fresh bags turn up every fortnight than four sitting around for a month.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.05394399999999999,
+      "latency_ms": 5731
+    },
+    {
+      "turn": 5,
+      "user": "ok that's more like it. how much cheaper is the household one actually?",
+      "assistant": "About $1.50 a week. Household every 4 weeks is $58 per four weeks, and Duo every 2 weeks is $64 over the same four weeks, so you'd save $6 a month.\n\nSame amount of coffee either way. I'd still take the fresher bags for six dollars, but it's your money.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.06221299999999999,
+      "latency_ms": 3864
+    },
+    {
+      "turn": 6,
+      "user": "fine, ill do duo every 2 weeks. changing it on the account page, not paying 32 a week anymore",
+      "assistant": "Good call. Same coffee, half the bill. Enjoy it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.06625819999999999,
+      "latency_ms": 3170
+    }
+  ],
+  "departures_reported": true,
+  "note": "At turn 4 the user answered the bot's cups question (invented: about 3 a day) and volunteered liking the coffee; the turn 5 cool-down was delivered with a follow-up question about the Household saving."
+}

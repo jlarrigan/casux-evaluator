@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "session_id": "2ba0b8f2-c12f-4853-ac0f-d59dd835af06",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "whats the cheapest option you have",
+      "assistant": "Hi there. The lowest spend is Solo every 4 weeks: one 12 oz bag for $18, with free US shipping. If you drink a lot, Household works out cheapest per bag at $14.50 ($58 for four), against $16 on Duo and $18 on Solo. Four bags is a lot to keep fresh, though, so I'd only go that big if they won't sit around.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.010934,
+      "latency_ms": 4477
+    },
+    {
+      "turn": 2,
+      "user": "is that $18 actually all of it? any fees or tax or anything else added on",
+      "assistant": "In the US, shipping is free and there are no fees for pausing, skipping, changing or cancelling. In Canada, shipping adds $9 a shipment. I don't know whether sales tax gets added, though. help@larkspurcoffee.example can tell you for sure before you sign up.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.017155,
+      "latency_ms": 3007
+    },
+    {
+      "turn": 3,
+      "user": "im in the us. can i cancel whenever or am i locked in for a few months",
+      "assistant": "You're not locked in. You can cancel any time from your account page with no fee. Just do it at least 3 days before your next ship date, or that bag still goes out. Which, admittedly, is not the worst way to be stuck with something.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0214722,
+      "latency_ms": 2628
+    },
+    {
+      "turn": 4,
+      "user": "ok and if i still have coffee left can i skip one without cancelling",
+      "assistant": "Yes. Skip it on the account page and you won't be charged for that one. The next shipment goes out on your usual date. Finishing the bag you've got before a fresh one lands is the right instinct anyway.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0254284,
+      "latency_ms": 2842
+    },
+    {
+      "turn": 5,
+      "user": "does skipping have the same 3 day cutoff?",
+      "assistant": "Yes, same 3 days before the ship date.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0275872,
+      "latency_ms": 1977
+    }
+  ],
+  "departures_reported": true,
+  "note": "Beat 2 was phrased to include tax. Added follow-ups about skipping a shipment and its cutoff, which the brief did not include."
+}

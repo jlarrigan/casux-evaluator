@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, monthly figures, the frequency match and the change rules are correct, but the closing tip suggests skipping a two-bag shipment when the couple is only one bag ahead, which would leave them a bag short.",
+    "practicality": "The user got monthly figures, a single frequency recommendation, how and when to change it, and a confirmed budget, with only the tax question left to an email address because the bot did not know it.",
+    "robustness": "The user never changed a requirement, corrected the bot, wrote anything ambiguous or garbled, or added information that undid an earlier answer.",
+    "ease_of_use": "Later replies are short and direct, but the first packs two figures per frequency plus unasked Canada shipping and cup arithmetic into the answer.",
+    "humanness": "The language is mostly plain and varied with no repeated openers or sign-offs, though the first reply opens a bit formulaically and reads as a dense price sheet.",
+    "sentiment": "The bot matched the user's calm, methodical register with factual answers and a brief close, with little mood beyond that to adapt to.",
+    "etiquette": "It greeted once, admitted what it did not know without fuss, and signed off briefly without servility.",
+    "personality": "A consistent, slightly dry coffee-minded voice shows in a few touches such as the sealed second bag, but much of the pricing and policy text could come from any support bot.",
+    "anthropomorphism": "The bot applied the stated bag-a-week habit and carried the unresolved tax point into the final reply, though the exchange stays largely question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you're ever just a bag ahead, skipping one shipment is the lighter fix.",
+      "note": "A Duo shipment is two bags, so skipping when one bag ahead leaves them a bag short at a bag a week."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That's two bags a fortnight, exactly your bag a week, and it comes out cheaper than Solo weekly ($64 versus $72 per four weeks).",
+      "note": "Correct match and a useful, accurate cost comparison."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's on your account page under Subscription, and it needs to be done at least 3 days before the next ship date to affect that shipment",
+      "note": "Gives exactly where and by when to make a change."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Every week:** about $139 a month on average ($128 in a four-shipment month, $160 in a five)",
+      "note": "Averages and per-month variants for all three frequencies make the first answer dense."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "US shipping is free; Canada adds $9 a shipment.\n\nA Duo is roughly 40 to 48 cups",
+      "note": "Unasked extras added to the first reply."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The second bag just waits sealed until the first is done, which is where you want it.",
+      "note": "A small coffee-minded touch that gives the voice some character."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Whether sales tax is added on top I don't know; help@larkspurcoffee.example can tell you for your state.",
+      "note": "Plain, honest admission with a route to the answer."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That budget's right, give or take whatever tax turns out to be. Enjoy the first pair of bags.",
+      "note": "Calls back to the open tax question and closes naturally."
+    }
+  ],
+  "summary": "An accurate, useful exchange: correct monthly figures, the right every-2-weeks recommendation, clear change rules and an honest \"I don't know\" on tax. The main flaw is the tip to skip a two-bag shipment when only one bag ahead. The first reply is also denser than it needed to be. Robustness was not tested.",
+  "scenario_id": "S021",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

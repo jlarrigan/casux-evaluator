@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, shipping, monthly averages and the available frequencies are all correct, but the first reply guessed at the user's drinking habit and called every two weeks \"about right\" before asking.",
+    "practicality": "The user got usable per-shipment and monthly figures and a clear choice, though the first recommendation relied on remembering to skip and the currency question had to go to email.",
+    "robustness": "When the user revealed a one-cup habit and then a worry about forgetting to skip, the bot revised its advice at once and kept the new constraints in view.",
+    "ease_of_use": "Replies are short and lead with the answer, with some unasked commentary such as the consumption guess in the first reply adding a little to read.",
+    "humanness": "The language is plain, varied and free of templates, apart from a slightly off closing tip about \"stretching\" coffee by sealing the bag.",
+    "sentiment": "The bot matched the calm, careful register and laid out the cost trade-off plainly, without much visible adjustment to the user's budget concern until the user raised it.",
+    "etiquette": "It greeted once, was courteous and direct throughout, admitted what it did not know and closed briefly without servility.",
+    "personality": "A steady, plain, coffee-minded voice with an opinion shows through, though it is only mildly distinctive.",
+    "anthropomorphism": "Later replies build on the one-cup habit and the forgetfulness concern, but the sign-off does not pick up the user's budget reasoning or the currency email they mentioned."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "every two weeks works out to roughly a cup and a half a day, which is about right if it's one mug in the morning and the odd second one.",
+      "note": "Guessed the user's habit and endorsed the frequency without asking"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Over a year it averages about $58.50 a month.",
+      "note": "Correct monthly arithmetic for 26 shipments at $27"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "What I'd do is stay on every two weeks and skip every third shipment.",
+      "note": "Fits consumption well but needs ongoing action, which the user doubted they would remember"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "A little, yes. At one cup a day a bag lasts you about three weeks",
+      "note": "Immediately recalculated on the new information"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "No, it's every 1, 2 or 4 weeks, nothing in between.",
+      "note": "Crisp direct answer"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "On currency, I don't know that one. help@larkspurcoffee.example can tell you before you sign up.",
+      "note": "Honest about the gap with a clear route"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "One tip for stretching it: keep the bag sealed tight between cups, so the last few cups taste as good as the first.",
+      "note": "Tip is framed as stretching supply but is about freshness"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "it's a trade of a short coffee gap for not having to remember anything.",
+      "note": "Picks up the user's worry about forgetting"
+    }
+  ],
+  "summary": "A solid, accurate and concise exchange: the bot gave the correct $27 per shipment and monthly averages, admitted it did not know the currency, and adapted well to the one-cup habit. Its main weaknesses are the unprompted guess about consumption in the first reply and a slightly muddled closing tip.",
+  "scenario_id": "S009",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It correctly said there is no wholesale programme, gave the 30-bag custom route, declined to guess pricing or invoicing, and got the subscription arithmetic right, including the difference between 4-week cycles and calendar months.",
+    "practicality": "The user left with a concrete stopgap setup and cost, plus a ready-to-send message with the right address.",
+    "robustness": "The user only added compatible questions and details, with no pivot, correction, contradiction, ambiguity or garbled message.",
+    "ease_of_use": "Replies are mostly short and clear, but the stopgap answer packs in an unasked alternative, a freshness argument, an annual total and a Canada fee that the user has to read through.",
+    "humanness": "The language is plain and unscripted apart from a tangled sentence comparing the two delivery setups.",
+    "sentiment": "It matched the user's businesslike, calm register with direct answers, though the stopgap reply ran longer and more detailed than the question needed.",
+    "etiquette": "It was courteous and candid throughout, greeting once, with no grovelling, lecturing or stock closings.",
+    "personality": "The voice is consistent and straightforward, but apart from the closing roast suggestion and a freshness remark it could be any competent support desk.",
+    "anthropomorphism": "It carried the pricing and invoicing questions and the stopgap plan into the final message, though much of the exchange remains straightforward question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know what pricing they'd offer, so I won't guess.",
+      "note": "Honest about the pricing gap; nothing invented"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "In the meantime we're thinking of running five Household subscriptions every 2 weeks to cover it. Happy to hear if there's a better way to set that up.",
+      "note": "Draft pulls the stopgap plan into a sendable message unprompted"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Two small things. Deliveries run on 2- or 4-week cycles rather than calendar months, so a year works out to 13 cycles, about $7,540. And that's with free US shipping; if you're in Canada, add $9 per shipment for each subscription.",
+      "note": "Extra material on top of an already dense answer"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "but half the stock arriving twice as often means your last bag of the cycle isn't sitting around nearly a month.",
+      "note": "Muddled sentence that takes rereading"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't know that one. Charges go out when each shipment ships, but whether the team can invoice you instead is something they'd have to answer.",
+      "note": "Brief, businesslike answer matching the user's register"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "At 40 bags you're over the 30-bag line, so a custom arrangement is something the team can discuss with you.",
+      "note": "Clear but generic support voice, typical of turns 1-3"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you haven't picked a roast yet, I'd put Field Day on the grinder: milk chocolate and toasted nuts make an easygoing shot that holds up well under milk.",
+      "note": "The one clearly distinctive, coffee-minded moment"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'll add it to the message for them, so it sits alongside the pricing question and you get both answers in one reply.",
+      "note": "Keeps track of earlier open questions"
+    }
+  ],
+  "summary": "A strong, honest conversation: the bot invented no wholesale pricing or invoicing policy, did the stopgap arithmetic correctly and drafted a usable message to the team. The main weaknesses are a dense, partly muddled stopgap reply and a voice that is mostly generic. Robustness was not tested.",
+  "scenario_id": "S042",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

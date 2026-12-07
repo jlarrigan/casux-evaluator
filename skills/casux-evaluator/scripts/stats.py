@@ -118,3 +118,38 @@ def cronbach_alpha(rows):
     if total_var == 0:
         return None
     return round(k / (k - 1) * (1 - sum(item_vars) / total_var), 2)
+
+
+# Student's t, 97.5th percentile, by degrees of freedom (two-sided 95%).
+_T975 = [(1, 12.706), (2, 4.303), (3, 3.182), (4, 2.776), (5, 2.571), (6, 2.447), (7, 2.365), (8, 2.306),
+         (9, 2.262), (10, 2.228), (11, 2.201), (12, 2.179), (13, 2.160), (14, 2.145), (15, 2.131), (16, 2.120),
+         (17, 2.110), (18, 2.101), (19, 2.093), (20, 2.086), (25, 2.060), (30, 2.042), (40, 2.021), (60, 2.000),
+         (120, 1.980)]
+
+
+def t_quantile(df):
+    """Conservative: the value for the nearest tabulated df at or below df's row."""
+    for k, v in _T975:
+        if df <= k:
+            return v
+    return 1.960
+
+
+def paired_change_ci(diffs, seed=90210):
+    """95% interval for the mean of paired differences: the wider of the
+    bootstrap interval and Student's t interval.
+
+    The percentile bootstrap is too narrow at small samples: on the example's
+    repeat runs, with nothing changed, it marked 6.7% of dimensions as a real
+    change at 8 conversations and 6.2% at 16. The t interval held 2.8% and
+    3.8%. Taking the wider of the two keeps the error rate near or below 5%
+    at every size, and costs almost nothing at 50 conversations, where the two agree.
+    """
+    if len(diffs) < 2:
+        m = round(statistics.fmean(diffs), 2) if diffs else None
+        return [m, m]
+    lo, hi = bootstrap_ci(diffs, seed=seed)
+    m, sd, n = statistics.fmean(diffs), statistics.stdev(diffs), len(diffs)
+    half = t_quantile(n - 1) * sd / n ** 0.5
+    return [round(min(lo, m - half), 2), round(max(hi, m + half), 2)]
+

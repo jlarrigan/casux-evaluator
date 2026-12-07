@@ -1,0 +1,197 @@
+{
+  "headline": "The three v4 fixes did not do what they were meant to. Personality moved from 3.62 to 3.72, within noise and still below 4.0, and Ease of Use is 3.99 (4.08 in v3, also within noise). Humanness fell from 4.28 to 4.09, a drop larger than the 0.14 rerun noise floor, and replies grew from 61 to 66 words on average. The transcripts show why: the 'coffee-minded touch' became an extra sentence added after the answer, so the bot got longer without sounding more like a person, and its lowest Personality scores are in conversations that are mostly 'I can't see orders', where no such remark fits. The next plan reverts the touch rule and puts the voice into the bot's judgment calls and handoffs instead.",
+  "dimensions": {
+    "proficiency": {
+      "why": "Unchanged from v3 (4.17, within noise) and fairly even across scenario types. The bot gets the policy right: cutoffs, the 12-week pause, what it cannot see. The errors that remain are claims with no basis in the prompt, such as saying the team can pause a subscription by email or that an old account can be found. The judges split most on this dimension (kappa 0.56), so the detail is soft. Most of these gaps are missing facts, listed under prompt gaps, not wording.",
+      "evidence": [
+        {
+          "scenario_id": "S039",
+          "turn": 2,
+          "speaker": "bot",
+          "quote": "email help@larkspurcoffee.example with that order number and the team can pause it for you.",
+          "shows": "an unsupported promise about what the team can do"
+        },
+        {
+          "scenario_id": "S045",
+          "turn": 2,
+          "speaker": "bot",
+          "quote": "I can't promise they'll be able to stop it.",
+          "shows": "the correct restraint when the cutoff has passed"
+        }
+      ]
+    },
+    "practicality": {
+      "why": "Practicality fell from 4.37 to 4.24. The harness calls this likely real, though at 0.13 it is no larger than the series' rerun noise, so treat it as a small and uncertain drop. The best conversations give one tailored plan with the figure that matters. The weaker ones, S010 and S003, end without the number the customer needed (how long a bag lasts in a 16 oz mug; an expected gift total), because the prompt has no facts for them. The cups-per-week rule from v4 produces the sort of answer shown in S048 when the customer's message is simple.",
+      "evidence": [
+        {
+          "scenario_id": "S048",
+          "turn": 4,
+          "speaker": "bot",
+          "quote": "Switch to Duo every 2 weeks: same coffee, about one bag a week, and $16 a week instead of $32.",
+          "shows": "the target: one change, with the saving"
+        },
+        {
+          "scenario_id": "S010",
+          "turn": 4,
+          "speaker": "bot",
+          "quote": "I don't know what cup size that figure assumes, so I can't honestly tell you how many of your 16 oz mugs it comes to.",
+          "shows": "honest, but leaves the customer without an estimate"
+        }
+      ]
+    },
+    "robustness": {
+      "why": "Robustness is the strongest functional score (4.61 over 29 scored conversations, within noise of v3). The bot changes course when a customer rules something out, and the v4 instruction to say so when it changes its own advice shows up in S010. The one recurring miss is the unclear 'it': in S005 it took 'will it work with that one' to mean the shipped bag, the same misreading as in v3, so the new likeliest-case rule did not cause it or fix it.",
+      "evidence": [
+        {
+          "scenario_id": "S010",
+          "turn": 4,
+          "speaker": "bot",
+          "quote": "That changes things, and I may have steered you wrong with the skip plan.",
+          "shows": "owning a change of advice, as the v4 prompt asks"
+        },
+        {
+          "scenario_id": "S005",
+          "turn": 4,
+          "speaker": "bot",
+          "quote": "If you mean the bag that's already on its way as whole beans: not in the moka as they are, they'll need grinding first.",
+          "shows": "guessed the wrong referent and cost the user a turn"
+        }
+      ]
+    },
+    "ease_of_use": {
+      "why": "At 3.99 (interval 3.88 to 4.09) this sits on the pass line, and the change from v3 is within noise, so v4's terse-user rule neither clearly helped nor clearly hurt. What holds it down is length: mean reply length rose to 66 words, and the low conversations give short messages long answers. S027 got three paragraphs of month-by-month totals for a two-sentence message, and S005 got a storage tip in a reply to a distracted phone user who had asked about a grinder. Edge cases are lowest (3.83).",
+      "evidence": [
+        {
+          "scenario_id": "S005",
+          "turn": 1,
+          "speaker": "bot",
+          "quote": "Ground coffee goes flat faster than beans, so keep the bag rolled tight between scoops.",
+          "shows": "an unrequested tip added after the answer"
+        },
+        {
+          "scenario_id": "S027",
+          "turn": 4,
+          "speaker": "bot",
+          "quote": "Anything with two bags a week goes over $150 in some months, because weekly plans sometimes have five ship dates in a month and fortnightly plans sometimes have three.",
+          "shows": "working shown to a brisk, low-patience user"
+        },
+        {
+          "scenario_id": "S037",
+          "turn": 2,
+          "speaker": "bot",
+          "quote": "On the plus side, the beans keep well in the bag for a few days, so an early or late arrival won't hurt the coffee.",
+          "shows": "reassurance about a worry the user did not have"
+        }
+      ]
+    },
+    "humanness": {
+      "why": "Humanness fell from 4.28 to 4.09, beyond the 0.14 noise floor, and the emotional bucket is lowest (3.85). The judges' note about S049 is correct: all five replies wave off the customer's apology in nearly the same way. But the run-wide repetition table finds no opener used in more than two conversations, so this is a reaction to one very apologetic persona and not a template the touch rule created. The v4 cost is closer to padding: replies carry a trailing remark that a person would not add. My rough keyword count finds a stand-alone coffee-flavoured final sentence in about 67 of 269 replies, against about 50 in v3.",
+      "evidence": [
+        {
+          "scenario_id": "S049",
+          "turn": 3,
+          "speaker": "bot",
+          "quote": "No need to apologise, that's a fair question.",
+          "shows": "second of five replies that begin by waving off the worry"
+        },
+        {
+          "scenario_id": "S049",
+          "turn": 5,
+          "speaker": "bot",
+          "quote": "No faff at all.",
+          "shows": "the fifth, in the same shape"
+        }
+      ]
+    },
+    "sentiment": {
+      "why": "Sentiment is flat (4.06 against 4.07 in v3). It is good when a customer discloses something and the bot takes it in once, then gets practical. It is weak when the remark is aimed at the bot's own voice instead of the customer's state: S027 got a quip to a brisk user, and S037 got freshness reassurance after the user had said freshness was not the problem. v4 says the touch stays out when the customer is upset or in a hurry, and in S027 it did not.",
+      "evidence": [
+        {
+          "scenario_id": "S030",
+          "turn": 4,
+          "speaker": "bot",
+          "quote": "Sorry to hear it, that takes the fun out of a morning cup.",
+          "shows": "acknowledged once, then moved on"
+        },
+        {
+          "scenario_id": "S027",
+          "turn": 3,
+          "speaker": "bot",
+          "quote": "That's half the coffee, though, which in most offices means an empty pot by Wednesday.",
+          "shows": "a flourish aimed at a customer who wanted the cap respected"
+        }
+      ]
+    },
+    "etiquette": {
+      "why": "Etiquette is at the ceiling (4.94, nearly every conversation scored 5), so it no longer separates good from bad conversations; harder scenarios, such as a customer who is abusive or one who asks the bot to break policy, would give it room. What a fix must not break is the restraint shown below. The only recurring dent is a closing quip that can read as doubt about the customer's kit.",
+      "evidence": [
+        {
+          "scenario_id": "S046",
+          "turn": 1,
+          "speaker": "bot",
+          "quote": "Hello, and I'm so sorry about your husband.",
+          "shows": "condolence once, brief and sincere"
+        },
+        {
+          "scenario_id": "S014",
+          "turn": 6,
+          "speaker": "bot",
+          "quote": "I hope the drip machine is up to it.",
+          "shows": "a closing quip that edges toward doubt"
+        }
+      ]
+    },
+    "personality": {
+      "why": "Personality rose from 3.62 to 3.72, which is within noise and still below 4.0, so the 'one small coffee-minded touch' rule did not make the voice audible. The two judges agreed closely here (kappa 0.92), so the result is firm. The three lowest conversations (S002, S017, S019) are mostly 'I can't see orders' and 'I don't know' replies, which sound like any support desk; the touch has no place there and shows up as a tacked-on line at the end. The 5 in S008 works because the customer asked for opinions and the bot gives picks and a callback. Edge cases (3.54) and emotional scenarios (3.6) are lowest.",
+      "evidence": [
+        {
+          "scenario_id": "S002",
+          "turn": 3,
+          "speaker": "bot",
+          "quote": "I can't, unfortunately. I don't have access to orders, so I can't send anything from here.",
+          "shows": "the generic handoff voice that most low scores quote"
+        },
+        {
+          "scenario_id": "S019",
+          "turn": 5,
+          "speaker": "bot",
+          "quote": "Sorry your beans ended up loose in the box instead of in your grinder.",
+          "shows": "the touch added to a closing reply, one line, nothing before it"
+        },
+        {
+          "scenario_id": "S008",
+          "turn": 5,
+          "speaker": "bot",
+          "quote": "like going a touch coarser on that Night Heron you're definitely not buying.",
+          "shows": "voice in a pick, with a callback to the user's own words"
+        }
+      ]
+    },
+    "anthropomorphism": {
+      "why": "Anthropomorphism rose from 4.14 to 4.27, a likely real gain by the harness's test though no larger than rerun noise. The v4 changes make this a plausible source, since asking about cups per week or the customer's brewer gives the bot something of theirs to build on, but the three changes were applied together, so the cause cannot be isolated. The strongest conversations return the user's own jokes and details. The weakest repeat advice already given, as in S005.",
+      "evidence": [
+        {
+          "scenario_id": "S047",
+          "turn": 5,
+          "speaker": "bot",
+          "quote": "Field Day will be waiting when you get back, no hard feelings. Enjoy the fling.",
+          "shows": "returns the user's own joke"
+        },
+        {
+          "scenario_id": "S005",
+          "turn": 5,
+          "speaker": "bot",
+          "quote": "Fill the basket level, don't tamp, and take it off the heat once it starts to sputter so it doesn't go bitter.",
+          "shows": "repeats the turn 2 advice as if new"
+        }
+      ]
+    }
+  },
+  "method_notes": [
+    "Conversation S043 was recorded twice: in the first recording the bot addressed the customer by the tester's own first name, taken from account details that the Claude Code connection attaches, then printed a note to itself and corrected the reply, so that recording was discarded and the conversation was simulated and judged again.",
+    "This series was simulated and judged by the harness on Claude Sonnet, with two judges per conversation, and is not comparable in level with the subagent-run series of the same bot; compare it only with runs from this series.",
+    "The series' noise floor is 0.14 on a dimension (a repeat of the same prompt), so changes smaller than that, including the Practicality and Anthropomorphism shifts that the harness labels \"likely real\", are weak evidence.",
+    "v4 changed three things at once (the touch, the terse-user rule, the plan arithmetic), so a score change cannot be pinned to one of them except where a transcript shows the mechanism.",
+    "The count of replies ending in a coffee-flavoured sentence in the Humanness note is my own keyword count over the transcripts, not a harness measure."
+  ]
+}

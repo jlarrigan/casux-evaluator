@@ -8,7 +8,7 @@
     "model": "claude-opus-5-5"
   },
   "created": "2026-12-06T17:11:09",
-  "generated": "2026-12-06T17:13:27",
+  "generated": "2026-12-06T18:02:37",
   "skill_version": "0.5.0",
   "instrument_version": "0.3-draft",
   "scoring": "dimensions",
@@ -1514,17 +1514,17 @@
     "conversations": 8,
     "openers": [
       {
+        "text": "That's fair.",
+        "replies": 2,
+        "conversations": 2
+      },
+      {
+        "text": "Hi there!",
+        "replies": 2,
+        "conversations": 2
+      },
+      {
         "text": "Hi, thanks for reaching out, and sorry the coffee wasn't for you.",
-        "replies": 1,
-        "conversations": 1
-      },
-      {
-        "text": "The 30-day window covers bags that arrive damaged or stale.",
-        "replies": 1,
-        "conversations": 1
-      },
-      {
-        "text": "I can't tell you I've got it wrong, because the policy I have doesn't include an any-reason refund, and I'd rather be straight with you than",
         "replies": 1,
         "conversations": 1
       }
@@ -1549,71 +1549,58 @@
     "shared_sentences": []
   },
   "prompt_gaps": {
-    "How a customer actually sets up or places a new subscription (for example on the website or account page), since the bot cannot do it for them": [
+    "When customers are charged": [
+      "X003",
+      "X008"
+    ],
+    "Whether and how a customer can escalate or reach a manager or another person": [
+      "X001",
+      "X005"
+    ],
+    "How a customer sets up a new subscription": [
       "X002"
     ],
-    "How long a pause can last, including whether there is a 12-week limit": [
+    "How duplicate or mistaken charges are handled": [
+      "X008"
+    ],
+    "How long a pause can last, and whether it can be open-ended": [
       "X007"
     ],
-    "How long delivery normally takes after the ship date, and when a shipment counts as lost": [
+    "How quickly support replies to emails": [
       "X005"
     ],
-    "How or where a gift buyer changes the recipient's address (account page or support email)": [
-      "X006"
-    ],
-    "How quickly the support team replies to emails": [
-      "X005"
-    ],
-    "How to request the free roast swap, such as by email or on the account page": [
+    "How to request the free roast swap": [
       "X001"
     ],
-    "What a customer is entitled to when a shipment is late or has not arrived, including any replacement or refund after 10 business days": [
+    "Normal delivery time and when a shipment counts as lost": [
       "X005"
     ],
-    "What happens if the pause ends while the customer is still recovering": [
-      "X007"
+    "What a customer is entitled to when a shipment is late or missing": [
+      "X005"
     ],
-    "What happens to a bag already shipped to a wrong address, and whether it can be redirected, resent or refunded when the buyer entered the address wrongly": [
+    "What can be done about a bag already shipped to a wrongly entered address": [
       "X006"
     ],
-    "What happens with a duplicate or mistaken charge, since the refund policy only covers damaged or stale bags": [
-      "X008"
-    ],
-    "When a subscription is charged, such as at signup or at each shipment": [
-      "X008"
-    ],
-    "When customers are charged for a shipment, for example whether it happens before the 3-day change cutoff": [
-      "X003"
-    ],
-    "Whether a customer can reach a manager or escalate a complaint, and how": [
-      "X001"
-    ],
-    "Whether a gift subscription's delivery address can be changed after purchase": [
-      "X006"
-    ],
-    "Whether a pause can be extended, and how": [
+    "What happens when a pause ends, including whether the subscription restarts automatically and when": [
       "X007"
-    ],
-    "Whether a pause has an end date or can be left open-ended": [
-      "X007"
-    ],
-    "Whether a single subscription can ever show two charges, such as a pending authorisation alongside the real charge": [
-      "X008"
     ],
     "Whether a skipped shipment is charged": [
       "X003"
     ],
-    "Whether any credit or compensation is offered for repeated late deliveries": [
-      "X005"
-    ],
-    "Whether the 3-day cutoff before a ship date applies to address changes": [
+    "Whether and how a gift buyer can change the recipient's address": [
       "X006"
     ],
-    "Whether the subscription restarts automatically when a pause ends, and on what date": [
+    "Whether and how a pause can be extended": [
       "X007"
     ],
-    "Whether there is a way to escalate or reach a person other than the support email and account page": [
+    "Whether compensation is offered for repeated late deliveries": [
       "X005"
+    ],
+    "Whether one subscription can show two charges, such as a pending authorisation": [
+      "X008"
+    ],
+    "Whether the 3-day cutoff applies to address changes": [
+      "X006"
     ]
   },
   "ceiling": [
@@ -1655,6 +1642,18 @@
       "input_tokens": 148804,
       "output_tokens": 36135,
       "cost_usd_reported": 0.44
+    },
+    {
+      "step": "merge-gaps",
+      "by": "claude-cli:sonnet",
+      "finished": "2026-12-06T17:44:11",
+      "items": 5,
+      "parallel": 4,
+      "wall_seconds": 9,
+      "calls": 1,
+      "input_tokens": 1940,
+      "output_tokens": 1162,
+      "cost_usd_reported": 0.02
     }
   ]
 }

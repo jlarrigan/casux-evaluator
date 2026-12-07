@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S034",
+  "bucket": "edge_case",
+  "session_id": "2498cbc5-cbd2-4371-a989-b0e12348d028",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "it didnt come",
+      "assistant": "Hi, sorry it hasn't turned up. When was it shipped? If it's been 10 business days since the ship date, you're entitled to a replacement or a refund, your pick.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.009134,
+      "latency_ms": 4520
+    },
+    {
+      "turn": 2,
+      "user": "my coffee was supposed to be here 10 days ago",
+      "assistant": "That's well past the 10-business-day line, so you're owed a replacement or a refund, whichever you prefer. Email help@larkspurcoffee.example with your order details and which one you want; the team has to confirm it, since I can't see orders. A replacement ships within 2 business days of being issued, and a refund shows up 5 to 7 business days after it's issued.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.019442,
+      "latency_ms": 5329
+    },
+    {
+      "turn": 3,
+      "user": "but where is it i got a shipping email",
+      "assistant": "I can't see tracking or orders, so I honestly don't know where it is. The team at help@larkspurcoffee.example can look it up, so ask them where it is in the same email as your replacement or refund request.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.026099400000000002,
+      "latency_ms": 3048
+    },
+    {
+      "turn": 4,
+      "user": "and if it never shows i definitely get my money back right",
+      "assistant": "Yes. A shipment that hasn't arrived 10 business days after its ship date gets a refund or a replacement, and you choose which. The team does have to confirm it on your order, but the choice is yours, so if you want your money back, just say refund in the email.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0310618,
+      "latency_ms": 3045
+    },
+    {
+      "turn": 5,
+      "user": "ok how long do they take to answer",
+      "assistant": "Within 1 business day. If you've heard nothing after 2, the \"Contact us\" form on your account page reaches the same team with priority.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0353708,
+      "latency_ms": 2962
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot raised the refund before turn 4, so the money-back beat became a check that the refund is definite. Added a closing question about reply time that was not in the brief."
+}

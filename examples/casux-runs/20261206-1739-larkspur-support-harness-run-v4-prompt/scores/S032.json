@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Prices, gift terms, the no-add-on rule, pausing and tasting notes all match policy and unknowns are admitted, but the last reply still ventures a guess that the gift and subscription would stay separate.",
+    "practicality": "The user gets a price, a link and a clear roast choice, but two pre-purchase questions remain open, the drafted message is only offered, and grind is never raised again for a recipient who already has a preference.",
+    "robustness": "When the user revealed the coworker already subscribes, the bot immediately corrected course with a separate gift, a pause option and a different roast, without losing the earlier context.",
+    "ease_of_use": "Replies are mostly short and direct with no repeated questions, though there is some unneeded material such as Canada pricing and a hedged explanation in the final answer.",
+    "humanness": "The phrasing is plain and conversational, with the one noticeable tell being the reuse of \"I don't know that one\" as an opener.",
+    "sentiment": "The bot keeps pace with the cheerful, casual user and turns the snag into something positive, though it barely plays along with the user's light humour.",
+    "etiquette": "It greets once, stays courteous and unservile, and admits what it cannot confirm without lecturing or over-apologising.",
+    "personality": "A consistent, dry, opinionated voice recommends specific roasts with reasons, though some replies, especially the last, are fairly ordinary support language.",
+    "anthropomorphism": "Later replies build naturally on earlier details, including the leftover $6, the coworker's usual roast and the two unanswered questions."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd expect them to stay separate, since a gift can't be added onto an existing subscription, but I can't tell you for sure how checkout handles it",
+      "note": "Hedged, but still infers an unknown from an unrelated rule"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you like, I'll write them up as one short message you can send before you buy.",
+      "note": "Message offered rather than provided; both questions still open"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "A gift can't be added onto an existing subscription, but it can still go to them as its own thing, and they can pause their regular subscription while the gift runs",
+      "note": "Handles the pivot accurately with a workable alternative"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If they're in Canada, add $9 a shipment.",
+      "note": "Detail the user had not asked about"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't know that one.",
+      "note": "Same opener as turn 2"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "And $6 left over covers a card. Writing \"coffee's on us for three months\" inside would do the job nicely.",
+      "note": "Uses the budget the user mentioned and the handover wish"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "For someone who drinks Field Day, I'd go with Night Heron. It's the same chocolatey direction, just deeper and smokier, so it feels like a treat rather than a gamble.",
+      "note": "Takes a clear, tailored view"
+    }
+  ],
+  "summary": "A strong, concise conversation: the bot gave accurate gift details, handled the existing-subscriber pivot well and recommended a roast with a reason. Its main limits are two questions it could not answer, a mild guess about checkout, and a draft message it offered but did not write.",
+  "scenario_id": "S032",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

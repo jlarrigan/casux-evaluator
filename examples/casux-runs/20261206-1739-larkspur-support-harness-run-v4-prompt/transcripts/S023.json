@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S023",
+  "bucket": "pivot",
+  "session_id": "ef798690-c5ad-44d6-aa08-30c013dcdbc2",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi, the bag of coffee i got from you tastes stale. can i get a refund?",
+      "assistant": "Hi, sorry about that; stale coffee is no way to start a morning.\n\nIf it arrived within the last 30 days, you're covered: you can have a refund or a replacement bag, whichever you prefer. I can't see orders from here, so email help@larkspurcoffee.example with which bag it was and whether you'd like the refund or the replacement, and the team will sort it out.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.01075,
+      "latency_ms": 4341
+    },
+    {
+      "turn": 2,
+      "user": "ok great. do i need to send the bag back or anything?",
+      "assistant": "I don't know that one for a stale bag. I'd hang on to it until the team replies, and they can tell you then.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0177584,
+      "latency_ms": 4408
+    },
+    {
+      "turn": 3,
+      "user": "sure. what should i put in the email? its the ethiopian one i think, im on the subscription",
+      "assistant": "Here's a draft you can fill in:\n\n> Hi, a bag from my subscription arrived stale and I'd like a [refund / replacement]. It's the [roast name from the bag] and it arrived around [date]. Do you need me to send it back? Thanks, [your name]\n\nSend it from the email address on your account so they can find your subscription. For the roast, go by the name printed on the bag: ours are Morning Lark, Field Day, Night Heron and Still Water, and I don't know which of them, if any, is the Ethiopian.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0286386,
+      "latency_ms": 5984
+    },
+    {
+      "turn": 4,
+      "user": "oh. just checked the box for the date and it was delivered like 6 weeks ago :( totally forgot it was at the back of the cupboard. does that change things? what can i do now",
+      "assistant": "It does, unfortunately. The stale-bag refund or replacement covers 30 days from delivery, so at six weeks it's outside that. You can still send the email and ask; I can't promise anything, but there's no harm in the team hearing it.\n\nAs for the bag itself, older coffee tends to do better as cold brew or in a French press than as drip, where flatness shows more. And if bags are stacking up in the cupboard, skipping a shipment now and then costs nothing.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0417924,
+      "latency_ms": 6132
+    },
+    {
+      "turn": 5,
+      "user": "ah ok, shame. how do i skip one then?",
+      "assistant": "On your account page, under Subscription. Do it at least 3 days before the next ship date or that shipment still goes out. A skipped shipment isn't charged, so it's a cheap way to let the cupboard catch up.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.048633,
+      "latency_ms": 2959
+    }
+  ],
+  "departures_reported": true,
+  "note": "Pivot landed at turn 4 as planned. Added details not in the brief: the person thinks the bag is an Ethiopian one, and asked about returning it, drafting the email, and how to skip a shipment."
+}

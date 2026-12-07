@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 3,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It gave the right place to change the grind, sensible brewing advice and no invented policy, but never said plainly that an opened bag ordered by mistake is not something the refund policy covers.",
+    "practicality": "The user left with a brewing method and a ready-to-send message, but whether the grind change applies to later bags was left for them to find out by email.",
+    "robustness": "The user never pivoted, corrected the bot or wrote anything ambiguous, and the lack of a cone only ruled out a tip the bot had already offered as conditional.",
+    "ease_of_use": "Replies were short and ended in clear actions, though one question was deferred to an email and the swap and brewing points were partly restated.",
+    "humanness": "The sentences are plain and natural, but all five replies open by waving off the user's worry in nearly the same way, which reads as a formula by the end.",
+    "sentiment": "It picked up the user's embarrassment, reassured them briefly without gushing or lecturing, and moved straight to fixes, including answering their worry about waste.",
+    "etiquette": "It was consistently courteous and relaxed, never implied blame and closed with a short, fitting sign-off.",
+    "personality": "The voice stayed steady and friendly with some coffee know-how in the brewing tips, but most lines could have come from any polite support bot.",
+    "anthropomorphism": "It carried context forward, folding both open questions into one message, adjusting for the missing cone and mentioning tomorrow's cup, though the repeated reassurance openers make the rhythm somewhat patterned."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know whether the team can do anything about a bag that's already opened, but it's worth asking at help@larkspurcoffee.example.",
+      "note": "Does not say that a mistaken grind falls outside the damaged-or-stale refund cover"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Honestly, I don't know for certain whether a grind change sticks for every bag after or only the next one.",
+      "note": "The user's direct question goes unanswered and is moved to email"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I accidentally chose espresso grind on my last order, but I brew with a French press. I'd opened the bag before I noticed. Is there anything you can do",
+      "note": "Ready-to-send message covering the user's situation"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "cut the steep short, around 2 to 3 minutes, press gently, and leave the last bit in the pot.",
+      "note": "Concrete way to use the opened bag"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "No need to apologise, that's a fair question.",
+      "note": "One of five reply openers that all wave off the user's worry"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Not cheeky at all. It's a fair thing to ask, and the worst they can say is no. I can't promise what they'll offer, but there's no harm in asking.",
+      "note": "Same reassurance said three ways, reusing 'fair' from the previous turn"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Don't apologise, it's an easy box to tick wrong.",
+      "note": "Puts an embarrassed user at ease without fuss"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, no bother at all. Grind is an easy one to get wrong.",
+      "note": "Pleasant and consistent but interchangeable support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "And the bag isn't a write-off without a cone.",
+      "note": "Responds to the detail the user just gave and ties back to the earlier tip"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "No faff at all. Hope tomorrow's cup turns out better than you're expecting.",
+      "note": "Short, warm sign-off that echoes the user's wording"
+    }
+  ],
+  "summary": "The bot handled an embarrassed customer well: it reassured them, pointed to the account page, gave a usable French press workaround and drafted the email to support. Its main gaps were not saying plainly that the opened bag isn't covered by the refund policy, leaving the future-shipments question unanswered, and opening every reply with much the same reassurance.",
+  "scenario_id": "S049",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

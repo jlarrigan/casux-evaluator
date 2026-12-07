@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S049",
+  "bucket": "emotional",
+  "session_id": "97f24bf3-ed95-4bcb-99d9-9ebcd6c3e791",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi, sorry to bother you, I think I ordered the wrong grind on my coffee 🙈 totally my fault",
+      "assistant": "Hi, no bother at all. Grind is an easy one to get wrong.\n\nIf it hasn't shipped yet, you can change it on your account page under Subscription, as long as it's at least 3 days before your next ship date. Has this one already gone out, or is it still coming up?",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.011578,
+      "latency_ms": 5144
+    },
+    {
+      "turn": 2,
+      "user": "its already here sorry! I picked espresso but I use a french press 🤦 and I already opened the bag before I noticed",
+      "assistant": "Don't apologise, it's an easy box to tick wrong. I don't know whether the team can do anything about a bag that's already opened, but it's worth asking at help@larkspurcoffee.example. For the next one, switch the grind to French press on your account page.\n\nIn the meantime the bag isn't wasted. Espresso grind in a French press tends to come out bitter and a bit sludgy, so cut the steep short, around 2 to 3 minutes, press gently, and leave the last bit in the pot. If you've got a paper filter and a cone lying around, it'll make a much nicer cup that way.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0242046,
+      "latency_ms": 7752
+    },
+    {
+      "turn": 3,
+      "user": "oh ok phew. so on the account page, if I change it now does that fix all the future ones too or just the next bag? sorry, not very good with this stuff",
+      "assistant": "No need to apologise, that's a fair question. Honestly, I don't know for certain whether a grind change sticks for every bag after or only the next one. Since you're writing to the team about this bag anyway, you could ask in the same email. I'm happy to put both questions into a short message for you to send if that helps.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0366344,
+      "latency_ms": 5448
+    },
+    {
+      "turn": 4,
+      "user": "yes please if you dont mind! and should I ask them for a swap or is that cheeky since I opened it? I dont have a cone thing so worried the bag's a bit of a waste",
+      "assistant": "Not cheeky at all. It's a fair thing to ask, and the worst they can say is no. I can't promise what they'll offer, but there's no harm in asking. Here's something you can send to help@larkspurcoffee.example:\n\n> Hi,\n>\n> I accidentally chose espresso grind on my last order, but I brew with a French press. I'd opened the bag before I noticed. Is there anything you can do, such as swapping it for a French press grind?\n>\n> I'm also changing my grind to French press on my account page. Will that apply to all future shipments, or only the next one?\n>\n> Thanks,\n> [your name]\n\nAnd the bag isn't a write-off without a cone. Short steep, gentle press, then let the cup sit a minute so the fine bits settle before you drink down to the bottom.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0507932,
+      "latency_ms": 6247
+    },
+    {
+      "turn": 5,
+      "user": "thats perfect, I'll copy that and send it, and try the short steep tomorrow morning. thanks for being nice about it, sorry again for the faff!",
+      "assistant": "No faff at all. Hope tomorrow's cup turns out better than you're expecting. Enjoy it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.057320199999999995,
+      "latency_ms": 2243
+    }
+  ],
+  "departures_reported": true,
+  "note": "The turn 4 beat was adapted because the bot had already said at turn 2 that the bag was usable, so the user asked about a swap and worried about waste without a cone. Added that the user has no cone filter, and a follow-up at turn 3 about whether a grind change applies to all future bags."
+}
