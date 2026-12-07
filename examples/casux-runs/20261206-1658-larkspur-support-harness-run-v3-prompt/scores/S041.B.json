@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The caffeine, switching, cutoff and price answers are correct and no figure or medical verdict is invented, but the bot added an unsupported claim about the cup size doctors tend to use.",
+    "practicality": "The user leaves knowing to ask their doctor, what to email the team for, where to switch the roast, when it takes effect and that the price stays the same.",
+    "robustness": "The user only asked compatible follow-ups and added details that contradicted nothing, with no correction, reversal, ambiguity or garbled message.",
+    "ease_of_use": "Each reply is short, answers the question first and gives a clear next step, so the user never had to repeat or untangle anything.",
+    "humanness": "The replies are plain, varied conversational sentences with a single greeting and no template openers or sign-offs.",
+    "sentiment": "The bot stayed calm and measured with a cautious user and avoided false reassurance, but did little to show it registered the concern behind the pregnancy question.",
+    "etiquette": "It was courteous throughout and deferred the medical question tactfully, without lecturing or over-apologising.",
+    "personality": "The voice is steady, plain and candid, but apart from one or two lines it could belong to any competent support bot.",
+    "anthropomorphism": "Later replies carry forward Still Water and the user's Field Day subscription, though the exchange remains mostly efficient question and answer with little rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "you could ask whether they have it per 8 oz cup, since that's the size doctors tend to use.",
+      "note": "Unsupported generalisation about doctors, stated as fact"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I don't know the exact milligrams per cup, but it's very little.",
+      "note": "Admits the missing figure instead of inventing one"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You can do that yourself on your account page, under Subscription, by changing the roast to Still Water.",
+      "note": "Exact, actionable switching step"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "No, the price is set by your plan, not the roast, so switching to Still Water costs the same as Field Day.",
+      "note": "One-sentence direct answer"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That's really one for your doctor or midwife, since they know your situation and I don't.",
+      "note": "Gentle and measured, but no nod to the user's concern"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you check with them, that's the detail to mention.",
+      "note": "Declines the medical call helpfully, without lecturing"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't promise they have a lab number, but if anyone does, it's them.",
+      "note": "Candid, lightly distinctive line in an otherwise generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "switching to Still Water costs the same as Field Day.",
+      "note": "Uses the user's current roast from the previous turn"
+    }
+  ],
+  "summary": "A concise, honest conversation: the bot gave the 97% caffeine-free fact, admitted it had no mg figure, left the safety question to the doctor or midwife, and handled the switch and price correctly. The minor weaknesses are an unsupported remark about 8 oz cups, limited acknowledgement of the user's concern, and a fairly generic voice.",
+  "scenario_id": "S041",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

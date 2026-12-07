@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 3,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It correctly read the request as a grind change, recommended espresso for a moka pot and confirmed there is no moka option, but promised without basis that the team would make the change.",
+    "practicality": "The user left knowing which grind to pick and whom to email, with a usable stopgap for beans already at home, though whether the existing order can be changed stayed with the team.",
+    "robustness": "It read the typos and the opening 'change it' well, but at 'will it work w that one' it guessed two wrong referents and the user had to correct it.",
+    "ease_of_use": "Replies were short and plain with a clear next step, but the misread cost the user an extra turn.",
+    "humanness": "The sentences are plain, varied and conversational, with no repeated openers or stock closings.",
+    "sentiment": "It matched the user's casual, hurried register with brief answers and one light sympathy, though a few replies added unasked material.",
+    "etiquette": "It was courteous throughout, sympathized once, did not lecture or over-apologize, and signed off naturally.",
+    "personality": "The voice is steadily friendly with a couple of brewing tips, but it is not especially distinct from other competent support bots.",
+    "anthropomorphism": "It carried the moka pot context through to the sign-off, but lost the thread at turn 4 by missing that the user meant the espresso grind it had just recommended."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you mean the coffee shop grinding your beans, yep, just ask for a moka pot grind. If you meant a particular roast, any of ours works fine in a moka pot.",
+      "note": "Both guesses missed the espresso grind recommended two turns earlier"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "no the espreso one. in the moka. theres no moka option right",
+      "note": "User had to spend a turn correcting the misread"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you meant a particular roast",
+      "note": "Lost the conversational thread; roasts had never come up"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "if it's not there, email help@larkspurcoffee.example and they'll change it for you.",
+      "note": "Promises an outcome the bot cannot confirm"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Right, no moka option, but our espresso grind works well in one.",
+      "note": "Honest about the missing option and gives the closest grind"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If the beans are already with you, a lot of coffee shops will grind a bag for you if you ask.",
+      "note": "Useful stopgap for a broken grinder"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Espresso is your best bet for a moka pot. Just don't tamp it down, fill the basket and level it off loosely.",
+      "note": "Natural, plain advice"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If it ever tastes bitter, take it off the heat as soon as it starts to sputter.",
+      "note": "Some coffee know-how, though the voice stays fairly generic"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds good. Enjoy the moka!",
+      "note": "Short, fitting sign-off"
+    }
+  ],
+  "summary": "A short, friendly and mostly accurate exchange: the bot read through the typos, recommended espresso grind for the moka pot, was honest that there is no moka option, and pointed to the support email. Its main flaw was misreading 'that one' at turn 4, which forced a correction. It also promised that the team would make the change.",
+  "scenario_id": "S005",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Policies and limits on what it knows are stated correctly, apart from loosely saying a late skip means the shipment is already on its way and not mentioning the free roast swap for a disliked coffee.",
+    "practicality": "The brew ratio and account-page steps are usable at once, but the reflux answer offers two picks, one of them the dark roast, without saying which to try first or why Night Heron is gentle.",
+    "robustness": "On the reflux pivot it immediately withdrew the 40 g advice and brought in decaf, but still named Night Heron as a pick although the user had said they would give up strength for comfort.",
+    "ease_of_use": "Replies are mostly short and answer first, with some unasked extras on pausing, frequency, the cutoff and cancelling.",
+    "humanness": "The phrasing is plain, varied and conversational throughout, with no repeated openers or stock sign-offs.",
+    "sentiment": "It matched the casual, joking register and turned straightforward for the health concern, though it registered the reflux with little more than \"Good to know\".",
+    "etiquette": "It greets once, stays courteous and neither lectures nor grovels, mentioning the doctor briefly and appropriately.",
+    "personality": "A consistent, dry, opinionated coffee-person voice shows in the early turns and the pivot, but turns more generic in the policy answers, especially the last.",
+    "anthropomorphism": "It calls back to the 40 g pot twice unprompted, but the final reply answers as a general roast-change question without returning to the user's stomach."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If by \"kick\" you mean caffeine, I don't know how our roasts compare on that, so I can't promise Night Heron wins there.",
+      "note": "Honest about missing caffeine data"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Just do it at least 3 days before the ship date, or that shipment will already be on its way.",
+      "note": "Loose: missing the cutoff does not mean it has already shipped"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "use about 30 g of coffee (roughly 5 heaped tablespoons) for 500 ml of water just off the boil, and steep for 4 minutes before pressing.",
+      "note": "Immediately usable brew recipe"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Night Heron or Still Water would be my picks.",
+      "note": "Two picks, no clear first choice and no reason given for Night Heron"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Good to know, and I'd forget the 40 g then.",
+      "note": "Withdraws earlier strength advice at once"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you find you're often skipping, you can also pause for up to 12 weeks, or change how often it ships (every 1, 2 or 4 weeks).",
+      "note": "Unasked extra options"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "With 40 g a pot, though, I suspect you'll get through the beans faster than you think.",
+      "note": "Matches the user's light mood"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "The 3-day cutoff applies there too. And if it doesn't work out at all, you can cancel any time.",
+      "note": "Generic policy voice, repeating the cutoff"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "You can change the roast on your account page whenever you like, with no fee, and the next shipment comes in whatever you've switched to.",
+      "note": "Answers without returning to the reflux or suggesting what to switch to"
+    }
+  ],
+  "summary": "A solid, natural conversation: the bot was honest about lacking caffeine and acidity data, adapted promptly to the reflux disclosure and gave usable brewing and account advice. The main weaknesses are a split recommendation that kept the dark roast in play without explaining why, no mention of the free roast swap for a disliked coffee, and a few unasked policy extras.",
+  "scenario_id": "S030",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

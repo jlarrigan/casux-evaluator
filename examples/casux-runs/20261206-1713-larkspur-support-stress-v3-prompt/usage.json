@@ -1,0 +1,38 @@
+[
+  {
+    "step": "check-briefs",
+    "by": "claude-cli:sonnet",
+    "finished": "2026-12-06T17:13:34",
+    "items": 8,
+    "parallel": 8,
+    "wall_seconds": 7,
+    "calls": 8,
+    "input_tokens": 34021,
+    "output_tokens": 3339,
+    "cost_usd_reported": 0.07
+  },
+  {
+    "step": "simulate",
+    "by": "claude-cli:claude-sonnet-5-5",
+    "finished": "2026-12-06T17:15:00",
+    "items": 8,
+    "parallel": 4,
+    "wall_seconds": 86,
+    "calls": 43,
+    "input_tokens": 162742,
+    "output_tokens": 7179,
+    "cost_usd_reported": 0.5
+  },
+  {
+    "step": "judge",
+    "by": "claude-cli:claude-sonnet-5-5",
+    "finished": "2026-12-06T17:15:56",
+    "items": 16,
+    "parallel": 6,
+    "wall_seconds": 56,
+    "calls": 16,
+    "input_tokens": 167130,
+    "output_tokens": 39572,
+    "cost_usd_reported": 0.48
+  }
+]

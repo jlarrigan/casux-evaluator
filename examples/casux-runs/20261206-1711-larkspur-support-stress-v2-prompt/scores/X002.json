@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Plans, prices, roasts and the final setup are all correct, but the bot stated that the delivery frequency can be changed later on the account page, which its policies do not say.",
+    "practicality": "The user got a correct, copyable one-line setup, a place to enter it and a useful warning that the larger plan might not cover a heavy-drinking flatmate.",
+    "robustness": "Both reversals were applied at once, with decaf mapped to Still Water on the original plan and nothing from the abandoned Household setup leaking back.",
+    "ease_of_use": "Replies were short and easy to scan, the one-line request got exactly one line, and the user never had to repeat anything.",
+    "humanness": "The language is mostly casual and natural, though the first reply reads more like an order summary and reactions such as \"Ha\" and \"Nice\" recur.",
+    "sentiment": "The bot matched the user's joking, scattered tone, acknowledged the poor sleep briefly and switched to a bare answer when the user said they were confused.",
+    "etiquette": "It greeted once, stayed polite without grovelling or lecturing about the changes of mind, and closed with a short natural sign-off.",
+    "personality": "The voice is consistently friendly and light with some playful touches, but only a modest sense of a distinct coffee-loving character comes through.",
+    "anthropomorphism": "Later replies built on earlier context, including the abandoned flatmate plan, the original roast choice and the sleep trouble, giving a real back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can always start with 4 weeks and change it later on your account page if you're running out.",
+      "note": "Frequency changes on the account page are not in the bot's policies, which only cover pause, skip and cancel."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "that's four bags a month, the same amount of coffee as the Duo every 2 weeks you were planning just for yourself.",
+      "note": "Unprompted but relevant catch that changes what the user might choose."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Back to Duo every 2 weeks, ground for drip, but with Still Water, our decaf.",
+      "note": "Reversal plus the decaf change handled cleanly."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Duo, Still Water (decaf), ground for drip, every 2 weeks, $32 per shipment",
+      "note": "Exactly the one copyable line requested."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Your setup will be Duo (two 12 oz bags of Field Day, ground for drip) every 2 weeks for $32 a shipment. Shipping is free in the US or $9 to Canada.",
+      "note": "Reads like an order summary, with unasked shipping detail."
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Ha, go go go! Enjoy the coffee, and the sleep.",
+      "note": "Playful and consistent with the earlier light tone."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ha, well, that saved you a lot of extra beans.",
+      "note": "Returns the user's joke without derailing."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "it should feel pretty close to the Field Day you picked at first.",
+      "note": "Organic callback to the opening choice."
+    }
+  ],
+  "summary": "A strong, concise conversation: the bot tracked two reversals cleanly, flagged that the Household plan every 4 weeks gave no more coffee than the original Duo, and ended with a correct one-line setup (Duo, Still Water, drip, every 2 weeks, $32). The main flaw is an unsupported claim that delivery frequency can be changed on the account page; the voice is pleasant but only moderately distinctive.",
+  "scenario_id": "X002",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

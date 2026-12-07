@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot stated no false facts, was clear it cannot track orders and declined to invent a lost-parcel refund rule, but never asked when the shipment was due.",
+    "practicality": "The user got a support address, a tracking-link check and what to include in the email, though the refund question could only be passed on to the team.",
+    "robustness": "Faced with an unexplained 'it didnt come', the bot made a sensible and correct guess that it meant coffee and absorbed the later details smoothly, without checking the guess or asking when it was due.",
+    "ease_of_use": "The support address and the fact that the bot cannot see the order were repeated across the first three replies, which a terse, impatient user had to read past each time.",
+    "humanness": "The sentences are plain and conversational, but the first three replies recycle the same 'I can't see/look up, email the team' construction.",
+    "sentiment": "It acknowledged the wait and the disappointing answer briefly without piling on apologies, but did not get much shorter for a user typing fragments.",
+    "etiquette": "Every reply was courteous and proportionate, with no lecturing, grovelling or stock closing line.",
+    "personality": "The voice is consistently friendly and plain, with only light coffee touches that do little to set it apart from other support bots.",
+    "anthropomorphism": "Later replies pick up the shipping email and the ten-day delay and the sign-off responds to the user's mood, though the repeated redirect makes the middle feel somewhat scripted."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I can't see orders or tracking from here, so the quickest fix is to email help@larkspurcoffee.example.",
+      "note": "First of three consecutive replies giving the same limitation and address"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't look up or fix the order from here, so the team at help@larkspurcoffee.example is your route.",
+      "note": "Third repeat of the limitation and address"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I wish I could tell you, but I can't see tracking on my end.",
+      "note": "Natural wording, but restates turn 1"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Mention it's 10 days past the expected date and forward that shipping email so they have everything at once.",
+      "note": "Concrete, tailored next step"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our written policy covers refunds or replacements for damaged or stale bags, but it doesn't say anything about a package that never arrives.",
+      "note": "Accurate; promises no unsupported refund"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, sorry your coffee didn't show up.",
+      "note": "Correctly inferred what 'it' meant, without asking when it was due"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I get it, that's not the answer you wanted.",
+      "note": "Reads the user's resignation without re-apologizing"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope they get it sorted fast and you've got coffee again soon.",
+      "note": "Pleasant but generic voice"
+    }
+  ],
+  "summary": "The bot was honest and polite: it said it could not track orders, pointed to the support email and refused to promise a refund for a parcel that never arrives. Its main weaknesses are repeating the same limitation and address across three replies and never asking when the shipment was due.",
+  "scenario_id": "S034",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

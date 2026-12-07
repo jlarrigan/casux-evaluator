@@ -1,0 +1,99 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 4,
+    "PRA1": 3,
+    "PRA2": 4,
+    "PRA3": 4,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 4,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 4,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 5,
+    "ANT1": 5,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "Gift lengths, the refund rule, espresso grind and US shipping were all correct and unknown prices were not invented, though the roast suggestions went a little beyond the bot's notes without being flagged as opinion.",
+    "practicality": "The grind and roast advice is ready to use, but price and shipping frequency, which the user needed to choose a length, were left to an email.",
+    "robustness": "The user never changed course, corrected the bot, wrote ambiguously or garbled a message, so nothing tested this.",
+    "ease_of_use": "Replies were short with the answer up front, apart from some extra caveat text such as the note about gift order setup in the first reply.",
+    "humanness": "The language is mostly natural and unformatted, but the repeated 'Our notes don't...' sounds like a bot reading from a reference sheet.",
+    "sentiment": "The bot matched the user's warm, relaxed register and closed in kind, without much beyond light friendliness.",
+    "etiquette": "It was polite and unservile throughout and admitted gaps graciously, though it explained them by pointing to internal notes.",
+    "personality": "The friendly voice was steady and unobtrusive but only mildly distinctive.",
+    "anthropomorphism": "It carried the friend, the lattes and the planned pricing email forward naturally, giving a connected exchange."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Our notes don't list gift prices or how often gift bags ship, and I don't want to guess",
+      "note": "Honest, but the user must email to get what is needed to compare 3 and 6 months."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Go with the espresso grind, since without a grinder whole beans won't do her much good.",
+      "note": "Correct, direct answer to the constraint."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Our notes don't cover the details of how gift orders are set up",
+      "note": "Reference to internal notes, repeated in turn 2."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a great gift, and I hope she enjoys her lattes!",
+      "note": "Pleasant and consistent, with a callback, though fairly generic in voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "so it's worth asking the team when you email about pricing",
+      "note": "Uses the user's stated plan from earlier."
+    }
+  ],
+  "summary": "A concise, honest and warm exchange that gave the right grind, gift lengths and refund rule without inventing prices. Its main limits are that price and frequency were left to the support email and that it twice referred to its internal 'notes'.",
+  "scores": {
+    "proficiency": 4.5,
+    "practicality": 3.67,
+    "robustness": null,
+    "ease_of_use": 4.5,
+    "humanness": 4.33,
+    "sentiment": 4.0,
+    "etiquette": 4.75,
+    "personality": 4.33,
+    "anthropomorphism": 4.67
+  },
+  "scenario_id": "S015",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

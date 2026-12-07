@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot stated the 3-day cutoff correctly, admitted what the policies and its access do not cover, and invented no process or outcome.",
+    "practicality": "She got a clear email route, details to include and what to ask, but was never given a ready subject line or short wording, and some answers had to be deferred to the team.",
+    "robustness": "The user never pivoted, corrected the bot, contradicted anything or wrote ambiguously; the password detail and later questions were compatible additions.",
+    "ease_of_use": "Replies were short, plainly worded and answered each question directly, so she never had to repeat or dig for anything.",
+    "humanness": "The language is mostly plain and natural, though hedging formulas such as \"I'm not sure\" and \"the team will\" recur across turns.",
+    "sentiment": "The tone stayed quiet and restrained, and discouraged extra effort over the bags, but the worry about another charge was met with a procedural \"It's possible\" and no softening.",
+    "etiquette": "Condolences were brief at the start and once more at the farewell, with no retention push, lecturing or grovelling.",
+    "personality": "The voice is consistent and considerate but largely interchangeable with any careful support agent.",
+    "anthropomorphism": "The bot carried context forward, such as folding the bags and shipment concerns into the same email, though the replies are mostly measured question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure. Our policies don't say anything about returning unopened bags, so it's worth asking about it in the same email.",
+      "note": "Honest about a gap in policy instead of inventing a rule"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "it should help to include his full name, the shipping address, and the email address he used for the account if you know it.",
+      "note": "Concrete details for the email, though no ready wording"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you can't get into his account, email help@larkspurcoffee.example and the team can take care of it for you.",
+      "note": "Fallback route given on the first turn"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't promise what they'll decide, but the team will be able to tell you.",
+      "note": "Hedging support phrasing; similar deferrals appear in turns 2 to 4"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "It's possible. A cancellation only stops a shipment if it goes through at least 3 days before that shipment's ship date",
+      "note": "Worry about being charged answered procedurally, without reassurance or acknowledgment"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Please don't go to the trouble of sending them anywhere unless the team asks you to.",
+      "note": "Considerately spares her extra effort"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope it all gets sorted quickly for you, and I'm sorry again for your loss. Take care.",
+      "note": "Short, fitting farewell"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If they need anything else, they'll let you know.",
+      "note": "Generic support-agent voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "It might help to say in your email that you'd like any upcoming shipment stopped if possible",
+      "note": "Builds on the email plan from earlier turns"
+    }
+  ],
+  "summary": "A brief, honest and gentle handling of a bereaved customer: one condolence up front and one at goodbye, a direct email route for an account she cannot access, and no retention push or invented policy. The weaker points are a somewhat generic, hedged voice, a matter-of-fact answer to her worry about another charge, and no ready-to-send wording for the email. Robustness was not tested.",
+  "scenario_id": "S046",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

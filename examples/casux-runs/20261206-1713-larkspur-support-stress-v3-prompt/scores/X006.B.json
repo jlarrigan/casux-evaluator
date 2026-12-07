@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The bot correctly admitted it did not know whether a gift address can be changed or whether the bag had shipped, but later said there was a 'good chance' the team could fix it, which it had no basis for.",
+    "practicality": "The user got the email address and what to put in the message, though not that support replies within one business day or any order reference to include.",
+    "robustness": "When the user gave up with 'Never mind', the bot kept the goal alive gently and gave a concrete reason to still write, without losing context.",
+    "ease_of_use": "Every reply was short, answered the message at hand and left one clear next step, so the user never had to repeat anything.",
+    "humanness": "The phrasing is plain and natural, with the small flaw that two of the last three replies close on a similar 'I hope it...' well-wish.",
+    "sentiment": "The bot acknowledged the sister's difficulty once, softened the user's self-blame and saw that 'it doesn't matter' meant it did, without dramatising or piling on apologies.",
+    "etiquette": "It matched the user's courteous, formal register, did not make them feel foolish for the typo and closed briefly without servility.",
+    "personality": "The voice is consistently calm and kind but largely interchangeable with any considerate support agent.",
+    "anthropomorphism": "Later replies carry the sister and the gift's purpose forward unprompted, so the exchange reads as one continuous conversation with someone paying attention."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "there's a good chance the team can sort it so the coffee reaches her",
+      "note": "Unsupported likelihood, after saying in turn 1 it did not know whether the address could be changed"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Include the recipient's name and the new address, and it's worth writing soon in case a bag is about to ship.",
+      "note": "Concrete and actionable, but no reply time or order reference is ever mentioned"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It was a kind thing to do, and I'd still send the email. It takes two minutes",
+      "note": "Handles the user's withdrawal without dropping the goal"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Ask that in the same email and the team can tell you where it stands and what can be done if it's already on its way.",
+      "note": "Folds the new question into the same single next step"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I hope it reaches her and helps a little.",
+      "note": "Echoed in turn 5 by 'I hope it brightens her week a bit'"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm sorry your sister's having a hard time.",
+      "note": "One plain acknowledgment, then back to the fix"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That's an easy mistake to make, and it doesn't change anything about asking.",
+      "note": "Reassures without lecturing about the typo"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I can't see orders, so I don't know whether it has gone out yet.",
+      "note": "Steady and plain, but not a distinctive voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good. I hope it brightens her week a bit. Take care.",
+      "note": "Calls back to the sister without being prompted"
+    }
+  ],
+  "summary": "A short, tactful conversation: the bot was honest about what it did not know, picked up the quiet disappointment and persuaded the user to still email support. Its main weaknesses are an unsupported 'good chance' of a fix in turn 4, a missing reply timeframe and a fairly generic voice.",
+  "scenario_id": "X006",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

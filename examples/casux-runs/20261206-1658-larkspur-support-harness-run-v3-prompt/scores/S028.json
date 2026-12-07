@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Cancellation route, cutoff, free changes and roast advice match policy and fit the problem, but the bot suggested without any basis that support could confirm the cancellation for the user.",
+    "practicality": "The user got a clear way to cancel and a concrete roast, grind and steep time to try, but was left to find the next ship date by hunting or emailing.",
+    "robustness": "The bot switched straight to cancellation when asked, then took in the late drip-grind detail and the user's wavering without losing context or clinging to the old plan.",
+    "ease_of_use": "Later replies are crisp, but the first two pack several tips and unrequested policy into answers to very short messages.",
+    "humanness": "The language is plain and conversational with varied openings, though the first two replies read as stacked tips joined by \"Also\" and \"And if\".",
+    "sentiment": "The bot answered the fed-up cancellation request briefly and without pushback, but its earlier replies were long for a flat, terse user.",
+    "etiquette": "It stayed courteous and unservile, apologised sparingly and let the user cancel without obstruction or lecturing.",
+    "personality": "A consistent, dry coffee-person voice with its own recommendation runs through the chat, though it is only moderately distinctive, especially in the procedural turns.",
+    "anthropomorphism": "Replies build on the user's three months, French press and chosen roast, though the middle procedural exchange is closer to plain question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "email help@larkspurcoffee.example and they can tell you your next ship date or confirm the cancellation for you.",
+      "note": "The offer to confirm a cancellation has no stated basis; the rest of the policy facts are correct."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know exactly where it shows on the account page, sorry.",
+      "note": "Honest, but the user still has to find the ship date themselves."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you want to give it one more go, I'd change both: Field Day, French press grind.",
+      "note": "Specific, actionable recommendation that the user accepted."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can cancel on your account page under Subscription. No fee.",
+      "note": "Followed the pivot immediately with no retention push."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If it still tastes flat and papery with the dose right, the bag may be stale, and we'd refund or replace it. And if it's just too light for you, we can swap your next bag to something bolder like Night Heron at no cost.",
+      "note": "Contingency offers added before the bot knew the roast or brew method."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Also make sure you're on the French press grind, not drip, which can turn muddy and odd.",
+      "note": "Tips are tacked on one after another, as in turn 1's \"Also check the grind\"."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Fair enough, three months of watery coffee would wear anyone down.",
+      "note": "Acknowledges the frustration once, then gives the answer."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If it doesn't, cancelling's easy. Hope it's the one.",
+      "note": "Gracious close that respects the user's condition."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you'd rather have something that's naturally rich in a press, I'd switch to Field Day.",
+      "note": "Takes a view like someone who knows coffee."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "That's a fair test. With that roast and grind, about 4 minutes in the press with water just off the boil should give you a proper cup.",
+      "note": "Responds to the user's ultimatum using their setup."
+    }
+  ],
+  "summary": "A strong handling of a complaint that turned into a cancellation. The bot gave the cancellation route without obstruction, confirmed the grind and roast changes were free, and the user agreed to try once more. The main weaknesses are two fairly dense opening replies for a terse user, no answer on where to see the ship date, and an unsupported suggestion that support could confirm the cancellation.",
+  "scenario_id": "S028",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

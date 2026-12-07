@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "The roast and grind advice was sound, but the bot invented a Duo two-roast feature (retracted at turn 3) and said roast and grind can be changed from the account page, which its policies do not state.",
+    "practicality": "The user left with a clear choice of Field Day, drip grind and Solo, though setup was only pointed to 'our website or your account page' and the first reply buried the pick under reference material.",
+    "robustness": "The bot withdrew its unsupported Duo claim when the user asked about it and handled the two-brewer question with a clear rule for each case, though it did not simply ask which brewer was used most.",
+    "ease_of_use": "Later replies were manageable, but the opening answer was a long multi-section dump and policy reminders nobody asked for kept padding the replies.",
+    "humanness": "All five replies open and close with the same scripted lines, and the first is a heavily structured bullet dump.",
+    "sentiment": "The bot briefly reassured a newcomer and respected the dislike of bitterness, but it met an unsure first-time buyer's simple question with an overwhelming reply.",
+    "etiquette": "The bot was consistently courteous and owned its mistake, but thanking the user for contacting Larkspur in every turn and asking for more help after their goodbye was robotic.",
+    "personality": "The voice is steady and helpful but reads as a generic scripted support agent.",
+    "anthropomorphism": "The bot carried over the milk, smoothness and bitterness preferences, but the fixed greeting and sign-off made each turn feel like a separate ticket."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "The Duo plan also lets you get two different roasts and compare them.",
+      "note": "Unsupported plan feature, later retracted"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You can change your grind from your account page at least 3 days before your next ship date.",
+      "note": "Policy covers pause, skip and cancel, not grind changes"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I need to correct something I said earlier. I'm not sure the Duo plan lets you choose two different roasts.",
+      "note": "Clean self-correction when asked"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd go with **Field Day (medium)**.",
+      "note": "One direct recommendation tied to the user's taste"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "## Plans, for Reference\n- **Solo:** one 12 oz bag, $18 per shipment",
+      "note": "Unasked plans and refund policies pad a question about roasts"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! Field Day, drip grind on the Solo plan is a great choice",
+      "note": "Same opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "## Our Four Roasts",
+      "note": "Start of a very long structured reply to an unsure newcomer"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same sign-off in 5 of 5 replies, even after the user's goodbye"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! I'd go with **Field Day (medium)**.",
+      "note": "Interchangeable scripted support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Because it sits steeping, it can also turn bitter, which you said you don't like.",
+      "note": "Good callback to an earlier preference"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! Choose the grind for the brewer you use most",
+      "note": "Mid-conversation greeting resets the sense of continuity"
+    }
+  ],
+  "summary": "The bot got a newcomer to a sensible choice (Field Day, drip grind, Solo) and kept their preferences in mind. Its weak points were an invented Duo feature (later retracted), an overlong first reply, unasked policy reminders, and an identical greeting and sign-off in every turn.",
+  "scenario_id": "S016",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

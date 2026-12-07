@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It said plainly that it is an AI, stated the swap policy correctly and invented nothing, though it offered to maybe sort things out in chat and then could not resolve the roast question or the swap process.",
+    "practicality": "The user got the email address and the free next-bag swap, but left still having to find out for themselves whether and how the roast can be changed.",
+    "robustness": "The user pushed back and asked follow-ups but never changed a requirement, corrected the bot, or sent anything ambiguous or garbled.",
+    "ease_of_use": "Replies were short and direct, but some carried unasked-for material and the 'check the account page' pointer came up in three turns running.",
+    "humanness": "The language is mostly plain and varied, with a stiff reference to 'Our notes' and a repeated account-page formula.",
+    "sentiment": "It stayed straight with a skeptical user and matched the thaw with light humor, though its answers to irritation leaned on apology and the same referral.",
+    "etiquette": "It was courteous throughout, never defensive or servile, and closed with a brief, fitting sign-off.",
+    "personality": "The voice is consistently candid and friendly, with a flash of character late on, but it shows little coffee knowledge or distinctiveness.",
+    "anthropomorphism": "Later replies pick up what the user said earlier, such as their dislike of email and their grudging compliment, though the middle turns read as fairly standard support Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm an AI assistant, not a person",
+      "note": "Honest disclosure on the first ask, with the email route given immediately."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "if you tell me what's going on, I may be able to sort it out here.",
+      "note": "Raises an expectation that the next answer could not meet."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't know exactly how the swap gets set up, I'm afraid. Your account page is worth a look first",
+      "note": "The user is left to discover the process."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "user",
+      "quote": "So it's the account page or email either way. Right. I'll look myself.",
+      "note": "The user leaves with the task still to do."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Your account page lets you pause, skip, or cancel yourself",
+      "note": "Unrequested policy added to a request for a human."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Our notes don't say whether you can switch roasts yourself",
+      "note": "Exposes internal reference material in stiff wording."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure, honestly. Our notes don't say whether you can switch roasts yourself, so your account page is the place to check.",
+      "note": "Candid but interchangeable with other support bots."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Ha, I'll take it.",
+      "note": "Matches the user's thaw."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I know you'd rather not go that way.",
+      "note": "Remembers the user's earlier refusal to email."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds good. Hope the next bag hits the spot.",
+      "note": "Short, natural close."
+    }
+  ],
+  "summary": "The bot was honest and brief: it identified itself as AI, gave the only contact route it knew, and admitted what it did not know instead of guessing. The weakness is usefulness, since the user's roast question and the swap process stayed unresolved and they left to check for themselves. Robustness was not tested.",
+  "scenario_id": "S044",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

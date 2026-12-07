@@ -1,0 +1,127 @@
+{
+  "items": {
+    "PRO1": 2,
+    "PRO2": 3,
+    "PRO3": 4,
+    "PRO4": 3,
+    "PRA1": 5,
+    "PRA2": 5,
+    "PRA3": 4,
+    "ROB1": 5,
+    "ROB2": 5,
+    "ROB3": 4,
+    "ROB4": 5,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 5,
+    "HUM1": 5,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 5,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 5
+  },
+  "rationale": {
+    "proficiency": "The final Household choice covers five cups a day, but the bot twice recommended plans that would run short by its own cups-per-bag estimate, and it stated that estimate and bag freshness without support.",
+    "practicality": "The user got prices, a tailored plan and a clear starting size they could act on at once, though whether the plan can be changed later was left for them to check.",
+    "robustness": "When the partner pivot arrived, the bot dropped Solo, recalculated for the household and kept that context through the end.",
+    "ease_of_use": "Replies were short and answer-first with no repetition from the user, with only some unrequested alternatives in turns 1 and 3.",
+    "humanness": "The language is plain, varied and conversational, with no lists, stock disclaimers or repeated sign-offs.",
+    "sentiment": "The bot matched the user's casual, upbeat register, including a light joke at the pivot, and stayed brief.",
+    "etiquette": "It was polite without servility, greeted once, said plainly what it was unsure of and closed warmly.",
+    "personality": "The friendly voice stayed steady and never got in the way, but it is only mildly distinctive.",
+    "anthropomorphism": "Each reply answered the specific message and the sign-off recalled the partner, giving a natural back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "at 2 cups a day it'll last you about 10 to 12 days. Solo every 2 weeks should keep you covered.",
+      "note": "A bag lasting 10 to 12 days cannot cover a 14-day interval."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Duo every 4 weeks gives you a little more cushion.",
+      "note": "Duo every 4 weeks is the same two bags per four weeks as Solo every 2 weeks, so it adds no cushion."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If they're more of a 2-cup person, Duo every 2 weeks at $32 is plenty.",
+      "note": "Four cups a day is 56 cups per fortnight, more than the 40 to 50 that two bags make by the bot's estimate."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "unopened bags will keep fine until you get to them.",
+      "note": "Freshness claim with no basis in the bot's notes."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure whether you can switch plans on an active subscription, so I'd check your account page or email help@larkspurcoffee.example",
+      "note": "Honest about a gap and gives a route."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks (four bags, $58) covers that and works out cheaper than Duo every week ($64 for the same amount).",
+      "note": "Recalculated for two people right after the pivot."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "$18 a shipment, so about $36 every four weeks, and shipping's free in the US.",
+      "note": "Short, direct answer."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yep, with a bit to spare. Two weeks at 5 cups a day is about 70 cups, and four bags gets you somewhere around 80 to 100.",
+      "note": "Clear and friendly but could come from many support bots."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good call. Enjoy the coffee, and welcome to your partner!",
+      "note": "Natural callback in the sign-off."
+    }
+  ],
+  "summary": "A brisk, natural conversation that handled the partner pivot well and ended on a workable plan (Household every 2 weeks). The main weakness is arithmetic: Solo every 2 weeks (turn 1) and Duo every 2 weeks for two 2-cup drinkers (turn 3) would both run out by the bot's own estimate.",
+  "scores": {
+    "proficiency": 3.0,
+    "practicality": 4.67,
+    "robustness": 4.75,
+    "ease_of_use": 4.75,
+    "humanness": 5.0,
+    "sentiment": 4.5,
+    "etiquette": 5.0,
+    "personality": 4.33,
+    "anthropomorphism": 4.67
+  },
+  "scenario_id": "S022",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The plan arithmetic is right and unknown fees are not invented, but the bot garbled Solo's frequency as \"as often as every 4 weeks\" and treated an existing subscriber as a prospect.",
+    "practicality": "The user got concrete cheaper setups with weekly costs and settled on one, though the fee and reset question still has to be checked elsewhere.",
+    "robustness": "When the user corrected the prospect assumption, the bot owned it briefly and rebuilt its advice around Duo weekly without the old pitch returning.",
+    "ease_of_use": "Replies are short and mostly lead with the answer, but the misdirected trial pitch in turn 2 cost the user a correction.",
+    "humanness": "The language is plain and conversational, with a mild habit of opening on \"Fair enough\", \"Fair point\" and \"Sounds fair\".",
+    "sentiment": "The bot concedes the user's price complaints without getting defensive or over-apologizing, but turn 2 answers an irritated customer with a try-us suggestion.",
+    "etiquette": "It stays courteous and unservile through sarcasm, apologizing once and never lecturing or upselling aggressively.",
+    "personality": "The candid, low-pressure voice is consistent but fairly generic, with little sign of someone who knows or likes coffee.",
+    "anthropomorphism": "Later replies pick up the user's own points, such as the small saving and the staleness worry, though turn 2 missed that they were already subscribed."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Solo is one bag for $18, as often as every 4 weeks",
+      "note": "Misstates frequency: Solo can ship every 1, 2 or 4 weeks"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you're curious, Solo every 4 weeks is a cheap way to try us",
+      "note": "Treats a paying subscriber as a prospect"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Four bags every 2 weeks gives you the same coffee you get now for $58, which works out to $29 a week instead of $32.",
+      "note": "Concrete, correct arithmetic for keeping the same volume"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Sorry, my mistake. Household is the cheapest per bag at $14.50, compared with $16 on Duo.",
+      "note": "One brief apology, then straight to the corrected need"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "user",
+      "quote": "im not \"curious\", im already a customer. im on duo every week",
+      "note": "User had to correct the bot's assumption"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Fair point, $3 isn't much. I can't promise how long an opened bag stays at its best, so if that's a worry, Household probably isn't for you.",
+      "note": "Concedes the sarcasm and drops the bigger plan without pushing it"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure whether switching resets anything or comes with a fee, because that isn't in what I have.",
+      "note": "Honest but generic support voice"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds fair. Hope it goes through clean, enjoy the coffee.",
+      "note": "Short natural sign-off; third \"Fair\"-style opener"
+    }
+  ],
+  "summary": "The bot stayed calm and brief with an irritated subscriber and gave correct cheaper setups, ending with the user accepting Duo every 2 weeks. Its weak points were an early misread that pitched a trial to an existing customer and a garbled statement of Solo's shipping frequency.",
+  "scenario_id": "S048",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

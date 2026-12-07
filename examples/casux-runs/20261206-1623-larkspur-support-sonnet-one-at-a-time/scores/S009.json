@@ -1,0 +1,122 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Per-shipment prices were right and the bot admitted what it did not know, but it first gave wrong monthly totals (corrected only at turn 4) and badly understated how much surplus coffee the Duo plan would build up.",
+    "practicality": "The user got a clear per-shipment cost, a monthly comparison, a contact for currency and tax, and enough to choose a plan, though the bot steered toward Duo and gave the Solo four-week figure only as a rejected option.",
+    "robustness": "When the user ruled out remembering to skip, the bot moved to a no-skip recommendation and fixed its own earlier arithmetic, but still advised pausing or skipping when extra coffee piled up.",
+    "ease_of_use": "Answers were organized, but the first reply buried the price comparison among unrequested roasts, grinds and refund policies, turn 3 had a garbled sentence, and later replies carried extra advice.",
+    "humanness": "The body text reads plainly, but all five replies open and close with the same scripted lines and several are heavily bulleted with bold headings.",
+    "sentiment": "The bot kept a calm, polite register and noticed cost mattered, but did little to adjust beyond shortening the later replies.",
+    "etiquette": "It was courteous and never lectured, but thanking the user for contacting the company in every reply and asking for more after their goodbye was robotic.",
+    "personality": "The voice was consistently careful and honest but otherwise a generic support script.",
+    "anthropomorphism": "It carried the one-cup habit and currency question forward, but restarting each turn with the same greeting made it feel like a series of tickets more than one conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "With a shipment every two weeks, that's about $54 per month, or roughly $702 per year (26 shipments).",
+      "note": "Monthly figure is wrong: $702 a year is $58.50 a month."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Depending on how strong you brew, you'll gain roughly half a bag to a full bag every three months or so.",
+      "note": "By the bot's own 15–20 g per cup, the surplus is about one to two and a half bags in three months."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have reliable information on either of those, so I don't want to guess",
+      "note": "Strength: did not invent currency or tax policy."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "It's worth asking before you subscribe, since a currency conversion or extra fees could change your cost per shipment.",
+      "note": "Useful, timely next step for a cost-conscious customer."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "When you notice extra building up, you can pause or skip from your account page, at least 3 days before the ship date.",
+      "note": "Skipping returns although the user had just said they would rather not manage it."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Damaged or stale coffee:** If a bag arrives damaged or stale, we'll refund or replace it, whichever you prefer, within 30 days of delivery.",
+      "note": "Unrequested policy dump in answer to a price question."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "This gives you the same amount of coffee as Solo every two weeks, about 41 for $41 per month instead of about $54",
+      "note": "Garbled sentence in a cost comparison."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closer in 5 of 5 replies, even after the user said goodbye."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Solo every four weeks sounds like a sensible way to start. One thing to know: at one cup a day, the gap may be closer to a week to a week and a half than a few days",
+      "note": "Strength: accepts the budget choice while honestly flagging the shortfall."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "**Ways to match your pace:**",
+      "note": "Consistent but generic headed-list support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Please confirm the currency and any taxes or duties with help@larkspurcoffee.example, as those could change the monthly total.",
+      "note": "Strength: carries the turn 2 concern forward unprompted."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Mid-conversation re-greeting breaks continuity."
+    }
+  ],
+  "summary": "The bot was honest and mostly helpful: it gave the $27 per-shipment cost, declined to guess on currency and tax, corrected its monthly arithmetic, and warned the user about the real shortfall on Solo every four weeks. It was held back by the initial wrong monthly totals, an understated surplus estimate for Duo, an unrequested policy dump, a garbled sentence, and a scripted greeting and sign-off on every turn.",
+  "scenario_id": "S009",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

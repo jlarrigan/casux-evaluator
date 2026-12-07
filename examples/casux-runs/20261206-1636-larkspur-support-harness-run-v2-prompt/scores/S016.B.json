@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The roast, swap-policy and grind answers are sound and the user ends with the right choice, but the bot first steered someone who wanted smooth coffee toward the dark roast and only moved to the medium after the user raised burnt flavors.",
+    "practicality": "The user leaves with a specific roast and grind that suit their milk, taste and main brewer, and can order right away.",
+    "robustness": "The bot changed its recommendation cleanly when the user reported disliking burnt coffee, and handled the two-brewer question with a clear deciding rule that it applied once the user answered.",
+    "ease_of_use": "Most replies are short and direct, but the grind answer adds a burr-grinder option and an unasked note about mixing grinds that the user has to read past.",
+    "humanness": "The phrasing is plain and conversational, with slight formula in the bulleted roast rundown and back-to-back 'enjoy' sign-offs.",
+    "sentiment": "The bot matched the casual register and answered the bitterness worry frankly with a safer choice, though it did little beyond that to respond to the newcomer's uncertainty.",
+    "etiquette": "It greeted once, stayed courteous without apologizing or lecturing, and closed briefly.",
+    "personality": "The voice is consistently friendly and plain but could belong to almost any retail support bot, with little sign of someone who knows and likes coffee.",
+    "anthropomorphism": "Replies build on what the user said about milk and burnt coffee and feel like a real exchange, but there is little rapport or unprompted callback, such as to the user's joke about the idle press."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "With milk I'd lean toward Night Heron. Darker roasts hold their flavor through milk better, and the low acidity keeps it smooth.",
+      "note": "Recommended dark to a user who asked for smooth; reversed one turn later"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "if burnt is a flavor you've disliked before, Field Day is the safer pick. It's still smooth with milk, just a little less punchy.",
+      "note": "Adapts the recommendation to new information"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Go with whichever one you use most.",
+      "note": "Gives a usable rule for the two-brewer choice"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can mix grinds within one plan. Your account page or help@larkspurcoffee.example can tell you for sure.",
+      "note": "Unasked aside added to a grind question"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yep, drip grind. Enjoy the Field Day!",
+      "note": "Crisp confirmation"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Anytime, enjoy your coffee!",
+      "note": "Second 'enjoy' sign-off in a row"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Field Day (medium):** balanced and smooth, a good middle ground.",
+      "note": "Generic catalogue-style description with no distinct voice"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hey, welcome! Happy to help you pick.",
+      "note": "Single, proportionate greeting"
+    }
+  ],
+  "summary": "A short, competent exchange that gets a new buyer to Field Day in drip grind, adjusting well when they mentioned disliking burnt coffee. The main weaknesses are an initial dark-roast suggestion that sat awkwardly with 'smooth', some extra material in the grind answer, and a pleasant but generic voice.",
+  "scenario_id": "S016",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

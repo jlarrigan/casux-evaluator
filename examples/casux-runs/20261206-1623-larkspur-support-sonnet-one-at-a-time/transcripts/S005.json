@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S005",
+  "bucket": "edge_case",
+  "session_id": "f57a580a-6f5c-4c7c-8611-a39f4e53dc36",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "grindr broke can i chnage it",
+      "assistant": "Thank you for contacting Larkspur Coffee, and sorry to hear your grinder broke!\n\nYes, you can switch to pre-ground coffee. We offer these grind options:\n\n- **Drip**: for standard drip coffee makers\n- **Espresso**: a fine grind for espresso machines\n- **French press**: a coarse grind for French press brewing\n- **Whole bean**: if you go back to grinding at home later\n\n**How to change it:**\n- Update your grind setting on your **account page**. I can't see or change customer accounts, so if you have any trouble, email **help@larkspurcoffee.example**.\n- Make the change **at least 3 days before your next ship date** for it to apply to that shipment. If it's later than that, your next bag will arrive as whole bean, and the new grind will start with the following shipment.\n\n**Other options while you sort out a new grinder:**\n- You can **pause** or **skip** a shipment from your account page, with the same 3-day cutoff. This might help if you already have whole beans on hand.\n- Changing your grind doesn't affect your price. Solo is $18, Duo is $32 and Household is $58 per shipment, with free US shipping ($9 per shipment to Canada).\n\nJust so you know, we sell coffee only, not grinders or other equipment.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 7168
+    },
+    {
+      "turn": 2,
+      "user": "ya the grind its for a mokka wich one",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nFor a moka pot, choose **espresso** grind. Moka pots work best with a fine grind, and espresso is our closest match. Drip is coarser and tends to give a weaker, more watery cup.\n\nA few tips for good results with espresso grind:\n- **Don't tamp or pack the coffee.** Fill the basket loosely and level it off with your finger. Packing it can block water flow.\n- **Use medium-low heat** and take the pot off as soon as it starts to gurgle, to avoid a bitter taste.\n\nIf you find the result too strong or bitter, we can't do a custom grind, but a darker roast like **Night Heron** or a medium like **Field Day** may suit your taste better. If you don't like a bag, we'll swap your next one for a different roast at no cost.\n\nAs a reminder, update your grind on your **account page** at least **3 days before your next ship date** for it to apply to that shipment. If you need help, email **help@larkspurcoffee.example**.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 6701
+    },
+    {
+      "turn": 3,
+      "user": "cant u just chnage it for me",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nSorry, I can't. I don't have access to customer accounts, so I can't make changes for you.\n\nYou have two options:\n- **Your account page:** the quickest way. Change your grind to **espresso**.\n- **Email help@larkspurcoffee.example:** ask the team to switch your grind to espresso and include the email address on your account so they can find it.\n\nEither way, the change needs to be made **at least 3 days before your next ship date** to apply to that shipment.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 3463
+    },
+    {
+      "turn": 4,
+      "user": "ugh ok. but will it actualy work w that one",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nYes, it'll work. Espresso grind is what most people use in a moka pot. It can be slightly finer than ideal, so just remember:\n\n- **Don't pack it down.** Fill the basket loosely and level it off.\n- **Don't overfill** past the rim of the basket.\n- **Use medium-low heat.**\n\nIf the first cup tastes a bit bitter, try a lower flame before anything else. That usually fixes it.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 3786
+    },
+    {
+      "turn": 5,
+      "user": "k espreso then ill do it on the acount",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nSounds good. Just make the change at least **3 days before your next ship date** so it applies to that bag. Enjoy your moka pot coffee!\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 2806
+    }
+  ],
+  "note": "Turn 2 beat adapted: the bot assumed 'it' meant the grind in its first reply without asking, so the user just confirmed grind and named the moka pot (typo'd). Turn 3 (asking the bot to make the change itself) was improvised, not in the brief."
+}

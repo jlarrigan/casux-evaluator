@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S028",
+  "bucket": "pivot",
+  "session_id": "e6b28892-e121-4cd3-8fa1-c897cfc04b60",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "the coffee's been tasting weak. kind of watery",
+      "assistant": "Hi, sorry your coffee's coming out watery. The usual culprits are too little coffee for the water (about 2 tablespoons per 6 oz is a good starting point) or a grind too coarse for your brewer, so what are you brewing with, and which grind are you getting? If the beans themselves seem stale, flat-smelling or lifeless, that's on us, and we'll refund or replace the bag within 30 days of delivery.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0112452,
+      "latency_ms": 5007
+    },
+    {
+      "turn": 2,
+      "user": "french press. its the morning lark, pretty sure i get the drip grind",
+      "assistant": "Drip grind is actually finer than what a French press wants, so it isn't what's making it weak; it'll just leave more sludge in the cup. More likely it's the roast. Morning Lark is our light one, bright and on the lighter-bodied side, and that can come across as thin in a press. Try a bit more coffee and a full 4-minute steep.\n\nIf you'd rather have something fuller, we'll swap your next bag for Field Day (medium) or Night Heron (dark) at no cost, and switching to the French press grind would suit your brewer better too. I'm not sure whether you can change those yourself on the account page, so if you don't see the option there, email help@larkspurcoffee.example and the team will sort it out.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.025946800000000003,
+      "latency_ms": 7100
+    },
+    {
+      "turn": 3,
+      "user": "eh forget it. i just want to cancel. how do i do that",
+      "assistant": "You can cancel anytime from your account page. Just do it at least 3 days before your next ship date, or that shipment will still go out.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0331862,
+      "latency_ms": 2441
+    },
+    {
+      "turn": 4,
+      "user": "where on the account page",
+      "assistant": "I'm honestly not sure exactly where the button sits on that page, sorry. If you can't spot it, email help@larkspurcoffee.example and the team can cancel it for you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0361376,
+      "latency_ms": 2230
+    },
+    {
+      "turn": 5,
+      "user": "ok. that swap thing you said, to the dark one.. is that actually free? like i wouldnt pay anything extra",
+      "assistant": "Yep, swapping your next bag to Night Heron costs nothing extra; you'd just pay your usual plan price for that shipment. It only works if the subscription stays active long enough for that bag to ship, so hold off on cancelling if you want to give it a try.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.041214799999999996,
+      "latency_ms": 3256
+    },
+    {
+      "turn": 6,
+      "user": "fine ill try one bag of night heron, french press grind. if its still weak im cancelling. do i just email that address?",
+      "assistant": "Yes, email help@larkspurcoffee.example and ask them to swap your next bag to Night Heron in French press grind. Sooner is better if your next ship date is coming up. Hope it hits the spot this time.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.049043399999999994,
+      "latency_ms": 4393
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot raised the free roast and grind swap at turn 2, so the turn 5 beat became a check on that earlier offer. Added a follow-up at turn 4 asking where the cancel option is on the account page."
+}

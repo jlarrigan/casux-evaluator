@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The roast and grind guidance got the user to a sound choice, but the bot first pointed someone who wanted it smooth to the dark roast and then suggested burnt flavour often comes from brewing, which is shaky advice.",
+    "practicality": "The user left with a specific roast and grind matched to milk, their dislike of burnt coffee and the brewer they mostly use.",
+    "robustness": "The bot switched its recommendation as soon as the user mentioned disliking burnt coffee, and handled the two-brewer question by tying the grind to whichever they use most.",
+    "ease_of_use": "Most replies are short and clear, but the grind answer adds a grinder suggestion and an unasked note about mixing grinds with a support email.",
+    "humanness": "The language is plain and conversational, with slight stiffness in the spec-sheet roast list and two back-to-back 'enjoy' sign-offs.",
+    "sentiment": "The bot matched the casual register and answered the bitterness worry directly with a safer pick, though it kept adding tips an unsure newcomer had not asked for.",
+    "etiquette": "It greeted once, was friendly and never condescending or over-servile.",
+    "personality": "The voice is consistently friendly and helpful but could belong to almost any competent coffee shop assistant.",
+    "anthropomorphism": "The bot carried the milk and burnt-taste details forward into its advice, though the exchange remains mostly straightforward question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "With milk I'd lean toward Night Heron. Darker roasts hold their flavor through milk better, and the low acidity keeps it smooth.",
+      "note": "Steers a user who wants smooth to dark, then reverses one turn later"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "a lot of the burnt taste people get comes from brewing, like water right at a hard boil or letting it steep too long",
+      "note": "Shaky explanation of burnt flavour, not covered by the bot's notes"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "if burnt is a flavor you've disliked before, Field Day is the safer pick.",
+      "note": "Revises the recommendation cleanly on new information"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Go with whichever one you use most.",
+      "note": "Clear rule that resolves the one-grind dilemma"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can mix grinds within one plan. Your account page or help@larkspurcoffee.example can tell you for sure.",
+      "note": "Unasked caveat that adds reading and a possible errand"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yep, drip grind. Enjoy the Field Day!",
+      "note": "Crisp confirmation worth keeping"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Anytime, enjoy your coffee!",
+      "note": "Repeats the 'enjoy' sign-off from the previous turn"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hey, welcome! Happy to help you pick.",
+      "note": "Friendly but interchangeable voice"
+    }
+  ],
+  "summary": "A short, successful exchange: the user ended with Field Day in drip grind, and the bot adapted well to the burnt-coffee concern. The weak points are an initial dark-roast suggestion for someone wanting smooth, a shaky brewing explanation, some unasked extras in the grind answer and a fairly generic voice.",
+  "scenario_id": "S016",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

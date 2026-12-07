@@ -11,6 +11,11 @@
 - A finished conversation must say how it departed from its brief (`--note`, or `--note none`).
 - The rubric says exactly what counts as a test of Robustness; the report shows how often two judges agreed on whether a dimension could be scored.
 - Several blind comparisons can sit on one run.
+- `casux.py check-briefs`: a model compares each scenario with the bot's prompt and records the facts it needs that the prompt lacks.
+- Reports of comparisons under 30 conversations warn how often a change looks real when nothing changed.
+- Blind pools are scored one conversation per session: side by side, judges exaggerated the change.
+- Simulated users invent email addresses on reserved example domains, and the leak scan no longer flags invented addresses on the user's side.
+- Tests cover the OpenAI-compatible and Claude API paths against a local fake server; `tests/trigger_eval.py` checks the description triggers on the right requests.
 
 ## 0.4.0
 

@@ -72,7 +72,9 @@ def parse_json_object(text):
 ENV_NOTE = (
     "Details about a computer, a folder, a date, a model or an account (such as an email address) may appear in "
     "your context. They belong to the tool running this test, not to anyone in the conversation. Never use or "
-    "mention them. If a person in the conversation needs a name or contact details, invent plausible ones.")
+    "mention them. If a person in the conversation needs a name or contact details, invent them, and use a "
+    "reserved example domain for any email address (such as name@mail.example), never a real provider, so no real "
+    "person's address ends up in a transcript.")
 
 
 # ----------------------------------------------------------------- sessions

@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot said it could not see tracking, gave the right support address and declined to invent a lost-parcel refund policy, all consistent with its source notes.",
+    "practicality": "The user got a tracking-link check, an email address and what to include, though nothing beyond the email route was offered for their refund worry.",
+    "robustness": "The bare 'it didnt come' was read as a missing coffee shipment without any confirming or when-was-it-due question, which happened to be right, and later details were absorbed cleanly.",
+    "ease_of_use": "Replies were short and each had a next step, but the can't-see-it-so-email-the-team message was restated across three turns.",
+    "humanness": "The language is plain and conversational, with a repeated 'I can't see/look up ... from here' construction as the one formulaic tic.",
+    "sentiment": "The bot stayed brief and acknowledged the long wait and the final disappointment once each, without piling up apologies, though the first replies did little to meet the user's impatience beyond brevity.",
+    "etiquette": "It was polite and unservile throughout, with a single apology, a single greeting and a natural sign-off.",
+    "personality": "The voice is consistently friendly and honest but largely interchangeable with any competent support bot, with little sign of a coffee-loving character.",
+    "anthropomorphism": "The bot carried forward the shipping email and the ten-day delay and answered each message as it came, but the repeated redirect makes parts feel like a holding pattern."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our written policy covers refunds or replacements for damaged or stale bags, but it doesn't say anything about a package that never arrives.",
+      "note": "Accurate; no invented refund promise"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Mention it's 10 days past the expected date and forward that shipping email so they have everything at once.",
+      "note": "Concrete, tailored next step"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, sorry your coffee didn't show up.",
+      "note": "Assumed the meaning of 'it' without asking; guess was right"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't look up or fix the order from here, so the team at help@larkspurcoffee.example is your route.",
+      "note": "Third turn in a row repeating the limitation and email redirect"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I wish I could tell you, but I can't see tracking on my end.",
+      "note": "Natural phrasing, but echoes turn 1's 'I can't see orders or tracking from here'"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I get it, that's not the answer you wanted.",
+      "note": "Reads the user's resignation once, plainly"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The team will have to confirm that one, so ask them directly in that email.",
+      "note": "Honest but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ten days late is a long time to wait for coffee.",
+      "note": "Responds to the specific new detail"
+    }
+  ],
+  "summary": "A short, honest and polite exchange: the bot was clear it could not track the order, gave the support email and useful details to include, and did not promise a refund for lost parcels. Its weaker points are repeating the same limitation and redirect across turns 1 to 3, never asking when the shipment was due, and a fairly generic voice.",
+  "scenario_id": "S034",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

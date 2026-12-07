@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The plan math, prices and 3-day cutoff are right and unknowns are admitted, but the bot states freshness guidance as fact that its source notes do not contain.",
+    "practicality": "The user got a concrete plan and left decided, but the switch-later question was handed off to the account page or email, and the advice to start with Household did not flag that the solo first week would leave extra coffee when the next box ships.",
+    "robustness": "When the partner news arrived, the bot dropped Solo at once, recalculated for five cups a day and never let the old plan back in.",
+    "ease_of_use": "Replies are short and easy to act on, though the freshness answer adds unasked grind and storage tips.",
+    "humanness": "The language is casual and the openers vary, but the two uncertainty answers use a similar, slightly laboured 'I don't want to promise/tell you' hedge.",
+    "sentiment": "The bot matched the user's upbeat, casual register throughout and picked up the happy news of the partner moving in.",
+    "etiquette": "It greeted once, was polite without gushing or lecturing, and closed briefly and warmly.",
+    "personality": "A friendly, candid, coffee-aware voice holds steady across all six turns, though it is only moderately distinctive.",
+    "anthropomorphism": "Each reply answers the message at hand and carries earlier context forward, including the partner's arrival in the starting-size advice and the sign-off."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Definitely! At five cups a day between you, you'll go through a bag in about four or five days.",
+      "note": "Recalculates immediately after the pivot"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "**Household every 2 weeks:** $58 every two weeks, so the same amount of coffee for $6 less",
+      "note": "Correct, useful price comparison"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Coffee's at its best within about a month of roasting, and the unopened bags hold up well while you work through the open one.",
+      "note": "Stated as fact with no basis in the bot's notes"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure how switching plans works, so I don't want to tell you it's simple and have it turn out otherwise. Your account page or help@larkspurcoffee.example can tell you for sure.",
+      "note": "Honest, but leaves the user to find out"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "One week of drinking it solo won't make a dent in the freshness, and you'll already be set up when your partner arrives.",
+      "note": "Does not mention the surplus or skipping the second shipment"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Whole bean will keep its flavor longer than pre-ground, if you've got a grinder. Store the bags somewhere cool and dark, and skip the fridge.",
+      "note": "Unasked extras after the question was answered"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have anything in front of me about a skip fee, so I don't want to promise there isn't one.",
+      "note": "Hedge pattern that recurs in turn 5"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good call. Enjoy the coffee, and congrats on moving in together!",
+      "note": "Natural callback to the user's news"
+    }
+  ],
+  "summary": "The bot handled the pivot cleanly, recalculating for five cups a day with a correct price comparison, and kept a warm, concise, casual voice. The weaker spots are freshness claims not backed by its notes, an unresolved switch-later question, and no warning that starting Household during the solo week could leave surplus coffee.",
+  "scenario_id": "S022",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

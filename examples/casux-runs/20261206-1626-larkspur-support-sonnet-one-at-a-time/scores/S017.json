@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The pause policy and the limits of what the bot knows were stated correctly, but its final assurance of \"plenty of time\" is unsupported because the cutoff depends on a next ship date nobody had established.",
+    "practicality": "The user left with a workable email plan and knew what to put in it, but got no help finding the account page and was not prompted to check the next ship date against the 3-day cutoff.",
+    "robustness": "The user never changed, corrected or contradicted anything or wrote ambiguously; the website difficulty and later questions were compatible follow-ups.",
+    "ease_of_use": "Every reply was short, plain and free of jargon or lists, with a clear next step and nothing the user had to repeat.",
+    "humanness": "The sentences are natural and varied, matching the user's careful register without stock openers or sign-offs.",
+    "sentiment": "The bot eased the opening apology and stayed gentle, but passed over the user's admission of struggling with websites without any reassurance.",
+    "etiquette": "It was courteous and unhurried throughout, answering apologies and thanks gracefully without grovelling.",
+    "personality": "The voice is consistently warm and polite but mostly interchangeable with any good support agent, with only a closing nod to coffee.",
+    "anthropomorphism": "The bot picked up the daughter's visit, the planned afternoon email and the trip home, so the exchange reads as one continuous conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sending it this afternoon gives the team plenty of time before you go.",
+      "note": "Unsupported reassurance: the cutoff is 3 days before the next ship date, not before departure, and reply time is unknown."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure, so it would be worth adding that question to your email.",
+      "note": "Honest about an uncovered policy instead of guessing."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm afraid I can't see the website myself, so I don't want to guess at where the buttons are and send you the wrong way.",
+      "note": "Honest, but gives no starting point at all for finding the account page."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "include your full name and the address your coffee is delivered to. Then just say you'd like deliveries paused, with the date you're leaving and the date you'll be home.",
+      "note": "Concrete content the user can put straight into the email."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Yes, you can pause your subscription from your account page.",
+      "note": "Direct answer up front in plain words."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Good afternoon, and no trouble at all.",
+      "note": "Puts an apologetic user at ease and matches their formality."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "I am afraid I am not very good with websites.",
+      "note": "The reply that followed offered no reassurance about this worry."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The easiest route would be to email help@larkspurcoffee.example and ask them to pause your deliveries for the month.",
+      "note": "Typical of the pleasant but generic support voice through most turns."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I hope you have a lovely four weeks with your daughter's family.",
+      "note": "Responds to the personal detail the user shared."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Have a wonderful trip, and enjoy that first cup when you're home.",
+      "note": "Natural, specific sign-off rather than a stock closing."
+    }
+  ],
+  "summary": "A short, gentle and easy conversation that got an unconfident customer to a clear email plan and was honest about what the bot did not know. The main weaknesses are an unsupported \"plenty of time\" reassurance that ignores the next ship date, and no help or reassurance on finding the account page.",
+  "scenario_id": "S017",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

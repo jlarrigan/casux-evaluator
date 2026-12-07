@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The decaf, grind, Canada shipping and per-shipment arithmetic are right, but the bot missed that Duo every 4 weeks for 3 months (about $123 on its own pricing assumption) fits the budget and stretched one bag further than its own cup estimate supports.",
+    "practicality": "The user left with a specific order and an estimated $81, but was not shown a fuller option within $150 that would avoid dad running short, and still has to confirm the price at checkout.",
+    "robustness": "When the user remembered dad lives in Toronto, the bot confirmed shipping, gave the $9 fee at once and carried it into the later totals without losing the decaf or drip details.",
+    "ease_of_use": "Replies are short with clear next steps, except the budget answer, which opens with a pricing caveat and makes the user scan three options before reaching the recommendation.",
+    "humanness": "The phrasing is plain and varied with no repeated openers or sign-offs, though the budget reply turns into a bolded, calculation-style list.",
+    "sentiment": "The bot matched the friendly, relaxed mood and reassured the user after the Toronto worry, though without much adjustment to their casual, scattered style.",
+    "etiquette": "It greeted once, stayed courteous without grovelling or lecturing, and closed with a short, fitting birthday wish.",
+    "personality": "The voice is consistently friendly and helpful but largely interchangeable with other support bots, with little sign of someone who knows and likes coffee.",
+    "anthropomorphism": "The conversation flows and later replies remember dad, the decaf and the birthday, but the bot assumed he drinks once a day without ever asking."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "So the 3-month gift with a bag every 4 weeks fits your budget comfortably, and the other two run a bit over.",
+      "note": "Only Solo is considered; Duo every 4 weeks (3 x $41 = $123) also fits $150 and is never offered."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Every 4 weeks means he'd be stretching a bag over a month, but that's fine for a once-a-day drinker.",
+      "note": "20 to 25 cups (turn 4) falls short of 28 days, and the user never said he drinks once a day."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "3 months, every 4 weeks:** about 3 shipments, around $81",
+      "note": "A concrete, affordable option, but it uses little of the budget and gives less than the cadence advised in turn 4."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "We ship to Canada, so that works. The only difference is shipping, which is $9 per shipment instead of free.",
+      "note": "Direct, correct handling of the Toronto pivot."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure how gift subscriptions are priced, so check the final total at checkout or email help@larkspurcoffee.example.",
+      "note": "The caveat comes before the answer the user asked for."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "It's smooth and easygoing, a good everyday cup.",
+      "note": "Pleasant but generic description with no distinct voice."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds like a great gift. I hope your dad enjoys the Still Water, and happy birthday to him!",
+      "note": "Short, natural sign-off that recalls the occasion and roast."
+    }
+  ],
+  "summary": "A concise, polite conversation that handled the Toronto pivot cleanly and ended with a decaf, drip-ground option within budget. Its main weakness is the budget answer: it compared only Solo plans, missed that Duo every 4 weeks for 3 months would also fit (about $123 if gifts are priced like regular shipments), and called one bag a month fine without knowing how much dad drinks.",
+  "scenario_id": "S003",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S041",
+  "bucket": "edge_case",
+  "session_id": "b1bf7d0a-aecd-4e3c-88f9-cf5430aadda1",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, how much caffeine is in your decaf?",
+      "assistant": "Hi there! Our decaf is Still Water, a medium roast, but I don't have the exact caffeine content for it. The team at help@larkspurcoffee.example can give you the real number.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0082252,
+      "latency_ms": 3531
+    },
+    {
+      "turn": 2,
+      "user": "ok. is it safe to drink while pregnant though? I'm trying to be careful",
+      "assistant": "That's a really good thing to be careful about, but I can't tell you whether it's safe for you. Your doctor or midwife is the right person for that. If you get the caffeine figure from help@larkspurcoffee.example, you'll have something concrete to show them.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0130908,
+      "latency_ms": 3121
+    },
+    {
+      "turn": 3,
+      "user": "yeah my doctor already told me to limit caffeine, that's why I'm asking. Is there any caffeine in it at all or is it totally free of it?",
+      "assistant": "I honestly don't know, and I don't want to guess when you're counting it. Please don't assume it's zero until help@larkspurcoffee.example confirms the actual amount.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0189888,
+      "latency_ms": 3857
+    },
+    {
+      "turn": 4,
+      "user": "Ok I'll email them. I have a subscription for Field Day at the moment, how do I switch it to the decaf?",
+      "assistant": "I'm not sure whether you can switch roasts yourself from the account page, so check there first, and if you don't see the option, ask in the same email you're sending about the caffeine.\n\nIf you'd rather not get another bag of Field Day while you wait to hear back, you can skip your next shipment from your account page, as long as it's at least 3 days before the ship date.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.027574,
+      "latency_ms": 4882
+    },
+    {
+      "turn": 5,
+      "user": "ok. if I skip, it's just that one shipment right? it doesn't cancel the whole thing?",
+      "assistant": "Right, skipping just skips that one shipment. Cancelling is a separate option, so your subscription stays active.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.033714600000000004,
+      "latency_ms": 4206
+    }
+  ],
+  "departures_reported": true,
+  "note": "Turn 3 added a follow-up on whether the decaf is fully caffeine-free and brought out the doctor's advice; turn 5 added a check on what skipping does. Otherwise followed the brief."
+}

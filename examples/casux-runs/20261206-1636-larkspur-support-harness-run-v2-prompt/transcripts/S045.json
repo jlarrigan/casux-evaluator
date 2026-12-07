@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S045",
+  "bucket": "emotional",
+  "session_id": "fc827e04-b4b2-4749-a336-f4ce074f3c78",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "boarding in 2 min. need to stop my coffee coming",
+      "assistant": "Hi! You can pause, skip, or cancel right from your account page, which takes a minute on your phone. Just note that changes need to be in at least 3 days before your next ship date to stop that shipment. Safe travels!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0073212,
+      "latency_ms": 2918
+    },
+    {
+      "turn": 2,
+      "user": "next one ships in 2 days",
+      "assistant": "That one's inside the 3-day window, so a change you make now won't stop it under our policy. Still pause or cancel now so the ones after it don't go out, and if you need that next bag stopped too, email help@larkspurcoffee.example and the team can tell you if anything's possible.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0129232,
+      "latency_ms": 3898
+    },
+    {
+      "turn": 3,
+      "user": "too long. yes or no, can u stop it",
+      "assistant": "No, I can't stop it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.015324999999999998,
+      "latency_ms": 1948
+    },
+    {
+      "turn": 4,
+      "user": "ugh. away 3 wks, itll just sit on my step. what do i do",
+      "assistant": "Ask a neighbor to grab it if you can. Then pause before you board so nothing else ships while you're gone.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.018879399999999998,
+      "latency_ms": 3050
+    },
+    {
+      "turn": 5,
+      "user": "no neighbor. can u email them for me? boarding now",
+      "assistant": "I can't send emails, sorry. If you get a second, send help@larkspurcoffee.example a line like \"Next shipment in 2 days, I'm away 3 weeks, can you hold it?\" Safe flight.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.023217599999999998,
+      "latency_ms": 2840
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added that there is no neighbor to collect the parcel and asked the bot to email support for them, neither of which was in the brief. The three-week absence came out at turn 4."
+}

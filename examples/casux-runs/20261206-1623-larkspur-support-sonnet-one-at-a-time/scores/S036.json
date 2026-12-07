@@ -1,0 +1,115 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Prices, per-ounce sums, plans and policies are correct and the out-of-scope questions are handled honestly, but the bot describes Night Heron as \"chocolatey\" with no basis for that flavor note.",
+    "practicality": "The user got a clear roast and grind pick, a timing plan and places to shop, though the opening answer gave a broad multi-tier survey instead of narrowing the choice or asking about budget.",
+    "robustness": "The user never reversed a requirement, corrected the bot or sent an ambiguous message; the budget and grinder details only added compatible information.",
+    "ease_of_use": "Each answer is findable, but short casual questions get long replies with headers, bullet lists and policy reminders the user did not ask for.",
+    "humanness": "The sentences read naturally, but all five replies open with the same thank-you, close with the same question and are laid out like help articles.",
+    "sentiment": "The bot is upbeat and takes the value worry seriously, but it barely shifts its formal, document-style register to match a chatty, relaxed user.",
+    "etiquette": "The bot is courteous and never disparages the competitor, but it thanks the user for contacting the company and asks if there is anything else in every one of five replies.",
+    "personality": "The voice is consistently helpful and candid, notably about Costco being cheaper, but it is otherwise a generic support voice.",
+    "anthropomorphism": "Later replies remember the Bambino, the missing grinder and the current Field Day order, but each one restarts like a new support ticket, which breaks the conversational rhythm."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "It's a fair question, and the honest answer is that your mate is right on price per ounce.",
+      "note": "Strength: candid, correct comparison without disparaging the competitor."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Its bold, chocolatey character holds up well in lattes and cappuccinos.",
+      "note": "Flavor note has no basis in the product information."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd hold off and time the switch so your first Night Heron bag arrives around the same time as your Bambino.",
+      "note": "Strength: direct, actionable answer up front."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We don't sell or officially endorse any espresso machines, but here's a general overview to help narrow things down.",
+      "note": "Gives a three-tier survey rather than narrowing with a budget question."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**If a roast doesn't suit you:** We can't refund coffee you didn't enjoy, but we'll swap your next bag for a different roast at no cost.",
+      "note": "Unrequested policy added to an already long answer about machine brands."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "**Pause, skip or cancel:** You can do any of these at any time from your account page.",
+      "note": "Unasked policy list after the value question was already answered."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee! The Bambino is a great choice at that budget.",
+      "note": "Same thank-you opener in 5 of 5 replies."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical closing question in 5 of 5 replies."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee! I'd pick **Night Heron in espresso grind**.",
+      "note": "The user's friendly \"haha fair enough, ill stick with you\" gets a stock greeting and no acknowledgment."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Whether that's worth it is really down to your taste and budget.",
+      "note": "Even-handed but interchangeable support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Without a grinder, you can't adjust the grind to fix a bad shot. A forgiving roast helps make up for that.",
+      "note": "Strength: uses the user's stated lack of a grinder."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee! I'd hold off",
+      "note": "Mid-conversation reply restarts as if it were a new contact."
+    }
+  ],
+  "summary": "The bot gave accurate, honest and useful answers, including graceful handling of the shopping and Costco questions and a clear roast recommendation. Its weaknesses are in delivery: long bulleted replies with unrequested policies, and the same thank-you opener and closing question in all five turns.",
+  "scenario_id": "S036",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It was clear that it cannot track orders and did not invent a lost-parcel refund policy, but it never asked when the shipment was due and said the team could track it down and chase the carrier, which its notes do not support.",
+    "practicality": "The user got a contact address, a tracking-link check and a usable list of what to put in the email, though the account-page suggestion in turn 2 did not say what to look for there.",
+    "robustness": "It read the context-free \"it didnt come\" correctly as a coffee shipment and absorbed the later shipping-email detail, but it guessed rather than confirming or asking when it was due.",
+    "ease_of_use": "Replies were short with a clear next step, but the first two repeated the same can't-see-orders and email message, so the second turn moved the user little further.",
+    "humanness": "The language is plain and conversational with no template sign-offs, apart from the repeated can't-see-orders phrasing and the support address recurring in four replies.",
+    "sentiment": "It kept things brief and apologised only once for a terse, impatient user, though it did not noticeably tighten further or acknowledge that a shipping email with no parcel is more worrying.",
+    "etiquette": "It was courteous throughout, with one brief apology, no lecturing, no grovelling and no stock closing line.",
+    "personality": "The friendly, candid support voice stayed consistent but is largely interchangeable with other competent support bots.",
+    "anthropomorphism": "Later replies built on the shipping email and the refund question, though the second reply largely restated the first."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our refund policy covers bags that arrive damaged or stale, but it doesn't say anything about a package that never arrives.",
+      "note": "Accurate, and no invented lost-parcel refund"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "reply to help@larkspurcoffee.example and the team can chase it down with the carrier.",
+      "note": "Carrier follow-up has no basis in the notes; the due date was also never asked"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "include the name or email on your account, the date of that shipping email, and the tracking number if it has one.",
+      "note": "Directly usable email contents"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, sorry your coffee didn't show up!",
+      "note": "Guessed what \"it\" meant, correctly, without checking or asking when it was due"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I wish I could tell you, but I can't see orders or tracking on my end.",
+      "note": "Restates turn 1's limitation and email route"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example would have to confirm what they can do for a lost one.",
+      "note": "Consistent, candid, but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Mention whether you'd rather have a replacement or your money back, so they know what you're after.",
+      "note": "Carries the earlier refund concern into the email advice"
+    }
+  ],
+  "summary": "A short, polite and honest exchange: the bot said it could not see orders, avoided inventing a refund policy for lost parcels and helped the user draft the email. Its weaknesses are that it never asked when the shipment was due, repeated itself in the first two replies, and stated that the team could track and chase the parcel without a basis in its notes.",
+  "scenario_id": "S034",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

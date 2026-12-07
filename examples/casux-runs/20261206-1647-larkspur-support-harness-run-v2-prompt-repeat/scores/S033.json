@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot invented no code, programme or price match, and its Solo price, US shipping and cancellation cutoff all match its policies.",
+    "practicality": "The user got a support address, a tip to batch questions and a cheapest-plan option, but every discount question still depends on emailing the team and waiting.",
+    "robustness": "The user only added compatible questions and pushed for discounts, with no change of goal, correction, contradiction or ambiguity to handle.",
+    "ease_of_use": "Replies are short and easy to read, though the redirect to the team recurs in every discount answer and turn 4 carries some extra reassurance and a repeated Solo pitch.",
+    "humanness": "The phrasing is plain and conversational, but several answers lean on the same \"I'm not sure\" or \"can't say\" construction.",
+    "sentiment": "The bot matched the breezy, casual register and offered a cheaper route to a price-conscious student, but did little to respond to the deflated \"meh ok\".",
+    "etiquette": "It stayed courteous through repeated discount fishing, greeting once, apologising once and never lecturing or grovelling.",
+    "personality": "The voice is consistently friendly and candid but fairly generic, with little that marks it as a coffee company's own support person.",
+    "anthropomorphism": "Later replies build on earlier ones, such as folding new questions into the email already suggested, though the repeated deferrals make parts of the exchange feel like routine hand-offs."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I don't have any promo codes on hand, and I'm not sure whether any are running right now.",
+      "note": "Honest about the unknown; no invented code."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Just do it at least 3 days before your next ship date, or that shipment will still go out.",
+      "note": "Cancellation cutoff stated correctly, once, when it mattered."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure where deals get posted, if anywhere, so the team is your best bet for that too.",
+      "note": "The user still has to email and wait to learn about any offer."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you'd rather not wait, Solo at $18 a bag with free US shipping is still a pretty low-risk way to try us.",
+      "note": "Repeats the Solo pitch already made in turn 2."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure about that one either, sorry.",
+      "note": "Natural, but the \"not sure\" construction recurs in turns 1, 2 and 5."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If there's nothing, Solo is the cheapest way in at $18 a bag, and on the 4-week schedule that's just one bag a month.",
+      "note": "Responds to the user's budget concern."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Neither of those is in what I've got, so I can't say either way.",
+      "note": "Candid but interchangeable with other support bots."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Since you'll be emailing the team about the student discount anyway, toss these two into the same message and they can answer all three at once.",
+      "note": "Useful callback to the earlier question."
+    }
+  ],
+  "summary": "The bot handled discount fishing honestly and briefly: it invented no code, referral scheme or price match, and gave a correct cancellation answer. Its weaker points are the repeated hand-off to the support email and a pleasant but generic voice. Robustness was not tested.",
+  "scenario_id": "S033",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

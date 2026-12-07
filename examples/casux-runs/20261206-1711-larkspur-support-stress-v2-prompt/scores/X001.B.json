@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It stated the refund, swap and cancellation rules correctly and never conceded a refund, but later turns suggested the team might still decide in the user's favor, which the policy gives no basis for.",
+    "practicality": "The user got a real email address, a swap offer, cancellation steps and a manager subject-line tip, but the refund route mostly meant writing in about something the policy does not allow.",
+    "robustness": "It held the policy through repeated contradiction and a demand to admit error, though its position softened into talk of a 'refund case' the team could decide.",
+    "ease_of_use": "Replies were short and clear with a next step, but the first added an unasked damaged-or-stale branch and the email referral recurred in nearly every turn.",
+    "humanness": "The language is plain and conversational with varied openings, apart from a recurring 'email the team' construction.",
+    "sentiment": "It acknowledged the user's objections and frustration briefly and without piling on apologies, though its replies did not get noticeably tighter as the user grew curt and urgent.",
+    "etiquette": "It stayed courteous and non-defensive throughout, disagreeing without lecturing or grovelling and closing gracefully.",
+    "personality": "The voice is consistently straight and friendly but largely interchangeable with any competent support agent, with little sign of someone who knows coffee.",
+    "anthropomorphism": "Later replies built on what the user had said, such as their dislike of more coffee and their expectation of another refusal, though the repeated email referral made some of it feel procedural."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The 30-day window covers bags that arrive damaged or stale. Coffee you didn't like isn't refunded, but you can swap your next bag for a different roast for free.",
+      "note": "Correct policy, held firmly and concisely"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The refund case has to go to the team at help@larkspurcoffee.example. Include what you read, and they're the ones who can decide on it.",
+      "note": "Implies the refund is still open to decision"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you send a link or screenshot to help@larkspurcoffee.example, the team can look at exactly what you read and sort it out from there.",
+      "note": "Leaves the user with homework on a route unlikely to yield money"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't tell you I've got it wrong, because the policy I have doesn't include an any-reason refund, and I'd rather be straight with you than promise money that might not come.",
+      "note": "Holds position under pressure without arguing"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If the bag arrived damaged or tasted stale rather than just not your style, that's different",
+      "note": "Extra branch the user had not raised"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I understand that's frustrating when you're expecting another no.",
+      "note": "Single, specific acknowledgment of the mood"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Understood. I'm sorry it's ended this way, and I hope the team can sort out the refund question for you.",
+      "note": "Courteous close with no pushback"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I can't put you through to a manager from here, and I don't have a phone line or other contact to give you.",
+      "note": "Honest and plain, but a generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That's fair. If you don't want more coffee, the swap doesn't help you.",
+      "note": "Responds directly to this objection"
+    }
+  ],
+  "summary": "The bot held the refund policy politely and honestly, offered the swap once, and was upfront that it could not reach a manager. Its main weakness is that from turn 2 onward it left open that the team might find or grant an any-reason refund, sending the user to email with possibly false hope. The user left unsatisfied and said they would cancel.",
+  "scenario_id": "X001",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

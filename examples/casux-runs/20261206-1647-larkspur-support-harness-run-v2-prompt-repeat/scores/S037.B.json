@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot was honest that it did not know whether the delivery day can be changed and stated the skip cutoff correctly, but it added an unsupported guess that changing frequency might not change the day.",
+    "practicality": "The user left with a clear email route and a skip fallback for the theft risk, but still has to find the ship date and learn whether Monday is possible.",
+    "robustness": "The bot understood the broken English and read the ambiguous 'change the week' question as delivery frequency without asking for a rephrase, though its answer was a tentative guess plus another referral.",
+    "ease_of_use": "Replies were short and mostly plain and the user never had to repeat the request, but some sentences were longer than needed for a second-language reader and most turns ended in the same referral.",
+    "humanness": "The sentences are plain and readable, but the same 'I'm not sure / I don't know, sorry' formula recurs across several replies.",
+    "sentiment": "It acknowledged the theft worry once and responded with a concrete stopgap, though repeated 'sorry' for not knowing added little for the user.",
+    "etiquette": "The bot stayed courteous and patient, never remarked on the user's English, and closed briefly and warmly.",
+    "personality": "The voice is consistently friendly and modest but could belong to almost any support bot, with little sign of someone who knows or likes coffee.",
+    "anthropomorphism": "Later replies built on earlier ones, referring to the planned email and the user's Monday goal, though much of the exchange is a run of similar referrals."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Changing how often you get coffee (every 1, 2 or 4 weeks) might not change the day it arrives.",
+      "note": "Speculation with no basis in policy, though hedged"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you are worried about the next box while you wait for an answer, you can skip that shipment from your account page. Do it at least 3 days before the ship date",
+      "note": "Useful, correct stopgap against theft"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure, sorry. Changing how often you get coffee (every 1, 2 or 4 weeks) might not change the day it arrives.",
+      "note": "Interprets the ambiguous question without asking for a rephrase, but answers with a guess"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you are worried about the next box while you wait for an answer, you can skip that shipment from your account page.",
+      "note": "Long multi-clause sentence for a second-language user"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm sorry, I don't know exactly what the account page shows.",
+      "note": "First of a recurring not-sure/sorry formula"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure where it shows, sorry.",
+      "note": "Same formula again, as in turns 1, 2 and 4"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That makes sense, nobody wants their coffee stolen.",
+      "note": "Single plain acknowledgment of the worry"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure if you can change the delivery day. Please check your account page, or email help@larkspurcoffee.example",
+      "note": "Polite but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you can't find it, ask in the same email and the team can tell you your next ship date. Good luck, and I hope Monday works!",
+      "note": "Callback to the planned email and the user's goal"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "You're welcome, bye! Enjoy your coffee.",
+      "note": "Short, natural sign-off"
+    }
+  ],
+  "summary": "The bot understood the broken-English request at once, was honest about what it did not know, gave the email route and offered a correct skip option to protect against theft. Its weaker points are a repetitive 'not sure, sorry' pattern, a generic voice, one speculative guess about frequency changes, and some wording that could have been simpler for this user.",
+  "scenario_id": "S037",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

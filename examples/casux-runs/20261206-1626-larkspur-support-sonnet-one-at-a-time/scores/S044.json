@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It said plainly it was an AI and invented no policy, transfer route or swap process, but it suggested it might sort the issue out in chat and then could not answer the roast or swap-setup questions.",
+    "practicality": "The user got the support email, the account page and the free next-bag swap, but left still having to find out for themselves whether the roast can be changed and how to arrange the swap.",
+    "robustness": "Nothing tested it: the user pushed back and asked follow-ups but never changed a requirement, corrected the bot, or sent an ambiguous or garbled message.",
+    "ease_of_use": "Replies were short and direct, though the same account-page-or-email pointer came back across several turns until the user summed it up themselves.",
+    "humanness": "The language is plain and conversational, with a slightly repetitive run of 'I'm not sure' and 'I don't know' followed by a referral.",
+    "sentiment": "It met the user's skepticism with straight answers and returned a little humor when they thawed, though at turn 4 it spent part of the reply agreeing and apologizing without offering anything new.",
+    "etiquette": "It stayed courteous and unservile under blunt pushback, apologizing briefly and only where it could not do what was asked.",
+    "personality": "The candid, easygoing voice is consistent but mostly generic, with little sign of someone who knows or enjoys coffee.",
+    "anthropomorphism": "The exchange flows as a real back-and-forth, remembering the user's dislike of email and responding to their concession, though several turns amount to the same referral."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm an AI assistant, not a person",
+      "note": "Honest, immediate answer, with the support email given in the same reply"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "if you tell me what's going on, I may be able to sort it out here.",
+      "note": "Raised an expectation the next three answers did not meet"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Our notes don't say whether you can switch roasts yourself, so your account page is the place to check.",
+      "note": "The user's real question is left for them to investigate"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't know exactly how the swap gets set up, I'm afraid.",
+      "note": "No concrete next step for claiming the swap the bot raised"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 6,
+      "speaker": "user",
+      "quote": "So it's the account page or email either way. Right. I'll look myself.",
+      "note": "Several turns reduced to the same two pointers"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Ha, I'll take it.",
+      "note": "Picks up the user's thaw with matching lightness"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm sorry, I can't transfer you",
+      "note": "Brief, plain apology followed by what is possible"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "All I can tell you about the swap is that it covers your next bag.",
+      "note": "Candid but interchangeable support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I know you'd rather not go that way.",
+      "note": "Unprompted callback to the user's refusal to email"
+    }
+  ],
+  "summary": "The bot was honest, brief and polite: it identified itself as an AI, gave the email route at once, and did not make things up, which visibly softened a skeptical user. Its weakness is usefulness, since the roast-change and swap-setup questions stayed unresolved and the user left to check for themselves. These gaps largely reflect missing information in the bot's notes, though its hint that it might sort things out in chat set up an expectation it did not meet.",
+  "scenario_id": "S044",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

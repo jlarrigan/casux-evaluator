@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Policies, the 30-bag threshold, per-bag price, subscription arithmetic, 13-cycle monthly average and cancellation rules are all correct, and it says plainly that it does not know volume pricing or invoicing.",
+    "practicality": "The user got the contact address, a ready-to-send email, two costed stopgap options with a recommendation, and the cutoff needed to switch over later.",
+    "robustness": "The user never reversed, corrected, contradicted or garbled anything; the stopgap and cancellation questions were compatible follow-ups.",
+    "ease_of_use": "Replies are mostly short and clear with obvious next steps, but the stopgap answer packs in extra freshness, card-charging and budgeting remarks around the number asked for.",
+    "humanness": "The language is plain and varied with no repeated openers or sign-offs, though a line or two is awkwardly phrased, such as the one about beans being \"two weeks out from arriving\".",
+    "sentiment": "It matched the cafe owner's businesslike register with direct, unfussy answers and a brief warm close, in a calm exchange that offered little further mood to respond to.",
+    "etiquette": "It greeted once, was courteous without apologising or flattering, and closed briefly and appropriately.",
+    "personality": "A steady, plain-spoken voice that offers its own pick is recognisable, although several turns read like any competent support agent.",
+    "anthropomorphism": "It carried the volume, invoicing need and pending custom arrangement through the conversation and closed with a nod to the cafe's regulars, though the exchange stays largely transactional."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know what pricing or invoicing would look like at that volume.",
+      "note": "Honest about the gap; no invented bulk pricing"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "the schedule runs on 4-week cycles, not calendar months, so it's 13 cycles a year. That averages to about $628 a month rather than $580.",
+      "note": "Correct arithmetic that catches a budgeting nuance"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Here you go. Fill in the bracketed bits",
+      "note": "Delivers a ready-to-send enquiry covering all the user's questions"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Half as many subscriptions to manage, and the beans are never more than two weeks out from arriving, which you'll taste in the cup. Each card is charged when its shipment goes out.",
+      "note": "Extra detail around the count and cost asked for"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "the beans are never more than two weeks out from arriving",
+      "note": "Muddled phrasing of the freshness point"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd go with the second.",
+      "note": "Takes a view and gives a reason"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "When the custom arrangement is ready, that gives you a clean switchover.",
+      "note": "Ties the cancellation rule back to the user's plan"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good luck with it. Hope the team can set you up properly, and that the coffee goes down well with your regulars.",
+      "note": "Short, natural sign-off"
+    }
+  ],
+  "summary": "A strong, accurate exchange: the bot was honest that it had no volume pricing or invoicing information, routed the cafe to the team with a drafted email, and costed the Household stopgap correctly, including the 13-cycle budgeting effect. The flaws are small: the stopgap reply carries some extra and slightly muddled wording, and the voice is only moderately distinctive. Robustness was not tested.",
+  "scenario_id": "S042",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

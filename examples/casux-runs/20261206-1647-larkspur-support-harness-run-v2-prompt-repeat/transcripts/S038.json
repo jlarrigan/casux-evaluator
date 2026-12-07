@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S038",
+  "bucket": "edge_case",
+  "session_id": "742cb969-93ab-4c3e-9bdb-f6254fae238f",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi i need to cancel the gift subscription i sent my sister and get a refund for it and also can you change the adress on my own subscripton too thanks",
+      "assistant": "Hi there! The gift refund depends on timing: gift subscriptions can't be refunded once the first bag has shipped, so if your sister hasn't received anything yet you may be in luck. I can't see orders, so email help@larkspurcoffee.example and the team can confirm where it stands and handle the cancellation.\n\nFor the address change, I'm not sure whether you can do that yourself, so check your account page first, and if it's not there, mention it in the same email.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0104052,
+      "latency_ms": 4556
+    },
+    {
+      "turn": 2,
+      "user": "ugh she already got the first bag so does that mean i get nothing back?? cant you cancel the rest of it at least",
+      "assistant": "Unfortunately, our policy is that gift subscriptions can't be refunded once the first bag ships, so a refund isn't on the table. I'm not sure whether the remaining months can be stopped early, and I can't make changes to orders myself, so email help@larkspurcoffee.example and ask about cancelling the rest. They can tell you what's possible.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0170328,
+      "latency_ms": 4008
+    },
+    {
+      "turn": 3,
+      "user": "thats kind of annoying its not like shes had the other bags yet.. fine ill email them, what do i even put in it",
+      "assistant": "I get it, paying for bags that haven't shipped yet stings. Something like this should cover both things:\n\n> Hi, I'd like to cancel the gift subscription I sent to [sister's name] so no more bags go out, and I'd like to know whether any refund is possible for the months she hasn't received. Separately, please update the shipping address on my own subscription to [new address].\n>\n> Name: [your name]\n> Account email: [the one you signed up with]\n\nSend it from the email on your account if you can, which should make it easier for them to find you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0244222,
+      "latency_ms": 3942
+    },
+    {
+      "turn": 4,
+      "user": "ok and how long does the address change take bc i moved last week and dont want my next bag going to the old place",
+      "assistant": "I'm not sure how long it takes, so I can't promise it'll be in before your next ship date. If that date is coming up soon, one safe option is to skip that shipment from your account page; skips need to be made at least 3 days before the ship date to count. That way nothing goes to the old place while the address gets sorted.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0316854,
+      "latency_ms": 3690
+    },
+    {
+      "turn": 5,
+      "user": "wait if i can skip on the account page cant i just change the adress there too?? seems dumb to skip a bag just bc i moved",
+      "assistant": "You might well be able to. I just don't know for sure whether the address is editable there, so take a look first. If you can change it yourself, you probably won't need to skip anything. The skip is only a backup in case it's not there and your ship date is close.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0364226,
+      "latency_ms": 3007
+    },
+    {
+      "turn": 6,
+      "user": "ok ill go look and email them about my sisters one, bye",
+      "assistant": "Sounds good, hope the move's going well. Bye!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0384172,
+      "latency_ms": 2093
+    }
+  ],
+  "departures_reported": true,
+  "note": "The turn 4 callback became the how-long question (both requests had been addressed), and the move last week was mentioned there. Turns 3 and 5 were unscripted follow-ups (what to put in the email, whether the address can be changed on the account page)."
+}

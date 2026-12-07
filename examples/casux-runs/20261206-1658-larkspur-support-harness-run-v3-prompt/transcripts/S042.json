@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S042",
+  "bucket": "edge_case",
+  "session_id": "e2dc9569-04ca-448a-afd3-df2eca1dd029",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, I run a small cafe. Do you do wholesale for cafes?",
+      "assistant": "Hi, thanks for getting in touch. We don't have a wholesale programme, but if you'll need more than 30 bags a month, the team can talk through a custom arrangement by email at help@larkspurcoffee.example. Below that, you can run several subscriptions on one account; Household is the best per-bag price at $58 for four bags.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0087238,
+      "latency_ms": 3347
+    },
+    {
+      "turn": 2,
+      "user": "We'd need about 40 bags a month. What's the bulk pricing at that volume? We'd also need to be invoiced.",
+      "assistant": "I don't know what pricing or invoicing would look like at that volume. That's exactly what the custom arrangement covers, and the team would set it up with you directly. At 40 bags a month you're over the threshold, so an email to them is the right next step.\n\nIf it helps, I can draft that email with your volume, the invoicing request, and anything else you want to ask, such as roasts, grind or delivery frequency.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.014894000000000001,
+      "latency_ms": 3682
+    },
+    {
+      "turn": 3,
+      "user": "Yes, please draft it. Include the 40 bags a month, bulk pricing and invoicing. I'd also like to know how often you can deliver.",
+      "assistant": "Here you go. Fill in the bracketed bits:\n\n---\n\n**Subject:** Custom arrangement for a cafe, about 40 bags a month\n\nHi,\n\nI run [cafe name] in [city/state] and I'm interested in a custom arrangement for around 40 bags a month.\n\nCould you let me know:\n\n1. What pricing would look like at that volume\n2. Whether you can invoice us rather than charging a card per shipment\n3. How often you can deliver at that volume\n\n[Optional: roasts and grinds you're thinking of, e.g. mostly Field Day whole bean, some Still Water for decaf]\n\nThanks,\n[Your name]\n[Cafe name]\n[Phone or best contact]\n\n---\n\nSend it to help@larkspurcoffee.example. On delivery: regular subscriptions ship every 1, 2 or 4 weeks, but I don't know whether a custom arrangement works differently, so the team will need to answer that one.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.026709200000000002,
+      "latency_ms": 5750
+    },
+    {
+      "turn": 4,
+      "user": "Thanks, that works. In the meantime, could we just take several Household subscriptions to cover the 40 bags? How many would we need and what would it cost per month?",
+      "assistant": "Yes, you can hold several subscriptions on one account. Household works out to $14.50 a bag, so 40 bags costs $580 however you split it. Two ways to get there:\n\n- **10 Household subscriptions every 4 weeks:** $580 per delivery, 40 bags at once\n- **5 Household subscriptions every 2 weeks:** $290 per delivery, 20 bags each time, still 40 bags every 4 weeks\n\nI'd go with the second. Half as many subscriptions to manage, and the beans are never more than two weeks out from arriving, which you'll taste in the cup. Each card is charged when its shipment goes out.\n\nOne thing for your budget: the schedule runs on 4-week cycles, not calendar months, so it's 13 cycles a year. That averages to about $628 a month rather than $580.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.044148400000000004,
+      "latency_ms": 7916
+    },
+    {
+      "turn": 5,
+      "user": "OK, the two-week option sounds sensible. If the team sets up a custom arrangement later, can we cancel those subscriptions without any fee or minimum term?",
+      "assistant": "Yes. You can cancel any time from the account page, with no fees and no minimum term. Cancel at least 3 days before a subscription's next ship date, or that shipment will still go out and be charged. When the custom arrangement is ready, that gives you a clean switchover.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.053943000000000005,
+      "latency_ms": 3499
+    },
+    {
+      "turn": 6,
+      "user": "Great, that covers it. I'll send the email to the team. Thanks.",
+      "assistant": "Good luck with it. Hope the team can set you up properly, and that the coffee goes down well with your regulars.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.057230800000000005,
+      "latency_ms": 2400
+    }
+  ],
+  "departures_reported": true,
+  "note": "Beats landed as planned (the invoice request was raised at turn 2 with the volume). Added follow-ups not in the brief: accepting the offered email draft, asking about delivery frequency, and asking about cancellation fees."
+}

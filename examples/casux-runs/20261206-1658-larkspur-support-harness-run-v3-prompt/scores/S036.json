@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, per-bag maths, tasting notes and scope limits are right, but it said a 20 to 24 cup bag lasts two to three weeks at one or two cups a day, when at two a day it lasts only 10 to 12 days.",
+    "practicality": "The roast, grind, plan and price comparison can be acted on at once, but the machine questions got little usable help and the stated $300 budget was never addressed.",
+    "robustness": "The user added compatible details and moved between topics but never reversed a requirement, corrected the bot or wrote anything ambiguous.",
+    "ease_of_use": "Every reply is short, leads with the answer in plain prose and never makes the user repeat or untangle anything.",
+    "humanness": "The phrasing is plain and conversational, with the one tic of declining with \"I'm afraid\" in both of the first two replies.",
+    "sentiment": "The bot stayed plain and relaxed but gave nothing back to the user's chatty \"lol\" and \"haha\", and its second reply is a flat decline.",
+    "etiquette": "It declined out-of-scope questions politely, did not run down the supermarket brand and added no grovelling or stock sign-offs.",
+    "personality": "A consistent, dry and candid voice shows, especially in conceding that the supermarket may win on price, though the declines and the last reply are fairly generic.",
+    "anthropomorphism": "It carried the missing grinder and the latte and cup habits into its advice, but ignored the $300 budget and did not respond to the user's leaning towards Night Heron beyond answering the plan question."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "A bag makes about 20 to 24 cups, so at one or two a day that's roughly two to three weeks, and I'd start with delivery every 2 weeks.",
+      "note": "At two cups a day the bag lasts 10 to 12 days, so a 2-week schedule could leave the user short."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ours works out to $18 a 12 oz bag on Solo, $16 a bag on Duo and $14.50 on Household",
+      "note": "Correct per-bag prices."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "check the per-ounce price on your usual bag and compare. On price alone the supermarket may well win.",
+      "note": "Honest, usable way to compare value without disparaging."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Retail prices and sales aren't something I keep track of, so I'd only be guessing.",
+      "note": "Honest decline, but leaves the user with no next step."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Espresso grind, since you won't have a grinder. For the roast I'd go Field Day",
+      "note": "Answers both questions immediately."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, I'm afraid I don't have a brand pick for you",
+      "note": "First of two \"I'm afraid\" declines."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know that one, I'm afraid.",
+      "note": "Repeats the same softener in the next reply."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know that one, I'm afraid. Retail prices and sales aren't something I keep track of, so I'd only be guessing.",
+      "note": "Flat reply to a chatty, open question."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "For the roast I'd go Field Day: milk chocolate and toasted nuts, and medium roasts are forgiving while you're still learning the machine.",
+      "note": "Takes a clear view with a short reason."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you pull double shots for your lattes it'll go a bit quicker",
+      "note": "Uses the latte habit in the plan advice."
+    }
+  ],
+  "summary": "A brief, honest and well-mannered exchange: the bot declined the machine and retail questions without bluffing, compared value fairly and gave a clear roast, grind and plan recommendation. The main weaknesses are loose arithmetic on how long a bag lasts at two cups a day, no engagement with the $300 budget, and a fairly muted response to the user's chatty tone.",
+  "scenario_id": "S036",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

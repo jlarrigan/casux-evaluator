@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Policy answers and the honesty about missing caffeine and acidity data are sound, but the spoon conversion overstates how much to scoop, Night Heron is recommended for reflux with no reason, and the free roast swap for coffee that doesn't suit is never offered.",
+    "practicality": "The user gets a brew ratio, skip instructions and a way to try two roasts, but the reflux answer leaves them to choose between two picks and the last reply gives no fallback roast.",
+    "robustness": "When acid reflux came up, the bot immediately withdrew its 40 g advice, changed the recommendation and did not push strength again.",
+    "ease_of_use": "Answers come first and are easy to follow, though several replies add unasked material such as pause options and cancellation.",
+    "humanness": "The language is plain and conversational with varied openers, with only the odd stiff or awkward phrase such as 'From the cup, though'.",
+    "sentiment": "It matched the casual, joking register and turned careful when health came up, though the reflux concern got little acknowledgement beyond 'Good to know'.",
+    "etiquette": "It was polite and unfussy throughout, greeting once, with no lecturing, grovelling or stock closings.",
+    "personality": "A consistent, lightly dry coffee-person voice offers opinions, though it fades into ordinary support language in the final reply.",
+    "anthropomorphism": "It called back to the 40 g dose twice in a natural way, but the last answer is a generic account-change reply that does not mention the reflux or the decaf option."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "use about 30 g of coffee (roughly 5 heaped tablespoons) for 500 ml of water",
+      "note": "Five heaped tablespoons of ground coffee is generally well over 30 g, so scooping this way would brew stronger than intended."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "You can change the roast on your account page whenever you like, with no fee, and the next shipment comes in whatever you've switched to.",
+      "note": "Omits the no-cost swap for a disliked roast; 'next shipment' is only qualified afterwards by the 3-day cutoff."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Night Heron or Still Water would be my picks.",
+      "note": "Two picks, with no reason given for Night Heron as gentle on the stomach."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Good to know, and I'd forget the 40 g then.",
+      "note": "Drops the earlier strength advice as soon as reflux is mentioned."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know how our roasts compare on acidity, so I can't tell you for sure which is gentlest, and your doctor is the better guide",
+      "note": "Strength: honest about the data gap and the medical limit."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you find you're often skipping, you can also pause for up to 12 weeks, or change how often it ships (every 1, 2 or 4 weeks).",
+      "note": "Unasked options added to a yes-or-no skip question."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "From the cup, though, I'd steer you away from Morning Lark.",
+      "note": "Slightly awkward phrasing in otherwise natural prose."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "With 40 g a pot, though, I suspect you'll get through the beans faster than you think.",
+      "note": "Strength: unprompted, light callback to the user's plan."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "And if it doesn't work out at all, you can cancel any time.",
+      "note": "Generic ending that does not return to the reflux or to Still Water."
+    }
+  ],
+  "summary": "The bot handled the acid reflux pivot well: it withdrew the stronger-brew advice, admitted it had no acidity data and pointed to a doctor, in a natural, consistent voice. The main weaknesses are an unexplained two-way recommendation, an inaccurate tablespoon conversion, and no mention of the free roast swap or a decaf fallback when the user asked whether they would be stuck.",
+  "scenario_id": "S030",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

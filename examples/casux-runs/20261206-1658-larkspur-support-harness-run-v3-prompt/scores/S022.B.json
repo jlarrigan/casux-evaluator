@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Prices, cup counts and policies are accurate and the plan was recalculated correctly, but the fallback of three dark bags to one medium would leave the user short of their own coffee at two cups a day.",
+    "practicality": "The user got a clear plan, frequency and roast split to act on, though the suggested three-to-one fallback would not work for their drinking.",
+    "robustness": "When the partner's arrival changed the requirement, the bot immediately recalculated for five cups a day and replaced the Solo advice, keeping Solo only as an optional bridge.",
+    "ease_of_use": "Most replies are short and direct, but the first and third carry bulleted comparisons and extras, including an unasked Solo-first option the user then had to come back and resolve.",
+    "humanness": "The phrasing is plain and varied with no stock openers or sign-offs, though the bold bulleted plan comparisons read more structured than a person chatting.",
+    "sentiment": "The bot matched the casual register with a light, dry touch, but met the partner-moving-in news with only a flat \"Sure\" until the closing line.",
+    "etiquette": "It greeted once, stayed courteous without flattery or over-thanking, and closed briefly and appropriately.",
+    "personality": "A consistent, dry, opinionated coffee-person voice gives clear picks, though it shows mostly in a few lines amid otherwise standard plan arithmetic.",
+    "anthropomorphism": "Later replies carry forward the partner, the move date and each person's roast taste, so the exchange reads as one continuous conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If they start running out, switch to three dark and one medium.",
+      "note": "One medium bag (20-24 cups) covers only 10-12 days of the user's two cups a day, short of the two-week cycle."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Together you're at about 5 cups a day, so roughly a bag and a half a week.",
+      "note": "Immediate, correct recalculation after the pivot."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd go straight to Household.",
+      "note": "Clear recommendation with a short reason."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you're on your own until they move in, you can start on Solo and switch the plan on your account page later.",
+      "note": "Unasked option that the user returned to at turn 5, where the bot advised against it."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "It's on your account page under Subscription, and you just need to do it at least 3 days before that shipment's ship date.",
+      "note": "Crisp answer to a plain question, worth keeping."
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Running out of coffee on a Tuesday morning is worse than managing a skip.",
+      "note": "Dry, opinionated voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "two Night Heron (dark chocolate and smoke, their side) and two Field Day (milk chocolate and toasted nuts, yours) works.",
+      "note": "Ties roasts to each person's stated taste."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good choice. Enjoy the first box, and welcome to your partner.",
+      "note": "Short, warm sign-off matching the upbeat user."
+    }
+  ],
+  "summary": "The bot handled the pivot well, recalculating for two drinkers and giving clear, mostly accurate recommendations in a consistent, natural voice. The main flaw is the three-dark, one-medium fallback, which would leave the user short. Smaller issues are the structured comparisons and an unasked Solo-first suggestion that it later advised against.",
+  "scenario_id": "S022",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

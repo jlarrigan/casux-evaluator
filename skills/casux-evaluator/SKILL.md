@@ -223,13 +223,15 @@ Offer these when the user will rely on the comparison: a release decision, a res
 casux.py pool --runs <first run folder> <second run folder> --judged-by "<who will judge>"
 ```
 
-It creates a pool folder holding both runs' conversations under anonymous ids, in mixed order, batched so that one judge scores both versions of each scenario. Judge it exactly like a run: one new judge subagent per batch, with the pool folder as the run folder, and one extra line in each launch prompt:
+It creates a pool folder holding both runs' conversations under anonymous ids, in mixed order. Score it with the harness, which gives every conversation its own judging session, so no judge sees two versions of the same scenario side by side:
 
-```
-Some scenarios appear more than once in your batch, with different conversations. Score each conversation on its own against the rubric's anchors, not against the other. Do not open key.json or any other folder.
+```bash
+casux.py judge --run <pool folder> --parallel 6 [--model ...]
 ```
 
-Do not tell the judges that there are two versions or which is which. If you can run them on a different model from the original judges, do: agreement between two models says more than agreement within one. Then `casux.py aggregate --run <pool folder>` writes the comparison and adds a "Re-judged blind" section to the later run's report, with each dimension's change as first measured beside its change under blind judging. Where the two disagree on a dimension, say so, and trust the blind figure.
+Do not tell anyone judging the pool that there are two versions or which is which. Then `casux.py aggregate --run <pool folder>` writes the comparison and adds a "Re-judged blind" section to the later run's report, with each dimension's change as first measured beside its change under blind judging. Where the two disagree on a dimension, say so, and trust the blind figure. If you can use a different model from the original judges, do: agreement between two models says more than agreement within one.
+
+Why one conversation per session: in the example, Sonnet judges who saw both versions of each scenario in one batch measured the prompt change at +1.20, against +0.71 when the same model scored the same conversations one at a time. Seeing the two side by side exaggerates the contrast, mostly by marking the weaker version down. If you have to judge a pool with subagents, give each one conversation at a time and say so in `method_notes`.
 
 **Repeat a run with nothing changed.** To learn how far scores move on their own, run the same prompt again on the same scenarios:
 

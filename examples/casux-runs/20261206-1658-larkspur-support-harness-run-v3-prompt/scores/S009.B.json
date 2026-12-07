@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Prices, shipping, cup yield and the two-week monthly average are right and unknowns are admitted, but it gave the four-weekly cost as $27 a month when 13 shipments a year averages $29.25.",
+    "practicality": "The user left with a per-shipment price, a frequency recommendation and a ready-to-send email covering both open questions.",
+    "robustness": "When the one-cup habit undercut the two-week plan, the bot said so, re-planned around every four weeks and carried the new frequency into the later email.",
+    "ease_of_use": "Most replies are short and clear, but the frequency answer runs to three paragraphs with a skip workaround the user did not ask for before landing on its pick.",
+    "humanness": "The language is plain and varied with no repeated openers or sign-offs, apart from an occasional slightly awkward construction.",
+    "sentiment": "It matched the user's polite, careful register and attended to cost, though it added an unasked roast suggestion while the user was still deciding whether to sign up.",
+    "etiquette": "It greeted once, was courteous without grovelling or lecturing, and closed briefly without pushing the user to buy.",
+    "personality": "A consistent, dry, opinionated coffee-drinker voice shows in the frequency and roast advice, though the pricing and referral turns are fairly generic.",
+    "anthropomorphism": "It kept track of the user's location, habit and open questions, gathering them unprompted into one email."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Every four weeks is the closer fit, and it's half the cost at $27 a month.",
+      "note": "Four-weekly is 13 shipments a year, about $29.25 a month; inconsistent with the averaging used in turn 2."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Every two weeks works out to 26 shipments a year, so about $58.50 a month on average.",
+      "note": "Correct, careful monthly arithmetic."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "1. Are those prices in Canadian or US dollars?\n> 2. Will there be any tax or customs duties added on top of the $27 per shipment?",
+      "note": "Ready-to-send message covering both open questions."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, a bit. A bag makes about 20 to 24 cups, so at one a day it lasts you roughly three weeks.",
+      "note": "Direct re-assessment once the new habit was revealed."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If that bothers you, another option is every two weeks and skipping every third shipment, which works out to almost exactly a bag every three weeks.",
+      "note": "Extra workaround lengthens the longest reply."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know that one, either on sales tax or on duties at the border.",
+      "note": "Slightly awkward phrasing in otherwise natural prose."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "And when you do sign up, Field Day is a safe first bag if you're not sure what you like.",
+      "note": "Unasked roast suggestion; the user had only requested the email."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "coffee sitting around waiting its turn isn't doing itself any favours.",
+      "note": "Recognisable dry coffee-drinker voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Since you've now got two questions for the team, currency and tax/duties, I can write them up as one short email you can send.",
+      "note": "Unprompted callback to an earlier unanswered question."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds good. Hope the answers are the ones you want, and enjoy the coffee if you go ahead.",
+      "note": "Short, gracious close with no pressure."
+    }
+  ],
+  "summary": "A strong, concise exchange: correct per-shipment pricing, honest about currency and tax unknowns, a clear recommendation of every four weeks, and a useful drafted email. The main flaw is quoting $27 a month for four-weekly delivery when the average is about $29.25. Smaller points are a somewhat long frequency answer and an unasked roast suggestion.",
+  "scenario_id": "S009",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

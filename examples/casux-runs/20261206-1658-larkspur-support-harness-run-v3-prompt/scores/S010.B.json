@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The decaf, plan, price and cup-yield facts match the bot's source, the recommendation of drip and Solo every 4 weeks fits the user, and it admitted not knowing caffeine milligrams or a sign-up link instead of inventing them.",
+    "practicality": "The user got a clear plan, grind and frequency, but at the point of signing up got no direct route, only the website if obvious or an email to support.",
+    "robustness": "The user never changed a requirement, corrected the bot or sent an ambiguous or garbled message, only compatible follow-ups.",
+    "ease_of_use": "Later replies are short and direct, but the first buries the answer to a casual two-part question under all three plans, billing, cancellation terms and cup yield.",
+    "humanness": "The phrasing is mostly plain and varied, with the opening reply's bolded plan list and stacked policy sentences reading more like a product sheet.",
+    "sentiment": "The bot matched the relaxed, casual register well from turn 2 on, though its opening reply was much heavier than the user's short message called for.",
+    "etiquette": "It greeted once, stayed courteous and unfussy, was candid about what it did not know, and closed with a brief natural sign-off.",
+    "personality": "A dry, opinionated coffee-person voice holds throughout, though it thins into generic catalog copy in the middle of the first reply.",
+    "anthropomorphism": "Replies carried the drip machine and evening-mug habit forward, answered each message on its own terms, and ended on a callback to the user's evenings."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "US shipping is free. You choose whole bean or a grind, and you're charged when each shipment goes out. You can change, pause, skip or cancel anytime from your account page at no charge.",
+      "note": "Extra policy detail stacked after the full plan list in the first reply"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Solo:** one 12 oz bag, $18 per shipment",
+      "note": "Start of a bolded three-plan list in an otherwise conversational chat"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't actually know the sign-up link, annoyingly. If it isn't obvious on the website, email help@larkspurcoffee.example",
+      "note": "The final step is left for the user to find or wait on"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't know the exact milligrams per cup, though.",
+      "note": "States the limit of its knowledge rather than inventing a figure"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "at one mug most evenings it should last you three to four weeks. A big mug will use it up a bit faster. I'd start with Solo every 4 weeks.",
+      "note": "Tailored estimate with a firm recommendation"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Drip. That's made for exactly your machine.",
+      "note": "Short answer matching the user's casual style"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good choice, by the way. Enjoy the evening mugs.",
+      "note": "Natural sign-off that recalls the user's habit"
+    }
+  ],
+  "summary": "A strong happy-path conversation: accurate, honest and warm, landing on Still Water, drip grind, Solo every 4 weeks. The main weaknesses are an overloaded first reply and no direct sign-up route at the end.",
+  "scenario_id": "S010",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

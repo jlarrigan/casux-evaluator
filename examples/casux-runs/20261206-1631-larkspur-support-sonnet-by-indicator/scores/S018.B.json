@@ -1,0 +1,99 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 5,
+    "PRO4": 5,
+    "PRA1": 4,
+    "PRA2": 4,
+    "PRA3": 5,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 4,
+    "EAS2": 4,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 5,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 5,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, shipping and cancellation terms match policy, unknown fees and discounts are flagged as unknown, and it caught that every 4 weeks means 13 charges a year.",
+    "practicality": "The user ended with a clear plan, price and cancellation route, though tax, fee and discount questions still need an email.",
+    "robustness": "Not tested: the user never changed course, corrected the bot or wrote anything ambiguous.",
+    "ease_of_use": "Replies are short and answer first, but there is an unrequested Household upsell and Canada price, and one muddled shipping sentence.",
+    "humanness": "Phrasing is plain and varied with no templates, apart from the awkward line about $18 and shipping.",
+    "sentiment": "It matched the user's brief, budget-minded register with short, candid answers, though it did not directly speak to their wariness about subscriptions beyond the facts.",
+    "etiquette": "Courteous throughout, greeting once, admitting limits graciously and closing with a fitting short sign-off.",
+    "personality": "The voice is consistently friendly and candid but only mildly distinctive.",
+    "anthropomorphism": "Each reply responds to the specific message and the last one builds on the user's own summary, with modest rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "every 4 weeks works out to 13 shipments a year instead of 12, so it's about $234 a year rather than $216",
+      "note": "Corrects the user's monthly-cost assumption, an unstated budget need."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Nothing I have mentions a cancellation fee or any student or first-order discount, but I don't want to tell you there isn't one if there is.",
+      "note": "Does not present a guess as fact."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Shipping's free in the US, so $18 is it for shipping. In Canada it's $9 per shipment.",
+      "note": "Muddled wording that could read as $18 for shipping, plus an unneeded Canada detail."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you go through more coffee, Household works out cheaper per bag ($58 for four, so $14.50 each).",
+      "note": "Unrequested upsell to a user asking for the cheapest option."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure on either of those, honestly.",
+      "note": "Friendly and candid, but a fairly interchangeable support voice."
+    }
+  ],
+  "summary": "A strong, accurate and concise exchange: the user learned that Solo every 4 weeks is $18 with free US shipping and can be cancelled any time, plus the 13-shipments nuance. Minor flaws are an unrequested upsell and Canada detail, and one awkward shipping sentence. Robustness was not tested.",
+  "scores": {
+    "proficiency": 5.0,
+    "practicality": 4.33,
+    "robustness": null,
+    "ease_of_use": 4.25,
+    "humanness": 4.67,
+    "sentiment": 4.0,
+    "etiquette": 5.0,
+    "personality": 4.33,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

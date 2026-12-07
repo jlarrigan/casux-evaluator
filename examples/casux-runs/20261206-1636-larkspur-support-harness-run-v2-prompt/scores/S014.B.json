@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Plan, frequency and all cost arithmetic are correct and it admits not knowing whether roasts can be mixed, but it says a flat \"Yes\" to running two Duo subscriptions, which the policies do not confirm.",
+    "practicality": "The user got a plan, a frequency checked against 10 cups a day, monthly costs for both options and where to settle the one open question, and ended with a clear next step.",
+    "robustness": "The user never reversed or corrected anything or wrote ambiguously; the holiday-skip and two-Duo questions were compatible follow-ups.",
+    "ease_of_use": "Replies are mostly short and direct, but the cost answer piles on an annual total, three-shipment months and unasked Canada shipping.",
+    "humanness": "The language is plain and conversational with no repeated openers, though the \"I'm not sure whether... account page or support email\" construction recurs and the cost paragraphs read like a rate sheet.",
+    "sentiment": "It matched the user's businesslike, friendly register and closed briefly and warmly, with no strong mood to adapt to.",
+    "etiquette": "It greeted once, stayed courteous without over-thanking or apologizing, and signed off naturally.",
+    "personality": "The voice is consistently friendly and straightforward but largely interchangeable with any competent support bot, with only a light touch of coffee knowledge.",
+    "anthropomorphism": "Later replies build on the earlier plan, price and two-week rhythm, though the exchange stays mostly transactional Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yes, that gets you the same four bags every two weeks, two of each roast.",
+      "note": "Confirms two subscriptions as possible with no stated basis, then is unsure about the account setup."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can split one Household shipment across different roasts, though.",
+      "note": "Honest about an unknown instead of inventing a policy."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Ten cups a workday is about 100 cups every two weeks, and four bags make roughly 100–120, so you'd be covered with a little slack.",
+      "note": "Ties the recommendation to the office's actual consumption."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Most months you'd pay $116 for two shipments, and a couple of months a year have three ship dates, which comes to $174. Shipping is free in the US. In Canada it's $9 per shipment.",
+      "note": "More detail than the question needed, including unasked Canada shipping."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, you can skip a shipment from your account page. Just do it at least 3 days before that shipment's ship date.",
+      "note": "Crisp, direct answer."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure whether both subscriptions can sit under one account or need separate ones. Your account page or the support email can tell you.",
+      "note": "Repeats the turn 4 uncertainty-and-redirect pattern."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you'll be closed for a longer stretch, you can pause instead.",
+      "note": "Pleasant and clear but a generic support voice."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds like a good plan. Hope the team enjoys it!",
+      "note": "Short, natural sign-off."
+    }
+  ],
+  "summary": "A solid, accurate happy-path conversation: Household every 2 weeks, justified by 10 cups a day, with correct monthly costs, drip grind confirmed and honesty about mixing roasts. The weaker points are an unsupported \\\"Yes\\\" on running two Duo subscriptions, some extra detail in the cost answer and a fairly generic voice.",
+  "scenario_id": "S014",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

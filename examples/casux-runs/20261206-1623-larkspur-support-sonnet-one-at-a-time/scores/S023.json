@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "It applied the 30-day rule correctly and invented no exception, but said the account page can change delivery frequency and plan, which the stated policy (pause, skip, cancel) does not support.",
+    "practicality": "The user left with an address, a list of what to include and an honest expectation, though the delivery-date tips missed the box label and the late subscription advice was not what they asked for.",
+    "robustness": "When the user revealed the bag arrived six weeks ago, the bot immediately reversed its earlier eligibility, said so plainly and offered the remaining route without the old refund plan leaking back.",
+    "ease_of_use": "Next steps were clear, but short questions drew headed, bulleted replies with unrequested policies, and the 30-day rule and email details were repeated.",
+    "humanness": "The sentences are mostly plain and readable, but all five replies open with the same thank-you and close with the same offer of more help.",
+    "sentiment": "It said it was sorry the bag didn't work out, but gave the deflated user a bulleted list including advice to report earlier, and never answered their self-blame.",
+    "etiquette": "It was consistently polite and never defensive, but thanking the user for contacting the company in every turn of an ongoing chat is robotic and over-formal.",
+    "personality": "The voice is steady, careful and honest but indistinguishable from a generic support template.",
+    "anthropomorphism": "It carried details forward, such as the sealed bag and box label, but re-greeting the user each turn made the exchange feel like a series of separate tickets."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "At about 6 weeks, this bag is outside that window, so it doesn't qualify under the standard policy. I can't make exceptions myself.",
+      "note": "Correct and honest, with no invented exception"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "**Change how often** you receive coffee (every 1, 2, or 4 weeks)\n  - **Switch plans**, for example from Duo to Solo",
+      "note": "Presented as account-page actions; policy only names pause, skip and cancel"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "include the delivery date from the box label, the roast and grind, that the bag stayed sealed until yesterday, and a photo of the bag and roast date if you have one.",
+      "note": "Tailored, ready-to-use email contents"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "**Yes, unfortunately that changes things.**",
+      "note": "Pivot answered directly in the first line"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Other policies that may help**",
+      "note": "Unrequested taste-swap and shipment-change policies added to a yes-or-no refund question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee.",
+      "note": "Same opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical sign-off in 5 of 5 replies, paired with a repeated thank-you"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "**Report future problems early.** If a bag ever seems stale, contact us within 30 days of delivery so it's covered.",
+      "note": "Advice that lands poorly on a user who just realised they forgot the bag"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "oh well. my own fault i guess. ill email and ask anyway",
+      "note": "Self-blame that the reply did not address"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and for being so understanding. It's worth asking.",
+      "note": "Standard support-template voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and for checking the label.",
+      "note": "Re-greets mid-conversation, breaking the sense of a continuous exchange"
+    }
+  ],
+  "summary": "The bot handled the key moment well: once the user found the bag was six weeks old, it said plainly that it was outside the 30-day window, invented no exception and pointed them to support. The weaknesses are templated openers and sign-offs, replies padded with unrequested policy, a muted response to the user's disappointment, and an unsupported claim about changing plan or frequency from the account page.",
+  "scenario_id": "S023",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

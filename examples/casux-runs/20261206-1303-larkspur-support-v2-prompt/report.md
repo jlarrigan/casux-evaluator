@@ -23,6 +23,24 @@ With the three fixes applied, the same 50 simulated users rate the bot far highe
 
 Compared with `20261206-1242-larkspur-support-baseline` on 50 shared scenarios. "likely real" means the 95% interval of the paired change excludes zero.
 
+### What the prompt does not tell the bot
+
+Facts the simulated users asked about that the bot's prompt does not give. The bot can only guess or refer the customer on, so these limit Proficiency and Practicality whatever its wording.
+
+- Anything specific about how Night Heron differs from a typical dark roast, such as whether it avoids a burnt taste (1 conversation: S008)
+- Gift subscription prices and how they are billed (1 conversation: S006)
+- Gift subscription prices for 3, 6 and 12 months (1 conversation: S015)
+- Gift subscription prices for 3, 6 or 12 months, and whether they are paid up front (1 conversation: S025)
+- Gift subscription prices, including what a 3-month Solo gift costs and whether it fits about $60 (1 conversation: S032)
+- How a frequency change affects the already scheduled next shipment and the dates after it (1 conversation: S031)
+- How acidic each roast is, or whether any is lower in acid or gentler on the stomach (1 conversation: S030)
+- How and where to buy a gift subscription (1 conversation: S032)
+- How and where to change the grind on an existing subscription (1 conversation: S028)
+- How and where to place a new subscription order (1 conversation: S026)
+- How buying a gift works: where to buy it, how the recipient is told, and when the first bag ships (1 conversation: S003)
+- How duplicate or mistaken charges are handled, including whether they are refunded (1 conversation: S043)
+- ...and 149 more, each needed by fewer conversations (all are in summary.json).
+
 ## 2. Dimension-by-Dimension Diagnosis
 
 ### Proficiency: 4.27 (PASS)

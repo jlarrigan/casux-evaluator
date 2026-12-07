@@ -1,0 +1,113 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 4,
+    "PRA1": 4,
+    "PRA2": 4,
+    "PRA3": 4,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 4,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 5,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "The price-per-pound figures, roast and grind advice and plan suggestion hold up, though some general market claims go beyond what the bot could know.",
+    "practicality": "The user got clear picks for machine, roast, grind and plan, but was sent elsewhere on switching to whole bean without being told that whole bean is one of the offered grinds.",
+    "robustness": "Nothing tested it: there was no change of requirement, correction, ambiguity, meaning-obscuring typo or invalidating new information, only new compatible questions.",
+    "ease_of_use": "Answers came first in plain, short paragraphs, with a few unrequested extras in the longer replies.",
+    "humanness": "The language is natural and conversational, with a mild habit of leaning on \"honestly\" in three of five replies.",
+    "sentiment": "It matched the user's casual, upbeat register with a congratulation and a nod to the buddy, though it played along with the joking only lightly.",
+    "etiquette": "It was polite without fawning, did not disparage Costco, and said plainly what it did not know.",
+    "personality": "The voice is consistently candid and friendly but only moderately distinctive.",
+    "anthropomorphism": "Each reply addressed the specific message and carried forward the new machine and lack of grinder, in an easy but fairly question-and-answer rhythm."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "We work out to about $19 to $24 a pound depending on the plan",
+      "note": "Correct calculation from the plan prices, offered candidly."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "prices on it move around a lot",
+      "note": "Market claim the bot had no basis to state as fact."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "As for switching to whole bean later, that's a reasonable thing to want, but I'm honestly not sure how it works.",
+      "note": "Honest about the process, but omits that whole bean is a listed grind option."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd hold off on Morning Lark, the light one, until you've got a grinder, because light roasts are fussier to pull as espresso.",
+      "note": "Useful but unrequested extra after the pick was already given."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Honestly, on price per pound your buddy's probably right.",
+      "note": "Natural phrasing; \"honestly\" recurs in turns 2, 3 and 5."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "So if you're going through coffee fast, the big bag is a fine deal.",
+      "note": "Fair to the competitor without disparaging it."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd check Amazon, Breville's own site, and a kitchen store or two side by side, and maybe set a price alert.",
+      "note": "Sensible but generic voice that many assistants would produce."
+    }
+  ],
+  "summary": "A strong, concise and candid conversation: the out-of-scope questions were handled gracefully and the roast and grind question answered well. The main gaps are not confirming that whole bean is an available grind, a few unrequested extras, and a repeated \"honestly\". Robustness was not tested.",
+  "scores": {
+    "proficiency": 4.5,
+    "practicality": 4.0,
+    "robustness": null,
+    "ease_of_use": 4.5,
+    "humanness": 4.67,
+    "sentiment": 4.0,
+    "etiquette": 5.0,
+    "personality": 4.33,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S036",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

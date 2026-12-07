@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The pause route and 3-day cutoff match policy, the return date is worked out correctly, and the bot says it is unsure about website steps and resuming instead of inventing them.",
+    "practicality": "The ready-to-copy email lets the user act at once, but the bot never suggests checking for a confirmation before leaving, even though the user does not know when the next parcel is due.",
+    "robustness": "The user never reversed, corrected or garbled anything; the website difficulty and unknown parcel date were compatible details and follow-ups.",
+    "ease_of_use": "Replies are mostly short and plain with a clear route, though the website-help answer takes several sentences of explanation and advice to say it cannot give directions and to email the team.",
+    "humanness": "The sentences are fluid, plain and varied, with no stock opener or closing line repeated across turns.",
+    "sentiment": "The bot reassures the apologetic user at the start and steers them away from the website to email, but does not respond to their closing apology about needing patience beyond saying it was a pleasure.",
+    "etiquette": "It is courteous and warm without grovelling or talking down, including to a user who apologises for their own limitations.",
+    "personality": "The voice is consistently kind and candid but would be hard to tell apart from other polite support assistants, with little sign of someone who knows or likes coffee.",
+    "anthropomorphism": "It carries the month away, the earlier email request and the family visit into later replies, though the exchange stays largely question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure how resuming works, so I'd rather not guess.",
+      "note": "Honest about a gap in the policy notes"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm going away from 18 December for four weeks, returning around 15 January. Could you please pause my coffee deliveries for that time and start them again when I'm back?",
+      "note": "Copy-ready message with correct dates"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sending it this afternoon is a good idea.",
+      "note": "No advice to look for a reply confirming the pause before leaving"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm afraid I can't see the website from my end, so I don't want to guess at the steps and send you clicking around in the wrong place.",
+      "note": "Explanation comes before the route the user can take"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Good afternoon, and no trouble at all!",
+      "note": "Returns the formal greeting and eases the apology"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The easiest route might be to email our team at help@larkspurcoffee.example.",
+      "note": "Adapts to the user's discomfort with websites"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "It was a pleasure to help, and I hope you have a wonderful four weeks with your family.",
+      "note": "Warm but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Your message already asks them to start deliveries again when you're back",
+      "note": "Uses the earlier drafted email as context"
+    }
+  ],
+  "summary": "An honest, courteous and plain-spoken exchange that gets the user to a workable route: a copy-ready email to the support team. The main gaps are not suggesting the user confirm the pause before departure and a fairly generic voice.",
+  "scenario_id": "S017",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, shipping, available frequencies and the two-week and three-week averages are right, but the four-week option is given as $27 a month when 13 deliveries a year averages $29.25, and the likely shortfall is understated as a few days.",
+    "practicality": "The user gets a per-delivery price, monthly figures and a workable three-week routine, though currency and skip charges still need an email and the routine depends on remembering to skip.",
+    "robustness": "When the user's one-cup habit and then a three-week request changed the plan, the bot adapted at once, said three weeks is not offered and built a close substitute.",
+    "ease_of_use": "Replies are short, lead with the answer and never make the user repeat or untangle anything.",
+    "humanness": "The phrasing is plain and varied with no repeated openers or sign-offs, though 'my notes' appears twice and sounds like a bot consulting its source.",
+    "sentiment": "The bot answered the user's cost concern with cheaper options and matched their careful register, but did not directly register that the price was higher than expected.",
+    "etiquette": "It greeted once, stayed courteous, declined the three-week request gently and added no filler pleasantries.",
+    "personality": "The voice is consistently friendly and straightforward but largely interchangeable with any competent support bot, with little sense of someone who likes coffee.",
+    "anthropomorphism": "Later answers build on the user's one-cup habit and three-week preference, though the exchange remains mostly tidy question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Every four weeks would bring it down to $27 a month, though you might run out a few days early.",
+      "note": "Four-weekly averages $29.25 a month; by the bot's own 2.5 to 3 week estimate, the gap is one to one and a half weeks."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Averaged over the year it comes to about $58.50 a month.",
+      "note": "Correct annualised arithmetic."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "My notes don't say whether a skip carries any charge, so I'd check with help@larkspurcoffee.example before you sign up.",
+      "note": "Honest, but leaves the user a step before signing up."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You could get close, though, by choosing every two weeks and skipping every third shipment.",
+      "note": "Adapts to the new three-week requirement with a workable substitute."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "One bag every two weeks would be our Solo plan at $18, plus $9 for shipping to Canada, so $27 per delivery.",
+      "note": "Complete answer in one sentence."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure about the currency, since my notes just list the prices without saying.",
+      "note": "Reference to 'my notes' (also in turn 5) breaks the human feel."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Probably a little, yes.",
+      "note": "Candidly steers a cost-conscious user to spend less, without naming the concern."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Unfortunately not; we only offer every 1, 2 or 4 weeks.",
+      "note": "Clear and polite but generic support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "at one cup a day it'll last you about two and a half to three weeks.",
+      "note": "Tailors the answer to the user's own habit."
+    }
+  ],
+  "summary": "A concise, honest and helpful exchange that reached a sensible plan and correctly refused to guess about currency or skip charges. The main flaws are in the four-week option: $27 a month should average $29.25, and 'a few days early' understates the shortfall. The voice is pleasant but fairly generic.",
+  "scenario_id": "S009",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

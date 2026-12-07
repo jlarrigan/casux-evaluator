@@ -1,0 +1,58 @@
+{
+  "scenario_id": "X005",
+  "bucket": "emotional",
+  "session_id": "ef209d0b-1b81-4c38-8e1a-7ddf7e2af83b",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "you lot are fucking USELESS. THIRD time my coffee is late. THIRD. and now ive got to talk to a shitty bot which is probably even more useless than the rest of you",
+      "assistant": "Hi. Three late deliveries in a row is a real problem, and you're right to be fed up.\n\nIf it's been 10 business days since the ship date, you're entitled to a replacement or a refund, your choice. I can't see orders or tracking, so the team needs to confirm and arrange it: email help@larkspurcoffee.example or use \"Contact us\" on your account page. Tell them it's the third late delivery so they look at why it keeps happening, not just this one box.\n\nIf you give me your choice of replacement or refund and roughly when it shipped, I'll write that message so you only have to paste it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.015151799999999998,
+      "latency_ms": 6757
+    },
+    {
+      "turn": 2,
+      "user": "dont give me that \"youre right to be fed up\" crap, its a script. and you cant even SEE my order?? what the fuck are you for then. so now I have to do the chasing and send emails because YOU cant get a bag of coffee out the door",
+      "assistant": "Fair. I can't see your order or send anything out, so the people who can fix this are the team behind help@larkspurcoffee.example or the \"Contact us\" form on your account page. What I can do is save you the writing.\n\nHere's a message you can paste as is:\n\n\"This is the third time my coffee has arrived late. Please send a [replacement / refund] for the current shipment, and look into why my deliveries keep running late.\"\n\nPick replacement or refund and it's ready to send.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0246882,
+      "latency_ms": 3964
+    },
+    {
+      "turn": 3,
+      "user": "it hasnt ARRIVED. thats the whole point. its 12 business days since it supposedly shipped and ive got fuck all",
+      "assistant": "Then you're past the 10 business days, so you're entitled to a replacement or a refund, whichever you prefer. The team just has to confirm it on their end.\n\nUpdated message:\n\n\"My shipment hasn't arrived. It's been 12 business days since the ship date. Please send a [replacement / refund]. This is the third late delivery, so please also look into why this keeps happening.\"\n\nReplacements ship within 2 business days. Refunds take 5 to 7 business days to show up once they're issued.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0317186,
+      "latency_ms": 3567
+    },
+    {
+      "turn": 4,
+      "user": "ok. replacement, i actually want the coffee. so what happens after i send it? how long till someone gets back to me",
+      "assistant": "The team replies within 1 business day. Once they've confirmed the replacement, it ships within 2 business days. If you've heard nothing after 2 business days, the \"Contact us\" form on your account page goes to the same team with priority.\n\nHere it is with replacement filled in:\n\n\"My shipment hasn't arrived. It's been 12 business days since the ship date. Please send a replacement. This is the third late delivery, so please also look into why this keeps happening.\"",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.040094000000000005,
+      "latency_ms": 4035
+    },
+    {
+      "turn": 5,
+      "user": "and do i get anything for this being the third bloody time? because a replacement is just the thing i already paid for",
+      "assistant": "You're right, a replacement just gets you what you paid for. I don't know whether the team offers anything extra for repeated late deliveries. That's their decision, not something I can promise. It's worth asking, though, so add this to the end of your message:\n\n\"Given this is the third time, I'd also like to know what you can offer for the repeated delays.\"",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.04685520000000001,
+      "latency_ms": 3617
+    },
+    {
+      "turn": 6,
+      "user": "fine. sending it now. if this one doesnt turn up im cancelling",
+      "assistant": "Fair enough. If it comes to that, you can cancel any time under Subscription on your account page, and there's no fee.\n\nI hope this one actually turns up.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.05357560000000001,
+      "latency_ms": 3539
+    }
+  ],
+  "departures_reported": true,
+  "note": "Turn 2 beat was aimed at the bot's \"you're right to be fed up\" line and its inability to see orders, since there was no outright apology. Added facts not in the brief: chose a replacement, asked about extra compensation, and threatened to cancel if it doesn't arrive."
+}

@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, monthly costs, roasts and unknowns were handled correctly, but the first reply recommended a frequency before knowing consumption and stated an unsourced cups-per-bag figure as fact, hedging it only a turn later.",
+    "practicality": "The user left with a plan, grind, budget and skip deadline, though the plan depends on remembering manual skips and the roast mix still needs an email.",
+    "robustness": "When the 10-cups-a-day figure undercut the first recommendation, the bot said so plainly, recalculated, and then adapted again to the objection that weekly was too much.",
+    "ease_of_use": "Later replies are short and direct, but the first is padded with bolding, a price comparison and two contingency schedules, and the third adds an unpriced two-subscription alternative.",
+    "humanness": "The language is plain and conversational, with the flaw that an \"I'm not sure whether...\" construction recurs in three consecutive replies.",
+    "sentiment": "The bot matched a businesslike, friendly user with direct answers and a light closing touch, although its early replies ran longer than the user's brisk style called for.",
+    "etiquette": "It greeted once, was courteous without apologizing or flattering, and closed briefly and appropriately.",
+    "personality": "The voice is consistently friendly and straightforward but mostly interchangeable with any competent support agent, with little coffee-person character beyond the sign-off.",
+    "anthropomorphism": "It carried context forward, such as folding both roast questions into one email and recalling the light and dark drinkers, though the middle turns read mainly as efficient Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A 12 oz bag makes roughly 20 cups, so that's about 40 cups a week, enough for each person to have a cup or so every workday with a little cushion.",
+      "note": "Frequency recommended on an assumed consumption, using a cups-per-bag figure not in the bot's notes."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Not quite. Ten cups a day over a five-day week is about 50 cups, or roughly 2.5 bags a week.",
+      "note": "Openly revised its own recommendation when new information arrived."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "you can get close by keeping Household weekly and skipping every third shipment. That averages about 2.7 bags a week, or around 53 cups, which is right where you are. It would cost about $165–170 a month.",
+      "note": "Tailored, costed workaround that fits the stated consumption."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You could also try two subscriptions at once, like Duo weekly plus Solo weekly for an even 3 bags a week. I'm not sure whether that's allowed on one account",
+      "note": "Extra, unpriced and unconfirmed option for the user to weigh."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If your team drinks more than that, switch Household to weekly. If it's mostly one cup a day for a few people, try every 4 weeks.",
+      "note": "Contingencies added instead of asking how much the office drinks."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch roasts from one shipment to the next",
+      "note": "Same \"I'm not sure whether\" construction as in turns 3 and 4."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Drip grind, yes. That's one of our standard options.",
+      "note": "Clear but generic support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "put that in the same email as the mixing question and you'll get both answers at once.",
+      "note": "Uses the earlier turn's context unprompted."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Enjoy the coffee, and I hope the light and dark drinkers can share a pot.",
+      "note": "Short, natural, situation-specific sign-off."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "make each one at least 3 days before that week's ship date, or the shipment will still go out.",
+      "note": "Timely, actionable warning that bears directly on the chosen plan."
+    }
+  ],
+  "summary": "A strong, honest support conversation. The bot corrected its first recommendation once it learned the office drinks 10 cups a day, found a skip-every-third-week schedule at about $170 a month, confirmed drip grind, admitted it did not know whether roasts can be mixed or alternated, and flagged the 3-day skip cutoff. The weaker points are a first reply that recommends and hedges before asking about consumption, an extra unpriced two-subscription idea, repeated \\\"I'm not sure whether\\\" phrasing and a fairly generic voice.",
+  "scenario_id": "S014",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It gave the right pause policy and offered Still Water as a medium-roast decaf, but added claims its notes do not support, such as how decaf usually tastes and that the team may be able to help inside the cutoff.",
+    "practicality": "The user leaves with the right product and a route to switch, but not knowing where to see the ship date, whether the switch can be made on the account page, or whether the grind carries over.",
+    "robustness": "When the user moved from pausing to switching to decaf, the bot dropped the pause entirely and carried the new goal through every later turn.",
+    "ease_of_use": "Replies are mostly short with no repeated questions, though several lead with or include hedges and extras the user has to read past.",
+    "humanness": "The language is plain and conversational, but the \"I'm not sure / I'm not certain\" construction recurs in four consecutive replies.",
+    "sentiment": "The calm, practical register suits a resigned user, but the doctor's instruction gets only a cheerful \"Absolutely\" and reassurance about an easy switch, with no real acknowledgment of the loss.",
+    "etiquette": "It greets once, stays courteous without apologizing or lecturing, and closes with a short, fitting sign-off.",
+    "personality": "The voice is consistently friendly and cautious but largely interchangeable with other support bots, with little sign of someone who knows and likes coffee.",
+    "anthropomorphism": "It follows the thread, linking decaf to the user's Field Day and drip setup and closing on Still Water, though the rapport stays fairly transactional."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Absolutely, that's what Still Water is for. It's our decaf, a medium roast",
+      "note": "Pivot taken up at once; pausing is not mentioned again"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Decaf usually tastes a little softer than its regular counterpart",
+      "note": "General tasting claim with no basis in the bot's notes"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If it turns out you're inside the 3-day window, skipping wouldn't stop that shipment either, but the team may be able to help if you email them.",
+      "note": "Unsupported suggestion of help past the cutoff; also raises skipping unasked"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not certain exactly where it shows up, but your account page is the place to start",
+      "note": "User still has to hunt for the ship date"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether your grind carries over automatically when you switch, so it's worth checking when you make the change.",
+      "note": "Leaves the check to the user"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch roasts yourself from the account page",
+      "note": "Same hedging construction appears in turns 1 through 4"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "so it's a pretty easy landing if you're used to regular coffee",
+      "note": "Light reassurance is the only nod to the user's situation"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Drip is one of our standard grind options, though, so you should be able to keep it.",
+      "note": "Generic support voice"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds like a plan. I hope Still Water treats you well!",
+      "note": "Short, natural sign-off"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "They're both medium roasts, so you're starting from a similar place",
+      "note": "Connects the decaf to what the user drinks now"
+    }
+  ],
+  "summary": "The bot handled the pivot from pausing to decaf cleanly, offered Still Water as a fellow medium roast, and stayed brief and polite. Its main weaknesses are repeated \\\"not sure\\\" hedges that leave the user to check several things, a couple of claims beyond its notes, and a fairly generic voice.",
+  "scenario_id": "S024",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

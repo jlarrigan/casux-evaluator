@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, shipping and monthly averages are correct and the bot admits it does not know the currency, but it understates how early a four-weekly bag would run out (its own 17–22 cups implies 6–11 days, not a few days to a week).",
+    "practicality": "The user got per-shipment and monthly costs and could choose a schedule, though the shortfall on the four-weekly plan was understated and the bot never plainly said which schedule it would pick.",
+    "robustness": "When the one-cup-a-day habit undercut the two-week plan, the bot said it was probably too often, re-costed for four weeks and did not drift back to the old plan.",
+    "ease_of_use": "The first two answers are tight and no turn is wasted, but the replies about frequency and the Duo are dense, with an unrequested freshness tip and a multi-clause comparison to work through.",
+    "humanness": "The language is plain and varied with no repeated openers or stock closers, apart from a somewhat knotted comparison paragraph in turn 4.",
+    "sentiment": "The bot matched the polite, careful register and answered the cost worry with cheaper figures, though it passed over the user's remark that the price was more than expected.",
+    "etiquette": "It greeted once, stayed courteous without apologising or flattering, and closed with a short, fitting sign-off.",
+    "personality": "The voice is consistently friendly and plain with some coffee knowledge, but it is largely interchangeable with any competent support bot.",
+    "anthropomorphism": "Later answers carry forward the one-cup habit and the user's situation, giving a continuous exchange, though with little rapport beyond the facts."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Every four weeks would run out a few days to a week early, unless you make your cups a little lighter.",
+      "note": "At 17–22 cups per bag, the gap over 28 days is 6–11 days, so this understates it."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "every-two-weeks works out to 26 shipments a year, so a couple of months will have three ($81). Averaged over the year it's about $58.50 a month.",
+      "note": "Correct and careful monthly arithmetic."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "$18 per shipment, plus $9 shipping to Canada, so $27 every two weeks to Halifax.",
+      "note": "Direct, complete cost answer."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Probably a bit, yes.",
+      "note": "Adjusts straight away to the one-cup habit and re-costs for four weeks."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's a cheaper way to get that amount than the Solo every two weeks ($41 instead of $54 per four weeks), but if you only need about one bag every three weeks, a Solo every four weeks at $27 is still the least you'd spend.",
+      "note": "Dense comparison the user has to unpick."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a good plan. If you find you're running short, you can always change the schedule later. Enjoy the coffee!",
+      "note": "Short, natural close."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yes, it's $9 per shipment, so two bags in one box is cheaper per bag",
+      "note": "Clear and friendly enough, but a generic support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Two bags every four weeks is the same amount of coffee as one bag every two weeks, which is more than you'd get through.",
+      "note": "Uses the user's drinking habit from the previous turn without being asked."
+    }
+  ],
+  "summary": "A solid, courteous conversation that met the goal: correct per-shipment and monthly costs, honesty about the unknown currency, and a sensible move to every four weeks once the one-cup habit came out. The main flaws are an understated shortfall on the four-weekly plan and two denser replies in turns 3 and 4.",
+  "scenario_id": "S009",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

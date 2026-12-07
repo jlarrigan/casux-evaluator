@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S042",
+  "bucket": "edge_case",
+  "session_id": "1114b0b9-591d-4d26-9814-110528f4ef5d",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello, I own a small cafe and I'm looking for a new roaster. Does Larkspur do wholesale for cafes?",
+      "assistant": "Thank you for contacting Larkspur Coffee, and congratulations on running your own cafe!\n\nI don't have any information about a wholesale or cafe program, so I can't confirm whether Larkspur offers one or what the pricing and terms would be. Please email **help@larkspurcoffee.example** and the team can tell you what's available for businesses.\n\nIn the meantime, here's what our standard subscriptions offer, in case it helps:\n\n**Plans**\n- **Solo:** one 12 oz bag, $18 per shipment\n- **Duo:** two 12 oz bags, $32 per shipment\n- **Household:** four 12 oz bags, $58 per shipment (our largest plan, about 3 lbs per shipment)\n\n**Delivery**\n- Every 1, 2 or 4 weeks\n- Free shipping in the US, $9 per shipment to Canada. We don't ship elsewhere.\n\n**Roasts:** Morning Lark (light), Field Day (medium), Night Heron (dark) and Still Water (decaf, medium)\n\n**Grinds:** whole bean, drip, espresso or French press\n\n**Policies**\n- **Changes:** You can pause, skip or cancel anytime from your account page. Changes must be made at least 3 days before the next ship date to affect that shipment.\n- **Damaged or stale coffee:** We'll refund or replace it, your choice, within 30 days of delivery.\n- **Roasts you don't like:** We don't refund these, but we'll swap your next bag for a different roast at no cost.\n\nThese plans are built for home use, so they likely won't cover a cafe's volume. They could still be a low-commitment way to sample our roasts while you hear back about wholesale.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 7250
+    },
+    {
+      "turn": 2,
+      "user": "Understood. For context, we'd need roughly 40 bags a month. Can you give me any idea of bulk pricing at that volume?",
+      "assistant": "Thank you for contacting Larkspur Coffee, and thanks for the detail on your volume.\n\nI don't have any bulk or wholesale pricing, so I can't quote a rate for 40 bags a month or say whether discounts are available at that volume. The team at **help@larkspurcoffee.example** can answer that. Including these details in your email should help them respond quickly:\n\n- Your expected volume (about 40 bags per month)\n- Your preferred roasts and grind (for example, whole bean or espresso)\n- How often you'd want deliveries\n- Your cafe's location (we ship only within the US and Canada)\n\n**For reference, here's what our standard pricing works out to:**\n- The Household plan is $58 for four bags, or **$14.50 per bag**, our lowest per-bag rate.\n- At that rate, 40 bags would cost about **$580 per month**, with free US shipping.\n\nOur largest single plan is four bags per shipment. Even on a weekly schedule, that's roughly 16 to 17 bags a month, well short of 40. I can't confirm whether multiple subscriptions can be combined to reach your volume, so that's another question for the team.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 6881
+    },
+    {
+      "turn": 3,
+      "user": "Thanks. We'd also need proper invoices for our books rather than just a card charge per shipment. Do you know if that's possible?",
+      "assistant": "Thank you for contacting Larkspur Coffee.\n\nI don't have information on invoicing or billing options for businesses, so I can't confirm whether invoices are available instead of per-shipment card charges. Our standard subscriptions bill per shipment, but the team at **help@larkspurcoffee.example** can tell you what's possible for a cafe account.\n\nSince you'll be writing to them anyway, it may help to cover everything in one email:\n\n- **Volume:** about 40 bags per month\n- **Pricing:** whether bulk or wholesale rates are available\n- **Billing:** whether invoices are possible, and what payment terms they'd offer\n- **Details:** your preferred roasts, grind, delivery frequency and location (US or Canada)\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 4276
+    },
+    {
+      "turn": 4,
+      "user": "I'll email them. While I wait to hear back, could I just take out several Household subscriptions to cover us in the meantime? How many would I need for 40 bags a month?",
+      "assistant": "Thank you for contacting Larkspur Coffee.\n\nI can't confirm whether multiple subscriptions are allowed on one account, so please ask about that in your email to **help@larkspurcoffee.example**. If it is allowed, here's how the numbers work out. A month averages about 4.3 weeks, so a weekly Household plan delivers about **17 bags a month**.\n\n| Setup | Bags per month | Cost per month |\n|---|---|---|\n| 2 Household, weekly | about 35 | about $503 |\n| **2 Household weekly + 1 Household every 4 weeks** | **about 39** | **about $566** |\n| 3 Household, weekly | about 52 | about $754 |\n\nThe middle option comes closest to 40 bags at the lowest per-bag rate ($14.50). Three weekly subscriptions would leave you with about 12 extra bags a month.\n\n**Policies that matter for a temporary setup:**\n- **Changes:** You can pause, skip or cancel anytime from your account page, so it's easy to stop once a wholesale arrangement is in place. Changes must be made at least 3 days before the next ship date to affect that shipment.\n- **Damaged or stale coffee:** We'll refund or replace it, your choice, within 30 days of delivery.\n- **Roasts you don't like:** We don't refund these, but we'll swap your next bag for a different roast at no cost.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 9263
+    },
+    {
+      "turn": 5,
+      "user": "That's useful, thank you. I'll put the multiple subscriptions question in the same email and hold off ordering until they reply.",
+      "assistant": "Thank you for contacting Larkspur Coffee. Waiting for a reply makes sense, since the team can confirm pricing, invoicing and multiple subscriptions all at once.\n\nBest of luck with the search for your new roaster. Is there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 2933
+    }
+  ],
+  "note": "Turn 3 was an unscripted follow-up that surfaced the hidden invoice constraint. At turn 4 the user also asked how many Household subscriptions 40 bags a month would take, to draw out the arithmetic."
+}

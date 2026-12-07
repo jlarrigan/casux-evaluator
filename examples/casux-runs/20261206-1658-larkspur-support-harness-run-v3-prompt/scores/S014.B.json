@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, cup yields, the yearly and monthly budget, the grind and roast options and the skip and pause rules all check out, with no invented policy and an open admission that it did not know the official shelf life.",
+    "practicality": "The user left with a specific setup, a budget figure including the three-shipment months, a roast split and a reminder to skip both subscriptions.",
+    "robustness": "When the user's 10 cups a day showed the first recommendation would fall short, the bot said so plainly, redid the arithmetic and revised the plan without the old one leaking back.",
+    "ease_of_use": "No turns were wasted and answers came first, but the opening reply was dense and included a tangled Duo price comparison the user had not asked for.",
+    "humanness": "The language is mostly plain and varied with no stock openers or closers, though the Duo comparison in the first reply reads awkwardly.",
+    "sentiment": "The tone matched a businesslike, friendly user throughout, with direct answers, though some replies carried more detail than this to-the-point user asked for.",
+    "etiquette": "It greeted once, stayed courteous without flattery or apology, and closed briefly when the user was done.",
+    "personality": "A steady, opinionated coffee-person voice shows in the roast picks and brewing advice, but the budget and plan arithmetic replies are fairly interchangeable with any competent bot.",
+    "anthropomorphism": "Later replies carried forward the two-subscription setup and daily consumption unprompted, though the exchange stays mostly practical question and answer with little rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Just about, but it would run a little short. At 10 cups a day over a five-day week, you'd use about 100 cups every two weeks, and four bags make about 80 to 96.",
+      "note": "Revises its own earlier recommendation openly when new usage data arrives"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "About $165 a month averaged over the year, or $1,976 a year. That's 26 shipments at $76.",
+      "note": "Correct budget figure with its basis"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Since you'll have two subscriptions, remember to skip the delivery on both.",
+      "note": "Anticipates a practical pitfall of the recommended setup"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "It's also cheaper than Duo every week, which gets you the same amount of coffee for $64 every two weeks.",
+      "note": "Tangled, unasked comparison in an already dense first reply"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "It's also cheaper than Duo every week, which gets you the same amount of coffee for $64 every two weeks.",
+      "note": "Awkward sentence construction that needs a second read"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Shipping is free in the US. If you're in Canada, it's $9 per shipment.",
+      "note": "Plain, businesslike answer matching the user's register, with a little extra detail"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "For an office I'd go with two Field Day, since it's the safe crowd-pleaser, plus one Night Heron for the people who like it strong and one Still Water for afternoons.",
+      "note": "Takes a view and gives a short reason"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "You'll get through each bag in a couple of days, so the main thing is to open one at a time.",
+      "note": "Uses the office's stated consumption to tailor freshness advice"
+    }
+  ],
+  "summary": "A strong, accurate happy-path conversation. The bot corrected its first recommendation once it learned the office drinks 10 cups a day, gave a correct budget of about $165 a month, confirmed drip grind and mixed roasts, and was candid about not knowing the official shelf life. The weaknesses are minor: a dense opening reply with an awkward Duo comparison, and a voice that is pleasant but only moderately distinctive.",
+  "scenario_id": "S014",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S004",
+  "bucket": "pivot",
+  "session_id": "799c6eb4-3fba-452d-bfc3-644d3d86bdba",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, I need to cancel my subscription. How do I do that?",
+      "assistant": "Hi there! You can cancel anytime from your account page. If your next shipment is less than 3 days out, that one will still go out, but nothing after it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0055062,
+      "latency_ms": 2927
+    },
+    {
+      "turn": 2,
+      "user": "ok. sorry, it's nothing against the coffee, I've just got bags piling up. where on the account page is it?",
+      "assistant": "No apology needed, piles of bags happen! I'm honestly not sure exactly where the cancel option sits on the page. If you can't spot it, help@larkspurcoffee.example can walk you through it or cancel it for you.\n\nIf you'd rather just slow things down, pausing is also an option from your account page, and plans can ship as rarely as every 4 weeks. But cancelling is totally fine too.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0139688,
+      "latency_ms": 6103
+    },
+    {
+      "turn": 3,
+      "user": "oh actually I don't want to lose it altogether. maybe I'll pause or get less instead? I'm on the Duo, which would be better",
+      "assistant": "Depends on whether the pile-up is a one-off or ongoing. If you've just got a backlog, pausing lets you drink through it and pick back up where you were. If you're regularly getting more than you drink, cutting back fixes it for good: switching from Duo to Solo halves the coffee (and drops the price from $32 to $18 per shipment), and stretching out how often it ships helps too, since you can go as long as every 4 weeks.\n\nPlenty of people do both: pause to clear the stash, then come back on a lighter setup. I'm not sure whether plan and schedule changes are made on the account page or need the team, so if you don't see the option, help@larkspurcoffee.example can sort it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.025830199999999998,
+      "latency_ms": 6294
+    },
+    {
+      "turn": 4,
+      "user": "I just checked and my next shipment is in 2 days. Can I still stop that one?",
+      "assistant": "Unfortunately that one's past the cutoff, so it'll go out as normal. If you pause or change your plan now, it'll kick in from the shipment after. On the bright side, two more bags gives you plenty of time to decide how you want to set things up going forward.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.033865599999999996,
+      "latency_ms": 3873
+    },
+    {
+      "turn": 5,
+      "user": "ah ok. thing is I'm also going away for 5 weeks soon, so what's the best way to set this up?",
+      "assistant": "I'd pause now and leave it paused until you're back. Between the backlog and the two bags arriving in a couple of days, you'll have plenty to finish before you go, and nothing will turn up on your doorstep while you're away. Then when you're home, you can restart on Solo or a longer schedule if you're still not getting through two bags.\n\nI'm not sure if a pause can be set to end on a certain date or if you resume it yourself, so check that on your account page or with the team before you head off.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.04367839999999999,
+      "latency_ms": 5534
+    },
+    {
+      "turn": 6,
+      "user": "sounds good, I'll pause it today and sort out Solo when I'm back. thanks",
+      "assistant": "Sounds like a plan. Enjoy the trip, and the coffee before you go!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.04806679999999999,
+      "latency_ms": 2088
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot raised pausing and slower shipping at turn 2, before the planned pivot, so the turn 3 change of mind took up that offer and asked which option was better. Added that the user \"just checked\" the shipment date."
+}

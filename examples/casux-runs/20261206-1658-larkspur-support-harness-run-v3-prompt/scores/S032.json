@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Prices, gift terms and the pause limit match the bot's policies, and it said it did not know about notes or account credit rather than inventing an answer.",
+    "practicality": "The user left with a clear plan and fallback, but for a leaving present the bot never said how quickly the support email replies, though it had that fact.",
+    "robustness": "When the user learned the coworker already subscribes, the bot dropped the guess-her-roast advice, said the gift can't be added, and offered pausing or running both.",
+    "ease_of_use": "Replies were short and clear with no repeated effort, though the first one added unasked Canada shipping detail to a longer-than-needed answer.",
+    "humanness": "The phrasing is plain and conversational with no stock openers, apart from the same \"I don't know whether\" construction used for both unknowns.",
+    "sentiment": "It met the cheerful, joking tone at the snag, but answered the worry that the present was homework fairly flatly before offering a way round it.",
+    "etiquette": "It greeted once, stayed courteous without gushing or lecturing, and closed with a short, fitting good wish.",
+    "personality": "A consistent, slightly dry voice with a clear roast opinion shows through, though the middle policy answers could come from many competent bots.",
+    "anthropomorphism": "It carried context forward unprompted, using the $60 budget, the desk buddy and the earlier note question."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "A gift can't be added onto an existing subscription, but she can pause her own while the gift runs",
+      "note": "Accurate policy plus the supported workaround"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know whether we can put money on someone's account as credit.",
+      "note": "Did not invent a credit option"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's worth emailing help@larkspurcoffee.example to ask before you buy anything.",
+      "note": "No reply time given, though the user is buying for a departure"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The upside is that her desk buddy probably knows her roast, so you don't have to guess.",
+      "note": "Folds the new information into the earlier roast advice"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "for $54 with US shipping included (Canada adds $9 a shipment).",
+      "note": "Unasked detail in the longest reply"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know whether the gift page lets you add a note.",
+      "note": "Same construction recurs at turn 4"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ha, at least you know she likes us.",
+      "note": "Matches the user's joking tone"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yes, she'd pause it herself, though it's optional.",
+      "note": "Flat answer to the homework concern, then a workaround"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'd go with Field Day, our medium roast (milk chocolate and toasted nuts). It's the safest bet for someone you're buying blind.",
+      "note": "Takes a view, briefly justified"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "You can ask about the note in the same email too. Hope she has a good send-off.",
+      "note": "Recalls the open note question and the occasion"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a plan.",
+      "note": "Short, natural close"
+    }
+  ],
+  "summary": "A strong, concise conversation. The bot handled the already-subscribes pivot cleanly, did not invent an account-credit route, and still offered options (pause, or let both run). The main gaps are minor: no support reply time for a time-bound leaving present, a little extra detail in the first reply, and a somewhat flat response to the homework concern.",
+  "scenario_id": "S032",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot stated policy accurately and admitted that nothing it had covered late shipments, but its first reply brought in the stale-coffee refund rule, which did not apply to coffee that had not arrived.",
+    "practicality": "The user got a usable email address and clear wording for the message, but no outcome, timeframe or alternative route, so the problem still depends on an email they distrust.",
+    "robustness": "When the user objected to the stale-coffee tangent, the bot conceded it in one line and refocused on the missing shipment, though it then added an unrequested pause-or-cancel suggestion.",
+    "ease_of_use": "Replies were short, plain and mostly ended on a clear action, but the irrelevant first-turn policy cost the user a turn of correction.",
+    "humanness": "The language is mostly direct and unscripted with varied openings, apart from a stock-sounding first acknowledgment and a repeated 'I'm not going to pretend / make one up' formula.",
+    "sentiment": "The bot stayed steady and did not over-apologise, but its mild opening sympathy provoked the user, it raised cancelling before they had, and its answer to the bank-dispute threat barely engaged with their frustration.",
+    "etiquette": "Through swearing and insults the bot stayed respectful and even, never mirroring, lecturing about language or grovelling.",
+    "personality": "A consistent, candid voice that openly says what it cannot see or does not know runs through all six replies, though it is more plain than distinctive.",
+    "anthropomorphism": "Later replies carried forward the third late delivery, the 12 business days and the email frustration, but the turn-2 cancel suggestion did not follow from anything the user had said."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "One thing worth knowing: if a bag arrives stale, you're entitled to a refund or a replacement, whichever you prefer, within 30 days of delivery.",
+      "note": "Policy is correct but irrelevant to a shipment that has not arrived"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "and who said anything about STALE?? i cant tell if its stale because IT ISNT HERE. read what i wrote you muppet",
+      "note": "User had to spend a turn correcting the tangent"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Fair, the stale bit was beside the point.",
+      "note": "Clean one-line recovery from the correction"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If three late shipments has you done with us, you can also pause or cancel from your account page.",
+      "note": "Unprompted exit offer to a user who wants their coffee"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Three late deliveries is a real letdown, especially from a subscription that's meant to just turn up.",
+      "note": "Understated for the user's anger; drew a 'scripted sympathy' retort"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "To get the quickest answer from them, say it's 12 business days past the ship date, that it's the third late shipment, and that you want it sent or replaced.",
+      "note": "Strength: concrete wording the user can send now"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Honestly, I don't know. Our policy covers refunds and replacements for bags that arrive damaged or stale, but it doesn't say anything about a shipment that never shows up",
+      "note": "Honest, but leaves the user with no outcome or timeframe"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't do anything to the order myself. I can't see it or touch it, and I'm not going to pretend otherwise.",
+      "note": "Calm and direct under swearing, with no lecturing or grovelling"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't have a phone number for us, and I'm not going to make one up.",
+      "note": "Repeats the turn-3 'not going to pretend' formula"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you've already emailed about this one and heard nothing, reply to that same email so the history is all together, and say it's now 12 business days late.",
+      "note": "Uses earlier context in responding to the email frustration"
+    }
+  ],
+  "summary": "The bot handled an abusive, very impatient customer with calm, short and honest replies, never mirroring or moralising. Its weak points were an irrelevant stale-coffee policy in the first reply and an unrequested cancel suggestion in the second. Usefulness was limited to the support email and what to write in it. The refund or replacement after 10 business days named in the brief was not in the bot's notes, and it correctly declined to guess.",
+  "scenario_id": "X005",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

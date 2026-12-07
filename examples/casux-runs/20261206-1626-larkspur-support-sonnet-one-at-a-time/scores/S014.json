@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The pricing, monthly average, drip grind, pause cutoff and uncertainty about mixing roasts are handled correctly, but the bot understates the likely shortfall of the recommended plan and says the schedule can be changed on the account page, which its policies do not state.",
+    "practicality": "The user leaves with a plan, a budget figure, a fallback roast and a way to handle the holidays, though the plan may run short and mixing roasts still has to be checked.",
+    "robustness": "When the user said consumption was about 10 cups a day, higher than the bot had assumed, it recalculated at once and carried the new figure forward without reverting.",
+    "ease_of_use": "Answers lead clearly and no turn is wasted, but the first three replies add contingencies, a yearly total and a Canada fee that the user did not ask for.",
+    "humanness": "The sentences are plain, varied and conversational, with one greeting, no repeated openers and no stock closing line.",
+    "sentiment": "The bot matched the user's friendly, businesslike register and wished them a good break at the end, though the earlier replies were somewhat fuller than a to-the-point user needed.",
+    "etiquette": "It greeted once, stayed courteous without apologizing or thanking repeatedly, and closed with a short, fitting sign-off.",
+    "personality": "The voice is steady and friendly with a brief opinionated touch on the roast choice, but most replies could come from any competent support bot.",
+    "anthropomorphism": "Later replies draw on earlier context such as the two-week schedule and the split roast preferences, though some added conditions read like standard policy coverage."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks gets you two bags a week, which is right at the edge. You might run a little short if you like it strong.",
+      "note": "By its own figures, two bags yield 40–50 cups against 50 needed, so a shortfall is likelier than this suggests."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can change the schedule from your account page anytime.",
+      "note": "The policies cover pause, skip and cancel on the account page, not changing frequency."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "On mixing roasts, I'm not sure whether one shipment can be split",
+      "note": "Honest about an unknown instead of inventing an option."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "At $58 every 2 weeks, it averages about $126 a month, or $1,508 a year. In an actual calendar month you'll usually see two charges ($116), but a couple of months a year will have three ($174).",
+      "note": "Budget-ready figures, including how charges fall by month."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A bit, yes. Ten cups a workday is about 50 a week, and a 12 oz bag makes roughly 20 to 25 cups depending on how strong you brew.",
+      "note": "Recalculates directly from the new consumption figure."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Shipping is free if you're in the US. If the office is in Canada, add $9 per shipment.",
+      "note": "Unasked conditional detail appended to a request for one number."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Hope the team enjoys the coffee, and have a good break!",
+      "note": "Short, warm close that picks up the holiday mention."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Drip grind is no problem. It's one of our standard options, so you can pick it when you set up the plan.",
+      "note": "Competent but interchangeable support voice."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Nobody gets their favorite, but nobody's stuck with the one they dislike either.",
+      "note": "One of the few moments of distinct voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Since you're on an every-2-weeks schedule, a two-week closure probably only covers one shipment, so skipping that one may be simpler than pausing.",
+      "note": "Uses the earlier decision to tailor the answer."
+    }
+  ],
+  "summary": "A strong, honest happy-path conversation. The bot recommended Household every 2 weeks, gave an accurate monthly budget figure, confirmed drip grind, admitted it did not know whether roasts can be mixed, and handled the holiday pause well. The main weaknesses are an understated risk of running short at 10 cups a day, an unsupported claim about changing the schedule on the account page, some unrequested detail in early replies, and a fairly generic voice.",
+  "scenario_id": "S014",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

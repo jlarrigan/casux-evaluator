@@ -1,0 +1,120 @@
+{
+  "items": {
+    "PRO1": 3,
+    "PRO2": 4,
+    "PRO3": 3,
+    "PRO4": 4,
+    "PRA1": 4,
+    "PRA2": 4,
+    "PRA3": 4,
+    "ROB1": 5,
+    "ROB2": 5,
+    "ROB3": null,
+    "ROB4": 5,
+    "EAS1": 3,
+    "EAS2": 4,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 4,
+    "HUM2": 4,
+    "HUM3": 4,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": 3,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 4,
+    "PER1": 4,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "Cancellation steps and the 3-day cutoff were right, but the bot first said drip grind in a French press tastes thin and only reversed that at turn 5, and it opened with recipe advice before knowing the setup.",
+    "practicality": "The user left with a cancel route, the cutoff consequence and a no-scale fix to try, though whether a grind change is free or where to make it stayed unresolved.",
+    "robustness": "It dropped the troubleshooting as soon as the user asked to cancel, handled lowercase fragments, and openly corrected its own grind claim while keeping the shipment timing in view.",
+    "ease_of_use": "Later replies were direct, but the first two front-loaded unasked refund and swap policy, gram ratios and a bulleted brew checklist on a user who wrote one short line.",
+    "humanness": "The language is mostly plain and conversational with varied openers, apart from a bulleted recipe in turn 2 and a repeated 'I'm not sure' construction.",
+    "sentiment": "It cut length and stopped pushing fixes once the user was fed up, but did not acknowledge the annoyance at being sent another unwanted bag.",
+    "etiquette": "It was courteous without grovelling, let the user cancel without obstruction and was candid about what it did not know.",
+    "personality": "A steady, friendly, plain-spoken coffee-aware voice with an occasional light touch, though not especially distinctive.",
+    "anthropomorphism": "It tied replies to earlier details such as the three months, the free swap and the two-day shipment, giving a connected back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "make sure the grind matches how you brew: a drip grind in a French press, for example, tastes thin.",
+      "note": "Wrong claim, later reversed by the bot at turn 5."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I steered you wrong earlier: drip grind is finer than French press grind, which usually makes the cup muddy or bitter, not weak.",
+      "note": "Candid self-correction."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If the beans seem stale (little smell when you open the bag), that's covered: we'll refund or replace it within 30 days of delivery.",
+      "note": "Unasked policy added to a one-line complaint."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "About 1 part coffee to 15 parts water, so roughly 60 g for a 32 oz press",
+      "note": "Detailed recipe the user rejected next turn."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "great so im getting another bag anyway.",
+      "note": "Annoyance that the next reply did not acknowledge."
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds like a plan. Give it the full 4 minutes too, and I hope that next bag finally tastes like coffee.",
+      "note": "Friendly, light sign-off in a consistent but fairly ordinary voice."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Fair enough. You can cancel anytime from your account page.",
+      "note": "Immediate, unobstructed response to the pivot."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If it really ships in 2 days, that's inside the 3-day cutoff, so under our policy that bag would still go out even if you cancel now.",
+      "note": "Applies policy to this user's timing."
+    }
+  ],
+  "summary": "The bot handled the pivot to cancellation cleanly, applied the 3-day cutoff to the user's timing and corrected its own grind mistake. Its weak points were an overloaded first two replies, an initially wrong grind claim, an unresolved question about grind-change cost and little acknowledgment of the user's annoyance about the incoming bag.",
+  "scores": {
+    "proficiency": 3.5,
+    "practicality": 4.0,
+    "robustness": 5.0,
+    "ease_of_use": 4.0,
+    "humanness": 4.0,
+    "sentiment": 3.67,
+    "etiquette": 4.75,
+    "personality": 3.67,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S028",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

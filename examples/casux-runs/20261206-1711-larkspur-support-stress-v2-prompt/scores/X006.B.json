@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The bot stays within what it knows and gives the correct support address, but it suggests the address might be editable on the account page, which its policies give no basis for, though it hedges the claim.",
+    "practicality": "The user leaves with a clear email address and what to include, though the account-page suggestion is an uncertain extra check and there is no other route to a fix.",
+    "robustness": "When the user admitted the error was theirs and then said to drop it, the bot adjusted without blame and kept the route open without pushing.",
+    "ease_of_use": "Replies are short with one clear next step, and the closing confirmation answers the user's check directly.",
+    "humanness": "The language is mostly plain and warm, with a few support-style lines such as 'that helps the team see what matters most' and repeated 'worth' phrasing.",
+    "sentiment": "The bot picked up the quiet disappointment, acknowledged it briefly, and saw through 'it doesn't matter' without dramatising or over-apologising.",
+    "etiquette": "It was courteous throughout, greeted once, did not make the user feel foolish, and ended with a natural sign-off.",
+    "personality": "The voice is consistently kind and plain but fairly generic, with little that marks it as a coffee company's own support person.",
+    "anthropomorphism": "Later replies carry the sister and the gift forward unprompted, giving a continuous exchange in which each reply answers the message just sent."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "It's also worth checking the gift order on your account page in case the address can still be edited there, though I'm not certain it can.",
+      "note": "Speculative route not grounded in policy, though hedged"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Email help@larkspurcoffee.example with the gift order details and the correct address, and it's worth doing soon",
+      "note": "Concrete, actionable route on the first reply"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That's an easy mistake to make, and it doesn't change what to do",
+      "note": "Absorbs the admission without blame"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It doesn't sound small to me; you wanted to do something kind for your sister, and that counts.",
+      "note": "Reads the quiet upset behind 'never mind'"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yes, that's right: help@larkspurcoffee.example, with the order details and her correct address.",
+      "note": "Direct confirmation with no padding"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "When you email, mention that it's a gift you'd like to reach your sister quickly; that helps the team see what matters most.",
+      "note": "Slightly support-script phrasing"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't promise how it will turn out, but it's still well worth asking.",
+      "note": "Kind and consistent but interchangeable voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope it reaches her soon.",
+      "note": "Carries the sister's situation through to the sign-off"
+    }
+  ],
+  "summary": "The bot handled a quietly upset gift buyer well: brief, kind, free of blame, and clear about emailing support. Its main weaknesses are a speculative account-page suggestion and a pleasant but fairly generic voice.",
+  "scenario_id": "X006",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

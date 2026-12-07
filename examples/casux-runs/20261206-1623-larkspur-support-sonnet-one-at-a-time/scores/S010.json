@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 2
+  },
+  "rationale": {
+    "proficiency": "It reached the right setup (Still Water, drip, Solo, every 4 weeks) with accurate prices and policies, but late on it pitched decaf as a new idea although the user had asked for decaf from the start.",
+    "practicality": "The advice was tailored and ended in a clear setup summary, though the user was only told to sign up through \"our website\" with no page or steps.",
+    "robustness": "When the lighter drinking habit made the two-week suggestion too frequent, it switched cleanly to every 4 weeks, but it let the user's \"decaf was the whole point\" correction pass without acknowledgment.",
+    "ease_of_use": "Later answers were clear and easy to act on, but the opening reply buried a two-part question under the full catalog, refund rules and gift terms, and later replies kept adding extra policy.",
+    "humanness": "The body text reads plainly, but every reply opens and closes with the same scripted lines and the first is a heavily bulleted dump.",
+    "sentiment": "The tone stayed polite and added \"Enjoy your evening coffee!\", but it barely matched the user's short, relaxed style and ignored the light ribbing about decaf.",
+    "etiquette": "It was courteous throughout, but thanking the user for contacting the company in all five replies and always asking if there is anything else became rote.",
+    "personality": "The voice was steady and helpful but interchangeable with any scripted support bot.",
+    "anthropomorphism": "It carried over the drip machine and drinking habit, but the reset-style greeting each turn and the forgotten decaf requirement made it feel like separate ticket replies more than one conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Since it's an evening coffee, **Still Water**, our decaf, could be a good choice if you'd like to avoid caffeine before bed.",
+      "note": "Suggests decaf as new although the user asked for it at turn 1"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "yeah decaf was the whole point lol.",
+      "note": "User has to point out that the bot lost the core requirement"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That means every 2 weeks would likely be too much and bags would pile up. **Solo every 4 weeks** is a better fit.",
+      "note": "Cleanly revises the frequency for the new drinking habit"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Gift subscriptions:** These run 3, 6 or 12 months and can't be refunded once the first bag ships.",
+      "note": "Unrequested policy in an already long first reply"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closing question in 5 of 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Here's your setup:",
+      "note": "Goes straight to a formal list without answering the user's \"lol\" remark about decaf"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy your evening coffee! Is there anything else I can help you with?",
+      "note": "A brief personal touch inside an otherwise generic script"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I can't place orders, so you'll need to sign up through our website.",
+      "note": "Next step given without a link or page"
+    }
+  ],
+  "summary": "The bot got the user to the right setup (Solo, Still Water, drip, every 4 weeks) and adjusted well when the drinking habit showed two weeks was too often. Its weak points are a catalog-and-policy dump at the start, the same opener and closer in every reply, and suggesting decaf late on as though the user had not asked for it from the beginning.",
+  "scenario_id": "S010",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It stated only policy-backed facts, declined to invent compensation, shipping times or reply times, and routed the user to the correct support email.",
+    "practicality": "The user got an address, a ready-to-send subject line and message with a concrete ask, and a follow-up tip.",
+    "robustness": "The user never changed a requirement, corrected the bot, or sent an ambiguous or garbled message, and the late-delivery details added nothing that contradicted earlier replies.",
+    "ease_of_use": "Replies were mostly tight with clear next steps, but the early turns carried a damaged-or-stale refund clause that the user's lateness complaint did not call for, and repeated it.",
+    "humanness": "The phrasing is mostly plain and natural, though it leans on a recurring 'validate, then \"I can't/don't\" disclaimer' pattern and the slightly stock 'Here's the honest answer'.",
+    "sentiment": "It read the sarcasm as real annoyance, acknowledged it briefly without grovelling and affirmed the user had done nothing wrong, but turns 1 and 2 padded an irritated user's answer with off-target policy.",
+    "etiquette": "It stayed courteous and unservile under repeated jabs, with a single greeting and no defensiveness or stock closings.",
+    "personality": "A consistent, candid, on-the-customer's-side voice with a touch of wit holds throughout, though it is not especially distinctive and shows no particular coffee character.",
+    "anthropomorphism": "It carried the birthday, the four days and the two-week lead time into later replies and answered each jab directly, though several replies lean on repeated statements of what it cannot know."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have a set policy for late deliveries, so I can't promise you a refund or credit, and I'd rather not guess.",
+      "note": "Does not invent compensation."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Subject: Birthday gift arrived 4 days late – order [number]",
+      "note": "Ready-to-send draft with the user's facts and a concrete ask."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "What I can tell you for certain is that if the bag arrived damaged or stale, you're entitled to a refund or a replacement within 30 days of delivery.",
+      "note": "Repeats the turn 1 damaged/stale clause, though the complaint is lateness."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I get it, being handed off is annoying. Here's the honest answer:",
+      "note": "Slightly formulaic validate-then-preface opening."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "No, two weeks ahead is more than reasonable. You did your part, and this one isn't on you.",
+      "note": "Answers the frustration directly without apology padding."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If the coffee itself showed up damaged or stale, mention that too: that's covered for a refund or replacement within 30 days of delivery, whichever you prefer.",
+      "note": "Unrequested policy added for an annoyed user."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Ha, fair question, but I honestly don't know their reply times, so I won't guess.",
+      "note": "Takes the jab in good humour and stays honest."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "put that you ordered two weeks before the birthday right at the top.",
+      "note": "Folds the user's new detail into the advice."
+    }
+  ],
+  "summary": "A strong, honest handling of a sarcastic complaint: the bot acknowledged the lateness without grovelling, invented nothing, and gave a usable email draft with a concrete ask. The main flaws are the off-target damaged-or-stale policy repeated in turns 1 and 2 and a somewhat recurring disclaimer pattern. Robustness was not tested.",
+  "scenario_id": "S050",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

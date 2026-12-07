@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The refund rule, the 3-day skip cutoff and the limits of what the bot knows are all stated correctly, but it never says the user can cancel from the account page, one of the things they asked to do.",
+    "practicality": "The urgent-email advice at the end is concrete, but the address question still depends on the user checking the account page or emailing, and some gift workarounds are speculative or poorly fitted.",
+    "robustness": "When the user revealed the shipment was about two days away, the bot dropped its skip suggestion and gave an urgent alternative, though it had earlier offered decaf for a sister who barely drinks coffee.",
+    "ease_of_use": "Both requests are kept clearly apart, but a hurried user gets unrequested extras and the same account-page-or-email routing several times.",
+    "humanness": "The language is plain and varied without stock openers or sign-offs, with a few stacked conditionals and hedges that read a little procedural.",
+    "sentiment": "The bot acknowledged the annoyance once without over-apologizing, but its replies stayed multi-paragraph for a rushed, low-patience user.",
+    "etiquette": "It stayed courteous and direct throughout, greeting once, declining honestly and neither lecturing nor grovelling.",
+    "personality": "The voice is consistently honest and helpful but generic, with little that marks it as a coffee company's own support person.",
+    "anthropomorphism": "Each reply answers the latest message and carries context forward, such as the move and the sister's situation, though the exchange remains mostly transactional."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Once the first bag ships, gift subscriptions can't be refunded, and that includes the remaining months.",
+      "note": "Accurate, direct answer to the refund question"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "email help@larkspurcoffee.example and the team can check and sort out the cancellation.",
+      "note": "Routes cancellation to email without mentioning the account page"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Or if your sister would drink the occasional cup, switching her to Still Water, our decaf, might suit her better.",
+      "note": "Decaf does little for someone who barely drinks coffee"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure how long an address change takes, so check your account page first.",
+      "note": "Honest, but leaves the user to find out"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "email the team today, put \"address change, ships in 2 days\" in the subject so they see it's urgent, and include your new address.",
+      "note": "Concrete, immediately usable step"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If it ships in 2 days, it's too late to skip that one, since skips need 3 days' notice.",
+      "note": "Updates its earlier skip suggestion on new information"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "And if a bag ever arrives damaged or stale, that one can be refunded or replaced within 30 days of delivery.",
+      "note": "Unrequested, irrelevant policy for a hurried user"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If they can't refund it, a couple of things might help. You could ask whether the remaining shipments can go to someone else, maybe you or a coffee-drinking friend. I'm not sure that's allowed, so the team would have to confirm.",
+      "note": "Long, hedged reply to an exasperated, rushed user"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you can't change it there, add it to your email to the team.",
+      "note": "Interchangeable support phrasing"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "No, I don't know if you can change it yourself, sorry.",
+      "note": "Takes a pointed question politely and honestly"
+    }
+  ],
+  "summary": "The bot handled both tangled requests honestly and accurately: it refused the gift refund clearly, did not invent how address changes work, and gave a useful urgent step once the two-day shipment came up. Its weaknesses are replies longer than a hurried user needs, unrequested or speculative extras, repeated routing to the account page or email, and no mention that cancellation can be done from the account page.",
+  "scenario_id": "S038",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

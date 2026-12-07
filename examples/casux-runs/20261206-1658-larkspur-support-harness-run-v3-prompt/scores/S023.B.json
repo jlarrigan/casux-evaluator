@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The 30-day window, replacement timing and limits of its knowledge were all handled correctly, but the closing storage tip about freshness after opening was muddled and beside the point for a bag that had sat unopened.",
+    "practicality": "The user got a clear route (email support, say which bag and which remedy, keep the bag), though whether it must be returned stayed open and after six weeks the only option is to ask.",
+    "robustness": "When the user revealed the bag was six weeks old, the bot immediately reversed its earlier eligibility answer, invented no exception and did not let the old refund-or-replacement plan carry on.",
+    "ease_of_use": "Replies were mostly short and direct with no repeated questions, but the post-pivot answer tacked unasked delivery-frequency and storage advice onto what the user needed.",
+    "humanness": "The language is plain, varied and conversational throughout, with no repeated openers or stock sign-offs.",
+    "sentiment": "It softened the bad news and reassured the self-blaming user lightly, but followed the disappointing answer straight away with cupboard and storage advice.",
+    "etiquette": "It greeted once, was courteous without grovelling, and did not blame the user for forgetting the bag.",
+    "personality": "A consistent, slightly dry voice shows in lines such as the cupboard remark, though the middle turns read like fairly ordinary support replies.",
+    "anthropomorphism": "The exchange flows naturally and picks up the forgotten-in-the-cupboard detail, but the storage tips are generic and rapport is modest."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It does, unfortunately. The refund or replacement covers bags within 30 days of delivery, so at six weeks it's outside that.",
+      "note": "Clean, honest handling of the pivot"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Coffee is at its best in the first few weeks after opening, sealed and somewhere cool and dark.",
+      "note": "Unasked, muddled tip; this bag had not been opened until that morning"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "And if bags are stacking up in the cupboard, switching to a less frequent delivery on your account page would keep each one fresher.",
+      "note": "Extra advice added to the answer the user asked for"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "And if bags are stacking up in the cupboard, switching to a less frequent delivery on your account page",
+      "note": "Moves to advice right after disappointing news"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "email help@larkspurcoffee.example with which bag it was and whether you'd like your money back or a fresh bag",
+      "note": "Concrete next step"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Damaged bags don't need to be sent back, but I can't say for sure the same goes for stale ones",
+      "note": "Does not extend the policy beyond what it knows"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Happens to the best of us; the back of the cupboard eats things.",
+      "note": "Dry, warm voice and callback"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You can still mention it when you email; I can't promise anything, but it costs nothing to ask.",
+      "note": "Responds to the situation honestly, building on the earlier email step"
+    }
+  ],
+  "summary": "The bot handled the six-week pivot well: it said plainly that the bag was outside the 30-day window, promised no exception and still suggested asking by email. Its tone was natural and kind. The main weakness is the unasked delivery and storage advice in turn 4, including a muddled freshness tip.",
+  "scenario_id": "S023",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

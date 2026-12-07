@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The roast, milk and grind advice is sound and meets the brief, but both suggested plans deliver a bag a week to someone the bot had just said would take about a week and a half to finish one.",
+    "practicality": "The user left with a clear roast and grind choice, though the plan advice offered two options without prices or a single pick and would slowly pile up spare coffee.",
+    "robustness": "When the user had two brewers but only one grind to choose, the bot gave a usable rule and a fallback with its trade-off, without a needless extra exchange.",
+    "ease_of_use": "Replies were mostly short and direct with no repeated questions, though the first added an unasked swap policy to a four-item list.",
+    "humanness": "The phrasing is relaxed and varied from turn to turn, with no template openers or stock closings, and the one list serves a real comparison.",
+    "sentiment": "The bot matched the user's casual register and gave an unsure newcomer an easy starting point, with little else in this calm chat to adapt to.",
+    "etiquette": "It greeted once, never talked down to a beginner and closed briefly without grovelling.",
+    "personality": "The voice is consistently friendly and plain but would be hard to tell apart from other competent support bots.",
+    "anthropomorphism": "The conversation flows naturally and builds on the smooth-with-milk preference, but later replies make few unprompted callbacks and the sign-off is generic."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "At two cups a day it'll last you roughly a week and a half",
+      "note": "Sound estimate, but the plans suggested next deliver faster than this."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "So the Solo plan every week or the Duo every two weeks would keep you from running out",
+      "note": "Two options at the same delivery rate, no prices, and a gradual surplus."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Field Day is probably your best bet since it's smooth and still tastes like coffee through the milk.",
+      "note": "One clear recommendation fitted to the stated preference."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Pick whichever one you use most. If it's a toss-up, go with drip",
+      "note": "Resolves the two-brewer ambiguity in one reply."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you don't love your first pick, we'll swap your next bag for a different roast at no cost.",
+      "note": "Unasked policy added after a full four-roast list."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "you can always adjust the schedule later if you're drowning in coffee or running short.",
+      "note": "Natural, conversational phrasing."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you like it on the richer, more chocolatey side, Night Heron holds up really well with milk too.",
+      "note": "Friendly and competent but fairly generic voice."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good pick, enjoy that first cup!",
+      "note": "Short, well-judged sign-off."
+    }
+  ],
+  "summary": "A solid, concise happy-path conversation: the bot recommended Field Day for a smooth, milky cup and settled the grind question well. The main weakness is the plan suggestion, which would deliver coffee somewhat faster than the bot's own estimate of use and gave no prices to choose between the two options. The voice is natural and polite but not especially distinctive.",
+  "scenario_id": "S016",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

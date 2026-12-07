@@ -12,9 +12,9 @@ casux.py decide --run 20261206-1303-larkspur-support-v2-prompt --fix F1 --status
 
 | Fix | What | Lifts | Status |
 |---|---|---|---|
-| F1 | Describe the voice, not only the manner | Personality | Proposed |
-| F2 | Stop the bot quoting its instructions and repeating the same referral | Humanness, Ease of Use | Proposed |
-| F3 | Add the facts customers keep asking for | Practicality Perception, Proficiency | Proposed |
+| F1 | Describe the voice, not only the manner | Personality | Applied |
+| F2 | Stop the bot quoting its instructions and repeating the same referral | Humanness, Ease of Use | Applied |
+| F3 | Add the facts customers keep asking for | Practicality Perception, Proficiency | Applied |
 
 A copy of the prompt with every fix applied is in [proposed_system_prompt.md](proposed_system_prompt.md). Your original prompt is untouched.
 
@@ -50,7 +50,7 @@ The line in the current prompt that produces it:
 
 **Verify with:** `S002`, `S009`, `S047`, `S034`
 
-**Status:** Proposed
+**Status:** Applied on 2026-12-06. Applied for the v3 run.
 
 ## F2: Stop the bot quoting its instructions and repeating the same referral
 
@@ -80,7 +80,7 @@ The line in the current prompt that produces it:
 
 **Verify with:** `S027`, `S015`, `S039`, `S012`
 
-**Status:** Proposed
+**Status:** Applied on 2026-12-06. Applied for the v3 run.
 
 ## F3: Add the facts customers keep asking for
 
@@ -109,4 +109,4 @@ Add to the policies, filling in each blank with the real answer:
 
 **Verify with:** `S024`, `S044`, `S014`, `S027`, `S025`
 
-**Status:** Proposed
+**Status:** Applied on 2026-12-06. Applied for the v3 run. The facts were written for the fictional company.

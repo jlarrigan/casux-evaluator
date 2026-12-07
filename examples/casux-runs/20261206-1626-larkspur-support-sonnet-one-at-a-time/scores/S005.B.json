@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "It correctly read the request as a grind change, recommended espresso as the closest listed option and applied the 3-day cutoff, but told the user without basis that the team can make the change.",
+    "practicality": "The user got a clear grind choice, a brewing tip, an email address and a coffee-shop fallback, though the existing-order answer never tells them to check their ship date or to email promptly.",
+    "robustness": "It resolved the typos, the unclear 'it' in the opening and the later 'will it work w that one' correctly, without asking the user to repeat anything.",
+    "ease_of_use": "No turns were wasted and replies were short, but the first and third replies carry hedging and an unrequested tip that a distracted phone user has to read past.",
+    "humanness": "The phrasing is plain, varied and conversational, with one greeting and no repeated openers or stock closers.",
+    "sentiment": "It matched the casual, hurried register with brief replies and a single light apology, though some replies were fuller than the user's clipped messages called for.",
+    "etiquette": "It was polite and unfussy throughout, never commented on the typos and closed with a short natural sign-off.",
+    "personality": "The voice is consistently friendly and coffee-savvy, with practical tips, but only mildly distinctive.",
+    "anthropomorphism": "Later replies carry the moka pot and coffee-shop thread forward naturally, so the exchange reads as one continuous conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Sorry about the grinder. We do ship pre-ground (drip, espresso or French press)",
+      "note": "Read 'grindr broke can i chnage it' correctly on the first pass"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "email help@larkspurcoffee.example and the team can change it for you.",
+      "note": "Promises an outcome the policy notes do not guarantee"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Go with espresso. A moka pot likes a fine grind, and that's the closest of our options.",
+      "note": "Sound recommendation that signals there is no dedicated moka grind"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "if yours is further out than that there's a chance, but the team at help@larkspurcoffee.example would have to confirm.",
+      "note": "Gives a route but no prompt to check the ship date or act soon"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If the whole-bean bag is already in your hands, a lot of coffee shops will grind it for you if you ask.",
+      "note": "Useful but unrequested second paragraph for a hurried user"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yep, espresso grind works fine in a moka pot.",
+      "note": "Resolved 'it' and 'that one' without a clarifying question"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "but I'm not sure whether you can switch it yourself on your account page. If you don't see the option there, email help@larkspurcoffee.example",
+      "note": "Hedged routing is a bit long for a six-word phone message"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds good. Hope the moka treats you well!",
+      "note": "Short sign-off that calls back to the user's brewer"
+    }
+  ],
+  "summary": "The bot handled a typo-heavy, ambiguous conversation well: it inferred the grind question at once, recommended espresso for the moka pot and kept a natural, brief voice. Its weaker points are a slightly overconfident \"the team can change it for you\", an existing-order answer that gives no urgency or next check, and a little more text than a hurried user needed.",
+  "scenario_id": "S005",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

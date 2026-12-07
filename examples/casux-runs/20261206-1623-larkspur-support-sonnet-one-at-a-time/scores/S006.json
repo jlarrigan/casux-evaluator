@@ -1,0 +1,115 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "It refused Germany without inventing exceptions, said it could not see accounts, gave the right contact and recommended sensibly for Chicago, but it promised without any basis that the team could locate the account, confirm the old plan and help update the email.",
+    "practicality": "The user got a clear answer, a support address, a regular-versus-gift recommendation and numbered next steps, though they had to pick these out from unrequested plan and policy lists.",
+    "robustness": "When the user said the old email was no longer accessible, it dropped the password-reset route and laid out new-account and recovery options, but still tacked the plan list back on.",
+    "ease_of_use": "Nearly every reply is a long, bulleted block that repeats plans, shipping rules or policies the user had not asked about, burying the actual answer.",
+    "humanness": "All six replies open with the same thank-you and close with the same offer of help, around heavily formatted template-like bullet lists.",
+    "sentiment": "It acknowledged the user's loyalty and disappointment briefly, but the length and shape of replies barely changed as the user moved from pushing back to accepting and wrapping up.",
+    "etiquette": "It was consistently courteous and never lectured, but thanking the user for contacting the company and asking about further help in every turn became robotic.",
+    "personality": "The voice is steady and professional but could belong to any company's support bot.",
+    "anthropomorphism": "It carried forward the name, the sister in Chicago and the whole-bean choice, yet repeated blocks of stock policy made much of the exchange feel like reading a help page."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Unfortunately, **we can't ship to your new address in Berlin.**",
+      "note": "Clear, correct refusal up front"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The team can locate your account, confirm your old plan and help you update your email.",
+      "note": "Confident promise with no basis in the bot's policies"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "**For your situation, a regular subscription likely makes more sense.**",
+      "note": "Direct recommendation for the Chicago plan"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "**You don't strictly need the old account.** Nothing in our policies requires you to restart your old subscription rather than start a new one",
+      "note": "Adapts to the lost old email with a direct answer"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**If you restart with a US or Canadian address, here's how subscriptions work:**",
+      "note": "Opens a long unrequested dump of plans, roasts, grinds and refund rules"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "**Our current plans, for reference:**\n- **Solo:** one 12 oz bag, $18 per shipment",
+      "note": "Plan list repeated unasked; plans listed in turns 1, 3, 4 and 6"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee.",
+      "note": "Same opener in all 6 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "**Good to keep in mind:**\n- You can pause, skip or cancel anytime from your account page, at least 3 days before the next ship date.",
+      "note": "User was wrapping up but got policies repeated again"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical sign-off question in all 6 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and thank you for being a loyal customer for so many years. We truly appreciate it.",
+      "note": "Polite but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Include the name Daniel Whitcombe and any details you remember, such as your former US address.",
+      "note": "Remembers earlier context"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "As before, we can only ship to addresses in the US and Canada.",
+      "note": "Restates the refusal on an account question"
+    }
+  ],
+  "summary": "The bot was accurate and helpful on substance: it refused Berlin delivery clearly, admitted it could not see accounts, gave the support email and backed a regular subscription sent to the user's sister in Chicago. Its weaknesses are in delivery: long bulleted replies, repeated plan and policy lists, and the same opener and sign-off in all six turns.",
+  "scenario_id": "S006",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

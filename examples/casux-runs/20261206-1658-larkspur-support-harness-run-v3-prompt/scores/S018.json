@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, shipping, cancellation and the 3-day cutoff all match policy, and the bot admitted it did not know about tax or reminders instead of inventing an answer.",
+    "practicality": "The user got the cheapest setup, a clear no-lock-in answer, a calendar-reminder workaround and a ready-to-send message for the two open questions.",
+    "robustness": "The user never pivoted, corrected the bot or wrote anything ambiguous; every message was a compatible follow-up or an answer to the bot's offer.",
+    "ease_of_use": "Replies are short and direct, but the bot added an unrequested Household per-bag upsell and Canada shipping detail to a budget-minded user asking narrow questions.",
+    "humanness": "The sentences are plain and varied, with a single greeting and no repeated openers or stock sign-offs.",
+    "sentiment": "The bot answered the wary user plainly with a direct 'No lock-in' and a tip for their forgetfulness, though the early upsell did not quite suit someone watching spend.",
+    "etiquette": "It was polite and unfussy throughout, with one brief and fitting apology for not knowing and no servile pleasantries.",
+    "personality": "The voice is consistent, plain and helpful but largely interchangeable with any competent support bot, with no coffee knowledge or point of view showing.",
+    "anthropomorphism": "The bot carried context forward by collecting both unanswered questions and putting the Solo plan and US shipping into the draft, though the exchange stays mostly transactional."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "No lock-in. You can cancel any time from your account page, with no fee. Just do it at least 3 days before your next ship date, or that shipment still goes out and gets charged.",
+      "note": "Accurate, with the cutoff that matters for this user"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Until you hear otherwise, a calendar reminder a few days before your ship date would cover you.",
+      "note": "Workable fallback despite an unknown answer"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you go through a lot of coffee, Household works out cheaper per bag: four bags for $58, so $14.50 each.",
+      "note": "Unrequested extra for a user asking for the cheapest option"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "In Canada, shipping adds $9 a shipment.",
+      "note": "Detail not needed to answer; the user then had to state they are in the US"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "No lock-in.",
+      "note": "Addresses the lock-in worry head on"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "In the US, yes: shipping is free, and there are no fees for pausing, skipping, changing or cancelling.",
+      "note": "Clear but generic support voice, typical of the whole conversation"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That's two questions now for the team, tax and reminders. Want me to put them into one short message you can send",
+      "note": "Remembers the earlier open question without being asked"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know that one, sorry.",
+      "note": "Natural admission of a gap"
+    }
+  ],
+  "summary": "A short, accurate and usable exchange: the bot gave Solo every 4 weeks at $18 with free US shipping, confirmed there is no lock-in, was honest about tax and reminders, and drafted a concise message for both. The weaknesses are minor: an unrequested Household upsell and Canada detail, and a competent but fairly generic voice. Robustness was not tested.",
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

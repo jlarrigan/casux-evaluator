@@ -1,0 +1,99 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 4,
+    "PRO3": 3,
+    "PRO4": 4,
+    "PRA1": 3,
+    "PRA2": 4,
+    "PRA3": 4,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 4,
+    "EAS2": 4,
+    "EAS3": 5,
+    "EAS4": 5,
+    "HUM1": 3,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 4,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, roasts and shipping were correct and unknowns were mostly flagged, but it never told the user that with five days to go, the written 3-day cutoff would leave about two days to act if it covers plan changes.",
+    "practicality": "The user got the plan, price and a route, but still has to check the account page or email to settle the schedule, the roast split and the timing.",
+    "robustness": "The user never changed course, corrected the bot or wrote anything ambiguous, so robustness was not tested.",
+    "ease_of_use": "Replies were short with clear next steps and no repetition from the user, though the timing answer put caveats ahead of the action.",
+    "humanness": "The language is plain and conversational, but several replies in a row open with nearly the same statement of uncertainty.",
+    "sentiment": "It matched the user's friendly, relaxed register with a light opening and a warm close, while the middle replies were more neutral.",
+    "etiquette": "It was polite without grovelling, greeted once, admitted its limits cleanly and closed naturally.",
+    "personality": "A friendly voice shows at the start and end, but the hedged middle replies could come from almost any support bot.",
+    "anthropomorphism": "It carried context forward, such as folding the roast question into the same email and mentioning the partner's Morning Lark at the end."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our 3-day cutoff before a ship date is written down for pausing, skipping and canceling, but I'm not sure it works the same way for plan changes",
+      "note": "Honest about the doubt, but never says what the cutoff would mean for a shipment five days out."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a Duo can be split between two roasts. That's a good thing to ask in the same email when you switch plans.",
+      "note": "Honest and gives a route, but the question stays open."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure whether your 2-week schedule carries over automatically when you change plans.",
+      "note": "Turns 1, 2 and 3 all use a near-identical 'I'm not sure whether' construction."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If your account page lets you switch to Duo yourself, doing it there today is your best shot at catching this shipment.",
+      "note": "Clear next action, though it comes after a paragraph of caveats."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Hope your partner enjoys the Morning Lark!",
+      "note": "Natural callback to the partner and chosen roast."
+    }
+  ],
+  "summary": "An accurate, polite and concise exchange that gave the Duo price, shipping terms and light roast option and was honest about what it did not know. Its main weaknesses are the unresolved timing answer, which gives no deadline to act by, and repetitive hedging that leaves the user to confirm several points elsewhere.",
+  "scores": {
+    "proficiency": 4.0,
+    "practicality": 3.67,
+    "robustness": null,
+    "ease_of_use": 4.5,
+    "humanness": 4.0,
+    "sentiment": 4.0,
+    "etiquette": 5.0,
+    "personality": 3.67,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S012",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

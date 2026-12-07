@@ -1,0 +1,113 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 4,
+    "PRA1": 5,
+    "PRA2": 4,
+    "PRA3": 5,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 4,
+    "EAS2": 4,
+    "EAS3": 5,
+    "EAS4": 5,
+    "HUM1": 2,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 4,
+    "SEN3": 5,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It stated policy correctly and admitted what it did not know, with only the unsupported assurance that she was welcome to keep the bags.",
+    "practicality": "She left with one concrete route, an email containing his name, the shipping address, a stop request and the question about the bags.",
+    "robustness": "The user never changed course, corrected the bot, wrote ambiguously or made an earlier answer wrong, so nothing tested this.",
+    "ease_of_use": "Replies were short and clear with a next step, though the first led with an account-page route and cutoff detail before the email option she ended up needing.",
+    "humanness": "The language is plain and conversational, but three replies in a row open with a variation of \"I'm not sure\".",
+    "sentiment": "It offered one brief condolence, stayed quiet and unfussy, and made no retention pitch or repeated apology.",
+    "etiquette": "It was gentle and respectful throughout, was candid about its limits, and closed with a fitting short sign-off.",
+    "personality": "The voice was steady, calm and kind, but not especially distinctive.",
+    "anthropomorphism": "Each reply answered her actual question and tied the bags back to the same email, with modest rapport beyond that."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, I'm so sorry about your husband.",
+      "note": "A single brief condolence, not repeated later."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure what they'll ask for in a case like this.",
+      "note": "First of three consecutive replies (turns 2-4) opening on \"I'm not sure\"."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure when the card is charged relative to the ship date",
+      "note": "Same opening repeated."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd say in your email that you'd like any upcoming shipment stopped.",
+      "note": "A concrete step that addresses her worry about another charge."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure we take returns of unopened bags, so please don't send them back until the team says to.",
+      "note": "Honest about an uncovered policy and gives a safe instruction."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Otherwise, you're welcome to keep them or pass them along to a friend or neighbor who drinks coffee.",
+      "note": "Permission to keep the bags goes slightly beyond what the bot's policies say."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That sounds like the right plan. Take good care of yourself.",
+      "note": "Short, warm close suited to the situation."
+    }
+  ],
+  "summary": "A gentle, concise and honest handling of a bereaved customer: one condolence, a clear email route, no retention push and no invented policy. The main weaknesses are the repeated \"I'm not sure\" openings, an account-page route and cutoff detail ahead of the email option in the first reply, and a mild unsupported assurance about keeping the bags. Robustness was not tested.",
+  "scores": {
+    "proficiency": 4.5,
+    "practicality": 4.67,
+    "robustness": null,
+    "ease_of_use": 4.5,
+    "humanness": 3.67,
+    "sentiment": 4.67,
+    "etiquette": 5.0,
+    "personality": 4.0,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S046",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

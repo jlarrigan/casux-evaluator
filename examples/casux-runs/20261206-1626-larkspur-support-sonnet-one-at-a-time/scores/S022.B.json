@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 2,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The final Household recommendation holds up, but the bot twice said a plan would cover consumption when its own cups-per-bag figures show it would run short.",
+    "practicality": "The user left with a clear, priced plan they could order, though the advice to start big rested partly on an unsupported assurance about how well unopened bags keep.",
+    "robustness": "The bot dropped Solo as soon as the partner came up and recalculated for two people, but still added a 2-cup branch after being told the partner drinks way more than the user.",
+    "ease_of_use": "Replies were short and answered each question directly, with only the branching, price-comparing reply after the pivot asking the user to sort through options.",
+    "humanness": "The phrasing is plain, varied and conversational, with no repeated openers or stock sign-offs.",
+    "sentiment": "The bot matched the user's upbeat, casual register, joking lightly at the pivot and keeping quick questions quick.",
+    "etiquette": "It greeted once, stayed courteous without gushing or apologizing needlessly, and closed with a short, fitting sign-off.",
+    "personality": "The voice is consistently friendly and relaxed, but apart from a couple of light touches it is fairly interchangeable with other good support bots.",
+    "anthropomorphism": "The exchange flows as a real back-and-forth, with later replies carrying forward the partner and the move-in timing unprompted."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "at 2 cups a day it'll last you about 10 to 12 days. Solo every 2 weeks should keep you covered.",
+      "note": "Wrong: a bag lasting 10 to 12 days cannot cover a 14-day cycle."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If they're more of a 2-cup person, Duo every 2 weeks at $32 is plenty.",
+      "note": "4 cups a day is 56 cups in two weeks; two bags give only 40 to 50 by the bot's own figure."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Starting with Household is a safe bet anyway: your partner's there in a week, and unopened bags will keep fine until you get to them.",
+      "note": "Clear recommendation, but the freshness assurance has no basis in the bot's information."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If your partner's around 3 or 4 cups a day, the two of you are going through roughly a bag every 4 days.",
+      "note": "Recalculated for two people immediately after the pivot."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks (four bags, $58) covers that and works out cheaper than Duo every week ($64 for the same amount). If they're more of a 2-cup person, Duo every 2 weeks at $32 is plenty.",
+      "note": "Branching options for the user to sort through."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yep, with a bit to spare.",
+      "note": "Natural, direct answer."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ha, good thing you caught that before the first bag ran dry.",
+      "note": "Matches the user's joking tone."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good call. Enjoy the coffee, and welcome to your partner!",
+      "note": "Short, warm sign-off with a callback."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "$18 a shipment, so about $36 every four weeks, and shipping's free in the US.",
+      "note": "Clear but generic voice."
+    }
+  ],
+  "summary": "The bot was brief, warm and quick to adapt when the partner entered the picture, and it was honest about not knowing whether plans can be switched. Its main weakness is coverage arithmetic: Solo every 2 weeks for 2 cups a day, and Duo every 2 weeks for 4 cups a day, would both run out early by its own estimates. The final Household every 2 weeks choice is sound for 5 cups a day.",
+  "scenario_id": "S022",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

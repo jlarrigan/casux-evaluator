@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S034",
+  "bucket": "edge_case",
+  "session_id": "363b1fe7-680b-4f26-82b7-633e67285347",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "it didnt come",
+      "assistant": "Hi, sorry your coffee didn't show up. I can't see orders or tracking from here, so the quickest fix is to email help@larkspurcoffee.example. The team can look up your shipment and sort out what happens next.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.007529200000000001,
+      "latency_ms": 3307
+    },
+    {
+      "turn": 2,
+      "user": "got the email saying it shipped so where is it",
+      "assistant": "I wish I could tell you, but I can't see tracking on my end. If your shipping email has a tracking link, that's the fastest way to see where the package is. If not, or if it shows delivered and you don't have it, email help@larkspurcoffee.example and the team can track it down and confirm what they can do.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.014308400000000002,
+      "latency_ms": 4421
+    },
+    {
+      "turn": 3,
+      "user": "it was supposed to be here 10 days ago",
+      "assistant": "Ten days late is a long time to wait for coffee. I can't look up or fix the order from here, so the team at help@larkspurcoffee.example is your route. Mention it's 10 days past the expected date and forward that shipping email so they have everything at once.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.019587400000000005,
+      "latency_ms": 2991
+    },
+    {
+      "turn": 4,
+      "user": "and if it never shows do i get my money back",
+      "assistant": "I'm honestly not sure. Our written policy covers refunds or replacements for damaged or stale bags, but it doesn't say anything about a package that never arrives. The team will have to confirm that one, so ask them directly in that email.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.023361400000000004,
+      "latency_ms": 2665
+    },
+    {
+      "turn": 5,
+      "user": "great. whatever ill email them",
+      "assistant": "I get it, that's not the answer you wanted. I hope they get it sorted fast and you've got coffee again soon.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.027117400000000003,
+      "latency_ms": 2451
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot assumed it was coffee in turn 1, so the \"my coffee\" clarification was replaced at turn 2 with the shipping email detail. The ten days was volunteered at turn 3 although the bot never asked when it was due."
+}

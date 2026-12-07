@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It stated the wholesale and custom-arrangement policy correctly, admitted it did not know volume pricing or invoicing, and got the subscription counts, costs, 13-cycle average and cancellation terms right.",
+    "practicality": "The user left with a ready-to-send email, the address to send it to, a costed stopgap with a recommendation, and a clear way to switch over later.",
+    "robustness": "The user never changed a requirement, corrected the bot or wrote anything ambiguous or garbled; the questions were all compatible follow-ups.",
+    "ease_of_use": "No turn was wasted and next steps were clear, but the stopgap reply packs in extras and a muddled card-charging line around the two numbers asked for.",
+    "humanness": "The language is mostly plain and varied, with a few clipped or odd phrasings such as \"Each card is charged\" and \"never more than two weeks out from arriving\".",
+    "sentiment": "It matched the cafe owner's businesslike register with direct, unfussy answers, though the calm exchange gave little more to adapt to than that.",
+    "etiquette": "It greeted once, stayed courteous without apologising or flattering, and closed with a short, fitting sign-off.",
+    "personality": "The voice is consistent and offers one clear opinion on the delivery split, but most replies could come from any competent support bot and show little of a coffee person.",
+    "anthropomorphism": "Later replies carry the cafe, volume and planned custom arrangement forward, including the switchover and the regulars, though the exchange is mainly efficient question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know what pricing or invoicing would look like at that volume. That's exactly what the custom arrangement covers",
+      "note": "Honest about the gap; no invented pricing"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "it's 13 cycles a year. That averages to about $628 a month rather than $580.",
+      "note": "Correct arithmetic and a useful budgeting point"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Subject:** Custom arrangement for a cafe, about 40 bags a month",
+      "note": "Ready-to-send draft covering volume, pricing, invoicing and delivery"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Each card is charged when its shipment goes out.",
+      "note": "Unasked, unclear line added to an already full reply"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "the beans are never more than two weeks out from arriving, which you'll taste in the cup",
+      "note": "Awkwardly worded freshness point"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yes. You can cancel any time from the account page, with no fees and no minimum term.",
+      "note": "Clear but interchangeable support voice, typical of most replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Hope the team can set you up properly, and that the coffee goes down well with your regulars.",
+      "note": "Sign-off calls back to the user's cafe"
+    }
+  ],
+  "summary": "The bot handled a wholesale enquiry well: it was honest about having no volume pricing, routed the user to the team with a usable email draft, and costed the Household stopgap correctly. The weaknesses are minor: a slightly crowded stopgap reply with some odd wording, no mention of Canada's shipping fee in the total, and a fairly generic voice.",
+  "scenario_id": "S042",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

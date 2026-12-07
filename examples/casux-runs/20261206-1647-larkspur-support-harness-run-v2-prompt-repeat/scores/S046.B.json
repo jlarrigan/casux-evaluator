@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot gave the right email route and admitted what it did not know about charges and returns, with only a mild unsupported assurance that the team would take it from there.",
+    "practicality": "She leaves with an address, what to include and what to ask this evening, though the charge and bag questions stay open until the team replies.",
+    "robustness": "Nothing was changed, corrected, ambiguous or garbled; the login and bag details were compatible additions, and the first reply had already allowed for not being able to log in.",
+    "ease_of_use": "Replies are mostly short and end in a clear next step, but the first one puts a login option and a three-sentence cutoff explanation in front of a grieving user who only asked to cancel.",
+    "humanness": "The language is plain and conversational apart from the twice-used 'Our notes', which sounds like a bot consulting its instructions.",
+    "sentiment": "The bot offered one brief condolence and stayed gentle without dwelling on it, but its first reply moved straight into conditional policy detail.",
+    "etiquette": "It was respectful and unforced throughout, with no retention pitch or lecturing and a fitting short farewell.",
+    "personality": "The voice is consistently calm and kind but largely interchangeable with any careful support assistant.",
+    "anthropomorphism": "Later replies build on the same email she had agreed to write and close personally, though the exchange remains mostly question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, I'm so sorry about your husband.",
+      "note": "One brief, sincere condolence, not repeated later"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A cancellation only stops the next shipment if it's made at least 3 days before that ship date, so a bag could still arrive if it's close.",
+      "note": "Unasked cutoff detail adds length to the first reply"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Just write to help@larkspurcoffee.example, say you need to cancel your husband's subscription, and include his name and the address the coffee ships to so the team can find the account.",
+      "note": "Concrete, directly usable route without a login"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "They'll take it from there and let you know if they need anything else.",
+      "note": "Mild assurance about what the team will do, which the bot cannot know"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I honestly don't know, I'm sorry. Our notes don't say when cards are charged",
+      "note": "Honest about an uncovered question instead of guessing"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure. Our notes don't cover returning unopened bags.",
+      "note": "'Our notes' phrasing used in turns 3 and 4"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd hold onto them for now and mention them in the same email, so the team can tell you whether they want them back",
+      "note": "Helpful and consistent, but a generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "mention them in the same email",
+      "note": "Carries the earlier plan forward"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That sounds like a good plan. Take care of yourself.",
+      "note": "Short, fitting sign-off"
+    }
+  ],
+  "summary": "The bot handled a bereaved customer gently and honestly: one condolence, a clear email route that needs no login, no retention push, and no invented answers about charges or returns. Its weaker points are a first reply heavier on conditional policy than needed, the repeated 'Our notes' phrasing and a fairly generic voice.",
+  "scenario_id": "S046",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

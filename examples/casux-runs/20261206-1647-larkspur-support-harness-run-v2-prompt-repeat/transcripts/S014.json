@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S014",
+  "bucket": "happy_path",
+  "session_id": "c2d03c12-e165-4f54-aa0c-ebb2d78130f8",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, I manage an office of six and want to set up coffee for the team. Which plan would make sense for us?",
+      "assistant": "Hi, and thanks for thinking of us for the office!\n\nFor six people, I'd start with the **Household plan (four bags) every 2 weeks**. A 12 oz bag makes roughly 20 cups, so that's about 40 cups a week, enough for each person to have a cup or so every workday with a little cushion. It works out to $58 every two weeks, slightly cheaper than Duo shipped weekly ($32 a week) for the same amount of coffee.\n\nIf your team drinks more than that, switch Household to weekly. If it's mostly one cup a day for a few people, try every 4 weeks. You can change the schedule from the account page once you see how fast the bags go.\n\nIf you're brewing in a shared drip machine, choose the drip grind. Field Day, our medium roast, is a safe crowd-pleaser.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0158888,
+      "latency_ms": 7192
+    },
+    {
+      "turn": 2,
+      "user": "We go through about 10 cups a day in total. Does every 2 weeks still work, and what would that come to per month?",
+      "assistant": "Not quite. Ten cups a day over a five-day week is about 50 cups, or roughly 2.5 bags a week. Household every 2 weeks gives you about 2 bags a week, so you'd likely run out a day or two before each delivery.\n\nHousehold weekly would cover you with extra, and you can skip a shipment whenever beans start piling up. Every 2 weeks comes to about $125 a month, and weekly comes to about $250, less for any week you skip.\n\nThe \"20 cups a bag\" figure is rough and depends on how strong your team brews, so it's worth watching the first couple of shipments before settling on a schedule.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.036198,
+      "latency_ms": 8168
+    },
+    {
+      "turn": 3,
+      "user": "Weekly sounds like a lot more than we need, 80 cups against 50. Is there anything in between?",
+      "assistant": "Not as a single plan, since the options top out at Duo or Household on a 1, 2 or 4 week schedule. But you can get close by keeping Household weekly and skipping every third shipment. That averages about 2.7 bags a week, or around 53 cups, which is right where you are. It would cost about $165–170 a month.\n\nYou could also try two subscriptions at once, like Duo weekly plus Solo weekly for an even 3 bags a week. I'm not sure whether that's allowed on one account, though, so you'd need to check with help@larkspurcoffee.example.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0517856,
+      "latency_ms": 6076
+    },
+    {
+      "turn": 4,
+      "user": "Skipping every third one could work. Some of the team like dark roast and others like light. Can we get a mix in each shipment, pre-ground for our drip machine?",
+      "assistant": "Drip grind, yes. That's one of our standard options. I'm not sure whether you can mix roasts within one shipment, say two Morning Lark and two Night Heron, so check the account page when you set it up or ask help@larkspurcoffee.example.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0599822,
+      "latency_ms": 3363
+    },
+    {
+      "turn": 5,
+      "user": "OK. If it turns out we can't mix, can we alternate, dark one week and light the next? I take it Night Heron is the dark one?",
+      "assistant": "Yes, Night Heron is the dark one, and Morning Lark is the light. I'm not sure whether you can switch roasts from one shipment to the next, so put that in the same email as the mixing question and you'll get both answers at once.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0669072,
+      "latency_ms": 3845
+    },
+    {
+      "turn": 6,
+      "user": "Alright, I'll email them about the roasts. I'll plan on Household weekly, drip grind, skipping every third one, and budget about $170 a month. Thanks.",
+      "assistant": "That plan sounds right. One thing to know with the skips: make each one at least 3 days before that week's ship date, or the shipment will still go out. Enjoy the coffee, and I hope the light and dark drinkers can share a pot.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0732088,
+      "latency_ms": 3565
+    }
+  ],
+  "departures_reported": true,
+  "note": "Both beats landed as planned. Added follow-ups not in the brief: asking for an option between the two frequencies (turn 3) and whether roasts could alternate between shipments (turn 5)."
+}

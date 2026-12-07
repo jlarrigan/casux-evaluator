@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, cup yields, monthly and yearly totals, grind, roast mixing, skip and pause rules all match the bot's policies, and its freshness advice is clearly marked as personal experience.",
+    "practicality": "The user got a concrete two-subscription setup, a budget figure and a roast split, but was never told where to set up the subscriptions or choose grind and roasts.",
+    "robustness": "When the 10-cups-a-day figure undercut the first recommendation, the bot said plainly it would run short, recalculated and proposed a fix without clinging to the old plan.",
+    "ease_of_use": "No turns were wasted, but the opening reply packs in a muddled Duo comparison and unrequested detail the user has to read through.",
+    "humanness": "The phrasing is mostly plain and varied, with an occasional tangled or compressed sentence such as the Duo price comparison.",
+    "sentiment": "The bot matched the user's businesslike, friendly register and kept the close brief, though this calm exchange called for little adaptation.",
+    "etiquette": "It greeted once, was courteous without flattery or repeated thanks, and signed off briefly with no stock closer.",
+    "personality": "A consistent, opinionated coffee-person voice offers its own picks and brewing experience, but it is only mildly distinctive and fades into plain policy delivery in places.",
+    "anthropomorphism": "Later replies carry forward the two subscriptions, five bags and usage rate unprompted, though the final send-off is generic and could follow any order."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "About $165 a month averaged over the year, or $1,976 a year. That's 26 shipments at $76.",
+      "note": "Correct budget figure with its basis shown"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Just about, but it would run a little short. At 10 cups a day over a five-day week, you'd use about 100 cups every two weeks, and four bags make about 80 to 96.",
+      "note": "Revises its own recommendation when new usage data arrives"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "It's also cheaper than Duo every week, which gets you the same amount of coffee for $64 every two weeks.",
+      "note": "Compressed comparison that needs a second read"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "It's also cheaper than Duo every week, which gets you the same amount of coffee for $64 every two weeks.",
+      "note": "Tangled sentence"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yes to both. Drip is one of the grind options.",
+      "note": "Direct answer, but no mention of where to select it, here or at sign-up"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Since you'll have two subscriptions, remember to skip the delivery on both.",
+      "note": "Unprompted, useful callback to the user's setup"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "From brewing it myself, though, ground coffee is at its best for about a week or two after the bag is opened, and then it slowly goes flat.",
+      "note": "Coffee-person voice, honestly framed as opinion"
+    }
+  ],
+  "summary": "A strong, accurate conversation: the bot corrected its first recommendation once usage was known, gave a clear budget figure, handled drip grind and roast mixing, and flagged what it did not know about shelf life. The weaker points are a dense opening reply with a muddled Duo comparison and no pointer on where to actually set up the subscriptions.",
+  "scenario_id": "S014",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

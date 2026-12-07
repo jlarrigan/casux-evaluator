@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "It correctly gave the no-refund rule, the 3-day rule and the limits of what it knew about redirecting a gift, but its turn-4 fallback told a user inside the 3-day window to skip the shipment only if still outside that window, which is self-contradictory.",
+    "practicality": "The user left with a clear way to change the address and a useful checklist for emailing about the gift, though the redirect question stays open and the first replies mix in options the user did not need.",
+    "robustness": "When the user revealed the first bag had shipped, then switched from a refund to redirecting the bags and later back to the address, each reply followed the new question without reverting to the old one.",
+    "ease_of_use": "The two requests were clearly separated, but a hurried user got a long first reply padded with roast, grind and Canada shipping details, plus the same opening and closing lines every turn.",
+    "humanness": "The body text reads plainly, but all five replies are wrapped in an identical thank-you opener and closing question.",
+    "sentiment": "It briefly acknowledged the user's frustration and got shorter later on, but kept the same formal wrapper through the user's annoyance and hurry.",
+    "etiquette": "It was consistently courteous and never lectured, but thanking the customer for contacting the company in every reply became robotic and over-formal.",
+    "personality": "The voice is steady and professional throughout but could belong to any company's support bot.",
+    "anthropomorphism": "It carried details forward, such as the delivery two weeks ago and the next-Friday ship date, but the fixed script around each answer made it feel like a series of support tickets."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You could also skip that one shipment from your account page, as long as you're still outside the 3-day window, so nothing goes to the old place.",
+      "note": "Offered as the fallback for being less than 3 days out, where the user cannot be outside the window"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "our policies don't say whether a gift subscription can be redirected to a different address, so I can't confirm it's possible.",
+      "note": "Strength: did not invent a policy"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "When you email, include:\n\n- That it's a gift subscription you purchased, and your sister's name\n- The address you'd like the remaining bags sent to",
+      "note": "Strength: makes the handoff actionable"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "a gift subscription can't be refunded once the first bag ships, and that covers the whole subscription, including the months that haven't shipped yet.",
+      "note": "Answered the follow-up directly after the new information"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Shipping is free in the US and $9 per shipment to Canada. We can't ship anywhere else.",
+      "note": "Unasked filler in an already long reply to a hurried user"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. Next Friday is well outside the 3-day window",
+      "note": "Same opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same sign-off in 5 of 5 replies, paired with a repeated thank-you opener"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. I understand that's frustrating.",
+      "note": "Stock acknowledgment inside the same formal template"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. That's a reasonable request",
+      "note": "Consistent but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee.",
+      "note": "Greeting restarts mid-conversation, breaking continuity"
+    }
+  ],
+  "summary": "The bot handled both tangled requests accurately, was honest that redirecting the gift is not covered by policy, and followed the user's shifts well. Its main weaknesses are the identical opener and sign-off on every turn, a padded first reply, and a self-contradictory fallback about skipping a shipment in turn 4.",
+  "scenario_id": "S038",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

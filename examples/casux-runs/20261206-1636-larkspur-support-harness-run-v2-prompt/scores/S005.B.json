@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 3,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It correctly recommended espresso grind for a moka pot and gave the email route and 3-day cutoff, but misread one question and then guessed that a late order would probably ship as whole beans, which its policies do not say.",
+    "practicality": "The user left with a grind choice, brewing tips and an email address, though where to change the grind stayed uncertain between the account page and email.",
+    "robustness": "It read through the typos and covered both meanings of \"mocha\", but took \"will it work with that one\" to be about shipment timing and answered the wrong question.",
+    "ease_of_use": "Replies were fairly short, but the user had to restate the moka pot question, and several answers carried more text than a distracted phone user needed.",
+    "humanness": "The language is mostly plain and varied with no repeated openers, apart from a convoluted account-page sentence in the first reply.",
+    "sentiment": "It matched the casual register, acknowledged the broken grinder once and closed briefly, though it did not get noticeably terser for a user typing in fragments.",
+    "etiquette": "It was polite and friendly throughout, with one greeting, one light sympathy and no grovelling, lecturing or stock closers.",
+    "personality": "The voice was consistently friendly with a little coffee know-how late on, but most replies could have come from any competent support bot.",
+    "anthropomorphism": "The exchange flowed as a connected conversation that kept the moka pot in view through the sign-off, with the turn 4 misread breaking the rhythm."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "if it's closer than that or already shipped, it'll probably come as whole beans.",
+      "note": "Speculates about what will happen to the order"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It depends on the ship date. If it's 3 or more days away, the change should make that shipment",
+      "note": "Read the ambiguous question as being about timing, not the moka pot, without checking"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "It's the closest of our three for a moka pot, and also what you'd want if you mean a café mocha made with espresso.",
+      "note": "Handled the mocha/moka typo well"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "no the espreso one will it work in my moka pot",
+      "note": "User had to restate the question"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't see or change orders from here, so email help@larkspurcoffee.example and they'll check.",
+      "note": "Generic support voice"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "fill the basket loosely without tamping it down and keep the heat medium-low so it doesn't come out bitter.",
+      "note": "Actionable, tailored brewing advice"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure you can switch it yourself on your account page, so check there first, and if it isn't there, email help@larkspurcoffee.example",
+      "note": "Slightly convoluted hedge"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds good. Enjoy the moka!",
+      "note": "Short, natural sign-off"
+    }
+  ],
+  "summary": "The bot read the typos well, recommended espresso grind for the moka pot, gave useful brewing tips and signed off naturally. Its main miss was reading \\\"will it work with that one\\\" as a shipping-timing question, which cost the user a turn and led to a speculative claim about the order.",
+  "scenario_id": "S005",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

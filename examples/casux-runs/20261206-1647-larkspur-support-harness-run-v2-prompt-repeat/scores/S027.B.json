@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The budget-cut arithmetic is largely right, but the bot wrongly named Household plus a 4-weekly Solo ($134) as the best combination when Household plus a 4-weekly Duo comes to $148 in a typical month and adds two bags instead of one.",
+    "practicality": "The user got a usable under-budget plan and a clear contact for combining plans, but is about to email asking for the smaller add-on and leave coffee and budget unused.",
+    "robustness": "When the user dropped the weekly plan for a $150 cap and then made it a hard cap, the bot reworked the options at once and the old weekly Household request never came back.",
+    "ease_of_use": "Most replies are short and lead with the answer with no repeated turns, though the budget and skip-month replies pack in enough figures and alternatives that a rushed user has to scan them.",
+    "humanness": "The language is plain and conversational with varied openings, with some stiffness from the bulleted comparison and dense strings of figures.",
+    "sentiment": "The bot mostly matched the brisk, businesslike user by going straight to answers, but the first reply added praise and an unrequested offer of help.",
+    "etiquette": "It was courteous and unfussy throughout, greeted once, did not over-apologize and signed off briefly.",
+    "personality": "The voice is consistently friendly and straightforward but would be hard to tell apart from other competent support bots.",
+    "anthropomorphism": "Later replies carry over the team of ten, cups per person and the earlier skipping approach, giving a continuous exchange with little rapport beyond that."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If it's allowed, the best fit is Household every 2 weeks plus a Solo every 4 weeks. That's $134 in a typical month and adds one extra bag.",
+      "note": "Wrong: adding a Duo every 4 weeks is $148 in a typical month and adds two bags"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "user",
+      "quote": "ok I'll just do Household every 2 weeks for now and email them about adding the Solo. thanks",
+      "note": "User acts on the weaker add-on recommendation"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Most months that's $116, but a month with three ship dates comes to $174.",
+      "note": "Correct and proactive check against a monthly budget"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Your best option is **Household every 2 weeks**. It gets you the most coffee for the money.",
+      "note": "Immediate adaptation to the budget cut"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If that gap is a problem, Duo weekly with a skip in five-shipment months is smoother. Those months come to $128, and the gap is only a week. It costs about $13 a month more on average, though.",
+      "note": "Extra alternative and figures the user has to parse"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you'd like help choosing roasts or a grind for the office brewer, just let me know.",
+      "note": "Unrequested offer to a brisk user"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi there, good choice for an office!",
+      "note": "Friendly but generic support voice"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds like a plan. Enjoy the coffee!",
+      "note": "Short, natural sign-off"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "so you'd skip a shipment in those months, like before.",
+      "note": "Callback to the earlier skipping approach"
+    }
+  ],
+  "summary": "The bot handled the budget pivot quickly, checked monthly totals against the cap and was honest that it did not know whether two plans can be combined. Its main failure was calling a Solo add-on the best fit when a Duo every 4 weeks fits a typical month at $148 with an extra bag more, and the user left planning to ask for the Solo.",
+  "scenario_id": "S027",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

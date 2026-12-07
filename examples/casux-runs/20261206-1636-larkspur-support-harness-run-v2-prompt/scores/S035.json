@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It correctly and honestly said the only decaf is a medium roast and gave sound ways to brew it bolder, but first suggested espresso or French press grind without knowing what equipment the user had and later offered a free roast swap that could not help a decaf drinker until it corrected itself.",
+    "practicality": "The user left with a clear plan (drip grind plus extra coffee), though the question about flavour was mostly passed to a product page or email.",
+    "robustness": "When the user pushed for a dark decaf and then said they only had a drip machine, it held the facts, dropped the French press advice and adapted at once.",
+    "ease_of_use": "Replies were short and answer-first, but extras such as the swap offer, which then had to be retracted, added reading the user did not need.",
+    "humanness": "The language is plain and varied with no repeated openers, with only slightly stiff filler such as \"it's worth keeping in mind\".",
+    "sentiment": "It matched the user's earnest, plain register and briefly acknowledged the disappointment about the roast without over-apologising, though it did little beyond that.",
+    "etiquette": "It greeted once, was polite and candid throughout, and closed with a short natural sign-off.",
+    "personality": "The voice is consistently honest and friendly but generic, with little of the coffee enthusiast who could be told apart from other support bots.",
+    "anthropomorphism": "It carried context forward, including revisiting its own earlier swap offer, but replies were mostly question-and-answer with little rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "For a stronger cup, use a bit more coffee per cup or try the espresso or French press grind.",
+      "note": "Grind suggested without knowing the user's equipment; the user later said they only have drip."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No, sorry, Still Water is our only decaf, and it's a medium.",
+      "note": "Direct, honest answer with no invented dark decaf."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "For the actual flavor profile, the product page or help@larkspurcoffee.example can tell you.",
+      "note": "Flavour question left for the user to chase."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Try adding an extra scoop or two per pot, or brew fewer cups with the same amount of grounds.",
+      "note": "Actionable with the user's own machine."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yes, just use more coffee.",
+      "note": "Switched straight to drip advice after learning there was no French press."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "One correction to what I said earlier: since Still Water is our only decaf, a free swap would mean switching to a caffeinated roast, so it wouldn't help you here.",
+      "note": "Honest fix, but the user had to read an offer and then its retraction."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a good plan. Enjoy the coffee!",
+      "note": "Pleasant but interchangeable voice."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy the coffee!",
+      "note": "Short sign-off with no stock closing line."
+    }
+  ],
+  "summary": "The bot handled a decaf-but-strong request well: it was honest that the only decaf is a medium roast, adapted to a drip machine and corrected its own unhelpful swap offer. The weaker points are an early grind suggestion made without knowing the equipment, a flavour question left unanswered and a fairly generic voice.",
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

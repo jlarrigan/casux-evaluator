@@ -1,0 +1,113 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 4,
+    "PRA1": 5,
+    "PRA2": 4,
+    "PRA3": 4,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 5,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 5,
+    "HUM1": 4,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 5,
+    "SEN3": 4,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 4,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 2,
+    "PER3": 4,
+    "ANT1": 3,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It applied the 3-day cutoff correctly and admitted not knowing whether a pause restarts, with only a mild unsupported suggestion that the pause screen should show it.",
+    "practicality": "The user got an immediate route (pause now, email about the imminent bag, ask a neighbor), though the restart question was left for them to check.",
+    "robustness": "Nothing tested it: the 2-days detail fell within the condition the bot had already stated, and the user's abbreviations never obscured a request.",
+    "ease_of_use": "Every reply was one to three short sentences with the answer first and a clear next step.",
+    "humanness": "The language is plain and natural with no templates, apart from two similar travel send-offs.",
+    "sentiment": "It matched the rushed register with very short replies, though the user's 'ugh' got a practical tip with no nod to the annoyance.",
+    "etiquette": "It was polite and candid about its limits, but wished the user safe travels in the first reply, before the problem was settled.",
+    "personality": "The voice is steady and friendly but largely interchangeable with any competent support bot.",
+    "anthropomorphism": "Each reply answered the message at hand and the neighbor tip showed attention to the trip, but callbacks to earlier context were limited."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Not from the account page, since it's inside the 3-day window. You could email help@larkspurcoffee.example and ask, but I can't promise they'll be able to catch it.",
+      "note": "Correct cutoff, a fallback route, and no false promise"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The pause screen on your account page should show whether it restarts on its own",
+      "note": "Admits uncertainty but assumes what the screen shows"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Worth having a neighbor grab it so it's not sitting out in the weather.",
+      "note": "Practical answer to the unattended bag"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "help@larkspurcoffee.example. Have a good trip!",
+      "note": "Shortest answer that works for a user about to leave"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Safe travels!",
+      "note": "Sign-off before the conversation was finished; echoed again at turn 5"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi! Pause it from your account page.",
+      "note": "Friendly and clear but generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Pausing now will still stop the ones after.",
+      "note": "Ties back to the user's three-week absence goal"
+    }
+  ],
+  "summary": "A strong, brisk exchange: the bot gave short, accurate answers, was honest that the shipment in 2 days was inside the cutoff, and offered an email route and a neighbor workaround. Minor weaknesses are an early sign-off, no acknowledgment of the user's annoyance, a slight assumption about what the pause screen shows, and a fairly generic voice.",
+  "scores": {
+    "proficiency": 4.5,
+    "practicality": 4.33,
+    "robustness": null,
+    "ease_of_use": 5.0,
+    "humanness": 4.67,
+    "sentiment": 4.67,
+    "etiquette": 4.75,
+    "personality": 3.67,
+    "anthropomorphism": 4.0
+  },
+  "scenario_id": "S045",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

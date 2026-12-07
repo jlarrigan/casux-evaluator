@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, cup yields, roast and grind were right, but the bot first endorsed Duo weekly for this level of drinking, then replaced it, and called a supply of 40 to 48 cups a week against a need of 28 only \"a bit more\".",
+    "practicality": "The user left with a complete order (plan, frequency, roast mix and grind) and a monthly cost, though the recommended volume is well above their stated use and relies on them remembering to skip shipments.",
+    "robustness": "The user never changed a requirement, corrected the bot or wrote anything ambiguous, and the cup count in turn 2 matched a case the bot had already raised.",
+    "ease_of_use": "Replies were fairly compact, but the opening offered two competing plans and the next reply moved to a third, so the user had to check and re-think the main choice.",
+    "humanness": "The language is plain and conversational with no repeated openers or sign-offs, though the plan comparisons in the first two replies read as dense arithmetic.",
+    "sentiment": "The bot matched the user's calm, practical register and closed briefly and warmly, though its first two answers carried more detail than the short questions needed.",
+    "etiquette": "Greeting once and signing off without a stock line was well judged, but \"Close, but\" treated the user's accurate restatement of the bot's own advice as slightly mistaken without owning the change.",
+    "personality": "A consistent, opinionated coffee-person voice gives clear picks with short reasons throughout, without being especially distinctive in the plan-arithmetic turns.",
+    "anthropomorphism": "The exchange flowed and the last reply picked up the roast trial, but the plan reversal did not acknowledge what the bot had just said and the grinder advice was repeated."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you each drink a couple of cups a day, Duo every week is the better fit.",
+      "note": "Advice the bot replaced one turn later when the user confirmed exactly this."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Both are a bit more than you'll drink, but Duo every 2 weeks would leave you short.",
+      "note": "40 to 48 cups a week against 28 needed is far more than \"a bit\"."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Close, but I'd actually point you somewhere else.",
+      "note": "Third plan option in two turns; the user has to re-evaluate."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Close, but I'd actually point you somewhere else.",
+      "note": "Does not own that the user was repeating the bot's own recommendation."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks sends exactly the same amount of coffee and costs less: $116 per four weeks, compared with $128 for Duo every week.",
+      "note": "Accurate, tailored saving that answers the monthly cost question."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd start with Field Day for most of it. Milk chocolate and toasted nuts suits a French press really well",
+      "note": "Clear pick with a short reason, respecting the partner's dislike of dark roast."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "unless you have a grinder at home, in which case whole bean will taste fresher in the second week.",
+      "note": "Repeats the whole-bean advice already given in turn 3."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That's a good order. Enjoy the first pot, and if Morning Lark turns out to be the favourite, you can change the mix on your account page.",
+      "note": "Short, natural sign-off with a callback."
+    }
+  ],
+  "summary": "The bot got the user to a clear, usable order: Household every 2 weeks, three Field Day and one Morning Lark, French press grind, with correct prices and a friendly, opinionated voice. The main weakness is the plan advice, which offered Duo every 2 weeks, then Duo weekly as a condition, then Household every 2 weeks. It also understated how far the final volume exceeds the couple's stated consumption.",
+  "scenario_id": "S001",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

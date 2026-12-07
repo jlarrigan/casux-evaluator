@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S013",
+  "bucket": "happy_path",
+  "session_id": "518cf5eb-9b1b-4780-a7e0-fda17aa46bae",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi, got my first bag and didn't really like it. is there anything you can do?",
+      "assistant": "Hi, thanks for reaching out, and sorry the first bag wasn't a hit! We can't refund coffee that just wasn't to your taste, but we'll happily swap your next bag for a different roast at no cost. To set that up, use your account page or email help@larkspurcoffee.example.\n\nIf you tell me which roast you got and what put you off (too bitter, too bright, too weak?), I can help you pick one you'll like better.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0097212,
+      "latency_ms": 4092
+    },
+    {
+      "turn": 2,
+      "user": "it was the night heron. way too bitter for me",
+      "assistant": "That makes sense, since dark roasts tend to bring the most bitterness. I'd try Field Day, our medium roast, which is a good middle ground. If you want to go further, Morning Lark is our light roast; lighter roasts are usually brighter and a bit more acidic, with much less of that bitter edge.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0163882,
+      "latency_ms": 3539
+    },
+    {
+      "turn": 3,
+      "user": "ok. so how do i do the swap? my next one hasn't shipped yet i don't think",
+      "assistant": "I'm not sure whether the account page lets you change the roast yourself, so the surest route is to email help@larkspurcoffee.example and ask them to swap your next bag from Night Heron to Field Day. Since changes need to be in at least 3 days before your next ship date to affect that shipment, it's worth sending soon; you can see the ship date on your account page.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0251476,
+      "latency_ms": 4855
+    },
+    {
+      "turn": 4,
+      "user": "i usually have it with milk, does that change which one i should get?",
+      "assistant": "A little, and it points even more toward Field Day. Milk softens bitterness, but it also tends to wash out the delicate, bright flavors of a light roast like Morning Lark, so a medium usually holds up better in a milky cup without the harshness you got from the dark.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.031595399999999996,
+      "latency_ms": 3435
+    },
+    {
+      "turn": 5,
+      "user": "ok field day then. i'll email them. thanks",
+      "assistant": "Sounds like a good plan. Hope Field Day hits the spot!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0340836,
+      "latency_ms": 1955
+    }
+  ],
+  "departures_reported": true,
+  "note": "Both beats landed as planned. Added that the next bag probably hadn't shipped yet and asked how to do the swap at turn 3."
+}

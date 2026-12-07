@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The cutoff, schedule options and price are all correct and unknowns are admitted, but the final email advice asks only for a skip and leaves out the switch to every 4 weeks that the user wanted.",
+    "practicality": "The user gets the schedule option and the deadline, but still has to find the control or wait on an email, with no certainty it will be handled in time and an incomplete note on what to write.",
+    "robustness": "When the user moved from skipping once to getting coffee every 4 weeks, the bot followed at once and kept the imminent shipment in view without losing context.",
+    "ease_of_use": "Replies are short and in plain prose with no repeated questions, though hedges and fallback routes pad several of them.",
+    "humanness": "The language is plain and conversational with varied openings, apart from a recurring \"I'm honestly not sure\" style of hedge.",
+    "sentiment": "The bot matched the practical tone and acted on the pile-up and the time pressure, though its replies stayed longer than the user's brief messages called for.",
+    "etiquette": "It greeted once, stayed courteous and candid throughout, and added no stock closers, apologies or lecturing.",
+    "personality": "The voice is consistently frank and friendly but could belong to almost any careful support bot.",
+    "anthropomorphism": "It carried context forward, such as the piling bags and the 4-day timing, and anticipated the frequency problem, though the exchange remains mostly support question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If the bags keep stacking up, it might be worth asking them about switching to a less frequent schedule too.",
+      "note": "Picks up the pile-up and anticipates the real need"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Every 4 weeks is definitely an option, and Solo stays at $18 a shipment, so you'd just be getting half as much coffee.",
+      "note": "Follows the switch of goal immediately and accurately"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You're still inside the window, since changes need to be in at least 3 days before the ship date, so do it today or tomorrow at the latest.",
+      "note": "Applies the 3-day rule correctly"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "In your email, mention that your next shipment goes out in 4 days and that you want it skipped",
+      "note": "Omits asking for the change to every 4 weeks"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure exactly where it sits on the page",
+      "note": "Honest, but the user is left to hunt or email"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure, honestly. Our policy only covers changes made at least 3 days out, and it doesn't say whether the date you email counts.",
+      "note": "Candid, but the deadline risk stays unresolved"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can change the schedule yourself on the account page, though, so check there first.",
+      "note": "Careful, generic support voice"
+    }
+  ],
+  "summary": "The bot handled the move from a one-off skip to a 4-week schedule smoothly, stated the 3-day rule and price correctly, and was honest about what it didn't know. Its main weaknesses are limited actionability, with repeated \"not sure\" and email fallbacks, and a final email suggestion that mentions only the skip and drops the schedule change.",
+  "scenario_id": "S031",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

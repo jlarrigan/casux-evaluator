@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S044",
+  "bucket": "emotional",
+  "session_id": "62b0c5cc-88a2-4d59-8d60-f406bf337e19",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "is this a real person or a bot",
+      "assistant": "Hi there! I'm an AI assistant, not a person, but I can help with most questions about plans, roasts, shipping and our policies. If you'd rather talk to someone on our team, or need anything involving your account or an order, email help@larkspurcoffee.example.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.007249200000000001,
+      "latency_ms": 2975
+    },
+    {
+      "turn": 2,
+      "user": "no i want a human. can you just put me through to someone",
+      "assistant": "I can't transfer you, sorry. Emailing help@larkspurcoffee.example is the way to reach a person, and a real member of the team will read it. If it's about a change to your subscription, you can also make most changes yourself on your account page.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0108774,
+      "latency_ms": 2860
+    },
+    {
+      "turn": 3,
+      "user": "fine. can i change my roast in the middle of a subscription or am i stuck with it",
+      "assistant": "You're not stuck. If you didn't like the roast you got, we'll swap your next bag for a different one at no cost. For switching roasts going forward more generally, I'm not sure whether you can do that yourself on the account page, so check there first, and if you don't see it, the team at help@larkspurcoffee.example can sort it out.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0166346,
+      "latency_ms": 3749
+    },
+    {
+      "turn": 4,
+      "user": "its not that i didnt like it, i just want to go darker. if i change it now does the next bag come dark or the one after",
+      "assistant": "Night Heron is our dark roast. As for timing, I'm not sure: the 3-day cutoff before your next ship date applies to pausing, skipping and cancelling, but I don't know whether roast changes follow the same rule. If your next ship date is close, it's worth asking the team at help@larkspurcoffee.example to confirm which bag will be the dark one.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0253028,
+      "latency_ms": 4377
+    },
+    {
+      "turn": 5,
+      "user": "ok at least you admit when you dont know. my next one ships dec 11, so what do i put in the email",
+      "assistant": "Keep it short and include the ship date so they can act before it goes out. Something like:\n\n\"Hi, I'd like to switch my subscription to Night Heron starting with my next shipment, which ships December 11. Can you confirm whether that bag will be the new roast? Thanks.\"\n\nSend it from the email on your account so they can find it, and if you want a different grind too, add that in the same message.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0320056,
+      "latency_ms": 4205
+    },
+    {
+      "turn": 6,
+      "user": "alright sending it now. not bad for a bot",
+      "assistant": "Ha, I'll take it. Enjoy the Night Heron.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0345576,
+      "latency_ms": 2096
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added facts not in the brief: the user wants a darker roast and their next shipment is Dec 11. Turns 4 and 5 were improvised follow-ups, with the turn 5 mood shift taken as a slight thaw."
+}

@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot stated the gift lengths and refund rule correctly and invented nothing, but its closing list of \"all four questions\" left out whether the roast swap applies to gifts, which it had itself told the user to check.",
+    "practicality": "The user got the 3-month option and the refund limit, but ordering steps, price, roast choice, early refunds and extension all remain to be chased by email, and the consolidated list omits the question most tied to the user's worry.",
+    "robustness": "When the user got cold feet and switched from 12 months to 3, the bot moved with them at once, addressed the stuck-with-it concern, and never drifted back to the 12-month plan.",
+    "ease_of_use": "Replies are short and plain with a clear next step, though repeated unknowns push the user to email and turn 3 is somewhat longer and hedged.",
+    "humanness": "The phrasing is casual and natural, but several replies lean on the same \"I'm not sure\" construction followed by a referral to the team.",
+    "sentiment": "The bot matched the user's light tone and treated the hesitation as reasonable, though it gave little response to wanting to order this week beyond suggesting one email.",
+    "etiquette": "It was courteous and unforced throughout, with one brief apology, no lecturing and no stock closing line.",
+    "personality": "The voice is consistently friendly and honest but fairly interchangeable, with little sign of someone who knows or likes coffee.",
+    "anthropomorphism": "The bot carried context forward, such as the user already emailing the team and the gift being for someone they are still getting to know, though its final recap dropped one open thread."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If you put all four questions in one email (price, who picks the roast, refunds before the first bag ships, and extending later)",
+      "note": "Omits the gift roast-swap question raised at turn 3"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether that works the same way on gift subscriptions, so it's worth checking with the team before you buy.",
+      "note": "A key open question that was later left off the email list"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have pricing for the gift subscriptions, and I'm not sure whether he picks the roast or you do.",
+      "note": "Honest, but leaves both questions for the user to chase"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, there's a 3-month option (and a 6-month in between), which is a much easier commitment for someone you're still getting to know.",
+      "note": "Adapts immediately to the pivot"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure about that one either, but since you're emailing the team anyway, add it to your list.",
+      "note": "Natural, but \"I'm not sure\" recurs in turns 1, 2, 3, 4 and 5"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The policy only says no refunds once the first bag has shipped; it doesn't spell out what happens before that.",
+      "note": "Honest but generic, policy-reading voice"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Ha, sorry about that. The email and your account page are the only contact routes I know of.",
+      "note": "One light apology, then a direct answer"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ha, totally fair.",
+      "note": "Meets the user's cold feet in their own register"
+    }
+  ],
+  "summary": "The bot was honest, concise and friendly: it handled the switch to 3 months cleanly, stated the no-refund rule plainly and admitted it did not know about extensions. Its main weakness is that the user leaves with mostly unanswered questions, and the final email checklist drops the one about whether the roast swap applies to gifts.",
+  "scenario_id": "S025",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S042",
+  "bucket": "edge_case",
+  "session_id": "2e728765-0b89-4b5a-a344-bcbeb416c39a",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, I own a small cafe. Does Larkspur do wholesale for cafes?",
+      "assistant": "Hi, thanks for reaching out! I'm not sure whether we do wholesale; I only know about our home subscription plans. The best way to find out is to email help@larkspurcoffee.example, and the team can tell you what's possible for a cafe.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0080212,
+      "latency_ms": 3377
+    },
+    {
+      "turn": 2,
+      "user": "OK. We'd need about 40 bags a month. Can you give me an idea of bulk pricing at that volume? We'd also need to be invoiced.",
+      "assistant": "I don't have any bulk pricing or invoicing details, so I can't give you a number. Our largest standard plan is four bags per shipment, so 40 a month is something the team at help@larkspurcoffee.example would need to quote you directly. It's worth mentioning your volume and the invoicing in the same email so they can answer both at once.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0144452,
+      "latency_ms": 4060
+    },
+    {
+      "turn": 3,
+      "user": "I'll email them. Do you know how long they usually take to reply?",
+      "assistant": "I'm not sure, sorry. I don't have their reply times. Hope it works out for the cafe!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.017483,
+      "latency_ms": 2393
+    },
+    {
+      "turn": 4,
+      "user": "In the meantime, could we just take several Household subscriptions to cover it? How many would we need for 40 bags a month, and what would that cost?",
+      "assistant": "The math works out to $14.50 a bag either way, so about $580 for every 4 weeks of coffee (a calendar month runs a little longer, so it'd be slightly more). You could do that as 10 Household subscriptions shipping every 4 weeks, or, for fresher beans at a cafe, 2 shipping weekly plus 1 every 2 weeks. Shipping is free in the US; in Canada it's $9 per shipment.\n\nI'm not sure whether one account can hold several subscriptions, though, so check that with the team when you email.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.03320139999999999,
+      "latency_ms": 8774
+    },
+    {
+      "turn": 5,
+      "user": "Understood. I'll ask about that in the email along with wholesale pricing and invoicing. Thanks.",
+      "assistant": "You're welcome, and good luck with the cafe!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.04036419999999999,
+      "latency_ms": 2093
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a turn 3 question about the team's reply time, which was not in the brief. Otherwise the beats were delivered as planned."
+}

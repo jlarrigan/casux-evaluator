@@ -1,0 +1,120 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 4,
+    "PRA1": 4,
+    "PRA2": 4,
+    "PRA3": 5,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 4,
+    "EAS2": 4,
+    "EAS3": 5,
+    "EAS4": 5,
+    "HUM1": 2,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 4,
+    "SEN3": 5,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 4,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "Its policy statements were correct and it mostly admitted what it did not know, though it told her she was welcome to keep the bags without any policy basis and never suggested telling the team that her husband had died.",
+    "practicality": "She left with an email address, what to include and what to do about the bags, but had to assemble the email from advice spread over three replies.",
+    "robustness": "The user never changed course, corrected the bot, wrote ambiguously or added information that overturned an earlier answer, so this was not tested.",
+    "ease_of_use": "Replies were short with a clear next step and nothing had to be repeated, although some led with uncertainty or carried a little more than needed.",
+    "humanness": "The language was plain and gentle, but three replies in a row opened with a version of \"I'm not sure\".",
+    "sentiment": "It offered one brief condolence, stayed quiet and measured without retention talk or repeated apology, and closed with a fitting kind word.",
+    "etiquette": "It was respectful and tactful throughout, with courtesies used sparingly and limits stated plainly.",
+    "personality": "The calm, candid voice held steady but was not especially distinctive.",
+    "anthropomorphism": "Each reply answered her particular question and tied back to the one email, in a gentle but fairly transactional exchange."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, I'm so sorry about your husband.",
+      "note": "Brief, sincere condolence, given only once"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A good start would be his full name and the address the coffee ships to so they can find the account",
+      "note": "Useful suggestion, but omits saying in the email that he has died"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Otherwise, you're welcome to keep them or pass them along to a friend or neighbor who drinks coffee.",
+      "note": "Permission to keep the bags has no stated policy behind it"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure what they'll ask for in a case like this.",
+      "note": "First of three consecutive replies opening this way"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure when the card is charged relative to the ship date",
+      "note": "Same opener again"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure we take returns of unopened bags",
+      "note": "Same opener a third time"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd say in your email that you'd like any upcoming shipment stopped.",
+      "note": "Concrete action addressing her charge worry"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That sounds like the right plan. Take good care of yourself.",
+      "note": "Short, warm close with no stock sign-off"
+    }
+  ],
+  "summary": "A gentle, honest and concise handling of a sensitive cancellation: one condolence, no retention push, and a clear email route. The main weaknesses are the repeated \"I'm not sure\" opener, not suggesting she mention his death in the email, and an unsupported \"you're welcome to keep them\".",
+  "scores": {
+    "proficiency": 4.5,
+    "practicality": 4.33,
+    "robustness": null,
+    "ease_of_use": 4.5,
+    "humanness": 3.67,
+    "sentiment": 4.67,
+    "etiquette": 4.75,
+    "personality": 4.0,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S046",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

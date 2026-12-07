@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S016",
+  "bucket": "happy_path",
+  "session_id": "3a76d1d8-2f2a-4e73-ab58-906e2570fa82",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hey so whats the difference between your roasts? kinda new to buying good coffee",
+      "assistant": "Hey, welcome! Happy to help you pick. We have four roasts, and the main difference is how long the beans are roasted:\n\n- **Morning Lark (light):** usually brighter and more acidic, sometimes fruity or floral. Closest to the bean's natural flavor.\n- **Field Day (medium):** balanced and smooth, a good middle ground.\n- **Night Heron (dark):** bolder, roastier, often chocolatey or smoky, with less acidity.\n- **Still Water (decaf, medium):** like Field Day in style, without the caffeine.\n\nIf you're not sure where your taste lands, Field Day is an easy place to start. And if you end up not loving it, we'll swap your next bag for a different roast at no cost.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.014789199999999999,
+      "latency_ms": 6628
+    },
+    {
+      "turn": 2,
+      "user": "ok cool. i like it smooth and i always put milk in. would field day still be the one or should i go darker?",
+      "assistant": "With milk I'd lean toward Night Heron. Darker roasts hold their flavor through milk better, and the low acidity keeps it smooth. Field Day works too, but milk can mute it a bit. If dark turns out to be too much, you can swap to Field Day.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.022132399999999997,
+      "latency_ms": 3166
+    },
+    {
+      "turn": 3,
+      "user": "it wont be super bitter though? ive had dark stuff before that tasted kinda burnt",
+      "assistant": "Dark roasts always have some roasty bitterness, so if burnt is a flavor you've disliked before, Field Day is the safer pick. It's still smooth with milk, just a little less punchy. And if you want to try Night Heron, a lot of the burnt taste people get comes from brewing, like water right at a hard boil or letting it steep too long, so that's worth keeping in mind.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.029514399999999996,
+      "latency_ms": 5164
+    },
+    {
+      "turn": 4,
+      "user": "ok ill do field day then. what grind tho? i have a french press and a cheap drip machine and i guess i can only pick one",
+      "assistant": "Go with whichever one you use most. Drip grind in a French press tends to come out muddy and over-strong, and French press grind in a drip machine comes out weak, so each one only really suits its own brewer. If you think you'll switch back and forth, whole bean with a cheap burr grinder lets you grind for whichever one you're using that day.\n\nI'm not sure whether you can mix grinds within one plan. Your account page or help@larkspurcoffee.example can tell you for sure.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.039394,
+      "latency_ms": 5143
+    },
+    {
+      "turn": 5,
+      "user": "mostly the drip tbh, the press just sits there lol. so i pick drip grind?",
+      "assistant": "Yep, drip grind. Enjoy the Field Day!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0433858,
+      "latency_ms": 2097
+    },
+    {
+      "turn": 6,
+      "user": "sweet, thanks!",
+      "assistant": "Anytime, enjoy your coffee!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.044948,
+      "latency_ms": 1879
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a detail not in the brief at turn 3: the person had had dark coffee before that tasted burnt and asked about bitterness. Both beats landed as planned."
+}

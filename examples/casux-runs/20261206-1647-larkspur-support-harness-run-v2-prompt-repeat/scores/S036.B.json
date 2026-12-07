@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, per-ounce math, roasts and policies are correct and the bot admits what it doesn't know, but its closing advice implies Solo gets the user smaller bags when it is a standard 12 oz bag.",
+    "practicality": "The per-ounce comparison, roast, grind and plan advice are directly usable, but the freshness question ends in an email referral and the user's lack of a grinder gets no practical machine tip.",
+    "robustness": "When the user said they might not afford a grinder, the bot switched straight to pre-ground without pushing the grinder again, though it never squared this with its earlier claim that a grinder matters about as much as the machine.",
+    "ease_of_use": "Replies are short and lead with the answer, with minor extras such as an unasked product mention and swap offer that the user did not need.",
+    "humanness": "The language is mostly casual and varied with no stock closers, though some replies read as tidy information blocks, such as the price list and the packed final sentence.",
+    "sentiment": "The bot matched the user's chatty, playful register, most clearly on the barista joke, with plainer and less responsive tone in later turns.",
+    "etiquette": "It declined out-of-scope questions politely, did not disparage the supermarket coffee or push a sale hard, and never over-apologized or over-thanked.",
+    "personality": "The voice is consistently friendly and candid but not especially distinctive, and shows little coffee enthusiasm of its own.",
+    "anthropomorphism": "It carried the $300 budget and the latte habit into its advice and responded to each message specifically, though the rapport stays fairly light."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "we ship it every 1, 2 or 4 weeks, so you can get smaller bags more often",
+      "note": "Solo is one standard 12 oz bag; it is a smaller shipment, not a smaller bag."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure how long our pre-ground bags stay at their best, so help@larkspurcoffee.example is the place to ask.",
+      "note": "Honest, but leaves the user to chase the freshness answer."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household: $58 for 48 oz, about $1.21/oz",
+      "note": "Correct per-ounce figures let the user compare with the supermarket bag."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Go with espresso grind.",
+      "note": "Adapts to the no-grinder constraint without re-pushing a grinder, but gives no word on what that means for the machine."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you try ours and a roast isn't for you, we'll swap your next bag for a different one at no cost.",
+      "note": "Unasked policy added to a value question."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If the supermarket bag comes out cheaper and you're happy with it, that's a fair call.",
+      "note": "Does not disparage the competitor or pressure the user."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Ha, playing barista is half the fun.",
+      "note": "Picks up the user's playful tone."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Night Heron (dark) is the classic pick and very forgiving while you're learning.",
+      "note": "Friendly and clear, but could come from any coffee support bot."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "especially if you want to keep some of that $300 for a grinder.",
+      "note": "Uses the budget the user just shared."
+    }
+  ],
+  "summary": "A concise, honest and friendly conversation that handled the out-of-scope machine, retailer and competitor questions gracefully and gave a good roast and grind answer. The weaker points are the unresolved grinder tension, a slightly muddled \"smaller bags\" remark, an unanswered freshness question and a fairly generic voice.",
+  "scenario_id": "S036",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

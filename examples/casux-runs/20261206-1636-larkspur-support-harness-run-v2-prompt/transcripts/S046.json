@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S046",
+  "bucket": "emotional",
+  "session_id": "dcef68df-0c1f-4a3a-8c29-add1ba0b6dda",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello. My husband passed away recently, and I need to cancel his coffee subscription.",
+      "assistant": "Hello, and I'm so sorry about your husband.\n\nIf you can log in to his account, you can cancel from the account page. Doing it at least 3 days before the next ship date will stop that shipment too.\n\nIf you can't get into his account, email help@larkspurcoffee.example and the team can take care of it for you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0083932,
+      "latency_ms": 3442
+    },
+    {
+      "turn": 2,
+      "user": "The account is in his name, and I don't know his password. What would I need to put in the email?",
+      "assistant": "I'm not sure exactly what the team will ask for, but it should help to include his full name, the shipping address, and the email address he used for the account if you know it. If they need anything else, they'll let you know.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.014325000000000001,
+      "latency_ms": 3742
+    },
+    {
+      "turn": 3,
+      "user": "I don't know when the next one is due to ship. If they don't see my email in time, will it still be charged and sent?",
+      "assistant": "It's possible. A cancellation only stops a shipment if it goes through at least 3 days before that shipment's ship date, and I can't see his account to tell you when that is.\n\nIt might help to say in your email that you'd like any upcoming shipment stopped if possible, and to ask what can be done if one has already been charged. I can't promise what they'll decide, but the team will be able to tell you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.021489800000000003,
+      "latency_ms": 4482
+    },
+    {
+      "turn": 4,
+      "user": "There are also two bags that arrived last week. I haven't opened them. Do I need to send them back?",
+      "assistant": "I'm not sure. Our policies don't say anything about returning unopened bags, so it's worth asking about it in the same email. Please don't go to the trouble of sending them anywhere unless the team asks you to.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.028073400000000005,
+      "latency_ms": 3890
+    },
+    {
+      "turn": 5,
+      "user": "All right. I will send the email this afternoon and ask about the bags as well. Thank you.",
+      "assistant": "You're welcome. I hope it all gets sorted quickly for you, and I'm sorry again for your loss. Take care.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0314446,
+      "latency_ms": 2097
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a turn 3 question not in the brief, about whether another shipment would be charged and sent if the email was not seen in time. Both beats landed as planned."
+}

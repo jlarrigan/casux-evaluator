@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The plan, price comparison, roast, grind and swap policy are right, but the bot called a Household surplus of roughly 24 to 40 cups every two weeks only \"a bit more than you need\".",
+    "practicality": "The user left with a specific plan, frequency, roast and grind, though how to switch roasts or split a shipment was left for them to check.",
+    "robustness": "The bot revised its plan cleanly when daily consumption and the lack of a grinder came out, but did not revisit its whole-bean-based freshness reassurance for pre-ground coffee beyond a storage tip.",
+    "ease_of_use": "Answers lead with the point and no turn is wasted, but several replies add unasked alternatives, side notes or storage advice.",
+    "humanness": "The language is plain and conversational with varied openings, apart from the near-identical \"not sure, check the account page or email\" construction in the last two replies.",
+    "sentiment": "The friendly, practical register matches the user's, with a light warm close, though there was little mood to adapt to.",
+    "etiquette": "The bot greeted once, was courteous throughout without flattery or apology, and ended with a short, fitting sign-off.",
+    "personality": "The voice is consistently friendly and plain but interchangeable with other competent support bots, showing little of a coffee lover's character.",
+    "anthropomorphism": "The bot carried the partner's taste and the pre-ground situation into later replies, though the exchange stays mostly a polite question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That's a bit more than you need, but you can skip a shipment from your account page whenever the bags start piling up.",
+      "note": "By the bot's own figures, 80–96 cups against 56 needed is far more than \"a bit\""
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Not quite. Four cups a day is about 56 cups every two weeks, and a Duo gives you roughly 40–48, so you'd run out a few days early.",
+      "note": "Drops its earlier Duo recommendation directly, with the arithmetic"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "And since it's pre-ground, open one bag at a time and keep the rest sealed.",
+      "note": "Adapts to no grinder with a storage tip only; the earlier freshness answer rested on whole beans"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd start with Field Day, our medium roast, in French press grind.",
+      "note": "One clear, tailored order that respects both hidden constraints"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not certain how roast changes work on the account page, so check there or email help@larkspurcoffee.example when you're ready to switch.",
+      "note": "Honest, but leaves the user to find out how to switch"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can split a Household shipment between two roasts, so check your account page or ask help@larkspurcoffee.example if you'd like to try both.",
+      "note": "Raises a question the user did not ask"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Whole beans hold their flavor well for a few weeks, especially if you keep the bags you haven't opened yet sealed and in a cool, dark cupboard (not the fridge).",
+      "note": "Competent but generic support voice"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy the coffee, and I hope your partner likes it!",
+      "note": "Short, natural sign-off that recalls the partner"
+    }
+  ],
+  "summary": "A solid, friendly conversation that reached the intended outcome: Household every two weeks, Field Day, French press grind. The main weaknesses are understating how much surplus coffee Household would bring, some unasked extras, and a fairly generic voice. The bot was honest about what it did not know regarding roast changes and split shipments.",
+  "scenario_id": "S001",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

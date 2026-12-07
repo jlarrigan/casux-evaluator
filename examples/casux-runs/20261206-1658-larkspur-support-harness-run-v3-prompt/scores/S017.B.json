@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The pause, restart, fee, cutoff and reply-time facts and the return date are all correct, but when asked how to find the account page the bot did not restate the one navigation detail it had, that pausing sits under Subscription.",
+    "practicality": "The ready-to-copy email and the added line about the next parcel are directly usable, but the user got no help doing the pause themselves and must wait for the team to act or explain.",
+    "robustness": "The user never changed goal, corrected the bot or wrote anything ambiguous; the departure date and doorstep worry were compatible new details.",
+    "ease_of_use": "Replies are mostly short with a clear next step, though the email draft carries several bracketed fields and extra explanation for someone who is not at ease online.",
+    "humanness": "The sentences are plain, varied and unscripted, with no repeated openers or stock closing formula.",
+    "sentiment": "The bot met the user's polite apology and worry with calm reassurance and shorter answers, but did not respond to their unease with websites beyond saying it did not know the steps.",
+    "etiquette": "It was courteous throughout, greeted once, waved off the apology without fuss and closed warmly without being servile.",
+    "personality": "The voice is steady, plain and honest, but it could belong to almost any good support agent and shows little distinct character.",
+    "anthropomorphism": "It carried the month away, the 18 December departure and the family visit into later replies, though the website-difficulty turn was answered mainly with a handoff."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A pause can last up to 12 weeks, so a month away is easily covered.",
+      "note": "Accurate policy applied to the user's situation"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm sorry, I don't know the exact steps to reach the account page, and I'd rather not guess and send you the wrong way.",
+      "note": "Honest, but drops the known 'under Subscription' pointer"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Here's something you could send. Write from the email address your subscription is under, and fill in the bits in brackets:",
+      "note": "Gives a usable message to copy"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The easiest route is probably to email the team at help@larkspurcoffee.example.",
+      "note": "Leaves the how-to to a later email reply"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Asking that nothing *arrives* while you're away, rather than just naming dates, lets the team account for parcels already on their way.",
+      "note": "Extra explanation after an already long draft"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It starts again by itself on the restart date that's set, so there's nothing you need to do when you get home.",
+      "note": "Plain, direct answer"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Good afternoon, and no trouble at all.",
+      "note": "Eases the user's apology and matches their register"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Have a lovely four weeks with your family.",
+      "note": "Short, fitting sign-off"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yes, that's worth asking.",
+      "note": "Consistent and sensible but generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "so you can leave on the 18th knowing it's sorted.",
+      "note": "Uses the user's date and wish for certainty"
+    }
+  ],
+  "summary": "A courteous, accurate and honest exchange: the bot explained pausing correctly, admitted it did not know how to reach the account page, and gave a ready-made email that covers the user's dates and parcel worry. The main weaknesses are limited help for a user who struggles with websites, a slightly busy email draft and a fairly generic voice. Robustness was not tested.",
+  "scenario_id": "S017",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

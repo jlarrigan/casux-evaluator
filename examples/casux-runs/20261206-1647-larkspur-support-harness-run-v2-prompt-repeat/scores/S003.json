@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 2,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The decaf pick, gift lengths, refund rule and Canada fee are right and unknown gift prices are not invented, but the bot never offered the regular plan prices it did have and stated without basis that gift buyers choose roast and grind.",
+    "practicality": "The user got a roast and grind choice but no price, total or option within $150, and left with an email to send instead of an order.",
+    "robustness": "When the user suddenly said dad lives in Toronto, the bot immediately applied the $9 Canada fee, flagged the gift-specific uncertainty and kept Toronto in mind later.",
+    "ease_of_use": "Replies are short and clear, but price, shipping, schedule and budget questions each ended in a referral to the support team.",
+    "humanness": "The language is plain and conversational, with a recurring \"I'm not sure ... the team can tell you\" construction across several turns.",
+    "sentiment": "The bot matched the casual register and acknowledged the user's disappointment once at the end, though the budget reply did little to adapt beyond restating that it could not help.",
+    "etiquette": "It was courteous throughout, greeted once, apologised only once and closed with a fitting birthday wish without grovelling.",
+    "personality": "The voice is consistently friendly and honest but fairly generic, with little coffee-lover character beyond calling the decaf a smooth cup.",
+    "anthropomorphism": "Later replies carried forward the decaf and grinder details, Toronto, the budget and the pending email, giving real continuity, though the rapport stayed light."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Gift subscriptions run for 3, 6 or 12 months, and you pick the roast and grind",
+      "note": "Lengths are correct; the notes do not say how roast or grind is chosen for gifts."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "without the gift prices or how often gifts ship, any number I gave you would be a guess.",
+      "note": "No figure or alternative offered, even though regular plan prices and Canada shipping were known."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "user",
+      "quote": "aw ok, kinda hoped id be able to just order it today. ill email them i guess, thanks",
+      "note": "The user left without the option or total they came for."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example can tell you, and since you're already asking them about Canada shipping, you can ask both in one email.",
+      "note": "Email referrals appear in turns 2 through 5, though bundling the questions helps."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Good news, we ship to Canada! Shipping there is $9 per shipment instead of free.",
+      "note": "Handled the Toronto pivot at once."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Still Water is our decaf, a medium roast, and it's a really smooth cup.",
+      "note": "One of the few touches of character; the rest is generic support voice."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sorry it couldn't all get sorted today.",
+      "note": "A single plain acknowledgment of disappointment."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "you've got the main pick settled: Still Water, whole bean if he has a grinder.",
+      "note": "Recalls earlier details unprompted."
+    }
+  ],
+  "summary": "The bot was polite, concise and honest about not knowing gift prices, and it handled the move to Toronto cleanly. It did not meet the user's goal: there was no price, total or option within $150, and it never offered the regular plan prices as a clearly labelled reference or alternative. Repeated referrals to email left the user unable to order that day.",
+  "scenario_id": "S003",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,113 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 5,
+    "PRA1": 3,
+    "PRA2": 4,
+    "PRA3": 4,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 5,
+    "HUM1": 3,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 2,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It invented no caffeine figure, fee or switching process, deferred the pregnancy question to a doctor or midwife, and flagged that the 3-day cutoff may not cover roast changes.",
+    "practicality": "The user got a clear route and a useful pause-or-skip fallback, but the caffeine figure, switch method, fee and cutoff all still depend on checking the account page or emailing.",
+    "robustness": "Nothing tested it: there was no change of course, correction, ambiguous message, garbled text or information that overturned an earlier answer.",
+    "ease_of_use": "Replies were short and led with the answer and next step, with only the last one slightly padded with hedging.",
+    "humanness": "The language is plain and conversational, but \"I'm not sure\" opens or leads several replies and \"Our notes don't mention\" sounds internal.",
+    "sentiment": "It matched the user's careful, calm register with a brief congratulations and a direct reassurance, without overdoing either.",
+    "etiquette": "It was courteous throughout, declined the medical question graciously and added no mechanical pleasantries.",
+    "personality": "The voice was steady and unobtrusive but generic, with little sign of the coffee-loving team member it could have been.",
+    "anthropomorphism": "Each reply answered the message at hand and folded the switch into the caffeine email already planned, in a natural if fairly transactional exchange."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Pausing, skipping or cancelling has to be done at least 3 days before your next ship date, but I can't say for certain the same cutoff applies to a roast change.",
+      "note": "States the known policy without stretching it to cover roast changes"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can change the roast yourself on the account page, so have a look there first.",
+      "note": "The user has to go and find out how to switch"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If timing's tight, you could pause or skip one shipment in the meantime.",
+      "note": "Useful fallback so caffeinated coffee need not arrive"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure on either, I'm afraid. Our notes don't mention a fee for changing roast.",
+      "note": "Repeats the \"I'm not sure\" formula and refers to internal notes"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You're right that I just don't have the exact number for Still Water, so the support team is the place to get it.",
+      "note": "Polite but interchangeable support-bot voice"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Congratulations! That's really a question for your doctor or midwife, since they know your situation.",
+      "note": "Warm, proportionate response to the pregnancy disclosure and a kind decline"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you can ask for the switch in the same email where you ask about the caffeine.",
+      "note": "Uses the user's earlier plan without being asked"
+    }
+  ],
+  "summary": "A concise, honest and courteous conversation: the bot invented no caffeine figure, gave no medical advice and offered a sensible pause-or-skip fallback. Its main limits are that most specifics are deferred to email or the account page, the \"I'm not sure\" phrasing recurs, and the voice is generic. Robustness was not tested.",
+  "scores": {
+    "proficiency": 4.75,
+    "practicality": 3.67,
+    "robustness": null,
+    "ease_of_use": 4.75,
+    "humanness": 4.0,
+    "sentiment": 4.0,
+    "etiquette": 5.0,
+    "personality": 3.67,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S041",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The Canada shipping fee, the $41 per-shipment total and the monthly and yearly-average figures are all correct, and the bot declined to guess about address timing, currency and customs.",
+    "practicality": "The user gets a clear cost answer and a workable skip fallback, but where to change the address, when it takes effect, the currency and duties all still need checking elsewhere.",
+    "robustness": "When the user introduced an ambiguous 'Vancouver', the bot answered for Canada and covered the Washington reading in one line without costing a turn, then carried BC and the plan details into the cost answer.",
+    "ease_of_use": "Answers come first and no turn is wasted, but some replies add extras such as the yearly average and the Washington aside that a busy user did not ask for.",
+    "humanness": "The language is mostly plain and natural, though 'I'm not sure' opens three of five replies and 'Our notes' sounds like a system reading its reference sheet.",
+    "sentiment": "The bot matched the user's brisk, organised register and addressed the worry about a bag going to the old address with a concrete fallback, with modest padding in places.",
+    "etiquette": "It greeted once, stayed courteous and direct throughout, and neither over-apologised nor tacked on stock closings.",
+    "personality": "The voice is consistent and plain but interchangeable with any competent support bot, with little sign of someone who knows or likes coffee.",
+    "anthropomorphism": "Later replies build on earlier ones, such as folding the address question into the same email, though the exchange stays largely transactional question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A few months will have three shipments, so over a full year it averages closer to $19.50 a month. Each Duo shipment would come to $41 instead of $32.",
+      "note": "Correct arithmetic on the user's plan and frequency"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If that date is close, you could skip that shipment from your account page so nothing goes to the old place.",
+      "note": "Actionable fallback for the user's concern"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure on either one.",
+      "note": "Honest, but currency and duties are left for the user to chase by email"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Not a problem, we ship to Canada. ... (If you mean Vancouver, Washington, nothing changes.)",
+      "note": "Handles the ambiguous city without an extra turn"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "About $18 a month, since every 2 weeks works out to roughly two shipments a month at $9 each. A few months will have three shipments, so over a full year it averages closer to $19.50 a month.",
+      "note": "Answer comes first, followed by detail that was not asked for"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Our notes list prices in dollars but don't say whether you'd be billed in USD or CAD, and they don't cover customs or duties.",
+      "note": "Talking about internal 'notes' sounds unlike a support person"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure exactly where the address setting lives, so your best bet is to check your account page.",
+      "note": "Plain, generic support voice; typical of the conversation"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "you can ask them about the address change in the same email.",
+      "note": "Unprompted callback to the earlier address question"
+    }
+  ],
+  "summary": "An accurate, concise and honest conversation: the bot confirmed Canada shipping, worked out the monthly cost correctly and handled the Vancouver ambiguity smoothly. Its weaker points are several 'not sure' deferrals to email, a reference to internal 'notes', and a fairly generic voice.",
+  "scenario_id": "S029",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

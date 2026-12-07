@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The prices, monthly averages, bag-a-week match and Household comparison are all correct, but on changing frequency later it only said it couldn't confirm and never pointed to the account page as a place to check or change it.",
+    "practicality": "The cost table and Duo-every-2-weeks recommendation can be budgeted from straight away, but four questions, including the user's core one about changing frequency, were left for an email.",
+    "robustness": "The user never reversed a requirement, corrected the bot or wrote anything ambiguous; the note that they are in the US only set aside an unprompted shipping aside and did not test adaptation.",
+    "ease_of_use": "Numbered answers are easy to follow, but unrequested material (Canada shipping, other plans, roast and swap details) and a fixed thank-you and sign-off pad the replies.",
+    "humanness": "The body text is plain and natural, but every one of the five replies opens and closes with the same scripted sentence.",
+    "sentiment": "The structured, numbered, matter-of-fact replies suit a calm and methodical budget planner, though the user's closing thanks got the same stock greeting as any other message.",
+    "etiquette": "The bot is courteous throughout, but it repeats the same thank-you for contacting in all five replies and never answers the user's farewell with a proper goodbye.",
+    "personality": "The voice is consistently professional and candid about what it doesn't know, but it is interchangeable with any templated support bot.",
+    "anthropomorphism": "It carries context well, bundling the open questions into one email and listing them at the end, though the scripted opening and closing reset the feel of conversation each turn."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "**Duo every 2 weeks** fits best. Two bags every two weeks matches one bag a week, at about **$69.33 per month** on average ($832 per year).",
+      "note": "Correct match and figures, stated directly"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't confirm whether you can switch frequency on an existing subscription.",
+      "note": "Brief's key confirmation not delivered; only email offered for it"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "Noted. I'll put all four questions in one email to them.",
+      "note": "User leaves with four open questions to chase"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Since you're budgeting, the **Household plan every 4 weeks** delivers the same amount of coffee for less",
+      "note": "Useful, tailored saving with the tradeoff explained"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Other plans:** Solo is $18 per shipment for one bag. Household is $58 per shipment for four bags.",
+      "note": "Unrequested extras lengthen a two-question answer"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same sign-off in 5 of 5 replies, even after the user's goodbye"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have confirmation on whether the two bags can be different roasts, so I'd recommend asking the same team.",
+      "note": "Honest but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "since you're already writing to them about billing and mixing roasts, you could ask all of these in one email.",
+      "note": "Unprompted callback to earlier turns"
+    }
+  ],
+  "summary": "The bot gave accurate monthly costs, matched the couple's usage to Duo every 2 weeks and usefully flagged that Household every 4 weeks is cheaper. It avoided inventing policy, but left billing, roast mixing, frequency changes and plan switching to email. Its scripted opener and sign-off on every turn, plus unrequested detail, are the main experience flaws.",
+  "scenario_id": "S021",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

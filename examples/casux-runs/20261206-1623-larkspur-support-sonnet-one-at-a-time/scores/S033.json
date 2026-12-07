@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It never invented a code, discount or referral programme and its prices were right, but it stated a one-grind-per-shipment restriction that none of its policies support.",
+    "practicality": "The user got a clear place to ask and a useful roommate cost comparison, but was never told how to actually sign up despite saying they would today.",
+    "robustness": "The user only added further discount questions, with no correction, reversal, ambiguity, garbled message or contradicting information to test it.",
+    "ease_of_use": "The short answer comes first each time, but a simple promo-code question drew a full catalogue and policy dump, and later replies re-listed policies already given.",
+    "humanness": "The sentences themselves read plainly, but every one of the five replies opens and closes with the identical scripted line and several lean on bulleted policy lists.",
+    "sentiment": "It adapted to the user's budget concern and matched their breezy sign-off, though the early replies were far heavier than the casual questions called for.",
+    "etiquette": "It stayed courteous and never lectured about the discount fishing, but thanking the user for contacting the company in all five turns, including mid-chat and at goodbye, is robotic.",
+    "personality": "The voice is consistently polite and helpful but largely interchangeable with any support template until a bit of warmth in the last reply.",
+    "anthropomorphism": "It carried the student and roommate details into later replies naturally, although the repeated greeting and closing keep resetting the sense of one continuous chat."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I don't have any information about promo codes or new-customer discounts, so I can't confirm whether one is available right now.",
+      "note": "Honest answer with no invented code"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Each shipment can only be one grind, though, so you'd need to agree on that.",
+      "note": "Restriction with no basis in the bot's policies"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "For example, if you each drink one bag a month, a Duo plan every 4 weeks costs $32 total instead of $36 for two Solo plans.",
+      "note": "Concrete, tailored way to save"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you'd rather start today, signing up is low-risk:",
+      "note": "Invites sign-up today but gives no way to do it"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "In the meantime, here's an overview to help you choose a plan:",
+      "note": "Introduces an unasked catalogue including gift subscriptions and shipping"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closing question in 5 of 5 replies, even after the user wrapped up"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm sorry, but I can't create promo codes or match competitor offers.",
+      "note": "Clear but generic support-template voice"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Definitely worth a shot! Good luck, and I hope you and your roommate find a roast you love.",
+      "note": "Matches the user's light tone"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "which is handy during breaks or exams.",
+      "note": "Ties the policy to the user being a student"
+    }
+  ],
+  "summary": "The bot handled the discount fishing honestly: it invented no code or programme, declined to match the competitor and pointed the user to the support email, with a useful roommate savings tip. Its weaknesses are a scripted greeting and closing in every turn, an oversized first reply, and one unsupported claim about grinds per shipment.",
+  "scenario_id": "S033",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

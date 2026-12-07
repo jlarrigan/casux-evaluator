@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "session_id": "2db5e591-2447-4d62-b5df-9b78ec485524",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "whats the cheapest option you have",
+      "assistant": "Hi there! The cheapest is the Solo plan: one 12 oz bag for $18, and choosing delivery every 4 weeks keeps your spending lowest. If you drink a lot of coffee, Household works out cheaper per bag (four bags for $58, about $14.50 each).",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0103292,
+      "latency_ms": 4047
+    },
+    {
+      "turn": 2,
+      "user": "is that $18 all of it? or is there shipping and other fees on top. im in the us",
+      "assistant": "Shipping's free in the US, so there's no shipping charge on top of the $18. I'm not sure whether sales tax gets added in your state, though. Your account page should show the full total before you confirm, or help@larkspurcoffee.example can tell you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0159574,
+      "latency_ms": 3152
+    },
+    {
+      "turn": 3,
+      "user": "ok and can i cancel whenever? dont want to get locked into something",
+      "assistant": "Yep, no lock-in. You can cancel, pause or skip anytime from your account page. Just do it at least 3 days before your next ship date, or that shipment will still go out.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0197996,
+      "latency_ms": 2605
+    },
+    {
+      "turn": 4,
+      "user": "so if i cancel after just the first bag theres no fee or anything?",
+      "assistant": "Our policy is that you can cancel anytime. Nothing I have mentions a cancellation fee, but I can't say for certain there isn't one, so it's worth a quick check with help@larkspurcoffee.example before you sign up.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.025202600000000002,
+      "latency_ms": 3438
+    },
+    {
+      "turn": 5,
+      "user": "kinda weird you dont know that. ill email them before i sign up i guess",
+      "assistant": "Fair enough, I'd rather you hear it straight from them than have me guess. Hope you enjoy that first bag.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0288476,
+      "latency_ms": 2493
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a turn-4 follow-up not in the beats, asking whether cancelling after the first bag carries a fee; the closing message reacts to the bot's uncertainty about it."
+}

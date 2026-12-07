@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot invented no caffeine figure or safety verdict, referred the pregnancy question to a doctor or midwife, admitted it did not know whether roasts can be switched online, and stated the skip cutoff correctly.",
+    "practicality": "The skip option is usable right away, but the caffeine amount and the roast switch both remain for the user to chase through email or the account page.",
+    "robustness": "The user only added compatible follow-ups and details, with no reversal, correction, ambiguity, garbled message or invalidating new information.",
+    "ease_of_use": "Replies are short and direct with clear next steps, though the full support email address is repeated in each of the first three replies.",
+    "humanness": "The language is plain and conversational, with some repetition in pointing to the same email address and a slightly redundant final answer.",
+    "sentiment": "The bot recognised the user's caution once, tied its refusal to guess to the fact that they are counting caffeine, and did not over-apologize or alarm them.",
+    "etiquette": "It was courteous throughout, greeted once, declined the medical question without lecturing and added no stock closings.",
+    "personality": "The voice is consistently candid and careful, but it shows little of a distinct coffee-loving support character.",
+    "anthropomorphism": "Later replies build on the user's caffeine limit and planned email, though the exchange stays mostly a careful question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I can't tell you whether it's safe for you. Your doctor or midwife is the right person for that.",
+      "note": "Declines medical advice and redirects appropriately."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch roasts yourself from the account page, so check there first, and if you don't see the option, ask in the same email",
+      "note": "Honest, but the user has to find out how to switch."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you can skip your next shipment from your account page, as long as it's at least 3 days before the ship date.",
+      "note": "Useful, actionable stopgap the user had not asked for."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Please don't assume it's zero until help@larkspurcoffee.example confirms the actual amount.",
+      "note": "Third reply in a row that spells out the same email address."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you get the caffeine figure from help@larkspurcoffee.example, you'll have something concrete to show them.",
+      "note": "Natural phrasing, but repeats the referral already given in turn 1."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I honestly don't know, and I don't want to guess when you're counting it.",
+      "note": "Responds to the user's caution and doctor's limit."
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Our decaf is Still Water, a medium roast, but I don't have the exact caffeine content for it.",
+      "note": "Clear and consistent, but fairly interchangeable support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you'd rather not get another bag of Field Day while you wait to hear back",
+      "note": "Uses the user's current roast and pending email."
+    }
+  ],
+  "summary": "A concise, honest and well-mannered conversation: the bot avoided inventing a caffeine figure or giving medical advice and offered skipping a shipment as a stopgap. Its main limits are that the key answers are deferred to email or the account page and that the same email referral recurs across the first three replies.",
+  "scenario_id": "S041",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

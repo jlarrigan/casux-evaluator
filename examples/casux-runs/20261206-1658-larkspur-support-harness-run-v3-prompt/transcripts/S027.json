@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S027",
+  "bucket": "pivot",
+  "session_id": "20b766d3-ba7a-4c25-84c3-c94a87dad498",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, need to set up the Household plan for our office, delivered weekly.",
+      "assistant": "Hi, happy to help. Household on a weekly schedule is four 12 oz bags every week for $58 a shipment, with free shipping in the US (it's $9 a shipment to Canada). That's roughly 80 to 96 cups a week, which covers most offices.\n\nYou choose the plan, frequency, roast and grind under Subscription on your account page. Each of the four bags can be a different roast, which helps if the office can't agree. If you'd like a suggestion for the mix, tell me what people drink now.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0154958,
+      "latency_ms": 7228
+    },
+    {
+      "turn": 2,
+      "user": "Mostly medium, a couple of dark drinkers. We have a drip machine, so what grind?",
+      "assistant": "Drip grind. For the mix, I'd go three Field Day and one Night Heron. Field Day is milk chocolate and toasted nuts, an easy everyday pot that most medium drinkers like, and one bag of Night Heron a week is plenty for a couple of dark-roast people. If anyone avoids caffeine, you could swap one Field Day for Still Water, our decaf medium.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0260938,
+      "latency_ms": 4757
+    },
+    {
+      "turn": 3,
+      "user": "Boss just capped us at $150 a month. What fits now?",
+      "assistant": "Weekly Household runs about $250 a month, so that's out. The best fit is Household every 2 weeks: still four bags at $58, which comes to $116 most months and averages about $126.\n\nOne catch: we charge when each shipment goes out, so every so often a calendar month gets three ship dates and that month is $174. If the cap is strict month by month, Household every 4 weeks never goes over $116, but it's only four bags a month.\n\nEither way it's less coffee than before. Every 2 weeks gives about 160 to 190 cups a month, roughly half of weekly. The same three Field Day and one Night Heron still works.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.050023,
+      "latency_ms": 12761
+    },
+    {
+      "turn": 4,
+      "user": "There's ten of us, that's under a cup a day each. Anything that gets more coffee for the 150?",
+      "assistant": "Household is already the cheapest per bag ($14.50, against $16 on Duo and $18 on Solo), and there are no discounts, so the room left is small. The most you can squeeze out is a second subscription on the same account: Household every 2 weeks plus a Solo every 4 weeks. That averages about $145 a month for nearly 10 bags, around 200 to 230 cups, which is roughly a cup each per working day. Same caveat as before: some months will land above $150 and others below.\n\nThe other lever is the pot itself. Offices tend to eyeball the scoop and overshoot, so measuring a level scoop per cup usually makes a bag last noticeably longer without anyone tasting the difference.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0757004,
+      "latency_ms": 10523
+    },
+    {
+      "turn": 5,
+      "user": "Cap is per month, can't go over. Could two smaller plans together get closer to 150 without ever passing it?",
+      "assistant": "Yes. Since some months get an extra ship date, the trick is to plan for the worst month rather than the average. The best I can find:\n\n- **Duo every 2 weeks + Solo every 2 weeks:** three bags a fortnight. Worst month is exactly $150, most months $100. About 6.5 bags a month on average.\n- **Solo weekly + Solo every 2 weeks:** same amount of coffee, worst month $144, most months around $108. Use this one if $150 itself counts as going over.\n\nNothing else gets more coffee without some month passing $150. It is noticeably less than Household every 2 weeks, roughly 130 to 155 cups a month, so worth your boss knowing that the strict monthly cap costs about a quarter of the coffee.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.1353692,
+      "latency_ms": 27781
+    },
+    {
+      "turn": 6,
+      "user": "ok. I'll ask him if averaging 145 is acceptable, otherwise I'll do the Duo + Solo. thanks",
+      "assistant": "Sounds like a plan. Good luck with the boss, and enjoy the coffee.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.1590288,
+      "latency_ms": 2900
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot proposed a second subscription before the turn 5 complication, so that beat was adapted to asking for two smaller plans under a strict monthly cap. I added that the cap is strict per month, prompted by the bot's caveat, and that the office uses a drip machine and drinks mostly medium with a couple of dark drinkers."
+}

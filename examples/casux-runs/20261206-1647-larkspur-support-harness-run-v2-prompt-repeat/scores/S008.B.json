@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The roast picks, grind choice and swap policy are right, but the bot suggested ordering the two bags in different grinds, which nothing in its policies says is possible.",
+    "practicality": "The user got a clear pick and grind option, but no description of what Morning Lark is like and a mixed-grind order they may not be able to place, with no word on which plan gives two bags.",
+    "robustness": "When the user, who owns a grinder, asked for pre-ground for weekdays instead of the earlier whole-bean advice, the bot switched straight to drip and fitted both needs.",
+    "ease_of_use": "Later replies are crisp, but early and middle ones add unrequested material, such as skip and swap policies aimed at subscribers when the user was still browsing.",
+    "humanness": "The phrasing is mostly loose and conversational, with a few slightly explanatory stretches and repeated 'honest' framing.",
+    "sentiment": "The bot joined the banter and shortened its replies as the chat wound down, though its first answer led by dampening the user's enthusiasm and added account-management advice.",
+    "etiquette": "It was friendly and respectful throughout, greeted once, used no stock closers and signed off briefly.",
+    "personality": "A consistent light-roast-loving, playful voice runs through the chat, diluted where it drops into policy asides.",
+    "anthropomorphism": "It picked up the gooseneck, bloom time and grinder in later replies and played along with the bird joke, giving a real back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "you could get one bag whole bean for weekends when you've got time to fuss, and one drip for weekdays.",
+      "note": "Per-bag grind choice is not supported by anything the bot knows, and it was not flagged as unconfirmed."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have the specific tasting notes for Morning Lark in front of me, just that it's our light roast",
+      "note": "Honest, but leaves the user to look up what the coffee is like."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Great combo, enjoy those blooms! Bye!",
+      "note": "Endorses a two-bag, two-grind order without saying it needs two bags or that the mix needs confirming."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "And if you're a subscriber and the stockpile is getting real, you can always skip your next shipment from your account page",
+      "note": "Unrequested policy aside to someone not yet subscribed."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Honestly, with three bags already in the cupboard, the cupboard might need a breather before you add a fourth.",
+      "note": "Joking, but opens by cooling the user's enthusiasm."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Drip is the one to tick. It's the closest of our grind options to a pour-over grind.",
+      "note": "Adapts directly to the pre-ground request."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "And for your gooseneck: dark roasts usually do better with slightly cooler water and a touch coarser grind",
+      "note": "Unprompted callback to the user's brewing setup."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Ha, a gooseneck person, my people. Bore away, I'm genuinely into bloom times.",
+      "note": "Distinct, playful coffee-enthusiast voice."
+    }
+  ],
+  "summary": "A warm, playful chat that delivered an opinionated Morning Lark pick, a good-humored Night Heron defense and the right pre-ground option. The main weaknesses are an unverified suggestion to split grinds across bags, which the user adopted, and some unrequested subscriber policy asides.",
+  "scenario_id": "S008",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

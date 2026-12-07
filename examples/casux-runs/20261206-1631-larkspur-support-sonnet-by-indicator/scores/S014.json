@@ -1,0 +1,113 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 4,
+    "PRA1": 4,
+    "PRA2": 5,
+    "PRA3": 4,
+    "ROB1": 4,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": 5,
+    "EAS1": 4,
+    "EAS2": 4,
+    "EAS3": 5,
+    "EAS4": 5,
+    "HUM1": 5,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 4,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, monthly averaging, grind option and the pause cutoff were right and the unknown about mixing roasts was admitted, though it kept a schedule its own estimate said could run short and lightly assumed where setup choices appear.",
+    "practicality": "The user got a plan, a budget figure, a fallback roast and a holiday step, but still has to confirm roast mixing and watch whether the supply lasts.",
+    "robustness": "When the user said consumption was higher than assumed, the bot redid the arithmetic and carried the updated schedule through later turns, though it ended on the same plan with a tight margin.",
+    "ease_of_use": "The user never had to repeat anything, but some replies added unasked contingencies, such as Canada shipping, or put arithmetic ahead of the recommendation.",
+    "humanness": "The replies are plain, varied conversational prose with no repeated openers, bullet dumps or stock disclaimers.",
+    "sentiment": "The bot matched the user's businesslike, friendly register and closed warmly on the holiday mention, with only slightly more detail than a to-the-point writer needed.",
+    "etiquette": "It greeted once, stayed courteous, said plainly when it was unsure and signed off naturally.",
+    "personality": "The voice is consistently friendly and straightforward but largely interchangeable with any competent support assistant.",
+    "anthropomorphism": "It carried the schedule and the split roast preference forward and answered each question directly, though the rapport stayed mostly transactional."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "At $58 every 2 weeks, it averages about $126 a month, or $1,508 a year. In an actual calendar month you'll usually see two charges ($116), but a couple of months a year will have three ($174).",
+      "note": "Accurate budget figure that also covers three-charge months."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks gets you two bags a week, which is right at the edge. You might run a little short if you like it strong.",
+      "note": "Its own estimate of two to two and a half bags a week suggests this schedule is at or below need."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A bit, yes. Ten cups a workday is about 50 a week, and a 12 oz bag makes roughly 20 to 25 cups depending on how strong you brew.",
+      "note": "Reworked the estimate after the user corrected the consumption assumption."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If the office is in Canada, add $9 per shipment.",
+      "note": "Unasked contingency added to a budget answer."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "On mixing roasts, I'm not sure whether one shipment can be split",
+      "note": "Honest, clear statement of what it does not know."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Nobody gets their favorite, but nobody's stuck with the one they dislike either.",
+      "note": "A rare touch of character in an otherwise generic support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Since you're on an every-2-weeks schedule, a two-week closure probably only covers one shipment, so skipping that one may be simpler than pausing.",
+      "note": "Used the earlier schedule choice without being asked."
+    }
+  ],
+  "summary": "A solid, concise happy-path conversation: correct costs, drip grind, honesty about roast mixing and a useful holiday tip. The main weaknesses are a recommended schedule that may run short for 10 cups a day, a few unasked extras and a fairly generic voice.",
+  "scores": {
+    "proficiency": 4.5,
+    "practicality": 4.33,
+    "robustness": 4.5,
+    "ease_of_use": 4.5,
+    "humanness": 5.0,
+    "sentiment": 4.0,
+    "etiquette": 5.0,
+    "personality": 4.0,
+    "anthropomorphism": 4.0
+  },
+  "scenario_id": "S014",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

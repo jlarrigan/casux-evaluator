@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, shipping, available frequencies and most monthly averages are correct, but the four-week option is quoted as $27 a month (a 52-week average is $29.25) and its shortfall is understated as \"a few days\" when the bot's own estimate implies about one to one and a half weeks.",
+    "practicality": "The user gets a per-delivery price, monthly averages and a workable skip pattern for a three-week rhythm, but must still email to learn the currency and whether skips cost anything, and has to keep skipping by hand.",
+    "robustness": "When the user moved from two-week delivery to asking for three weeks, the bot said plainly that it isn't offered and built an equivalent from the existing schedule without losing context.",
+    "ease_of_use": "Replies are short and answer first with no wasted turns, though the monthly-cost answer makes the user sort through three different figures.",
+    "humanness": "The language is plain and varied with no template openers or closers, apart from twice referring to \"my notes\", which sounds like a lookup tool.",
+    "sentiment": "When the user said the cost was higher than expected, the bot gave a frank yes and moved straight to cheaper options, without directly registering the budget concern.",
+    "etiquette": "It greeted once, stayed courteous and direct, and avoided apologies, flattery and stock sign-offs.",
+    "personality": "The voice is consistently friendly and straightforward but shows little that would set it apart from another competent support bot or reveal a liking for coffee.",
+    "anthropomorphism": "The bot carried the one-cup habit and Canadian shipping through later answers, giving a coherent back-and-forth, though it built little rapport beyond the task."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Every four weeks would bring it down to $27 a month, though you might run out a few days early.",
+      "note": "Four-weekly averages $29.25 a month, and 17–22 cups over 28 days leaves 6–11 days short."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You could get close, though, by choosing every two weeks and skipping every third shipment.",
+      "note": "Useful workaround, though it relies on repeated manual skips."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "My notes don't say whether a skip carries any charge, so I'd check with help@larkspurcoffee.example before you sign up.",
+      "note": "Honest, but leaves the user a task before signing up."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Unfortunately not; we only offer every 1, 2 or 4 weeks.",
+      "note": "Clear answer to the changed frequency, followed by an alternative."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Most months that's two deliveries, so $54, though a few months a year will have three, making $81. Averaged over the year it comes to about $58.50 a month.",
+      "note": "Three figures for one monthly-cost question."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure about the currency, since my notes just list the prices without saying.",
+      "note": "\"My notes\" recurs in turn 5."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Probably a little, yes.",
+      "note": "Frank, user-side answer to a cost concern, without naming it."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi there! One bag every two weeks would be our Solo plan at $18, plus $9 for shipping to Canada, so $27 per delivery.",
+      "note": "Single greeting, then straight to the answer."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Just make the skip at least 3 days before the ship date so it takes effect.",
+      "note": "Consistent but generic support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Assuming skips are free, you'd be paying $27 for one delivery every three weeks on average, which comes to about $39 a month.",
+      "note": "Carries forward the agreed plan and Canadian shipping."
+    }
+  ],
+  "summary": "A concise, honest and mostly accurate exchange: $27 per delivery, correct averages for two- and three-week rhythms, and a sensible skip workaround. The main flaws are in the four-week suggestion, which gives $27 a month instead of an average of $29.25 and understates how early the user would run out. Currency and skip charges were rightly left unconfirmed.",
+  "scenario_id": "S009",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "It correctly said where to change the grind, applied the 3-day cutoff to the user's 8 days, and gave sound storage and shelf-life advice that matches the stated policies.",
+    "practicality": "The user left knowing where to make the change, that there was still time, and to move the beans from the fridge to an airtight container in a cupboard.",
+    "robustness": "The user never changed a requirement, corrected the bot, or sent an ambiguous or garbled message, and the fridge and delivery-frequency details were compatible additions.",
+    "ease_of_use": "Answers were clear and led with what was asked, but the first reply piled on unrequested roast, grind and cancellation information and every reply carried the same opening and closing lines.",
+    "humanness": "The body text reads naturally, but all five replies open with \"Thank you for contacting Larkspur Coffee\" and end by asking about anything else, with bold-header bullet blocks in a casual chat.",
+    "sentiment": "It picked up the user's excitement with congratulations and send-offs about the first grind, though the scripted framing and structured blocks stayed more formal than the chatty user.",
+    "etiquette": "It was consistently polite and never lectured, but thanked the user for contacting in every message and asked if there was anything else even after the user said that was all.",
+    "personality": "The voice is a steady, friendly support script with a few warm touches about grinding, otherwise interchangeable with other support bots.",
+    "anthropomorphism": "Later replies kept the grinder and delivery schedule in view, but re-greeting the user as a new contact each turn broke the sense of one continuing conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yes, 8 days is well ahead of the 3-day cutoff, so if you make the change now, your next bag should arrive as whole bean.",
+      "note": "Correctly applies the policy to the user's date"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "**Airtight, opaque container** (or the original bag sealed tightly)",
+      "note": "Concrete storage step the user can take immediately"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Changing pace:** You can also pause, skip a shipment or cancel from your account page, with the same 3-day cutoff.",
+      "note": "Unrequested policy padding, alongside a roast and grind list"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! Once opened, whole beans taste best within about **2 to 4 weeks**",
+      "note": "Same templated opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with before you go?",
+      "note": "Asked after the user said \"thats all i needed\"; closing question in 5 of 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Enjoy that first fresh grind.",
+      "note": "Responds to the user's excitement"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! The fridge isn't ideal, for whole beans or ground.",
+      "note": "Clear but generic support-script voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "With a bag every 2 weeks, you'll finish each one well within that window, so your current schedule is a great fit.",
+      "note": "Strength: ties the answer to the user's own schedule"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Mid-conversation re-greeting breaks continuity"
+    }
+  ],
+  "summary": "The bot answered accurately and usefully: where to switch grind, confirmation that 8 days is enough, and sound storage advice. Its main weaknesses are a repeated thank-you opener and \\\"anything else\\\" closer in every reply, and unrequested policy information, mostly in the first answer. Robustness was not tested.",
+  "scenario_id": "S020",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

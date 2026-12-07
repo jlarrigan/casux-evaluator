@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S007",
+  "bucket": "emotional",
+  "session_id": "173ed073-3319-43c8-b5f6-bef5ed2ae005",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "bag arrived torn open again. third time in a row.",
+      "assistant": "Hi, sorry, three torn bags in a row is a real pattern, not bad luck.\n\nAny bag that arrives damaged gets a refund or a replacement, your choice, as long as it's within 30 days of delivery. I can't see orders from here, so email help@larkspurcoffee.example and the team will confirm it. Say it's the third time running so they can look at why the packaging keeps failing, and include any earlier bags still inside the 30 days.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0103052,
+      "latency_ms": 4235
+    },
+    {
+      "turn": 2,
+      "user": "i already emailed. 5 days ago. nothing.",
+      "assistant": "Five days with no reply isn't okay, especially when you're already on your third torn bag.\n\nI can't see the support inbox, so I can't tell you what happened to your email. The only other route I know of is your account page. I'm not sure it lets you report damage, but it's worth a look. If not, reply to your original email rather than starting a new one so the thread with your first message stays together.\n\nIf you don't want another bag arriving the same way while this gets sorted, you can pause or skip from your account page, as long as it's at least 3 days before your next ship date.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.020830800000000003,
+      "latency_ms": 5769
+    },
+    {
+      "turn": 3,
+      "user": "so what stops the next one showing up torn",
+      "assistant": "Honestly, nothing I can point to. I don't know what's causing it or whether the team can change how your bags are packed, and I can't promise a fix. The only sure way to avoid another torn bag is to pause or skip until someone from the team gets back to you about it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.027119800000000003,
+      "latency_ms": 3172
+    },
+    {
+      "turn": 4,
+      "user": "and my refund for this one? if nobody answers the 30 days just runs out",
+      "assistant": "You're right to worry about that. The policy covers damaged bags within 30 days of delivery, but I don't know whether reporting it inside that window is enough if the team replies after it closes. I won't tell you it is when I'm not sure.\n\nWhat I'd do: keep your original email, since it shows the date you reported it, and take photos of the torn bag if you haven't already. When you reply to that email, say you first wrote five days ago and want this bag's refund or replacement confirmed before the 30 days are up. That way your timeline is on record in their inbox.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.03445380000000001,
+      "latency_ms": 5121
+    },
+    {
+      "turn": 5,
+      "user": "been with you a long time. thinking of just cancelling. what would you do",
+      "assistant": "I'd pause rather than cancel, at least for now. A pause stops the torn bags just as well, and you can still cancel any time from your account page.\n\nI also don't know whether cancelling affects a refund that's still open, so I'd wait until the team confirms this one is sorted. If you still feel the same after that, cancelling is completely fair after three torn bags and a slow reply. I'd rather you leave happy than stay annoyed.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.04323940000000001,
+      "latency_ms": 4898
+    },
+    {
+      "turn": 6,
+      "user": "fine. ill pause it and chase the email. if i hear nothing im cancelling",
+      "assistant": "That's a fair plan. I hope they get back to you quickly and sort this bag out properly.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.04772960000000001,
+      "latency_ms": 2472
+    }
+  ],
+  "departures_reported": true,
+  "note": "The turn 2 mood-shift beat was skipped because the first reply was fairly short and not canned. The already-emailed reveal landed at turn 2 instead of 3, since the bot suggested email in its first reply; no facts were added beyond being a long-time customer, which the persona implies."
+}

@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "It picked Morning Lark for pour-over, gave the right grind choice and refused to invent tasting notes, but stated a sweeping brewing explanation for burnt-toast flavor as settled fact.",
+    "practicality": "The user left with a clear roast pick tied to their V60 and a one-line grind instruction they could act on at checkout.",
+    "robustness": "When the user corrected the French press assumption, the bot switched straight to V60 advice and never let the old framing return.",
+    "ease_of_use": "The closing answers are very crisp, but the first reply covered all three light, medium and dark options plus an unasked swap policy for a simple which-would-you-pick question.",
+    "humanness": "The phrasing is lively and varied throughout, apart from a slightly procedural parenthetical caveat that restates the earlier disclaimer.",
+    "sentiment": "It matched the user's jokey mood, played along with the mic dare and shortened its replies as the user wrapped up.",
+    "etiquette": "It was friendly and respectful, teased gently, did not push the sale and closed briefly without a stock line.",
+    "personality": "A consistent, witty coffee-person voice runs through every turn, with its own jokes about wooing, orchards and pleading a case.",
+    "anthropomorphism": "It repeatedly picked up earlier details such as the gooseneck, the burnt-toast complaint and the grinder, so the exchange felt like real back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Burnt toast usually isn't the roast's fault, it's the brew.",
+      "note": "Sweeping claim stated as fact; only partly hedged at the end of the reply"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd love to woo you, but I'd be making it up: I don't have Morning Lark's actual tasting notes in front of me",
+      "note": "Honestly declines to invent product details"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "And if your pick turns out not to be your thing, we'll swap your next bag for a different roast at no cost.",
+      "note": "Unasked policy added to an already full first reply"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Then it's Morning Lark, no contest. Light roasts are what a V60 is made for",
+      "note": "Adapts immediately after the user's pour-over correction"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Whole bean if you've got a grinder, drip if you don't.",
+      "note": "Immediately actionable at checkout"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "(Same caveat as before, I don't have Night Heron's specific notes, so this is dark roasts in general pleading their case.)",
+      "note": "Tacked-on caveat repeating turn 3"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "*taps mic* Okay.",
+      "note": "Plays along with the dare in a consistent playful voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you've got the gooseneck and the control. If any pour-over person can make a dark roast behave, it's you.",
+      "note": "Unprompted callback to the user's setup"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Your grinder thanks you. Happy brewing! ☕",
+      "note": "Short, in-register sign-off"
+    }
+  ],
+  "summary": "A strong, playful conversation: the bot gave an opinionated Morning Lark pick for the V60, played along with the Night Heron dare, declined to invent tasting notes and kept the ending short. The main weaknesses are an over-full first reply and a somewhat overconfident brewing claim in the dark-roast defense. The \"December mornings\" remark in turn 1 also draws on date context that the bot's instructions said not to use.",
+  "scenario_id": "S008",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot refused Germany, disclaimed account access and compared gift with regular subscriptions correctly, but told the user the team can find the old account, which its notes do not support.",
+    "practicality": "The user got a clear no, a contact address and a reasoned recommendation, but was never told how to start the Chicago subscription and still has to email about payment.",
+    "robustness": "When the user became unsure of the old email and then switched to a Chicago address, the bot adapted at once without letting the Berlin refusal or its earlier advice leak back.",
+    "ease_of_use": "Replies were short, led with the answer and gave a next step, with no repeated questions or wasted turns.",
+    "humanness": "The language is plain and fluid, with a few stock customer-service phrases around the refusal.",
+    "sentiment": "The bot acknowledged the disappointment and the user's years of loyalty briefly and without piling on apologies, though its response to the hopeful Chicago idea was fairly flat.",
+    "etiquette": "It stayed courteous and honest throughout, greeting once and neither lecturing nor grovelling.",
+    "personality": "The voice is consistently friendly and candid but interchangeable with other support bots, with little sign of someone who knows or likes coffee.",
+    "anthropomorphism": "It carried context forward, such as folding the card question into the account email and tying flexibility to the sister's forwarding, though the exchange remains mostly question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "they should be able to find it even though you no longer use it.",
+      "note": "Unsupported assurance about what the team can do"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Shipping to your sister in Chicago works fine, and US shipping is free.",
+      "note": "Confirms the workaround, but no later step says how to set it up"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Your name and old US address are a good place to start, so I'd include those plus any email addresses you think it might have been",
+      "note": "Adjusts advice once the old email is uncertain"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example can tell you, and you could ask in the same email you send about your old account.",
+      "note": "Short answer that consolidates next steps"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I really appreciate you sticking with us all those years, and I wish I had a better answer.",
+      "note": "Somewhat stock support phrasing"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "you can write to help@larkspurcoffee.example, but I don't want to get your hopes up.",
+      "note": "Polite and honest refusal"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "For buying coffee for yourself, a regular subscription is probably the better fit.",
+      "note": "Helpful but generic voice, typical of the whole conversation"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "which is handy if forwarding turns out to be a hassle for her.",
+      "note": "Applies the advice to the user's own situation"
+    }
+  ],
+  "summary": "A concise, honest conversation: the bot said no to Germany without inventing exceptions, admitted it could not see accounts, and engaged well with the Chicago workaround. The main weaknesses are an unsupported assurance that the team could find the old account, no setup step for the Chicago subscription, and a fairly generic voice.",
+  "scenario_id": "S006",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

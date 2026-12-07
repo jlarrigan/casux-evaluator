@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, roasts and the 3-day rule are right and the unknowns are admitted, but the first reply implied roasts could be mixed with no basis, which the bot only retracted when asked.",
+    "practicality": "The user left with a concrete plan (switch on the account page today, email about roasts, check the schedule), though the bot never warned that a later roast change might miss this shipment's 3-day cutoff.",
+    "robustness": "The user never changed goal, corrected the bot or sent anything ambiguous or garbled; the turn 3 question only asked it to confirm an earlier remark.",
+    "ease_of_use": "Next steps are clear, but simple questions drew padded replies with unrequested pricing tables, alternative plans and refund policy, especially in turns 1 to 3.",
+    "humanness": "The body sentences read plainly, but every reply opens with the same thank-you and ends with the same question, with headers and bold bullet lists in the earlier turns.",
+    "sentiment": "The tone stays courteous and neutral throughout, with little response to the user's friendliness or closing thanks beyond the standard template.",
+    "etiquette": "The bot is consistently polite and never lecturing, but thanks the user for contacting Larkspur in all five replies, including mid-conversation and at the goodbye.",
+    "personality": "The voice is stable and honest but is a generic support template that could belong to any subscription company.",
+    "anthropomorphism": "It carries the user's Night Heron, partner, two-week schedule and fallback plan into later replies, but each turn restarts with a scripted greeting that breaks the back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you'd like your extra bag to be a different roast or grind, mention it when you contact us.",
+      "note": "Implies mixed roasts are available; the policies don't say so."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Our plan details don't say whether the two bags in a Duo shipment can be different roasts, so I shouldn't have implied they can.",
+      "note": "Honest self-correction."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you could switch to Duo now to make the deadline and adjust the roasts once the team replies.",
+      "note": "Useful sequencing, but no warning that the roast change also has a 3-day cutoff for this shipment."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Another option: more frequent deliveries**\n\nYou can also keep the Solo plan and have it delivered more often.",
+      "note": "Unrequested alternative inside a long reply with headers and a price table."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Separately, any bag that arrives damaged or stale can be refunded or replaced, your choice, within 30 days of delivery.",
+      "note": "Irrelevant policy added to a roast-mixing question."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Opener repeated in all 5 replies."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same sign-off in 5 of 5 replies, even after the user wrapped up."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!\n\nField Day for both is a sensible fallback.",
+      "note": "User's friendly goodbye is met with the scripted opener."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!\n\nYes, it should.",
+      "note": "Clear but generic support-template voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Once you've switched, double-check that your schedule still shows every 2 weeks.",
+      "note": "Unprompted callback to the turn 2 concern."
+    }
+  ],
+  "summary": "The bot got the user to a workable plan: Duo at $32, change it on the account page or by email, and a correct reading of the 3-day rule against a 5-day window. It was candid about what it didn't know, including retracting its own earlier hint that roasts could be mixed. The weak points are padded replies with unrequested policy and a scripted opener and sign-off on every turn.",
+  "scenario_id": "S012",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

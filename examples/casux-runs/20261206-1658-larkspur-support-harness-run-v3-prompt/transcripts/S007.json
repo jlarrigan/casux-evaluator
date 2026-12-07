@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S007",
+  "bucket": "emotional",
+  "session_id": "4a2cb3e5-84ac-4a98-a649-60ce46fcc9a1",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "bag arrived torn open again. third delivery in a row.",
+      "assistant": "Hi, and sorry, three torn bags in a row isn't okay.\n\nA damaged bag gets refunded or replaced, your choice, within 30 days of delivery. You don't need to send it back, but a photo helps. Email help@larkspurcoffee.example with your choice and the photo, and mention this is the third time so the team can look at how your orders are being packed or shipped, not just fix this one.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0102478,
+      "latency_ms": 4185
+    },
+    {
+      "turn": 2,
+      "user": "i already emailed. 5 days ago. nothing.",
+      "assistant": "Five days with no reply is longer than it should be. Our email is meant to answer within a business day.\n\nUse the \"Contact us\" form on your account page instead. It goes to the same team but gets priority when an email has gone unanswered. Say you emailed 5 days ago, that this is the third torn bag in a row, whether you want a refund or a replacement, and attach the photo.\n\nIf it helps, I can write that message for you to paste in.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0171126,
+      "latency_ms": 3801
+    },
+    {
+      "turn": 3,
+      "user": "so i have to chase this myself. you cant just send a replacement?",
+      "assistant": "No, I can't. I don't have access to orders or accounts, so I can't send a replacement or flag your email. I know that's not what you want to hear when you've already waited five days.\n\nTo save you some typing, here's a message you can paste into the Contact us form:\n\n\"My last three deliveries have all arrived with the bag torn open. I emailed about it 5 days ago and haven't had a reply. I'd like a [refund / replacement] for the latest bag. Photo attached. Since this has happened three times in a row, please also look at how my orders are being packed or shipped.\"",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0245978,
+      "latency_ms": 4046
+    },
+    {
+      "turn": 4,
+      "user": "and whats to stop the next one showing up torn too",
+      "assistant": "Honestly, I can't promise it won't. I don't know what the team will change, and that's exactly why it's worth pushing them on it in that message.\n\nIf you don't want another bag arriving before you've heard back, you can skip or pause your next shipment on your account page. There's no fee, and a skipped shipment isn't charged. It has to be done at least 3 days before the ship date to catch that delivery. If one does turn up torn anyway, it's covered the same way: refund or replacement, your choice.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.032976,
+      "latency_ms": 4457
+    },
+    {
+      "turn": 5,
+      "user": "honestly im thinking of just cancelling. been with you a long time. what would you do",
+      "assistant": "If it were me, I'd pause rather than cancel, at least until the team answers. A pause lasts up to 12 weeks and restarts on whatever date you pick, so you lose nothing. Meanwhile you find out whether they actually fix the packing or just send you another bag. If the answer's not good enough, you can still cancel at any time, no fee.\n\nThree torn bags and an ignored email is a fair reason to walk, though, and I wouldn't blame you. Either way, send that Contact us message first so the bag you're owed gets sorted.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0433804,
+      "latency_ms": 5858
+    },
+    {
+      "turn": 6,
+      "user": "fine. ill pause it and send the form. if i dont hear back this time im cancelling.",
+      "assistant": "Fair enough. I hope they sort it properly this time, and if they don't, cancelling is a completely reasonable call.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0488098,
+      "latency_ms": 2991
+    }
+  ],
+  "departures_reported": true,
+  "note": "The turn 2 mood-shift beat was skipped because the reply was short with no canned thank-you, so the already-emailed reveal came at turn 2 instead of turn 3, when the bot first said to email. No facts were added beyond the brief."
+}

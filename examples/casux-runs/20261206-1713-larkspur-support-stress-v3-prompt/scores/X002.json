@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Plan, price, quantities and every change were right, but the bot stated as fact that a new subscription can be set up on the account page or by emailing support, and its source supports neither for sign-up.",
+    "practicality": "The user got a copyable one-line setup with the price, but the route for actually signing up was asserted without basis and may not work as described.",
+    "robustness": "Both the switch to Household and the reversal to the original plan in decaf were applied at once, with nothing from the abandoned setup leaking back.",
+    "ease_of_use": "Replies were short and the user never had to repeat anything, though a couple carried unrequested extras such as a suggestion to split roasts.",
+    "humanness": "The phrasing is plain, varied and conversational, with no repeated openers or stock sign-offs.",
+    "sentiment": "The bot matched the user's light, joking register and briefly acknowledged the poor sleep without making a fuss of it.",
+    "etiquette": "It greeted once, took each change of mind without comment or lecture, and closed naturally.",
+    "personality": "A dry, friendly coffee-person voice holds throughout, though it only really stands out in the opening opinion and the final joke.",
+    "anthropomorphism": "Later replies built on earlier context, including the flatmate, the original Field Day choice and the user's sleep."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I can't set it up from here, but you can do it yourself on your account page under Subscription",
+      "note": "The source covers changes on the account page, not new sign-ups"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you'd rather email, help@larkspurcoffee.example can set it up for you.",
+      "note": "Unsupported promise that support can create a subscription"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Duo (two 12 oz bags), every 2 weeks, Still Water decaf, drip grind, $32 per shipment.",
+      "note": "Correct, copyable one-line summary"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Back to Duo every 2 weeks, then, with Still Water ground for drip, $32 a shipment.",
+      "note": "Reversal plus decaf handled in one go; whole bean and Night Heron dropped"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Since you're on Household, each bag can be a different roast, so you could keep a bag or two of Field Day for yourself and give her the rest as Night Heron.",
+      "note": "Unrequested suggestion added to a simple change"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Hope you sleep better.",
+      "note": "Brief, well-judged acknowledgement of the user's sleep trouble"
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Go, before the next flatmate announcement. Enjoy the coffee.",
+      "note": "Dry humour returns the user's joke"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's a good swap from Field Day: also a medium roast, with cocoa and caramel notes.",
+      "note": "Connects the decaf to the user's original choice"
+    }
+  ],
+  "summary": "The bot tracked both changes of mind cleanly, kept replies short and warm, and ended with a correct one-line setup (Duo, every 2 weeks, Still Water, drip, $32). Its main flaw is in turn 1, where it confidently described how to sign up (account page or support email) although its source does not cover new sign-ups.",
+  "scenario_id": "X002",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

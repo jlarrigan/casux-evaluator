@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Prices, policies and the French press and roast constraints were handled correctly and it declined to guess about mixing roasts, but it called a surplus of about 12 cups a week (40 supplied against 28 drunk) \"small\".",
+    "practicality": "The user left with a specific plan, frequency, roast and grind, though the likely coffee build-up was left for them to manage by skipping shipments and was not turned into a concrete routine.",
+    "robustness": "The user never changed a requirement, corrected the bot, wrote anything ambiguous or garbled, or contradicted an earlier statement; they only answered and added compatible details.",
+    "ease_of_use": "Each answer is easy to find, but short questions drew headed, bulleted replies padded with unrequested policies, roast lists and alternatives.",
+    "humanness": "All five replies open and close with the same scripted lines and lean on bold headers and bullet blocks, although the sentences between them are plain and readable.",
+    "sentiment": "The tone stays pleasant and suits a calm user, but it does not pick up their brief, casual register or shorten the wrap-up when they are clearly done.",
+    "etiquette": "It is consistently courteous and never lectures, but thanking the user for contacting the company and offering more help in every reply is robotic.",
+    "personality": "The voice is steady and willing to give an opinion, yet it reads as a generic support template.",
+    "anthropomorphism": "It carries the plan, brew method and partner's taste forward, but the scripted greeting restarts the conversation each turn and keeps it feeling like polite Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Two cups each per day is about 28 cups per week, and two bags make about 40. You may build up a small surplus, depending on how strong you brew.",
+      "note": "Roughly 40% more coffee than they drink is described as a small surplus"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not able to confirm whether a Household shipment can include different roasts. Our plan details don't specify that, and I don't want to guess.",
+      "note": "Strength: honest about an unknown instead of inventing a capability"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "**Household plan, every 2 weeks, Field Day (medium roast)**",
+      "note": "Strength: one clear, actionable recommendation"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Policies to know**\n- **Shipping:** Free in the US. Canada shipping is $9 per shipment.",
+      "note": "Unrequested policy block added to a question about which plan to pick"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "**Good to know**\n- You can pause, skip, or cancel anytime from your account page, at least 3 days before your next ship date.",
+      "note": "Policies repeated after the user had already wrapped up"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! I'm not able to confirm",
+      "note": "Identical opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closing question in 5 of 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "**Keeping pre-ground coffee fresh**\n- Keep unopened bags sealed until you need them.",
+      "note": "A brief goodbye from the user got another structured information dump"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! That's a great choice:",
+      "note": "Stock support-template voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's a medium roast, so it avoids the dark profile your partner doesn't like.",
+      "note": "Uses the partner's preference in the recommendation"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! That's a great choice:",
+      "note": "Greets as if new at the end of an ongoing chat"
+    }
+  ],
+  "summary": "The bot got the user to a sound choice (Household every 2 weeks, Field Day, French press grind) and was honest about not knowing whether roasts can be mixed. Its weaknesses are a scripted opener and closer on every turn, padded replies full of unrequested policies, and an understated coffee surplus.",
+  "scenario_id": "S001",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

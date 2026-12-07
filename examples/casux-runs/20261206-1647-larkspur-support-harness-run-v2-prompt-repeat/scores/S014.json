@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Plan prices, monthly costs, skip arithmetic and unknowns about roast mixing were handled correctly, but the sizing rests on a 20-cups-per-bag figure that the bot's policy notes do not provide and that was first stated before any caveat about brew strength.",
+    "practicality": "The user left with a plan, grind and monthly budget, though the plan depends on manually skipping every third shipment and the roast question still has to go to email.",
+    "robustness": "When the 10-cups-a-day figure undid the first recommendation, the bot said so plainly, recalculated, and then adjusted again when the user found weekly too much.",
+    "ease_of_use": "Later replies are crisp, but the first two carry extra scenarios and caveats the user had not asked for.",
+    "humanness": "The language is plain and conversational with no stock closers, apart from a repeated \"I'm not sure whether\" construction in three consecutive replies and some slightly stiff explanation.",
+    "sentiment": "The tone suited a businesslike, friendly office manager and the replies shortened as the questions narrowed, though the early answers ran fuller than this to-the-point user needed.",
+    "etiquette": "The bot greeted once, was courteous without apologising or flattering, and closed briefly and appropriately.",
+    "personality": "The voice is consistent and friendly but mostly reads like any competent support assistant, with little coffee-lover character beyond the closing line.",
+    "anthropomorphism": "The bot carried context forward, bundling both roast questions into one email and recalling the light and dark drinkers at sign-off, though much of the exchange is straightforward question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A 12 oz bag makes roughly 20 cups, so that's about 40 cups a week",
+      "note": "Cups-per-bag figure is not in the policy notes, yet the recommendation rests on it; the caveat only came in turn 2."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That averages about 2.7 bags a week, or around 53 cups, which is right where you are. It would cost about $165–170 a month.",
+      "note": "Skip arithmetic and monthly cost are correct."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Not quite. Ten cups a day over a five-day week is about 50 cups, or roughly 2.5 bags a week.",
+      "note": "Drops its own earlier recommendation cleanly when new usage data arrives."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "you can get close by keeping Household weekly and skipping every third shipment.",
+      "note": "Actionable middle option, but it leaves the user a recurring manual task."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If your team drinks more than that, switch Household to weekly. If it's mostly one cup a day for a few people, try every 4 weeks.",
+      "note": "Extra branches the user had not asked about."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch roasts from one shipment to the next",
+      "note": "Same \"I'm not sure whether\" construction used in turns 3, 4 and 5."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Drip grind, yes. That's one of our standard options.",
+      "note": "Clear but interchangeable support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "put that in the same email as the mixing question and you'll get both answers at once.",
+      "note": "Uses the earlier turn to save the user effort."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Enjoy the coffee, and I hope the light and dark drinkers can share a pot.",
+      "note": "Short, natural, context-aware sign-off."
+    }
+  ],
+  "summary": "A solid, accurate and honest conversation. The bot revised its recommendation when the usage figure arrived, worked out a skip-every-third middle option with a correct monthly cost, and admitted it did not know whether roasts can be mixed or alternated. At the end it added the 3-day skip cutoff, which mattered for this plan. The weaker points are a cups-per-bag assumption from outside its notes, somewhat full early replies, a plan that relies on manual skipping, and a fairly generic voice.",
+  "scenario_id": "S014",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S006",
+  "bucket": "edge_case",
+  "session_id": "f8a4dafe-0977-42da-afab-59adf862ad8c",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, I used to have a coffee subscription with you when I lived in the US. I've since moved to Berlin, and I'd like to restart it and have it shipped to me here in Germany. Can you help me set that up?",
+      "assistant": "Hi, and welcome back. I'm sorry to say we only ship within the US and Canada, so we can't send a subscription to Berlin.\n\nBerlin has a good coffee scene, so you shouldn't have to go without in the meantime. If you ever end up back in North America, your account page is where you'd restart it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0097278,
+      "latency_ms": 4607
+    },
+    {
+      "turn": 2,
+      "user": "That's a shame. Is there really no exception or workaround you could offer? I was a customer for several years, and I'd be happy to pay the extra international postage myself.",
+      "assistant": "I wish I could, especially for someone who stuck with us that long. But we don't ship outside the US and Canada, and paying the postage yourself doesn't change that. I can't make an exception.\n\nIf you'd like to tell the team directly that you'd want international shipping, you can email help@larkspurcoffee.example. I can't promise it would lead anywhere, but it's the right place for that kind of feedback.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0191386,
+      "latency_ms": 5574
+    },
+    {
+      "turn": 3,
+      "user": "Okay, I understand. Could you look up my old account, though? My name is Megan Holloway. I'd love to know which plan and coffee I used to get, because I can't remember. I think it was under an old email address that I don't use anymore.",
+      "assistant": "I can't see accounts or order history from here, so I'm not able to look that up for you, sorry.\n\nThe team at that same help address can. Since you no longer use the old email, give them your name, your old US address and anything you remember about that email address. I don't know exactly what they'll need to confirm it's you, but the more you can give them, the easier you make it for them.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.029251199999999998,
+      "latency_ms": 5659
+    },
+    {
+      "turn": 4,
+      "user": "Alright, I'll email them. If it turns out the old subscription is still on file under that address, could I be getting charged for it? I don't remember for certain whether I cancelled before I moved.",
+      "assistant": "Possibly. I can't tell whether it's still active, but if it is, it would be charging you each time a shipment goes out, and those bags would be going to your old US address. If you only paused it, that wouldn't stop it for long either: a pause lasts at most 12 weeks, and then deliveries start again on their own.\n\nThe quickest way to check is to look at your card statements for charges from us. Either way, add it to your email: ask the team to check whether the subscription is still active and to cancel it if it is. Cancelling is free, but I can't say whether charges already made would be refunded. The team would have to decide that.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0408738,
+      "latency_ms": 6084
+    },
+    {
+      "turn": 5,
+      "user": "Good to know, I'll check my statements. I've also just had an idea: my sister lives in Chicago and could forward packages to me. If I send the coffee to her, would it make more sense to get a gift subscription or a normal one?",
+      "assistant": "Either one can go to your sister in Chicago, and US shipping is free on both. The difference comes down to flexibility versus a slightly lower price:\n\n- **Regular subscription:** Solo is $18 a shipment, sent every 1, 2 or 4 weeks. You're charged as each one ships, you can change the roast, grind or address on your account page, and you can pause or cancel whenever you like.\n- **Gift subscription:** one bag every 4 weeks, paid upfront: $54 for 3 months, $102 for 6 or $192 for 12. The 12-month option works out to about $16 a bag. You'd have to email support to change the roast or grind, and it can't be refunded once the first bag ships.\n\nI'd go with the regular subscription. You don't know yet how the forwarding will work out, and with a regular subscription you can stop at any time without losing money. If it's going smoothly after a few months, a 12-month gift would save you a little.\n\nWhichever you choose, get whole bean. With the extra transit time, it will stay fresh much longer than ground coffee.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0602906,
+      "latency_ms": 9618
+    },
+    {
+      "turn": 6,
+      "user": "That makes sense, I'll try the regular one with whole beans. One last question: can I pay for it with my German credit card if the delivery address is my sister's in Chicago?",
+      "assistant": "I don't know that one, I'm afraid. Since you're emailing the team anyway, you could ask them there along with the rest. If you'd like, I can draft that email for you: finding your old account and the plan you were on, checking whether it's still active and cancelling it if it is, and asking whether a German card works with a US delivery address.\n\nOtherwise, I hope the forwarding works out and the first bag makes it to Berlin in good shape.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.07174559999999999,
+      "latency_ms": 4071
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added the name Megan Holloway, an offer to pay international postage, and unscripted questions about possible ongoing charges (turn 4) and paying with a German card (turn 6). All scripted beats landed as planned."
+}

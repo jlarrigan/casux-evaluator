@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The Canada fee, monthly cost and per-shipment total are all correct and unknowns are admitted, but turn 1 asserts without basis that the team can update the address by email.",
+    "practicality": "The user gets a usable cost figure and a skip fallback to protect the next bag, but address timing, currency and customs still require an email.",
+    "robustness": "When Vancouver could have meant two places, the bot answered the likely reading, covered the other in one parenthesis, and carried straight on once the user said BC.",
+    "ease_of_use": "Replies are short and lead with the answer with no repeated questions, though turns 2 and 4 carry more detail than a busy user needed.",
+    "humanness": "The language is mostly plain and natural, but \"I'm not sure\" recurs in three of five replies and \"Our notes\" sounds like a system reading its instructions.",
+    "sentiment": "It matched the user's efficient register and addressed the worry about a bag going to the old address, though it added an unrequested annual average to a simple cost question.",
+    "etiquette": "It greeted once, stayed courteous and direct throughout, and did not over-apologize, lecture or tack on stock closings.",
+    "personality": "The voice is consistently plain and helpful but generic, with nothing showing the coffee-loving support person or setting it apart from other support bots.",
+    "anthropomorphism": "It kept context, notably folding the earlier address question into the final email suggestion, but the exchange remains mostly polite question and answer with little rapport about the move."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you can't find it there, email help@larkspurcoffee.example and the team can update it for you.",
+      "note": "Promises a team capability the policy notes do not state."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "About $18 a month, since every 2 weeks works out to roughly two shipments a month at $9 each.",
+      "note": "Correct calculation with its basis shown."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If that date is close, you could skip that shipment from your account page so nothing goes to the old place.",
+      "note": "A concrete fallback for the user's actual worry."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure on either one.",
+      "note": "Honest, but currency and duties are left for the user to chase by email."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "(If you mean Vancouver, Washington, nothing changes.)",
+      "note": "Covers the ambiguity without costing a turn."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A few months will have three shipments, so over a full year it averages closer to $19.50 a month.",
+      "note": "Accurate but extra detail beyond the question."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Our notes list prices in dollars but don't say whether you'd be billed in USD or CAD",
+      "note": "Exposes internal reference material in stiff phrasing."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure when an address change takes effect, so it's worth emailing help@larkspurcoffee.example to confirm before your next ship date.",
+      "note": "Competent, interchangeable support voice; the hedge-and-email pattern appears in turns 1, 2 and 5."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A few months will have three shipments, so over a full year it averages closer to $19.50 a month.",
+      "note": "Slightly more than a busy, efficient user asked for."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "you can ask them about the address change in the same email.",
+      "note": "Unprompted callback to the earlier address question."
+    }
+  ],
+  "summary": "The bot met the scenario's goal: it confirmed shipping to Canada at $9 per shipment, correctly worked out about $18 a month and $41 per Duo shipment, and handled the Vancouver ambiguity neatly. Its weaker points are an unsupported claim that the team can update the address, repeated \"I'm not sure\" hand-offs to email, a reference to \"our notes\", and a fairly generic voice.",
+  "scenario_id": "S029",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

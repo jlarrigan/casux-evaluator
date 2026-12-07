@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It invented no wholesale terms, pricing or invoicing, and its stopgap figures (10 Household shipments, $580 per four weeks, about $628 per calendar month) are correct.",
+    "practicality": "The owner gets a contact address, what to put in the email and a workable stopgap, but Canadian shipping is left as a per-shipment fee rather than added into a total for 10 shipments.",
+    "robustness": "The user never changed a requirement, corrected the bot or sent an ambiguous or garbled message; the stopgap question was a compatible follow-up.",
+    "ease_of_use": "Replies are short and plain, though the cost answer makes the user sort a four-week price, an alternative schedule and a calendar-month average to find the monthly figure.",
+    "humanness": "The language is plain and natural, but several replies open with the same kind of disclaimer, such as \"I'm not sure\" or \"I don't know\".",
+    "sentiment": "It matched the owner's calm, businesslike register with direct answers and a light friendly touch, with little mood beyond that to respond to.",
+    "etiquette": "It was courteous throughout, greeted once, and gave one brief apology without grovelling or lecturing.",
+    "personality": "The voice is consistently friendly and candid, but apart from one line about wanting Larkspur in the cafe and a nod to freshness it could be any support bot.",
+    "anthropomorphism": "It carried the 40 bags and invoicing needs forward into its advice, but wrapped up with a farewell at turn 3 while the user was still mid-conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know whether we offer bulk pricing or invoicing; neither is something I have details on.",
+      "note": "Honest about the gap; no invented pricing"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Because a year has 13 four-week cycles, that averages about $628 a calendar month.",
+      "note": "Correct arithmetic that separates four-week cycles from calendar months"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you mention the 40 bags a month and the invoicing in your email, they'll have what they need to give you a real answer.",
+      "note": "Concrete next step tailored to the cafe"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Shipping is free in the US, or $9 per shipment in Canada.",
+      "note": "Canadian total for 10 shipments is left to the user"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You could set that up as 10 subscriptions every 4 weeks, or 5 every 2 weeks (20 bags each fortnight, so fresher stock on the shelf), and the price is the same either way.",
+      "note": "Unasked alternative adds to the figures the user has to parse"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure what kind of receipts or invoices the regular subscriptions produce.",
+      "note": "Similar uncertainty opener to turns 1, 2 and 3"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If it doesn't, add that question to your email and the team can tell you what they can provide for your books.",
+      "note": "Clear but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Hope it works out, and I'd love to see Larkspur in your cafe!",
+      "note": "Warm, but a premature sign-off; the user had two more questions"
+    }
+  ],
+  "summary": "The bot was honest that it had no wholesale, bulk pricing or invoicing information, gave the support email, and worked out the Household stopgap correctly. Its weaker points are minor: a somewhat dense cost answer, repeated uncertainty openers, an early farewell and a fairly generic voice. Robustness was not tested.",
+  "scenario_id": "S042",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

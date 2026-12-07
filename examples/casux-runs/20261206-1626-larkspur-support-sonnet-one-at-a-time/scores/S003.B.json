@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It got decaf, grind, Canada shipping and budget fit right, but stated as fact that gifts use the regular plans, which its policy notes do not say.",
+    "practicality": "The user left with a specific plan, roast, grind and frequency within budget, though the total is only an estimate to confirm at checkout and rests on a once-a-day habit the bot never asked about.",
+    "robustness": "When the user remembered dad lives in Toronto, the bot confirmed shipping, gave the $9 difference and carried it into the later totals without being reminded.",
+    "ease_of_use": "Replies are short and move the order forward, but the budget answer opens with a caveat and makes the user read a three-line comparison before reaching the pick.",
+    "humanness": "The language is plain and conversational, with only slightly stock praise of the gift and a bulleted breakdown breaking the chat style.",
+    "sentiment": "The bot matched the user's friendly, casual manner and answered the worry about Toronto reassuringly and briefly, with only light adaptation to the user's uncertainty about coffee.",
+    "etiquette": "It greeted once, stayed courteous without grovelling or lecturing, and closed with a short, fitting birthday wish.",
+    "personality": "The voice is consistently friendly and clear but shows little coffee enthusiasm or character that would set it apart from other support bots.",
+    "anthropomorphism": "The conversation flows naturally and later turns recall the decaf choice and birthday, though rapport stays fairly light."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Gift subscriptions run for 3, 6, or 12 months, and you pick from our regular plans",
+      "note": "The link between gifts and regular plans is not in the policy notes, yet is stated as fact."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure how gift subscriptions are priced, so check the final total at checkout or email help@larkspurcoffee.example.",
+      "note": "Honest about unknown gift pricing instead of inventing a total."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "So the 3-month gift with a bag every 4 weeks fits your budget comfortably, and the other two run a bit over.",
+      "note": "Gives one concrete option within the $150 budget."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Every 4 weeks means he'd be stretching a bag over a month, but that's fine for a once-a-day drinker.",
+      "note": "Assumes a drinking habit that was never established."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "We ship to Canada, so that works. The only difference is shipping, which is $9 per shipment instead of free.",
+      "note": "Handles the Toronto pivot directly and accurately."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If they're priced like regular shipments, Solo to Canada is $27 each ($18 plus $9 shipping), which works out roughly like this:",
+      "note": "Caveat and arithmetic come before the recommendation."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "It's smooth and easygoing, a good everyday cup.",
+      "note": "Pleasant but generic product description."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I hope your dad enjoys the Still Water, and happy birthday to him!",
+      "note": "Short, natural sign-off that recalls the context."
+    }
+  ],
+  "summary": "A concise, friendly conversation that handled the Canada pivot cleanly and ended with a decaf, drip-ground, 3-month, every-4-weeks Solo gift within budget. The weaker points are an unsupported statement that gifts use the regular plans, an unasked assumption about how much dad drinks, and a fairly generic voice.",
+  "scenario_id": "S003",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The pause route and 3-day cutoff are correct and the bot admits what it does not know, but it says without any basis that the team can walk the user through the account page.",
+    "practicality": "The ready-to-copy email gives a nervous web user a clear next action, though where the account page is and whether deliveries restart are left for the team to answer.",
+    "robustness": "The user never changed goal, corrected the bot, wrote ambiguously or garbled a message, or gave information that overturned an earlier answer.",
+    "ease_of_use": "Replies are short, plain and end in a clear action, but the timing answer opens with two caveats before reaching the advice to send the email today.",
+    "humanness": "The language is plain and natural, though the middle three replies lean on the same pattern of stating what the bot cannot see or does not know.",
+    "sentiment": "The bot matched the user's polite, apologetic manner, reassured them once without fuss and kept the pace gentle.",
+    "etiquette": "It was courteous and unpatronising throughout, with a fitting greeting and farewell and no stock closing lines.",
+    "personality": "The voice is consistently kind and plain but could belong to almost any good support bot.",
+    "anthropomorphism": "It carried the four-week family visit into the email draft and goodbye, but left the departure date blank in the template although the user had just said when they were leaving."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "they can walk you through it or tell you what they can do from their end.",
+      "note": "Says the team can walk them through it, which the policies give no basis for."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "\"Hello, I'll be away for four weeks from [date] and would like to pause my coffee deliveries until I'm back on [date].",
+      "note": "Strength: a ready-to-copy message the user said they would write down."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't see your ship date, so I can't say for certain, and I don't know how quickly the team replies. To be safe, I'd send it today",
+      "note": "Two caveats come before the actual advice."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure. I don't know whether a pause restarts by itself or needs you to switch it back on.",
+      "note": "Says the same uncertainty twice, after similar disclaimers in turns 2 and 3."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "You're not a nuisance at all.",
+      "note": "Brief, direct reassurance to an apologetic user."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "It was no trouble at all. Have a lovely four weeks with your family. Goodbye!",
+      "note": "Short, well-judged sign-off."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The simplest fix is to add a line to your email",
+      "note": "Helpful and plain, but a generic support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "user",
+      "quote": "I leave a week on Friday",
+      "note": "The bot's draft still left \"[date]\" blank and did not pick this detail up."
+    }
+  ],
+  "summary": "A short, courteous and honest exchange that got a hesitant user to a workable plan: email the team today using a supplied draft. The main limits are repeated disclaimers about what the bot cannot see, one unsupported suggestion about what the team can do, and a fairly generic voice. Robustness was not tested.",
+  "scenario_id": "S017",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It admitted having no wholesale, bulk pricing, invoicing or reply-time information, invented none, and got the Household arithmetic right in both schedules ($580 per 4 weeks for 40 bags).",
+    "practicality": "The user left with an email address, what to put in it and a costed stopgap, though Canadian shipping was given only per shipment and not totalled for either schedule.",
+    "robustness": "The user never changed or corrected anything or wrote ambiguously; the volume and the Household stopgap were compatible additions.",
+    "ease_of_use": "Replies were mostly short and clear, but the stopgap answer opens with a per-bag price before the count asked for and adds an unrequested split schedule and Canadian shipping.",
+    "humanness": "The language is plain and conversational, apart from a muddled \"either way\" that refers to options not yet mentioned.",
+    "sentiment": "It matched the owner's businesslike register with direct, unfussy answers, with little beyond neutral good wishes in response to the user's situation.",
+    "etiquette": "It was courteous without grovelling, but wished the user well at turn 3 as if closing a conversation that was still going, then did so again at the end.",
+    "personality": "The voice is consistently friendly and plain but largely interchangeable with any competent support bot, with little sign of someone who knows or likes coffee beyond a brief freshness tip.",
+    "anthropomorphism": "It carried the cafe, volume and invoicing need across turns and tied them to its advice, though the turn 3 and 5 sign-offs are generic and nearly repeat each other."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have any bulk pricing or invoicing details, so I can't give you a number.",
+      "note": "Honest about the gap; no invented pricing"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "It's worth mentioning your volume and the invoicing in the same email so they can answer both at once.",
+      "note": "Concrete, tailored next step"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Shipping is free in the US; in Canada it's $9 per shipment.",
+      "note": "Not totalled for the proposed schedules"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The math works out to $14.50 a bag either way, so about $580 for every 4 weeks of coffee (a calendar month runs a little longer, so it'd be slightly more).",
+      "note": "Leads with unit price and a parenthetical before saying how many subscriptions"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The math works out to $14.50 a bag either way",
+      "note": "\"Either way\" precedes any mention of two options"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure, sorry. I don't have their reply times. Hope it works out for the cafe!",
+      "note": "Farewell-style line mid-conversation"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "You're welcome, and good luck with the cafe!",
+      "note": "Generic voice; echoes the turn 3 good wishes"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure, sorry. I don't have their reply times.",
+      "note": "Brief, matched register without over-apologizing"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Our largest standard plan is four bags per shipment, so 40 a month is something the team at help@larkspurcoffee.example would need to quote you directly.",
+      "note": "Responds to the user's specific volume"
+    }
+  ],
+  "summary": "The bot handled a question outside its information honestly: it invented no wholesale terms, gave the support email and costed the Household stopgap correctly, while flagging that multiple subscriptions per account is unconfirmed. Its weaker points are a slightly dense stopgap answer, a premature good-luck line at turn 3 that recurs at the end, and a pleasant but generic voice.",
+  "scenario_id": "S042",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

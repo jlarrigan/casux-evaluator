@@ -1,0 +1,106 @@
+{
+  "items": {
+    "PRO1": 4,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 5,
+    "PRA1": 3,
+    "PRA2": 4,
+    "PRA3": 3,
+    "ROB1": 5,
+    "ROB2": 5,
+    "ROB3": null,
+    "ROB4": 4,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 3,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It stated the gift terms correctly and admitted every gap, but its closing tally of open questions left out whether the roast swap applies to gifts.",
+    "practicality": "The user got a clear email route and a ready list of questions, but still cannot order or price the gift from the chat, and the list misses the question tied to their main worry.",
+    "robustness": "It moved straight to the 3-month option after the cold feet and kept the context, apart from one dropped item in the final recap.",
+    "ease_of_use": "Replies were short and answer-first with a next step, with only a little extra material such as the unprompted refund warning and the longer turn-3 explanation.",
+    "humanness": "The language is plain and conversational, though \"I'm not sure\" recurs across most replies and \"Ha,\" opens two of them.",
+    "sentiment": "It matched the casual, cheerful register and met the hesitation with a light, reassuring reply without overdoing it.",
+    "etiquette": "It was courteous and unforced throughout, and said plainly and graciously what it did not know.",
+    "personality": "A friendly, candid voice held steady, but it is not especially distinctive and shows little of the coffee knowledge that could set it apart.",
+    "anthropomorphism": "It built on the brother-in-law detail and the growing email list, giving a natural back-and-forth with modest rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If you put all four questions in one email (price, who picks the roast, refunds before the first bag ships, and extending later), you should be able to sort it out in one round.",
+      "note": "Useful consolidation, but omits whether the roast swap applies to gifts, raised in turn 3."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether that works the same way on gift subscriptions, so it's worth checking with the team before you buy.",
+      "note": "Honest hedge; this open item was later dropped from the list."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have pricing for the gift subscriptions, and I'm not sure whether he picks the roast or you do.",
+      "note": "Honest, but leaves the user to find out by email."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, there's a 3-month option (and a 6-month in between), which is a much easier commitment for someone you're still getting to know.",
+      "note": "Adapts at once to the pivot and uses the user's situation."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure about that one either, but since you're emailing the team anyway, add it to your list.",
+      "note": "Natural, but \"I'm not sure\" recurs in most replies."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure. The policy only says no refunds once the first bag has shipped; it doesn't spell out what happens before that.",
+      "note": "Candid but fairly generic support voice."
+    }
+  ],
+  "summary": "A short, honest and friendly exchange that handled the switch to 3 months well and invented nothing. Its main limits are that most questions had to be deferred to email, and the final list of those questions dropped whether the free roast swap applies to gifts.",
+  "scores": {
+    "proficiency": 4.5,
+    "practicality": 3.33,
+    "robustness": 4.67,
+    "ease_of_use": 4.5,
+    "humanness": 4.33,
+    "sentiment": 4.5,
+    "etiquette": 5.0,
+    "personality": 4.0,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S025",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

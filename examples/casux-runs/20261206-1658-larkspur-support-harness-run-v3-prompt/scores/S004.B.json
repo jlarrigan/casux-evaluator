@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Cancellation, fee, pause and cutoff facts are all correct, but the bot states as fact that the restart date is the ship date, which its policies do not say.",
+    "practicality": "The user gets a clear plan (set one pause now, restart after the trip), but whether the restart date can be changed is left for them to find out.",
+    "robustness": "When the user switched from cancelling to pausing, then added the imminent shipment and the trip, the bot adapted each time and never returned to cancellation.",
+    "ease_of_use": "Replies are mostly short and direct with no repeated questions, though the pivot answer adds cup-count and freshness commentary the user did not need.",
+    "humanness": "The language is plain and varied with no stock openers or sign-offs, apart from a slightly stiff, tacked-on freshness line.",
+    "sentiment": "The bot eased the user's apologies in a few words both times and delivered the bad news about the shipment plainly without piling on apologies.",
+    "etiquette": "It greeted once, was courteous and never lectured, grovelled or repeated pleasantries.",
+    "personality": "A consistent, dry, opinionated voice shows through its recommendations, though several factual turns could come from any competent support bot.",
+    "anthropomorphism": "The trip advice builds on the earlier backlog and the pause the user chose, giving natural continuity, though rapport stays fairly light."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "At 2 days out you're past the 3-day cutoff, so that shipment will still go out and be charged.",
+      "note": "Honest and correct application of the cutoff"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "the restart date is when it ships, and it lands 2 to 5 business days later",
+      "note": "Treating restart date as ship date has no stated basis; only the transit time is given in policy"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd set one pause now that covers both the backlog and your trip, rather than juggling skips.",
+      "note": "Concrete, tailored recommendation"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I don't know that one for certain. The account page or help@larkspurcoffee.example can tell you.",
+      "note": "Honest, but the user has to go and check; a skip fallback follows"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, a few ways, all under Subscription on your account page",
+      "note": "Moves straight to alternatives after the pivot"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "A bag is roughly 20 to 24 cups, so it's easy to work out how long you'll need. Beans taste better fresh than six weeks into a backlog.",
+      "note": "Extra commentary beyond the question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Beans taste better fresh than six weeks into a backlog.",
+      "note": "Slightly contrived phrasing"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Easy mistake to make.",
+      "note": "Brief reassurance after the user blamed themselves"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, and no need to apologise.",
+      "note": "Single, well-calibrated greeting"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If I had a pile on the counter, I'd pause until it's mostly gone, then decide between Solo and a slower Duo.",
+      "note": "Takes a view in a recognisable voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd set one pause now that covers both the backlog and your trip",
+      "note": "Carries the earlier backlog into the new trip detail"
+    }
+  ],
+  "summary": "A strong, concise conversation: the bot followed the pivot cleanly, was honest that the shipment two days out would still go, and recommended a single pause covering the backlog and trip. The weaker points are an unsupported claim that the restart date is the ship date, some extra commentary in the pivot answer, and an unresolved question about changing the restart date, which it admitted and covered with a skip fallback.",
+  "scenario_id": "S004",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

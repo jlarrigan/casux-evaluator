@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S014",
+  "bucket": "happy_path",
+  "session_id": "5954742b-794a-443f-a9db-2c67a299cdba",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, I manage an office of six and want to set up coffee for the team. Which plan would make sense for us?",
+      "assistant": "Hi, and thanks for thinking of us for the office!\n\nFor six people, I'd start with **Household (four 12 oz bags, $58) every 2 weeks**. A 12 oz bag makes roughly 25–30 cups depending on how strong you brew, so that's about two bags a week, enough for everyone to have a cup or two each workday. It's also a little cheaper than Duo every week ($64 for the same two weeks).\n\nIf the team turns out to drink more or less than that, you can switch to every week or every 4 weeks. Let me know what kind of brewer you have and I can suggest a roast and grind.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0153212,
+      "latency_ms": 6992
+    },
+    {
+      "turn": 2,
+      "user": "We go through about 10 cups a day total. Is every 2 weeks still right, and what would that cost per month?",
+      "assistant": "Yes, it fits. Ten cups a workday is about 100 cups every two weeks, and four bags make roughly 100–120, so you'd be covered with a little slack. If you like it strong, it could get tight near the end.\n\nEvery 2 weeks works out to about $126 a month on average ($1,508 a year). Most months you'd pay $116 for two shipments, and a couple of months a year have three ship dates, which comes to $174. Shipping is free in the US. In Canada it's $9 per shipment.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0295382,
+      "latency_ms": 6469
+    },
+    {
+      "turn": 3,
+      "user": "That works for budget. Can we skip a shipment if the office is closed, like over the holidays?",
+      "assistant": "Yes, you can skip a shipment from your account page. Just do it at least 3 days before that shipment's ship date. If you'll be closed for a longer stretch, you can pause instead.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0357788,
+      "latency_ms": 2814
+    },
+    {
+      "turn": 4,
+      "user": "Good. We have a drip machine so we'd need it pre-ground. Also some people like dark roast and some like light. Can we get a mix in the same shipment?",
+      "assistant": "Drip grind is no problem. I'm not sure whether you can split one Household shipment across different roasts, though. Your account page should show whether that's an option, and if not, help@larkspurcoffee.example can tell you.\n\nIf you can mix, Morning Lark is our light roast and Night Heron is our dark. If it turns out to be one roast per shipment, Field Day (medium) tends to keep both camps reasonably happy.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0420518,
+      "latency_ms": 3981
+    },
+    {
+      "turn": 5,
+      "user": "Could we just do two Duo subscriptions instead, one light and one dark? What would that come to?",
+      "assistant": "Yes, that gets you the same four bags every two weeks, two of each roast. It costs a bit more: $64 per round instead of $58. That's about $139 a month on average ($1,664 a year): $128 in most months and $192 in the few months with three ship dates.\n\nI'm not sure whether both subscriptions can sit under one account or need separate ones. Your account page or the support email can tell you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.051061,
+      "latency_ms": 4881
+    },
+    {
+      "turn": 6,
+      "user": "OK, I'll email them about mixing roasts on Household first, and if they can't, we'll do the two Duos. Thanks.",
+      "assistant": "Sounds like a good plan. Hope the team enjoys it!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0550666,
+      "latency_ms": 1894
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added follow-ups not in the brief: skipping shipments over the holidays (turn 3) and using two Duo subscriptions to get both roasts (turn 5)."
+}

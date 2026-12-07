@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, shipping, fees, cancellation and the 3-day cutoff all match policy, and the bot said it did not know about tax and reminders instead of guessing.",
+    "practicality": "The user got a clear cheapest plan and a ready-to-send message, but the reminder workaround of \"a few days before\" is loose when changes must be made at least 3 days ahead.",
+    "robustness": "There was no pivot, correction, ambiguity, meaning-changing typo or invalidating new information to test it.",
+    "ease_of_use": "Replies are short and easy to act on, though the unasked Household comparison and Canada shipping add reading for a budget user wanting the minimum.",
+    "humanness": "The language is plain and varied with no stock openers or sign-offs, with a slightly policy-recital feel in the fee and shipping answer.",
+    "sentiment": "It matched the user's short, direct style and answered the lock-in worry head-on, but did little else to adapt to their wariness about cost, volunteering a bigger plan at the start.",
+    "etiquette": "It greeted once, was courteous without servility, and skipped repetitive pleasantries.",
+    "personality": "The voice is consistently plain and straightforward but largely interchangeable with any competent support bot.",
+    "anthropomorphism": "It carried context forward by gathering both open questions into one draft with the user's plan and country, though the earlier turns are mostly straightforward Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "No lock-in. You can cancel any time from your account page, with no fee. Just do it at least 3 days before your next ship date, or that shipment still goes out and gets charged.",
+      "note": "Accurate, direct answer including the cutoff that matters"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Until you hear otherwise, a calendar reminder a few days before your ship date would cover you.",
+      "note": "Useful workaround, but \"a few days\" could fall inside the 3-day cutoff"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you go through a lot of coffee, Household works out cheaper per bag: four bags for $58, so $14.50 each.",
+      "note": "Unrequested comparison for someone asking only for the cheapest option"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "In the US, yes: shipping is free, and there are no fees for pausing, skipping, changing or cancelling. In Canada, shipping adds $9 a shipment.",
+      "note": "Reads slightly like a policy recital, with Canada not asked about"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "No lock-in.",
+      "note": "Answers the user's worry immediately"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Here you go:",
+      "note": "Voice is clean and consistent but generic throughout"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That's two questions now for the team, tax and reminders. Want me to put them into one short message you can send",
+      "note": "Remembers the earlier open question and bundles it"
+    }
+  ],
+  "summary": "A brief, accurate and honest exchange: the user learned that Solo every 4 weeks is $18 with free US shipping and no lock-in, and left with a short message covering tax and charge reminders. The weaker points are minor extras (Household upsell, Canada shipping), a loosely timed reminder suggestion and a fairly generic voice.",
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

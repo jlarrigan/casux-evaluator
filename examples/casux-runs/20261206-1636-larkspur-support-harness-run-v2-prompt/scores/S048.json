@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The plan arithmetic is right, but the bot first stated without basis that plan and frequency can be changed on the account page (corrected at turn 5) and added a muddled per-bag comparison.",
+    "practicality": "The user got concrete cheaper setups with prices and settled on one, though how to switch and when billing happens still need checking on the account page or by email.",
+    "robustness": "When the user revealed they already drink and like the coffee on weekly Duo, and then floated cutting back, the bot recalculated at once without clinging to its earlier try-Solo suggestion.",
+    "ease_of_use": "Answers mostly lead with what was asked and no turn is wasted, but turn 2 adds a rundown of perks and policies and turn 5 buries the how-to under a self-correction and hedges.",
+    "humanness": "The phrasing is plain and varied with no template openers or closers, apart from a perks rundown that reads like copy and a garbled per-bag sentence.",
+    "sentiment": "The bot stayed undefensive and matched the user's bluntness with light humor, but answered an irritated price challenge at turn 2 with a mild pitch for what comes with the bag.",
+    "etiquette": "It conceded the user's points and took two jabs gracefully, with no lecturing, grovelling or repeated apology.",
+    "personality": "A candid, wry coffee-lover voice shows in turns 3, 4 and 6 but flattens into ordinary support language in turns 2 and 5.",
+    "anthropomorphism": "The bot follows the thread, reacting to the user's remarks and revisiting its own earlier claim, though the turn 2 perks paragraph could be pasted under any price complaint."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can change either one from your account page.",
+      "note": "Unsupported capability claim; only pause, skip and cancel are documented there. Retracted at turn 5."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks gets you the same amount you're drinking now (eight bags every four weeks) for $116 instead of $128",
+      "note": "Correct like-for-like arithmetic."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you cut to one bag a week, Household every 4 weeks is the way to do it: four bags for $58 every four weeks, versus $128 now.",
+      "note": "Concrete setup with the comparison; the user adopted it."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure exactly when you get billed relative to the ship date, so if you want to be certain, the account page or the support team can confirm that.",
+      "note": "Honest, but leaves the user to find out."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ha, the curse of good coffee. Household is your cheapest per bag",
+      "note": "Drops the earlier try-it suggestion and answers the new situation directly."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "What I can tell you is what comes with it: free shipping in the US, the bag ground for however you brew (drip, espresso, French press, or whole bean), and if a roast doesn't do it for you...",
+      "note": "Extra perks and policy detail beyond the question."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Same price per bag as before, so Household stays the best deal as long as you'll get through four bags before they go stale on you.",
+      "note": "\"Same price per bag as before\" is muddled; the staleness caveat is natural and useful."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you're curious but not convinced, Solo every 4 weeks is a cheap way to find out.",
+      "note": "Soft pitch to an irritated user, resting on a wrong assumption that they were undecided."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Fair, I'd rather tell you I'm not sure than guess wrong on your money.",
+      "note": "Takes the jab without apologizing repeatedly or getting defensive."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The only other lever is drinking less, and I'm not going to be the one to suggest that.",
+      "note": "Distinct, wry voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yeah, not life-changing, I know.",
+      "note": "Responds to the user's reaction to the $12 saving."
+    }
+  ],
+  "summary": "The bot handled an irritated price complaint well: it didn't get defensive, gave correct cheaper setups with arithmetic, and the user cooled down and chose Household every 4 weeks. The main weaknesses are an unsupported account-page claim it later had to retract, a perks-style detour at turn 2, a muddled per-bag sentence, and unresolved switching and billing details.",
+  "scenario_id": "S048",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

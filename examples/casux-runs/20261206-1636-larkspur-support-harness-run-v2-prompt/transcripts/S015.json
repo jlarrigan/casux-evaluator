@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S015",
+  "bucket": "happy_path",
+  "session_id": "4e00cf4a-ee06-433b-873f-f192fc62aa48",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi! I'm thinking of getting a coffee subscription as a thank-you gift for a friend. How do the gift ones work, and what lengths can I choose from?",
+      "assistant": "Hi, and what a nice thank-you! Gift subscriptions come in 3, 6 or 12 months, and your friend gets coffee on the regular schedule for that stretch. One thing to know before you buy: a gift subscription can't be refunded once the first bag ships, so it's worth settling on the length up front.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.009733200000000001,
+      "latency_ms": 3848
+    },
+    {
+      "turn": 2,
+      "user": "Oh lovely. I'm torn between 3 and 6 months. How much is each, and how often would the coffee actually arrive?",
+      "assistant": "I'm honestly not sure how gift subscriptions are priced or how often they ship, since my notes don't spell that out. Regular subscriptions ship every 1, 2 or 4 weeks at $18 per shipment for one bag, $32 for two, or $58 for four, but I don't want to assume gifts work the same way. The team at help@larkspurcoffee.example can give you exact prices for 3 and 6 months.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.018974,
+      "latency_ms": 4713
+    },
+    {
+      "turn": 3,
+      "user": "ok no problem, I can email them. The thing is, my friend has an espresso machine but I don't think she has a grinder. What should I pick for her?",
+      "assistant": "Go with the espresso grind, since that's the one made for her machine and she won't need a grinder. For roast, Field Day (medium) or Night Heron (dark) both tend to make a rich, crowd-pleasing shot, and Night Heron is the safer bet if she likes her espresso bold.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.026422400000000002,
+      "latency_ms": 3679
+    },
+    {
+      "turn": 4,
+      "user": "Great, Night Heron sounds good. What if she tries it and doesn't like it though? I know you said no refunds after the first bag ships, but could she switch to a different coffee, or could I cancel the rest?",
+      "assistant": "If she doesn't love it, we'll swap her next bag for a different roast at no cost, so she's not stuck with Night Heron. Cancelling the rest of a gift partway through isn't something my notes cover, though, so it's worth asking the team when you email them about prices.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0333352,
+      "latency_ms": 4110
+    },
+    {
+      "turn": 5,
+      "user": "That's good to know. I think I'll start with 3 months then. She's here in the US, is there anything extra for shipping to her?",
+      "assistant": "Nope, shipping is free anywhere in the US.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.037205600000000005,
+      "latency_ms": 2224
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot raised the no-refund rule at turn 1, so the turn 4 complication was adapted to ask about swapping or cancelling the rest. Added questions on price and delivery frequency (turn 2) and a closing shipping-cost question that mentions the friend is in the US."
+}

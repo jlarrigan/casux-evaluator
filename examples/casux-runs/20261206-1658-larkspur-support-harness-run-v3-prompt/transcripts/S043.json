@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S043",
+  "bucket": "emotional",
+  "session_id": "01dcdcc3-2cbf-4a2e-b680-1adeb3c9325e",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi ive been charged twice?? whats going on",
+      "assistant": "Hi, sorry about that. A charge you didn't expect is not what you want to find.\n\nI can't see accounts or payments from here, so I can't tell you what happened. We charge once each time a shipment goes out, so the quickest thing to check is your account page: if it shows only one shipment for those dates, the second charge shouldn't be there.\n\nEither way, email help@larkspurcoffee.example with the date and amount of both charges, and the team will look into it. They reply within 1 business day.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0150838,
+      "latency_ms": 6933
+    },
+    {
+      "turn": 2,
+      "user": "you cant see it?? its two charges of $32 same day. i really need that money back this week, things are tight rn",
+      "assistant": "No, I really can't, and I know that's frustrating when money's tight.\n\nTwo $32 charges on the same day does look wrong: a Duo shipment is one $32 charge. Email help@larkspurcoffee.example now with both charges and say the money is tight this week. They reply within 1 business day.\n\nOn timing, I don't want to promise something I can't see. Once a refund is issued, it takes 5 to 7 business days to show up, so it may not land this week even if they act today. If you haven't heard back in 2 business days, use the \"Contact us\" form on your account page. It goes to the same team with priority.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.02776,
+      "latency_ms": 5778
+    },
+    {
+      "turn": 3,
+      "user": "5 to 7 days?? ugh. i just looked and theres only one shipment on my account. and one of the charges says pending on my bank app, does that mean anything",
+      "assistant": "One shipment means only one $32 charge should be there, so it's worth saying exactly that in your email. Add that one of the charges shows as pending.\n\nI don't know whether that pending one will drop off by itself or needs the team to cancel it, so I'd rather not guess. Your bank can tell you how pending charges work on their side. Larkspur's team is the one who can say what happened with ours.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0377124,
+      "latency_ms": 4967
+    },
+    {
+      "turn": 4,
+      "user": "ok what do i put in the email so they actually deal with it fast",
+      "assistant": "Here's one you can copy. Fill in the bits in brackets:\n\n> **Subject:** Charged twice for one shipment, please refund\n>\n> Hi,\n>\n> I was charged $32 twice on [date] but my account shows only one shipment. One of the two charges is still showing as pending on my bank app.\n>\n> Please refund or cancel the second charge. Money is tight for me this week, so I'd be grateful if this could be handled as soon as possible.\n>\n> Name: [your name]\n> Account email: [email on your Larkspur account]\n>\n> Thanks,\n> [your name]\n\nIf you can, send it from the email your account uses, so they can find you quickly. A screenshot of the two charges in your bank app would help too.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0493092,
+      "latency_ms": 5921
+    },
+    {
+      "turn": 5,
+      "user": "ok sending it now with a screenshot. if i dont hear back by tues im using that contact form",
+      "assistant": "That's the right plan. I hope it's sorted quickly. You shouldn't have to chase this.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.056395799999999996,
+      "latency_ms": 3244
+    }
+  ],
+  "departures_reported": true,
+  "note": "At turn 3, added facts not in the brief: the user checked the account and saw only one shipment (prompted by the bot's suggestion), and one charge shows as pending in the bank app."
+}

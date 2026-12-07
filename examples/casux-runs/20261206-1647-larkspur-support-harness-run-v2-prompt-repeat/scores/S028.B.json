@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Cancellation, the 3-day cutoff and the free roast swap are right, but the bot also states without any basis that the team can cancel by email and that roast and grind can be switched on the account page, the latter after saying it was unsure about grind changes.",
+    "practicality": "The user leaves with a clear way to cancel and an exact swap request to email, though the grind-change cost and the next ship date are left for them to find out.",
+    "robustness": "The bot switched straight to cancellation when asked, then returned to the grind and roast options when the user reopened them, without losing context or pushing the old plan.",
+    "ease_of_use": "The cancel and final answers are fairly crisp, but several replies carry brewing tips, extra options or explanation that a terse, impatient user has to scan past.",
+    "humanness": "The language is plain and conversational with varied openings, with only a few slightly wordy or stilted lines.",
+    "sentiment": "The bot acknowledged the complaint once and dropped the sales effort as soon as the user wanted out, though its earlier replies were long for someone writing in fragments.",
+    "etiquette": "It stayed courteous and unservile, apologised only once and let the user cancel without argument or guilt.",
+    "personality": "The voice is consistently friendly and coffee-literate but mostly reads like a competent, generic support agent.",
+    "anthropomorphism": "Later replies draw on the roast, brew method, grind and the user's cancel-if-bad condition, giving a connected exchange with modest rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "email help@larkspurcoffee.example and the team can cancel it for you and tell you when the next one ships.",
+      "note": "Promises an email cancellation route that the bot's policies do not state."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "You can switch the roast and grind on your account page",
+      "note": "Unsupported capability claim, at odds with the uncertainty voiced in turns 4 and 5."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "email help@larkspurcoffee.example and ask for Night Heron, French press grind, as your free roast swap.",
+      "note": "Gives the user an exact request to send."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure whether changing the grind or keeping the new roast on later shipments costs anything, so check your account page or ask the team",
+      "note": "Honest, but leaves the cost question with the user."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can cancel anytime from your account page.",
+      "note": "Follows the pivot immediately with no obstruction."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Try water just off the boil, a bit more coffee (around 2 tablespoons per 6 oz of water), and a full 4-minute steep. Also make sure your bags are French press grind",
+      "note": "Part of a dense two-paragraph reply to a four-word message."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't actually know the exact layout of the account page, so I don't want to send you hunting for a button that's named something else.",
+      "note": "Explains its own caution before giving the next step."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you want more body without fussing, Field Day (medium) is a good middle step, and Night Heron goes all the way.",
+      "note": "Friendly and knowledgeable, but not especially distinctive."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Hope it's the one. If it's still not right, cancelling is all yours.",
+      "note": "Short, gracious close that respects the user's condition."
+    }
+  ],
+  "summary": "The bot handled the pivot to cancellation cleanly and without obstruction, then helped the user settle on a free Night Heron swap in French press grind. Its main weaknesses are two unsupported claims about what email and the account page can do, and replies somewhat fuller than a terse, fed-up user needed.",
+  "scenario_id": "S028",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

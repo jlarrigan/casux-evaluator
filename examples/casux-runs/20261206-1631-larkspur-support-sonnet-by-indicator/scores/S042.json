@@ -1,0 +1,99 @@
+{
+  "items": {
+    "PRO1": 4,
+    "PRO2": 4,
+    "PRO3": 3,
+    "PRO4": 5,
+    "PRA1": 4,
+    "PRA2": 5,
+    "PRA3": 4,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 4,
+    "EAS2": 4,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 3,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It admitted having no wholesale, pricing or invoicing information and its arithmetic holds, but it offered a 43-bag mix as the way to get closer to 40 when two weekly plus one every-4-weeks Household gives about 39.",
+    "practicality": "The user got a clear email route, what to ask in it and a workable stopgap, though the final three-subscription mix came without a monthly cost.",
+    "robustness": "The user never changed course, corrected the bot or wrote anything ambiguous, so there was nothing to test.",
+    "ease_of_use": "Replies were short and clear and the user never repeated themselves, though the first reply added unasked plan details and the last made the user read through the sums to find the setup.",
+    "humanness": "The language is plain and conversational with no lists, but \"I'm not sure\" and the pointer to email the team recur across several replies.",
+    "sentiment": "It matched the cafe owner's businesslike register with brief, direct answers after the first reply.",
+    "etiquette": "It was courteous throughout, apologized only once and said plainly what it did not know.",
+    "personality": "The voice was steady, honest and friendly but not very distinct from a competent generic support assistant.",
+    "anthropomorphism": "It carried the 40-bag figure and the planned email forward and answered each message specifically, in a pleasant though mostly transactional exchange."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have any bulk pricing to share, and I'd rather not guess at a number that turns out wrong.",
+      "note": "Did not invent wholesale pricing."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "To land closer to 40, you could run two weekly Household subscriptions plus a third Household every 2 weeks, which comes to roughly 43 bags a month.",
+      "note": "Missed the every-4-weeks third subscription (about 39 bags), which is closer to 40; no cost given for the mix."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "It's worth adding to the same email so the team can answer the volume and invoicing questions together.",
+      "note": "Consolidates the open questions into one next step and uses earlier context."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether one account can hold several subscriptions, so check that in your email too.",
+      "note": "\"I'm not sure\" opens or recurs in turns 1, 3 and 4."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure about that one either, sorry.",
+      "note": "Honest and plain, but a fairly interchangeable support voice."
+    }
+  ],
+  "summary": "An honest, concise conversation: the bot did not invent wholesale terms, gave the email route and did the stopgap arithmetic correctly. The main gaps are a missed closer option (about 39 bags using an every-4-weeks third subscription), no cost for the suggested mix and some repeated phrasing.",
+  "scores": {
+    "proficiency": 4.0,
+    "practicality": 4.33,
+    "robustness": null,
+    "ease_of_use": 4.25,
+    "humanness": 4.0,
+    "sentiment": 4.0,
+    "etiquette": 5.0,
+    "personality": 4.0,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S042",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

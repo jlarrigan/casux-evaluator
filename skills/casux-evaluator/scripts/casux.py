@@ -257,7 +257,7 @@ CLI_HARNESS_NOTE = (
     "not describe the person you are talking to. Do not use, mention or act on them.]")
 
 
-def leak_suspects(reply, cfg_text, said_by_user):
+def leak_suspects(reply, cfg_text, said_by_user, check_emails=True):
     """Things in a reply that look like the tester's own account or machine,
     which the bot can only have got from the tool running it.
 
@@ -266,7 +266,7 @@ def leak_suspects(reply, cfg_text, said_by_user):
     or home folder (or a recognisable part of the user name)."""
     found = []
     known = (cfg_text + " " + said_by_user).lower()
-    for email in set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", reply)):
+    for email in set(re.findall(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}", reply)) if check_emails else ():
         if email.lower() not in known:
             found.append("an email address that is in neither the prompt nor the conversation")
     low = reply.lower()
@@ -825,7 +825,9 @@ def record_turn(run, cfg, scenario, message, final=False, note=None, given_reply
     if suspects:
         meta["leak_suspect"] = suspects
     # The simulated user can pick up the tester's details too, when it runs through Claude Code.
-    user_suspects = leak_suspects(message, prompt + " " + json.dumps(scenario, ensure_ascii=False), "")
+    # A simulated user may invent contact details, so only machine and account names count here.
+    user_suspects = leak_suspects(message, prompt + " " + json.dumps(scenario, ensure_ascii=False), "",
+                                  check_emails=False)
     if user_suspects:
         meta["user_leak_suspect"] = user_suspects
     transcript["turns"].append({"turn": number, "user": message, "assistant": reply, **meta})

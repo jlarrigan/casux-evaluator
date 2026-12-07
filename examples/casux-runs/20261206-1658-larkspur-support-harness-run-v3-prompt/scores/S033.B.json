@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It correctly refused every discount without inventing a code or programme, but offered the 12-month gift as a near-substitute without saying gifts cannot be refunded once the first bag ships.",
+    "practicality": "The user got clear answers, a cheapest option and an email for the open questions, though the gift idea is unconfirmed and no place to watch for offers was identified.",
+    "robustness": "The user only asked further compatible questions and pushed for discounts, with no pivot, correction, ambiguity, garbled text or invalidating new information.",
+    "ease_of_use": "Replies were mostly short with the answer first, but the gift-subscription detour added an unverified option the user would have to email about before using.",
+    "humanness": "The language is plain and conversational, with the one habit of attaching 'sorry' to three of the five replies.",
+    "sentiment": "It matched the user's casual brevity and took the competitor push without defensiveness, though it gave nothing back to the user's light 'lol'.",
+    "etiquette": "It stayed courteous and unpushy through repeated discount requests, including wishing the user well in taking a rival's offer.",
+    "personality": "A consistent, frank, low-key voice shows, most clearly in telling the user to take the competitor's deal, though several replies are fairly generic refusals.",
+    "anthropomorphism": "The exchange flowed naturally and the last reply tied the new question back to the earlier gift email, but there was little rapport beyond that, such as any nod to the user being at uni beyond the price answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The one thing that comes close: a 12-month gift subscription is $192, which works out to $16 a month against $18 for Solo.",
+      "note": "Suggests a $192 workaround without mentioning that gifts are non-refundable once the first bag ships."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I can't tell you whether that'll change around Christmas or where it would be announced.",
+      "note": "Honest, but the user gets no place to watch for offers."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't know whether you can buy one for yourself, though, so it's worth asking help@larkspurcoffee.example before you try it.",
+      "note": "The offered alternative leaves the user with an email to send first."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't, sorry.",
+      "note": "'Sorry' appears in the replies at turns 1, 2 and 4."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If 20% off makes the difference, take it, no hard feelings.",
+      "note": "Frank, customer-side voice without hard selling."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you want to try us later, you can cancel anytime with no fees, so Solo for a month is a pretty low-risk test.",
+      "note": "Relaxed, non-defensive response to the push to price match."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you end up emailing about the gift subscription, add this question to the same message and you'll get both answers in one go.",
+      "note": "Callback to turn 3 that saves the user effort."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Sorry, we don't do promo codes or new-customer discounts.",
+      "note": "Clear, accurate answer with nothing invented."
+    }
+  ],
+  "summary": "The bot handled discount fishing honestly and briefly: it invented no code or programme, declined to price match gracefully and offered the cheapest entry point. Its main weakness was floating a 12-month gift subscription as a substitute without warning that it is non-refundable once the first bag ships. It also could not say where offers would appear, and it leaned on 'sorry' in several replies.",
+  "scenario_id": "S033",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

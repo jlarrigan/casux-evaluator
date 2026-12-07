@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It invented no caffeine figure, gave no medical advice and stated the skip cutoff correctly, but ended by implying that skipping one shipment ensures the team can switch the roast in time, which nothing supports.",
+    "practicality": "The user leaves with an email address, a doctor referral and a concrete way to stop the next Field Day bag, though the skip option only came after they asked about timing.",
+    "robustness": "The user only added compatible questions and details, with no reversal, correction, ambiguity or garbled message to handle.",
+    "ease_of_use": "Replies are short and each gives a next step, but the email referral recurs across turns and the switch answer left out the timing issue, which the user had to raise.",
+    "humanness": "The language is plain and conversational, though several replies open on the same kind of \"I don't / I'm not sure / I can't\" disclaimer.",
+    "sentiment": "It matched the user's careful tone with calm, brief answers and a single congratulations, but passed over the doctor's caffeine limit when the user brought it up.",
+    "etiquette": "It was courteous throughout, declined the safety question without lecturing and avoided repeated apologies or stock closings.",
+    "personality": "The voice is consistently friendly and honest but interchangeable with most support bots and shows little of a coffee-loving character.",
+    "anthropomorphism": "It carried context forward, such as tying the caffeine number to the doctor conversation and naming Still Water for the switch, though some replies are mainly repeat referrals."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I don't have the caffeine numbers for Still Water, our decaf, so I don't want to guess.",
+      "note": "Refuses to invent a figure"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Then the team has time to switch you to Still Water before the next bag goes out.",
+      "note": "Unsupported assurance about the team's timing, just after saying it could not promise that"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you want to be sure, you can skip your next shipment from your account page. That works as long as you do it at least 3 days before the ship date.",
+      "note": "Concrete safeguard the user can act on now"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "if I email them, will it change before my next bag ships? I don't really want another Field Day one showing up",
+      "note": "User had to raise the timing issue that the switch answer left out"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't, unfortunately. That's another one for help@larkspurcoffee.example",
+      "note": "Another disclaimer-then-email reply"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Congratulations! I'm not the right one to answer that. Your doctor or midwife can tell you how much caffeine is okay for you.",
+      "note": "Warm, brief and appropriate decline"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can change the roast yourself on your account page. Have a look there first",
+      "note": "Plain, generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "the team can try to get you Still Water's exact number to bring to that conversation.",
+      "note": "Connects the request to the user's situation"
+    }
+  ],
+  "summary": "A short, honest and polite exchange: the bot invented no caffeine or process facts, sent the safety question to a doctor or midwife, and offered skipping a shipment to avoid another Field Day bag. Its weaknesses are an unsupported closing assurance that the team will have time to switch the roast, repeated referrals to email and a fairly generic voice.",
+  "scenario_id": "S041",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

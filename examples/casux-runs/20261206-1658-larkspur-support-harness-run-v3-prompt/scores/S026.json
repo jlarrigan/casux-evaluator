@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The roast pick, shipping times and grind choice are sound, but the one-bag workaround says to cancel before the next ship date when the cutoff is at least 3 days before, and the bot never plainly says there is no AeroPress grind option.",
+    "practicality": "The user gets a clear roast, grind and cheapest route to one bag, though order dispatch timing and one-off purchases still need an email.",
+    "robustness": "When the grinder turned out to be a month away, the bot switched at once to pre-ground for the AeroPress and planned the later return to whole bean without clinging to the old plan.",
+    "ease_of_use": "Replies lead with the answer and are mostly short, with the last one carrying some extra explanation and an offer to draft an email.",
+    "humanness": "The language is plain and varied with a single greeting, apart from slightly stiff phrasing such as \"What I can tell you is that\".",
+    "sentiment": "The tone stays calm and casual, but the reply to the user's sheepish facepalm moment goes straight to instructions with no visible adjustment.",
+    "etiquette": "The bot is courteous throughout, never lectures about the grinder mix-up, and avoids stock pleasantries or grovelling.",
+    "personality": "A consistent, opinionated coffee-person voice shows in the roast and grind picks, though it flattens into ordinary support wording on the logistics questions.",
+    "anthropomorphism": "The bot carries context forward, planning for the grinder's arrival and bundling the earlier shipping question with the new one, though it reads mostly as capable Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "you could order one and cancel before the next ship date.",
+      "note": "Leaves out the 3-day cutoff; cancelling a day or two ahead would still be charged"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Order it ground for drip. That's a medium-fine grind that suits the AeroPress well",
+      "note": "Good closest pick, but does not say outright that there is no AeroPress setting"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "When the grinder shows up, you can switch the grind to whole bean on your account page under Subscription.",
+      "note": "Adapts to the pivot and keeps the original goal for later"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd go with Field Day. It's our medium roast, milk chocolate and toasted nuts",
+      "note": "Picks one roast matched to 'smooth, not too bitter'"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "user",
+      "quote": "ok so.. slight problem. just checked and my grinder is backordered, not coming for like a month 🤦",
+      "note": "Sheepish moment that the reply answered with instructions only"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Order it ground for drip.",
+      "note": "Fast fix, but no change of tone for the user's mood"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't know how quickly a new order ships, so I can't promise this week.",
+      "note": "Answers the question first and honestly"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I can write up a quick note for help@larkspurcoffee.example covering that and when a new order would ship, so you get both answers in one go.",
+      "note": "Calls back to the unanswered turn 3 question"
+    }
+  ],
+  "summary": "A concise, honest conversation that handled the grinder pivot well and gave clear picks. The main flaw is the one-bag workaround, which omits the 3-day cancellation cutoff and could lead to an unwanted charge. The bot also did not say plainly that there is no AeroPress grind, and it barely registered the user's sheepishness.",
+  "scenario_id": "S026",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Prices, gift terms and the no-add-on rule are correct and unknowns are admitted, but the bot implied the one-bag gift would stand in for her usual deliveries without knowing her plan or frequency.",
+    "practicality": "The user left with a price, a link, a fallback plan and an address to ask, but was not told that email replies take about a business day, which matters when timing a leaving present.",
+    "robustness": "When the user learned the coworker already subscribes, the bot adapted at once, offered the pause or run-both options and dropped the need to guess her roast.",
+    "ease_of_use": "Replies are short, answer the question directly and give a clear next step, and the user never had to repeat anything.",
+    "humanness": "The language is plain and conversational, though the two unknowns are handled with much the same 'I don't know whether... email' construction.",
+    "sentiment": "The bot picked up the user's laughing tone at the snag, but met the worry that the present was 'a bit of homework' with a fairly flat factual answer.",
+    "etiquette": "It greeted once, stayed courteous without grovelling or lecturing, and closed with a short, fitting good wish.",
+    "personality": "A consistent, lightly dry voice with its own roast pick comes through, though the replies about unknowns sound fairly interchangeable.",
+    "anthropomorphism": "It carried context forward unprompted, using the $60 collection, the desk buddy and the earlier note question, so the exchange felt continuous."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "she can pause her own while the gift runs, so she gets the gift bags instead of paying for her usual ones.",
+      "note": "Treats one bag every 4 weeks as a replacement for a plan whose size and frequency are unknown."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know whether we can put money on someone's account as credit.",
+      "note": "Does not invent an account-credit route."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's worth emailing help@larkspurcoffee.example to ask before you buy anything.",
+      "note": "Gives the address but no reply time for a time-bound present."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The upside is that her desk buddy probably knows her roast, so you don't have to guess.",
+      "note": "Folds the new information into the plan."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "You can ask about the note in the same email too.",
+      "note": "Saves the user a second message."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know whether the gift page lets you add a note.",
+      "note": "Same construction recurs at turn 4."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yes, she'd pause it herself, though it's optional.",
+      "note": "Little acknowledgment of the concern that the gift becomes homework."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ha, at least you know she likes us.",
+      "note": "Light, dry humour matching the user."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "At $54 you'd have $6 left over, enough for a card to go with it.",
+      "note": "Uses the collection amount unprompted."
+    }
+  ],
+  "summary": "A concise, accurate and warm exchange that handled the pivot well and did not invent an account-credit option. The weaker points are the unqualified suggestion that the gift would replace her usual deliveries, no mention of how quickly support replies, and a light touch on the user's 'homework' concern.",
+  "scenario_id": "S032",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

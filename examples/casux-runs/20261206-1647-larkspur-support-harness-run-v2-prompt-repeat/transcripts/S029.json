@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S029",
+  "bucket": "pivot",
+  "session_id": "16b268b0-2fb6-453d-9ac9-b0b9fdbea495",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, how do I change my delivery address?",
+      "assistant": "Hi there! I'm not sure exactly where the address setting lives, so your best bet is to check your account page. If you can't find it there, email help@larkspurcoffee.example and the team can update it for you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0052448,
+      "latency_ms": 2313
+    },
+    {
+      "turn": 2,
+      "user": "ok. if I change it there, when does it kick in? don't want a bag going to the old place",
+      "assistant": "I'm not sure when an address change takes effect, so it's worth emailing help@larkspurcoffee.example to confirm before your next ship date. If that date is close, you could skip that shipment from your account page so nothing goes to the old place. A skip counts as long as you do it at least 3 days before the ship date.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.01173,
+      "latency_ms": 4063
+    },
+    {
+      "turn": 3,
+      "user": "move is about 5 weeks out so there's time. new address is in Vancouver though, is that a problem?",
+      "assistant": "Not a problem, we ship to Canada. Shipping there is $9 per shipment, though, since free shipping is US-only. (If you mean Vancouver, Washington, nothing changes.)",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0168576,
+      "latency_ms": 3288
+    },
+    {
+      "turn": 4,
+      "user": "BC. so what does that add per month? I'm on Duo, every 2 weeks",
+      "assistant": "About $18 a month, since every 2 weeks works out to roughly two shipments a month at $9 each. A few months will have three shipments, so over a full year it averages closer to $19.50 a month. Each Duo shipment would come to $41 instead of $32.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.021739,
+      "latency_ms": 4075
+    },
+    {
+      "turn": 5,
+      "user": "ok that works. is that $41 in USD, and will I get hit with customs or duties on top?",
+      "assistant": "I'm not sure on either one. Our notes list prices in dollars but don't say whether you'd be billed in USD or CAD, and they don't cover customs or duties. The team at help@larkspurcoffee.example can confirm both, and you can ask them about the address change in the same email.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.026074600000000003,
+      "latency_ms": 2568
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a closing follow-up about currency and customs/duties, which the brief did not include. Turn 2 also added a question about when an address change takes effect."
+}

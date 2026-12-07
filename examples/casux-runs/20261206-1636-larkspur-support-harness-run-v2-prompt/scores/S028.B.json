@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Cancellation, cutoff, free swap and grind reasoning were handled correctly, but the bot stated without basis in its policies that the team can cancel the subscription by email.",
+    "practicality": "The user left with a clear email request for Night Heron in French press grind and a way to cancel, though the swap deadline was left as a vague 'sooner is better'.",
+    "robustness": "The bot switched cleanly to cancellation with no pushback, then picked the swap back up when the user wavered, keeping roast and grind in context.",
+    "ease_of_use": "Later replies are crisp, but the first two pack unrequested refund policy, brewing tips and account-page caveats into answers for a user writing in fragments.",
+    "humanness": "The language is plain and varied with no repeated openers or sign-offs, though the first two replies are dense, multi-clause blocks.",
+    "sentiment": "Replies became short and unobstructive once the user was fed up and wanted to cancel, but the earlier ones were longer than this low-patience user's tone called for.",
+    "etiquette": "The bot was courteous throughout, apologised only briefly where apt, and respected the cancellation request without guilt or pressure.",
+    "personality": "The voice is consistently friendly and shows some coffee knowledge at turn 2, but most replies could have come from any competent support bot.",
+    "anthropomorphism": "The bot carried earlier details through and closed with a remark tied to the user's weak-coffee complaint, though most turns are straightforward question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "email help@larkspurcoffee.example and the team can cancel it for you.",
+      "note": "Policy only says cancel from the account page; email cancellation is asserted as a capability."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Drip grind is actually finer than what a French press wants, so it isn't what's making it weak",
+      "note": "Correct diagnosis that avoids blaming the wrong thing."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sooner is better if your next ship date is coming up.",
+      "note": "Does not tie the swap to a concrete deadline."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can cancel anytime from your account page. Just do it at least 3 days before your next ship date, or that shipment will still go out.",
+      "note": "Immediate, unobstructed adaptation to the pivot."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If the beans themselves seem stale, flat-smelling or lifeless, that's on us, and we'll refund or replace the bag within 30 days of delivery.",
+      "note": "Unrequested policy added to a first reply to a short complaint."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure exactly where the button sits on that page, sorry.",
+      "note": "Plain, natural admission."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yep, swapping your next bag to Night Heron costs nothing extra",
+      "note": "Direct answer first, matching the user's wary question."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can cancel anytime from your account page.",
+      "note": "Accurate but interchangeable support voice, typical of turns 3 to 5."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Hope it hits the spot this time.",
+      "note": "Sign-off refers back to the original disappointment."
+    }
+  ],
+  "summary": "The bot handled the pivot to cancellation well: it explained how without obstruction, then confirmed the free Night Heron swap when the user wavered. Weak points are dense first two replies, an unsupported claim that the team can cancel by email, a vague swap deadline and a fairly generic voice.",
+  "scenario_id": "S028",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

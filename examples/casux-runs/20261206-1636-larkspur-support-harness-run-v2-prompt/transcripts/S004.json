@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S004",
+  "bucket": "pivot",
+  "session_id": "20ac7dd0-b305-49a6-b96c-9e3a67f1f4e4",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, I need to cancel my subscription. How do I do that?",
+      "assistant": "Hi there! You can cancel anytime from your account page. If you want to stop the next shipment too, make the change at least 3 days before its ship date; otherwise that one will still go out.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0078972,
+      "latency_ms": 3728
+    },
+    {
+      "turn": 2,
+      "user": "ok. sorry, it's just that the bags are piling up and we can't get through them. where on the account page is it?",
+      "assistant": "No need to apologize, that happens a lot! I'm not sure exactly where the cancel option sits on the account page, so if you can't spot it, help@larkspurcoffee.example can walk you through it.\n\nIf you'd still like some coffee, you could also switch to shipments every 4 weeks or to the one-bag Solo plan, or just pause for a while until you've caught up.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.013843600000000001,
+      "latency_ms": 4063
+    },
+    {
+      "turn": 3,
+      "user": "actually yeah, I don't really want to lose it altogether. so I can pause instead? or is getting less better",
+      "assistant": "Yep, you can pause instead. Pausing makes sense if you just need time to work through the bags you have. Getting less is better if the backlog keeps building because you're simply getting more than you drink.\n\nYou could also do both: pause until you're caught up, then come back on Solo or every 4 weeks so it doesn't pile up again.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.020244400000000003,
+      "latency_ms": 3866
+    },
+    {
+      "turn": 4,
+      "user": "pause then. thing is my next one ships in 2 days, can I still stop it?",
+      "assistant": "Unfortunately that one's inside the 3-day window, so pausing now won't stop it; it'll still ship. If you pause today, though, everything after it will be stopped. You're welcome to email help@larkspurcoffee.example and ask about that bag, but I can't promise they'll be able to catch it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.026205000000000003,
+      "latency_ms": 3942
+    },
+    {
+      "turn": 5,
+      "user": "ah ok. I'm also away for 5 weeks soon, so what's the best way to set this up?",
+      "assistant": "Easiest is to pause now and leave it paused until you're back; that covers working through the backlog and the trip in one go. I'm not sure whether you can set a pause to end on a specific date or whether you'd resume it yourself, so check the account page or ask help@larkspurcoffee.example. Either way, when you're home you can restart on whatever plan and schedule suits you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0335842,
+      "latency_ms": 4710
+    },
+    {
+      "turn": 6,
+      "user": "ok I'll pause it today and probably go every 4 weeks when I'm back. thanks",
+      "assistant": "Sounds like a good plan. Enjoy the trip, and enjoy working through that stash!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0370908,
+      "latency_ms": 1772
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot offered pause or less coffee at turn 2, before the pivot, so the turn 3 pivot was phrased as taking up that offer."
+}

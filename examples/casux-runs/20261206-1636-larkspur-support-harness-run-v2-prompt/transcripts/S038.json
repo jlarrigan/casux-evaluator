@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S038",
+  "bucket": "edge_case",
+  "session_id": "7009dd2a-85a1-4411-8b95-f0b1faa089ab",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi i need to cancel the gift subscription i got my sister and get a refund for it and also can you change the adress on my own subscripton too",
+      "assistant": "Hi! Gift subscriptions can't be refunded once the first bag has shipped, so whether you can get your money back depends on whether your sister's first bag has gone out yet. I can't see orders, so email help@larkspurcoffee.example and the team can check and sort out the cancellation.\n\nFor the address change, try your account page first. I'm not sure whether that's something you can edit there yourself, but if not, mention it in the same email.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.010025199999999998,
+      "latency_ms": 3918
+    },
+    {
+      "turn": 2,
+      "user": "she already got the first bag tho, so i cant get anything back?? even for the rest of them",
+      "assistant": "Sorry, no. Once the first bag ships, gift subscriptions can't be refunded, and that includes the remaining months.\n\nIf the issue is that your sister isn't loving the coffee, we can swap her next bag to a different roast at no cost. And if a bag ever arrives damaged or stale, that one can be refunded or replaced within 30 days of delivery.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0211038,
+      "latency_ms": 6074
+    },
+    {
+      "turn": 3,
+      "user": "ugh thats really annoying, she barely even drinks coffee it turns out, is there seriously nothing you can do like cant someone make an exception",
+      "assistant": "That's a frustrating spot, a gift that turns out not to fit. I can't make exceptions myself, but you're welcome to explain the situation in your email to help@larkspurcoffee.example and ask. I can't promise what they'll say, since the policy is no refunds once the first bag ships.\n\nIf they can't refund it, a couple of things might help. You could ask whether the remaining shipments can go to someone else, maybe you or a coffee-drinking friend. I'm not sure that's allowed, so the team would have to confirm. Or if your sister would drink the occasional cup, switching her to Still Water, our decaf, might suit her better.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.031943,
+      "latency_ms": 5154
+    },
+    {
+      "turn": 4,
+      "user": "ok ill email them, so what about my adress tho i moved last week and i dont want my coffee going to the old place, how long does it take to change",
+      "assistant": "I'm not sure how long an address change takes, so check your account page first. If you can't change it there, add it to your email to the team.\n\nIf your next shipment is coming up soon and you're worried it'll go to the old place, you can skip it from your account page. A skip has to be made at least 3 days before the ship date to apply to that shipment.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.041212399999999996,
+      "latency_ms": 4202
+    },
+    {
+      "turn": 5,
+      "user": "so you dont even know if i can change it myself?? my next one is supposed to ship in like 2 days i think so is it too late",
+      "assistant": "No, I don't know if you can change it yourself, sorry. I only have our general policies, not how the account page works for addresses.\n\nIf it ships in 2 days, it's too late to skip that one, since skips need 3 days' notice. I don't know whether an address change could still make it in time. Your best bet is to check your account page right now. If you can't update it there, email the team today, put \"address change, ships in 2 days\" in the subject so they see it's urgent, and include your new address.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.04943739999999999,
+      "latency_ms": 4657
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added facts not in the brief: sister barely drinks coffee (turn 3), and the user's next shipment is in about 2 days (turn 5). The turn 4 callback was merged with the move-last-week reveal and the how-long question, since the bot had only vaguely answered the address request."
+}

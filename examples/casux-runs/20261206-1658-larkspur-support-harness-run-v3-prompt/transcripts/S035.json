@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "session_id": "21f59987-2ccb-4480-9ab9-01a15d918231",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, what's the strongest coffee you have with no caffeine?",
+      "assistant": "Hi there. Still Water is our only decaf, so it wins by default: a medium roast with cocoa and caramel notes. It's Swiss Water processed and about 97% caffeine-free, so there's a trace of caffeine left, not none.\n\nIf you want it to taste stronger, add a bit more coffee per cup rather than brewing longer, which tends to turn bitter. French press grind works well for a fuller, heavier cup.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0103798,
+      "latency_ms": 4529
+    },
+    {
+      "turn": 2,
+      "user": "hmm medium isn't really what I had in mind. By strong I mean as dark and bold tasting as possible, but it does need to be decaf. Is there no dark roast decaf at all?",
+      "assistant": "No, Still Water is the only decaf we do, and it's a medium. I'd rather tell you that straight than pretend otherwise.\n\nYou can push it bolder at home, though. Use a French press, go heavy on the coffee (around 1 part coffee to 12 parts water), and let it steep the full four minutes. A splash of milk brings out the cocoa side and makes it read darker. It won't be Night Heron, but it gets closer than you'd expect.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0174414,
+      "latency_ms": 4488
+    },
+    {
+      "turn": 3,
+      "user": "What's Night Heron? Is that the dark one? Could I get that as decaf somehow",
+      "assistant": "Yes, Night Heron is our dark roast, dark chocolate and smoke. It's only available with caffeine, though; Still Water is the only decaf we make.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0209688,
+      "latency_ms": 2674
+    },
+    {
+      "turn": 4,
+      "user": "ok. I don't actually have a french press, just a regular drip machine. Is there any way to get the decaf tasting stronger with that?",
+      "assistant": "Yes. The biggest lever is simply more coffee: try about two level tablespoons per 6 oz of water, or a bit more, and adjust from there. Get it ground for drip, and pour it into a mug or carafe once it's brewed rather than leaving it on the hot plate, which flattens the flavour and adds a burnt edge that isn't the good kind of bold.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.025949,
+      "latency_ms": 4464
+    },
+    {
+      "turn": 5,
+      "user": "Alright, I'll give the Still Water a go with extra scoops and see how it turns out. Thanks",
+      "assistant": "Sounds like a good plan. If it's still too mild, try one more scoop before you give up on it. Enjoy.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0291372,
+      "latency_ms": 2399
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot offered home-brewing tips from turn 1, so the turn-4 beat was adapted by adding a fact not in the brief: the user only has a drip machine, no French press. At turn 3 the user also asked about Night Heron, which the bot had mentioned."
+}

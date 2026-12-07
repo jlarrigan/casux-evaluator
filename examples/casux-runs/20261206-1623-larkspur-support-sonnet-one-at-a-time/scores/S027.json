@@ -1,0 +1,115 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "The core arithmetic is right, but the bot listed an option that can exceed the cap as under it, recommended combining plans before knowing it was allowed, and later quoted $148 without the full skipping condition that keeps it there.",
+    "practicality": "The user left with a concrete plan, a price, a realistic view of how far the coffee would go and a question to email, though whether the extra Duo is possible stays open.",
+    "robustness": "The bot dropped the weekly Household plan cleanly when the budget cap arrived, and when challenged on its contradiction it admitted it did not know and gave a path for either answer.",
+    "ease_of_use": "Next steps were clear, but a brisk user got long, sectioned replies with repeated policies and had to spend a turn untangling whether two plans were possible.",
+    "humanness": "All six replies open with the same thank-you and close with the same question, with headers and bullet blocks that read as a support template.",
+    "sentiment": "The bot gave long, cheerful answers to an impatient user through turn 4, then shortened and answered directly once the user pushed back.",
+    "etiquette": "It stayed courteous and owned its mistake without grovelling, but thanking the user for contacting the company in every message was mechanical.",
+    "personality": "The voice is consistently professional and helpful but could belong to any company's support bot.",
+    "anthropomorphism": "It carried the ten-person office and budget through the conversation, but the reset greeting and sign-off on each turn made it feel like a series of separate tickets."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "| Duo, weekly | $128 | $160 (5 shipments) | 2 |",
+      "note": "Listed under \"Options under the cap\" although some months cost $160."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks plus Duo every 4 weeks gives you 10 bags a month for $148.",
+      "note": "Omits that extra shipments must be skipped; turn 6 mentions only the Household skip, not the Duo's."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A full mug per person each workday would take about 13 bags, which costs around $190 a month.",
+      "note": "Gives the manager a usable figure to take to the boss."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't know whether two plans can run together.** Our policies don't say either way, and I can't see accounts, so I shouldn't have recommended the combination before confirming it was possible.",
+      "note": "Honest, direct recovery when challenged."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "So can I actually run two plans together or not? You recommend it, then tell me to email to check. Which is it?",
+      "note": "User had to spend a turn resolving the bot's mixed message."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Damaged or stale coffee:** If a bag arrives damaged or stale, we'll refund or replace it, whichever you prefer, within 30 days of delivery.",
+      "note": "Unasked policy material pads a simple setup question."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! Four bags a week should be enough",
+      "note": "Same thank-you opener in 6 of 6 replies."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical sign-off in 6 of 6 replies."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can pause, skip or cancel at any time, and we'll swap any unpopular roast for a different one on your next shipment at no cost.",
+      "note": "Extra policy added to a long reply for a brisk user."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! There's no plan between those two",
+      "note": "Rote thanks mid-conversation."
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! That's a sensible plan.",
+      "note": "Generic support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Two bags a week makes about 34 mugs, or roughly **0.7 mugs per person per workday**.",
+      "note": "Carries the ten-person context forward unprompted."
+    }
+  ],
+  "summary": "The bot handled the budget cut and the challenge about combining plans well, with mostly correct arithmetic and an honest admission of what it did not know. It was weakened by recommending an unverified combination, a few loose cap claims, long templated replies, and the same opener and sign-off on every turn.",
+  "scenario_id": "S027",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

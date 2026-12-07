@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "The bot stated the damaged-bag policy correctly, gave the right email route, and admitted it did not know about photo requirements, refund timing or returning the bag.",
+    "practicality": "The user got a clear email to send with photos attached, but was never told that yesterday's delivery is comfortably within the 30-day window, and the photo advice was hedged.",
+    "robustness": "The user never changed, corrected or muddied a request; stating a refund preference simply answered the choice the bot had offered.",
+    "ease_of_use": "Replies were short, answered each question directly and kept one clear next step, with only a slight restatement of the refund entitlement in turn 2.",
+    "humanness": "The language is mostly plain and natural, apart from a first reply that echoes the user's complaint back with a stock-sounding quip and several similar 'I'm not sure' openings.",
+    "sentiment": "The bot matched the user's calm, brief register and apologised only briefly, though the 'no way to start the week' remark assumes something the user never said.",
+    "etiquette": "It was courteous throughout, with a single greeting, no grovelling, no lecturing and no stock closing lines.",
+    "personality": "The voice is consistent and friendly but, after the first reply, largely interchangeable with any careful support bot and shows no particular coffee-loving character.",
+    "anthropomorphism": "It kept the thread, for instance folding the last question into the same email, but did nothing with the user's mention that the bag came yesterday and mostly ran as polite question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A damaged bag is covered: you can choose a refund or a replacement, as long as it's within 30 days of delivery.",
+      "note": "Accurate policy, given on the first pass"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether the team needs photos, but attaching them to your email won't hurt and could save some back-and-forth.",
+      "note": "Actionable, but ignores that 'yesterday' is well inside the window"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know the timing, sorry. The team can tell you when they reply to your email.",
+      "note": "Short, direct answer with a next step"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A torn bag means beans all over the box, which is no way to start the week.",
+      "note": "Echoes the user's own report with a canned-feeling quip"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, and sorry about that.",
+      "note": "One brief apology suited to a calm user"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I can't do it from here because I don't have access to orders.",
+      "note": "Clear but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "user",
+      "quote": "Ok. It came yesterday and I took photos. Should I send those?",
+      "note": "The delivery date offered here is never picked up by the bot"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd hang onto it until the team replies, just in case, and you can ask them in the same email.",
+      "note": "Some continuity with the email already planned"
+    }
+  ],
+  "summary": "A concise, accurate and honest support exchange: the user learned they can have a refund, how to request it, and what the bot does not know. The weaker points are a generic voice, little use of the user's details (delivery yesterday), and a slightly canned first reply. Robustness was not tested.",
+  "scenario_id": "S019",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

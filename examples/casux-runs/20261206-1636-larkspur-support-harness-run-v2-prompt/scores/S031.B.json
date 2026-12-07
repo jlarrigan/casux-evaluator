@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The plan, price and 3-day arithmetic are right and unknowns are admitted, but the bot states without basis that the team can switch the schedule, and its final email advice drops the frequency change.",
+    "practicality": "The user gets a clear deadline and a support address, but no location for the controls, and the suggested email asks only for a skip, not the every-4-weeks switch they actually want.",
+    "robustness": "The bot moved cleanly from skipping to changing frequency and handled the 4-day complication, but by the last turn the new schedule goal fell out of its advice.",
+    "ease_of_use": "Replies are short and in plain prose, though the user meets repeated 'not sure' hedges and several redirects to the account page or email before knowing what to do.",
+    "humanness": "The language is natural and conversational, with a mildly repetitive pattern of 'I'm not sure' and 'honestly' across turns.",
+    "sentiment": "The bot picked up on the bags piling up by raising a less frequent schedule and flagged time pressure, though its later replies stayed somewhat long for a brief, practical user.",
+    "etiquette": "It greeted once, stayed courteous and candid, and avoided apologies, lecturing and stock sign-offs.",
+    "personality": "The voice is consistently candid and friendly but largely interchangeable with other support assistants, with little sign of a coffee-loving character.",
+    "anthropomorphism": "The bot carried forward the pile-up and the 4-day timing and answered each message directly, though the exchange remains mostly a straightforward support Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If the bags keep stacking up, it might be worth asking them about switching to a less frequent schedule too.",
+      "note": "Picked up the user's situation and anticipated the real need."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "changes need to be in at least 3 days before the ship date, so do it today or tomorrow at the latest",
+      "note": "Correct deadline worked out for a shipment 4 days away."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "the team at help@larkspurcoffee.example can switch it for you.",
+      "note": "A capability promise the policy notes do not state."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "In your email, mention that your next shipment goes out in 4 days and that you want it skipped",
+      "note": "Leaves out asking for the switch to every 4 weeks, the user's lasting fix."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure exactly where it sits on the page",
+      "note": "Honest, but the user still has to hunt for the control."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Every 4 weeks is definitely an option, and Solo stays at $18 a shipment, so you'd just be getting half as much coffee.",
+      "note": "Adapted directly to the switch from skipping to changing frequency."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure, honestly. Our policy only covers changes made at least 3 days out",
+      "note": "Candid but generic support voice."
+    }
+  ],
+  "summary": "A concise, honest and polite exchange that got the user to the every-4-weeks option with the correct 3-day deadline. Its main weakness is actionability: the user still does not know where to make the change, and the last reply's email advice asks only for a skip and omits the schedule switch.",
+  "scenario_id": "S031",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

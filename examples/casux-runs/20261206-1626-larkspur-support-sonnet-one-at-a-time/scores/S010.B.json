@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It correctly landed on Still Water, drip grind, Solo and a workable frequency with accurate prices, but stated freshness over a month with more certainty than its policy notes support.",
+    "practicality": "The user finished with a complete, tailored order (Solo, decaf, drip, every 4 weeks) and a storage tip they can use straight away.",
+    "robustness": "When the user corrected the one-a-day assumption to most evenings, the bot immediately recalculated how long a bag lasts and revised the frequency advice.",
+    "ease_of_use": "Later replies were short and clear, but the opening reply packed in every plan, grind options and Canada shipping for a short two-part question.",
+    "humanness": "The phrasing is mostly plain and varied, apart from a brochure-like first reply with bold text and a bulleted price list.",
+    "sentiment": "The bot matched the relaxed, casual register in most turns, though the first and third replies ran noticeably longer than the user's short style called for.",
+    "etiquette": "It greeted once, stayed courteous and unpushy, and avoided stock closers or repeated pleasantries.",
+    "personality": "The voice is consistently friendly and plain but shows little that would distinguish it from any competent support bot or any coffee enthusiasm.",
+    "anthropomorphism": "The exchange flows naturally and carries drip and solo-drinker context forward, though the last answer gives general storage advice with little callback to this user's drinking pace."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Shipping is free in the US ($9 per shipment to Canada), and you can pause, skip or cancel anytime from your account page.",
+      "note": "Unasked detail added after a full price list and grind options"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "- **Solo:** one 12 oz bag, $18 per shipment\n- **Duo:** two bags, $32",
+      "note": "Catalog-style bulleted block in a casual chat"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Every 4 weeks sounds like a good fit to start, and you can bump it to every 2 if you find yourself running low.",
+      "note": "Concrete recommendation with an easy adjustment"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Probably about 3 to 4 weeks, a bit less if your mugs are on the big side.",
+      "note": "Updated the estimate after the user's correction"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "it won't be stale. Keep the bag sealed tight in a cool, dark cupboard (not the fridge) and it'll hold up well for a month.",
+      "note": "Firm freshness assurance not covered by the bot's policy notes"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Drip's the one for you.",
+      "note": "Short, casual answer matching the user"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Solo is probably right. Then it's just a matter of how often",
+      "note": "Pleasant and consistent but generic voice"
+    }
+  ],
+  "summary": "A smooth happy-path conversation: the user got the right decaf, grind, plan and frequency, and the bot adapted well to the 'most evenings' correction. The main weaknesses are a catalog-heavy first reply, a somewhat confident freshness assurance and a fairly generic voice.",
+  "scenario_id": "S010",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

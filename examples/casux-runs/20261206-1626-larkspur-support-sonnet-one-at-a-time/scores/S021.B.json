@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, monthly averages, bag sizes and frequency match are correct and unknowns are admitted, but the final reply says \"That's right\" to \"nothing further on top\" before saying sales tax is not covered.",
+    "practicality": "The user gets a usable budget and a clear frequency choice, but must contact support or check the account about changing frequency, mixing roasts and sales tax before relying on the plan.",
+    "robustness": "The user never changed a requirement, corrected the bot, or sent anything ambiguous or garbled, so nothing tested this.",
+    "ease_of_use": "Replies are short and easy to scan, though the last answer opens with a yes that its own tax caveat then qualifies, and open questions are left for the user to chase.",
+    "humanness": "The language is plain and conversational with varied openings, apart from the same \"I'm not sure whether...\" construction used for both unknowns.",
+    "sentiment": "The bot matched the user's calm, methodical style with direct answers, though it added an unasked roast pairing suggestion to a precise numbered question.",
+    "etiquette": "It greeted once, stayed courteous without apologizing or thanking excessively, and closed briefly.",
+    "personality": "The voice is consistently friendly and plain, but apart from one roast pairing and a short sign-off it could be any competent support bot.",
+    "anthropomorphism": "Later replies build on the user's drinking pace and the pending support check, giving a natural if fairly transactional back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That's right. It's $32 per shipment, about $69 a month on average, and US shipping is free. My notes don't cover sales tax",
+      "note": "Affirms 'nothing further on top' and then says tax is unknown"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can change the frequency itself. Your account page or help@larkspurcoffee.example can tell you.",
+      "note": "Honest, but the user's question stays open"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Every 2 weeks. Each Duo shipment covers two weeks of coffee at your pace",
+      "note": "Direct, tailored recommendation"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You're charged per shipment rather than by calendar month, so the monthly cost works out to roughly:",
+      "note": "Clear framing before a short, scannable comparison"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure whether the two bags can be different roasts.",
+      "note": "Same construction reused at turn 4"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you can mix, Field Day and Night Heron make a nice pair, one for mornings and one for after dinner.",
+      "note": "Unasked suggestion added to a precise question"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy the coffee!",
+      "note": "Pleasant but generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "so ask about that when you check on the frequency.",
+      "note": "Callback to the user's stated plan to confirm"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi there!",
+      "note": "Greets once and does not repeat it"
+    }
+  ],
+  "summary": "A concise, accurate and polite exchange: correct monthly figures, the right every-2-weeks recommendation, and honest admissions where the notes are silent. The main limits are that frequency changes, roast mixing and sales tax are left for the user to confirm, and the final \\\"That's right\\\" slightly overstates certainty about extra charges. The voice is pleasant but not very distinctive.",
+  "scenario_id": "S021",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

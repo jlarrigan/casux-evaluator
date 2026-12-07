@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The roast recommendation, grind option and swap policy are right, but the bot also promised to pass the compliment to the roasting team and described Field Day as chocolatey, neither of which its notes support.",
+    "practicality": "The user got a clear pick and confirmation it works for drip, but still has to check the account page or email to learn how to try it once and switch back.",
+    "robustness": "The user never changed a requirement, corrected the bot or wrote anything ambiguous; the later questions were compatible follow-ups.",
+    "ease_of_use": "Replies are short and easy to scan, though an unasked note about roast changes in turn 2 comes up again when the user actually asks in turn 4.",
+    "humanness": "The phrasing is mostly relaxed and varied, with a slightly stock opener in turn 4 and a premature \"Enjoy it!\" in turn 3.",
+    "sentiment": "The bot met the user's delight with matching warmth, accepted the compliment without turning it into a sales or support script, and acknowledged the wish to end up back on Field Day.",
+    "etiquette": "It thanked the user once, stayed gracious and unpushy throughout, and avoided stock closings and over-apology.",
+    "personality": "A consistent, friendly voice with a clear recommendation (\"would be my pick\"), though it shows little distinctive coffee knowledge or character beyond that.",
+    "anthropomorphism": "It picked up the year of Field Day, the drip machine and the dislike of dark roast, but the exchange mostly stays at warm question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'll pass this along to the roasting team; they'll be thrilled.",
+      "note": "Promises an action the bot's notes give no basis for."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "easygoing, a little chocolatey, and good every single day",
+      "note": "Tasting notes are not in the product information."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "honestly I'm not sure whether you can switch for just one shipment or would need to change it and then change it back.",
+      "note": "Honest, but leaves the user to find out how to switch and switch back."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Morning Lark would be my pick: it's our light roast, so it's a real change of pace from Field Day without heading anywhere near dark territory.",
+      "note": "One clear recommendation with a reason that fits the constraint."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure exactly how roast changes work on an existing subscription, so your account page or help@larkspurcoffee.example can sort that out for you.",
+      "note": "Unasked caveat, largely repeated in turn 4."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Light roasts are lovely in a drip brewer, too. Enjoy it!",
+      "note": "Signs off as if the chat were over and the switch already made."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "This made our day, thank you! A whole year of Field Day mornings is a great run",
+      "note": "Matches the user's enthusiasm and picks up their own detail."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "And if Morning Lark doesn't win you over, we'll swap your next bag for a different roast at no cost",
+      "note": "Offers a relevant reassurance without pushing."
+    }
+  ],
+  "summary": "A short, warm and well-pitched exchange: the bot received the compliment naturally, recommended Morning Lark with a reason, confirmed drip grind and mentioned the free swap when it mattered. Its main weaknesses are two unsupported claims in the first reply (passing the praise to the roasting team, and Field Day's tasting notes) and no concrete way to do a one-off switch, which it honestly said it did not know.",
+  "scenario_id": "S047",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

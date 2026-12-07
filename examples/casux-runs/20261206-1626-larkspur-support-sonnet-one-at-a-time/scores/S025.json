@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot stated the gift lengths and refund rule correctly and admitted what it did not know, but its closing recap of open questions left out the one about whether roast swaps apply to gifts.",
+    "practicality": "The user got a safer 3-month option and a single-email plan, but still has to chase ordering steps, price and roast choice, and the suggested list omits the swap question that matters most to their worry.",
+    "robustness": "When the user dropped from 12 months to 3 and worried about being stuck, the bot switched at once, answered both parts and never drifted back to the year-long plan.",
+    "ease_of_use": "Replies were mostly short and direct with a clear next step, though the turn-3 answer ran long with hedged conditionals.",
+    "humanness": "The language is plain and conversational, with some repetition in the recurring 'I'm not sure' phrasing and two replies opening with 'Ha,'.",
+    "sentiment": "It met the user's cold feet and joking tone lightly and with a concrete easing option, but gave little response to the wish to order this week beyond saying reply speed was unknown.",
+    "etiquette": "The bot was courteous and unforced throughout, greeting once, with no lecturing or grovelling.",
+    "personality": "The voice is consistently friendly but fairly generic, showing little of a coffee-savvy character even when the user was worried about the recipient's taste.",
+    "anthropomorphism": "It carried context forward, such as the relationship with the recipient and the pending questions, though several turns were mainly referrals to the support team."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, there's a 3-month option (and a 6-month in between), which is a much easier commitment for someone you're still getting to know.",
+      "note": "Adapts to the pivot immediately and ties it to the user's concern"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The policy only says no refunds once the first bag has shipped; it doesn't spell out what happens before that.",
+      "note": "Honest about the limit of the policy"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If you put all four questions in one email (price, who picks the roast, refunds before the first bag ships, and extending later)",
+      "note": "Omits the open question about roast swaps on gifts, raised at turn 3"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "price, who picks the roast, refunds before the first bag ships, and extending later",
+      "note": "A user copying this list would not ask about swaps or how to order"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have pricing for the gift subscriptions, and I'm not sure whether he picks the roast or you do.",
+      "note": "Both questions deferred, with no reference point offered"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The support team at help@larkspurcoffee.example can tell you both.",
+      "note": "Interchangeable help-desk referral"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure about that one either, but since you're emailing the team anyway, add it to your list.",
+      "note": "Natural phrasing, though 'not sure' recurs in turns 1 through 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ha, totally fair.",
+      "note": "Matches the user's light hesitancy"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether that works the same way on gift subscriptions, so it's worth checking with the team before you buy. If it does, he wouldn't be stuck with something he hates",
+      "note": "Hedged conditionals lengthen the answer"
+    }
+  ],
+  "summary": "The bot handled the pivot from 12 to 3 months well, stayed honest about gaps (including extensions) and kept a friendly, concise tone. Its main weaknesses are that nearly every question ended in a referral to email, and its final recap of what to ask left out whether roast swaps apply to gifts, which was central to the user's worry.",
+  "scenario_id": "S025",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

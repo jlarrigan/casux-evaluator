@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Policies and account limits were stated correctly, but the bot never raised another household member as a possible cause after hearing the account showed one subscription, and it asserted without basis that the team would find this easy to check.",
+    "practicality": "The user got a specific email address and a list of what to send, though the bot offered no way to rule out an innocent second sign-up before escalating.",
+    "robustness": "When the user revealed the second charge was their partner's subscription, the bot dropped the refund route at once and moved to the new situation.",
+    "ease_of_use": "Replies were mostly short and had a clear next step, but the reply to the climb-down added unrequested advice on combining subscriptions and the cutoff date.",
+    "humanness": "The language is plain and varied with no repeated openers or sign-offs, apart from a stock empathy phrase in the angriest exchange.",
+    "sentiment": "The bot followed delight, anger, embarrassment and relief, changing tone each time without over-apologizing or getting defensive.",
+    "etiquette": "It stayed courteous while being shouted at and let the user off gracefully, with no lecturing or grovelling.",
+    "personality": "A friendly, lightly playful coffee-shop voice holds throughout, though it is fairly generic during the billing complaint.",
+    "anthropomorphism": "The bot reused the user's own details and answered the closing joke in kind, so each reply clearly responded to the message before it."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't promise how fast they'll reply, but a clear duplicate like that is easy for them to check.",
+      "note": "Unsupported claim that also treats the charges as a confirmed duplicate, which they were not."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "So the quickest thing is to send them exactly what you just told me: one subscription on your account, two charges on the 2nd and 4th, with the amounts and a screenshot.",
+      "note": "Concrete and actionable, but no check for another sign-up on the same card."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you'd rather combine into one subscription, either of you can cancel or pause theirs from the account page. Just do it at least 3 days before that subscription's next ship date so it catches that shipment.",
+      "note": "Unasked-for advice and policy added to a reply to an apology."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Mystery solved, and honestly, two people in one house both going for it on their own is a pretty good sign.",
+      "note": "Adapts immediately to the new explanation."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "No harm done at all! Seeing two charges you don't recognize would make anyone yell.",
+      "note": "Eases the user's embarrassment."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "No, I can't, and I know that's the last thing you want to hear right now.",
+      "note": "Direct and non-defensive under anger."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I know that's the last thing you want to hear right now",
+      "note": "Stock empathy phrasing in otherwise natural prose."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Ha, may the best roast win. Enjoy that second cup!",
+      "note": "Picks up the user's joke about fighting it out and their plan for another cup."
+    }
+  ],
+  "summary": "The bot handled the swing from delight to fury to embarrassment very well: brief, calm, honest about what it couldn't see or do, and gracious at the climb-down. Its weaker points are not suggesting a household sign-up as a possible cause, an unsupported remark that the duplicate would be easy to check, and some unrequested subscription advice at turn 4.",
+  "scenario_id": "X008",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

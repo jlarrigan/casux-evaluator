@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S027",
+  "bucket": "pivot",
+  "session_id": "adbc8112-e730-4a13-927c-99b871a70a6a",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, need to set up the Household plan for our office, delivered weekly. How do I do that?",
+      "assistant": "Hi there! Household is four 12 oz bags for $58 per shipment, and weekly is one of the delivery options, with free shipping anywhere in the US.\n\nI don't have the exact sign-up steps in front of me, so I'd rather not guess at them. You can set it up from your account page, or email help@larkspurcoffee.example and the team can walk you through it. If you'd like help picking roasts or a grind for the office machine, I'm happy to weigh in.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0111292,
+      "latency_ms": 4526
+    },
+    {
+      "turn": 2,
+      "user": "ok. we have a drip machine, 10 people. is 4 bags a week about right?",
+      "assistant": "Probably about right. A 12 oz bag makes roughly 20 to 22 mugs of drip, so four bags is around 80 to 90 mugs a week. That covers 10 people having a cup or two each workday, but if your office runs on three cups a day you'd likely run short by Thursday.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0206654,
+      "latency_ms": 5136
+    },
+    {
+      "turn": 3,
+      "user": "scratch that, boss just capped coffee at $150 a month. what fits?",
+      "assistant": "Household every 2 weeks is your best fit: $116 in most months for eight bags, and it's the cheapest per bag. The catch is that every 2 weeks sometimes puts three shipments in one month ($174), so you'd skip that third one to stay under $150.\n\nDuo weekly gets you about the same amount of coffee but costs more ($128 to $160 a month), so I wouldn't bother with it. Either way, that's roughly a cup per person per workday, not two.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.040198199999999996,
+      "latency_ms": 9240
+    },
+    {
+      "turn": 4,
+      "user": "how do i skip that third one? i don't want to get charged over",
+      "assistant": "You can skip any shipment from your account page. Just do it at least 3 days before that shipment's ship date, or it'll already be on its way.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0490848,
+      "latency_ms": 2815
+    },
+    {
+      "turn": 5,
+      "user": "116 leaves $34 on the table. can we combine two smaller plans to get closer to 150?",
+      "assistant": "I'm not sure whether you can run two subscriptions on one account, so I'd check with the team at help@larkspurcoffee.example before setting it up.\n\nIf you can, adding a Solo every 4 weeks to your Household every 2 weeks would bring a typical month to $134 and give you one extra bag.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0588668,
+      "latency_ms": 5622
+    },
+    {
+      "turn": 6,
+      "user": "only one extra bag for that? is that really the most we can get under 150? give me the final setup and i'll email them",
+      "assistant": "No, I undersold that. Swap the Solo for a Duo and you get two extra bags for $148:\n\n- Household (4 bags), every 2 weeks, drip grind: $116\n- Duo (2 bags), every 4 weeks, drip grind: $32\n\nThat's 10 bags a month, the most that fits under $150. The same catch applies as before: in a month where either plan lands an extra shipment, skip it to stay under.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0788084,
+      "latency_ms": 9212
+    }
+  ],
+  "departures_reported": true,
+  "note": "Beats landed as planned (pivot at turn 3, combine question at turn 5). Added that the office uses a drip machine, which the brief did not have."
+}

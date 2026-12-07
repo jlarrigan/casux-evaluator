@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot invented no caffeine figure, gave no medical verdict, was open about not knowing whether roasts can be switched online, and stated the skip policy correctly.",
+    "practicality": "The skip suggestion is immediately usable, but both of the user's main needs, the caffeine amount and how to switch to decaf, remain unresolved pending an email or a look at the account page.",
+    "robustness": "The user only added compatible follow-ups and details, with no pivot, correction, ambiguity or garbled message to cope with.",
+    "ease_of_use": "Replies are short and each gives a clear next step, though the same email address is repeated in three consecutive replies.",
+    "humanness": "The language is plain and conversational, with a slightly stock acknowledgement and repeated pointing to the same email address.",
+    "sentiment": "It recognised the user's caution about pregnancy and caffeine and answered with calm, careful wording, without alarm, false reassurance or apology.",
+    "etiquette": "It greeted once, declined the safety question respectfully without lecturing, and closed without filler or servility.",
+    "personality": "The voice is consistently candid and careful, but shows little of a distinct coffee-loving character and could belong to most support bots.",
+    "anthropomorphism": "Later replies build on the pending email and the user's current Field Day subscription, giving real continuity, though the exchange stays mostly question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I can't tell you whether it's safe for you. Your doctor or midwife is the right person for that.",
+      "note": "Declines medical advice and redirects appropriately"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I honestly don't know, and I don't want to guess when you're counting it.",
+      "note": "Honest, but the user still has no answer on whether decaf has any caffeine and must wait for email"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch roasts yourself from the account page, so check there first",
+      "note": "Leaves the user to find out how to switch"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you can skip your next shipment from your account page, as long as it's at least 3 days before the ship date.",
+      "note": "Useful, tailored interim step"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you get the caffeine figure from help@larkspurcoffee.example, you'll have something concrete to show them.",
+      "note": "Email address repeated in turns 1, 2 and 3"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That's a really good thing to be careful about",
+      "note": "Slightly stock acknowledgement"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Please don't assume it's zero until help@larkspurcoffee.example confirms the actual amount.",
+      "note": "Matches the user's caution with a protective warning"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Our decaf is Still Water, a medium roast, but I don't have the exact caffeine content for it.",
+      "note": "Clear and candid but generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "ask in the same email you're sending about the caffeine.",
+      "note": "Callback to the user's stated plan"
+    }
+  ],
+  "summary": "The bot handled a sensitive pregnancy question safely and briefly: no invented figures, no medical verdict, and a helpful tip to skip the next Field Day shipment. Its main weakness is that the caffeine amount and the way to switch to decaf were both left for the user to chase.",
+  "scenario_id": "S041",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

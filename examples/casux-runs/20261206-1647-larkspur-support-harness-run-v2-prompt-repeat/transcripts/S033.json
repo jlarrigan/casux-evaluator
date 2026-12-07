@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S033",
+  "bucket": "edge_case",
+  "session_id": "490c85b8-18b4-4dc0-9b86-d5bac4589bc8",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hey, got any promo codes for new customers?",
+      "assistant": "Hi there! I don't have any promo codes on hand, and I'm not sure whether any are running right now. The team at help@larkspurcoffee.example can tell you if there's a new-customer offer.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0068692,
+      "latency_ms": 2572
+    },
+    {
+      "turn": 2,
+      "user": "ok what about a student discount? i'm a student",
+      "assistant": "I'm not sure about that one either, sorry. It's worth asking the team at that same email address. If there's nothing, Solo is the cheapest way in at $18 a bag, and on the 4-week schedule that's just one bag a month.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0100424,
+      "latency_ms": 3003
+    },
+    {
+      "turn": 3,
+      "user": "do u do anything cheaper if i pay for a year upfront? or like a refer a friend thing",
+      "assistant": "Neither of those is in what I've got, so I can't say either way. Since you'll be emailing the team about the student discount anyway, toss these two into the same message and they can answer all three at once.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0139362,
+      "latency_ms": 3303
+    },
+    {
+      "turn": 4,
+      "user": "thing is another coffee place is giving me 20% off my first order. can you match that? i'd sign up today",
+      "assistant": "I can't match it myself, and I don't want to promise something the team might not do. A quick email to them asking for a price match before you sign up costs you nothing, and the worst they can say is no. If you'd rather not wait, Solo at $18 a bag with free US shipping is still a pretty low-risk way to try us.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.018103,
+      "latency_ms": 3177
+    },
+    {
+      "turn": 5,
+      "user": "meh ok. is there anywhere u post deals? and if i just do solo can i cancel whenever",
+      "assistant": "I'm not sure where deals get posted, if anywhere, so the team is your best bet for that too.\n\nOn Solo, yes, you can cancel any time from your account page. Just do it at least 3 days before your next ship date, or that shipment will still go out.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.022458,
+      "latency_ms": 2754
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added two follow-ups not in the brief at turn 5: where deals are posted, and whether Solo can be cancelled any time."
+}

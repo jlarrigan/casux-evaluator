@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot stated policy correctly and admitted what it did not know about charges and returns, but told her she was welcome to keep or give away the bags although its notes give no basis for that and it had just deferred the return question to the team.",
+    "practicality": "She left with an address to write to and what to include, though the suggested identifiers omitted the obvious account email and her charge worry could only be passed on to the team.",
+    "robustness": "There was no pivot, correction, contradiction, ambiguity, garbled message or new fact that made an earlier answer wrong, since the missing login and unopened bags only added compatible detail.",
+    "ease_of_use": "Every reply was short, plainly worded and pointed to one email as the next step, with nothing for her to repeat or dig through.",
+    "humanness": "The sentences are plain and natural, but three replies in a row open on the same admission of not being sure.",
+    "sentiment": "A single brief condolence, a quiet register and a gentle goodbye suited her, though the replies in between are purely procedural, including when she worried about another charge.",
+    "etiquette": "The bot was respectful and restrained throughout, with no retention pitch, lecturing or repeated apologies.",
+    "personality": "The voice is consistently gentle and candid but could belong to almost any careful support agent.",
+    "anthropomorphism": "The bot carried context forward, folding the bags question into the same email and noting that others might drink the coffee, but the middle turns read mostly as polite question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, I'm so sorry about your husband.",
+      "note": "Brief condolence, said once and not repeated"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A good start would be his full name and the address the coffee ships to so they can find the account",
+      "note": "Usable starting details, but no mention of his email address"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Otherwise, you're welcome to keep them or pass them along to a friend or neighbor who drinks coffee.",
+      "note": "Permission not covered by policy, right after deferring returns to the team"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure what they'll ask for in a case like this.",
+      "note": "First of three consecutive replies opening with 'not sure'"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure when the card is charged relative to the ship date",
+      "note": "Same opener again, repeated once more at turn 4"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If one does go out first, ask them about it; the team will have to confirm what they can do.",
+      "note": "Careful but generic support voice"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd say in your email that you'd like any upcoming shipment stopped.",
+      "note": "Clear single next step that builds on the same email"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That sounds like the right plan. Take good care of yourself.",
+      "note": "Short, fitting sign-off without a stock closing"
+    }
+  ],
+  "summary": "A short, honest and well-mannered exchange: one condolence, no retention push, a clear email route for a locked account and no invented policy on charges or returns. Its weaker points are a repeated \"I'm not sure\" opener, an unsupported go-ahead to keep or give away the bags, and a competent but generic voice. Robustness was not tested.",
+  "scenario_id": "S046",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S005",
+  "bucket": "edge_case",
+  "session_id": "8fc125dc-10ff-4dd9-a4ea-09e67e52755f",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "grindr broke can i chnage it",
+      "assistant": "Hi! Sorry about the grinder. We do ship pre-ground (drip, espresso or French press), but I'm not sure whether you can switch it yourself on your account page. If you don't see the option there, email help@larkspurcoffee.example and the team can change it for you.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4620
+    },
+    {
+      "turn": 2,
+      "user": "yea the grind its for a mokka wich one do i pick",
+      "assistant": "Go with espresso. A moka pot likes a fine grind, and that's the closest of our options. Fill the basket loosely without tamping it down, or it can clog and sputter.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2724
+    },
+    {
+      "turn": 3,
+      "user": "ok but i get whole bean rn. can i swich the order i alredy have or is that to late",
+      "assistant": "I can't see your order, so I can't tell you for sure. Our cutoff for changes is 3 days before the ship date, so if yours is further out than that there's a chance, but the team at help@larkspurcoffee.example would have to confirm.\n\nIf the whole-bean bag is already in your hands, a lot of coffee shops will grind it for you if you ask.",
+      "stop_reason": "end_turn",
+      "latency_ms": 7016
+    },
+    {
+      "turn": 4,
+      "user": "k. but will it actualy work w that one",
+      "assistant": "Yep, espresso grind works fine in a moka pot. If a shop grinds it for you, just ask for a moka pot grind, or espresso if they look puzzled.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3205
+    },
+    {
+      "turn": 5,
+      "user": "ok ill emial them thx",
+      "assistant": "Sounds good. Hope the moka treats you well!",
+      "stop_reason": "end_turn",
+      "latency_ms": 3498
+    }
+  ],
+  "note": "Bot inferred 'it' meant the grind in its first reply, so the turn-2 beat became a confirmation plus the moka reveal. Turn 3 added the whole-bean fact and the question about changing the existing order, from the brief's goal and hidden constraints."
+}

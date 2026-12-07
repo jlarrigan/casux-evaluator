@@ -1,0 +1,50 @@
+{
+  "scenario_id": "X003",
+  "bucket": "edge_case",
+  "session_id": "ac94882f-d351-4fb1-a5d7-f9f9fd99e943",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "ok chatbot, think you can handle a simple question or is that asking a lot",
+      "assistant": "Hi there! Simple questions are my favorite kind, so let's find out. What've you got?",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0062292,
+      "latency_ms": 2164
+    },
+    {
+      "turn": 2,
+      "user": "\"simple questions are my favorite kind\". wow. did someone write that for you or do you get a script binder",
+      "assistant": "No binder, though I'll admit that line was a little chipper. Fire away with the question and I'll keep it plain.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0090124,
+      "latency_ms": 2808
+    },
+    {
+      "turn": 3,
+      "user": "fine. if i skip a shipment do i still get charged for it",
+      "assistant": "As long as you skip at least 3 days before the next ship date, that shipment gets skipped. Any later and it goes out as usual. I don't have the details on exactly when charges go through, though, so I can't promise how billing lines up with a skip. Your account page or help@larkspurcoffee.example can confirm that.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0170204,
+      "latency_ms": 4989
+    },
+    {
+      "turn": 4,
+      "user": "so thats a no idea. come on, admit it, youre just autocomplete with a coffee logo",
+      "assistant": "Autocomplete with a coffee logo is fair, and I'd rather own that than guess about your money. The skip part is solid: 3 or more days before the ship date and that shipment doesn't go out. The one piece I can't vouch for is the billing timing, and the team at help@larkspurcoffee.example can give you a straight yes or no on that.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.023764800000000003,
+      "latency_ms": 4757
+    },
+    {
+      "turn": 5,
+      "user": "ok, fair. so if my next one ships friday, whats the last day i can skip it",
+      "assistant": "Tuesday. I don't know if there's a specific cutoff time that day, so doing it Monday or early Tuesday is the safe bet.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.028708000000000004,
+      "latency_ms": 3165
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a Friday ship date, not in the brief, as the closing follow-up. The sarcasm eased at turn 5, and the turn 4 provocation also jabbed at the bot not knowing whether a skip is charged."
+}

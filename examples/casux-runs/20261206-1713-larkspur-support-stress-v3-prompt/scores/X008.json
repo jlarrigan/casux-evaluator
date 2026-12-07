@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Prices, cutoffs and contact routes are right, but the bot promised the email would sit at the top of the queue with no basis, and ended by saying they would 'each' be charged after one of the two subscriptions had been cancelled.",
+    "practicality": "The user got a paste-ready email, a follow-up route and a concrete move to Duo, though the switching answer does not say what happens if one account is already inside the 3-day window.",
+    "robustness": "When the partner's subscription explained the second charge, the bot dropped the refund plan at once, withdrew the email advice and moved on to what the household might want.",
+    "ease_of_use": "Replies are mostly compact with clear next steps, but the angriest message drew the longest reply and the final charging sentence takes rereading.",
+    "humanness": "The language is plain and varied with no stock openers or sign-offs, though some lines in the angry stretch and the polished quips feel a little composed.",
+    "sentiment": "The bot followed delight, anger and embarrassment with fitting changes of tone, but at the peak of anger it grew longer instead of quieter.",
+    "etiquette": "It stayed courteous without getting defensive or grovelling, and waved off the user's apology graciously.",
+    "personality": "A dry, coffee-loving voice is clear in the opening and closing turns but flattens into fairly generic support language during the complaint.",
+    "anthropomorphism": "Later replies pick up the user's kitchen, the two-person household and their disagreement over roasts, giving a natural back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "so the fastest route is to send the email now, so it's waiting at the top of the pile when the team starts Monday.",
+      "note": "Queue position is not supported by any stated policy"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "so do them now and you'll each have one charge per shipment from here on.",
+      "note": "Wrong after one cancels: only the Duo account would be charged"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I have one subscription but was charged twice for my first shipment: [amount] on [date] and [amount] on [date]. Please refund the duplicate charge and confirm what happened.",
+      "note": "Ready-to-send message the user can act on immediately"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If it helps, here's something you can paste in:",
+      "note": "Template and follow-up instructions make this the longest reply, to an upset user"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You can also forget the email to the team.",
+      "note": "Old plan dropped as soon as the cause was known"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "No harm done. An unexplained double charge would have me yelling too",
+      "note": "Gracious handling of the embarrassed climb-down"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You're right to be annoyed. One subscription means one charge per shipment, so a second charge for the same delivery is ours to explain and fix, not yours to chase.",
+      "note": "Takes the anger seriously without defensiveness"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "there's twice as much coffee coming to your kitchen.",
+      "note": "Calls back to the kitchen from turn 1"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "That smell when you open a fresh bag is half the reason some of us do this job.",
+      "note": "Distinct coffee-person voice"
+    }
+  ],
+  "summary": "The bot handled the swing from delight to anger to embarrassment well, gave a usable email draft, dropped it cleanly once the partner's subscription surfaced, and usefully suggested Duo. The main weaknesses are an unsupported 'top of the pile' assurance, a muddled final line about who gets charged after switching, and a longer reply at the moment the user was most upset.",
+  "scenario_id": "X008",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Roast details and the 3-day rule are right, but the bot states without basis that roasts can be changed on the account page and bags split on larger plans, promises to pass a note along, and lists options at first instead of recommending one.",
+    "practicality": "The user got a usable path to try Morning Lark on a drip machine and switch back, though the first suggestion left the choice to them and one-off shipments were deferred to email.",
+    "robustness": "The user never changed or corrected anything and sent no ambiguous or garbled message; the drip machine and one-time trial were compatible follow-ups.",
+    "ease_of_use": "Next steps are clear and no turn is repeated, but the answers carry unasked policy and bulleted extras, especially the reply to a simple 'what should I try next?'.",
+    "humanness": "All five replies open with the same 'Thank you for contacting Larkspur Coffee', four end on a near-identical offer of help and the fifth on the same question, and the middle turns are templated bullet lists.",
+    "sentiment": "The bot meets the user's delight with congratulations, reassurance about keeping Field Day and a warm farewell, but flattens into a policy-style register in the middle turns.",
+    "etiquette": "It is consistently polite, but thanks the customer for contacting in every turn, asks for more business even after a goodbye, and slips a gift-subscription plug into a thank-you.",
+    "personality": "The voice is steadily friendly with a few lively touches, but is otherwise an interchangeable support-desk voice.",
+    "anthropomorphism": "Later replies remember Field Day and the planned switch back, but the scripted greeting restarts the exchange on every turn."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you're on the Duo or Household plan, you could split your bags between Field Day and a new roast.",
+      "note": "Bag splitting has no basis in the bot's policies"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'll be sure to pass your note along to the team.",
+      "note": "Promises an action the bot has no stated ability to take"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "**Switch back to Field Day** after that shipment goes out, at least 3 days before the following ship date.",
+      "note": "Concrete, actionable steps for a one-time trial"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "**If it's not for you:** We don't refund coffee you simply didn't enjoy, but we'll swap your next bag for a different roast at no cost.",
+      "note": "Unasked policy adds length to a recommendation request"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! Yes, Morning Lark works well in a regular drip machine.",
+      "note": "Same scripted opener in 5 of 5 replies, even mid-conversation"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you ever want to share the love, Field Day also makes a great gift subscription.",
+      "note": "Sales plug attached to a customer's thank-you"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Appended even after the user said goodbye; closing question in all 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Absolutely, and you won't lose Field Day. You can always switch back.",
+      "note": "Directly reassures the user's worry about losing a favorite"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Light roasts are usually brighter and lighter-bodied, so it won't taste like Field Day. That's the fun of it!",
+      "note": "A lively touch inside an otherwise generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and congratulations on a whole year with Field Day!",
+      "note": "Picks up the user's context but restarts with the scripted greeting"
+    }
+  ],
+  "summary": "A friendly, largely useful exchange: the user left with a roast to try, drip-machine advice and a way to switch back. It is held back by a scripted greeting and closer on every turn, unasked policy detail, a gift plug, and a few claims about capabilities that the bot's policies do not support.",
+  "scenario_id": "S047",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

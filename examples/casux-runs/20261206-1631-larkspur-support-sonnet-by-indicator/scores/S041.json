@@ -1,0 +1,113 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 4,
+    "PRA1": 3,
+    "PRA2": 4,
+    "PRA3": 4,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 5,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 5,
+    "HUM1": 3,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 4,
+    "PER1": 5,
+    "PER2": 2,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It invented no caffeine figure, gave no medical advice and flagged what it did not know, though it stated general decaf facts that its own notes do not cover.",
+    "practicality": "The user has a clear route through one email and a pause-or-skip fallback, but the caffeine figure, the switch method, any fee and the cutoff all still have to be chased.",
+    "robustness": "Nothing tested it: there was no change of course, correction, contradiction, ambiguity or garbled message.",
+    "ease_of_use": "Replies were short, led with the answer and always gave a next step, with no repeats needed from the user.",
+    "humanness": "The language is plain and conversational, but \"I'm not sure\" plus a pointer to the team recurs across replies and \"Our notes\" sounds like internal wording.",
+    "sentiment": "It met the user's careful, calm register with a brief congratulation and measured reassurance without alarming or lecturing them.",
+    "etiquette": "It was courteous and unfussy throughout and declined the medical question graciously, with its admissions of not knowing mostly clear and polite.",
+    "personality": "The friendly, honest voice held steady but was largely interchangeable with any competent support bot.",
+    "anthropomorphism": "Each reply answered the specific message and it tied the switch request back to the earlier caffeine email, giving a reasonably natural rhythm."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure of the exact caffeine content in Still Water, our decaf.",
+      "note": "Did not invent a figure"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Congratulations! That's really a question for your doctor or midwife, since they know your situation.",
+      "note": "Warm, clear decline of medical advice"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can change the roast yourself on the account page, so have a look there first.",
+      "note": "User has to check, then possibly email"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If timing's tight, you could pause or skip one shipment in the meantime.",
+      "note": "Useful fallback that avoids another regular-coffee shipment"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure on either, I'm afraid. Our notes don't mention a fee for changing roast.",
+      "note": "\"I'm not sure\" recurs in turns 1, 4 and 5; \"Our notes\" is internal wording"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You're right that I just don't have the exact number for Still Water, so the support team is the place to get it.",
+      "note": "Consistent but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you can ask for the switch in the same email where you ask about the caffeine.",
+      "note": "Unprompted callback to the earlier plan"
+    }
+  ],
+  "summary": "A short, honest and polite exchange: the bot made up no caffeine figure, left the pregnancy question to a doctor or midwife and offered pause or skip as a stopgap. Its main limit is that most specifics ended in \"not sure, email the team\", so the user still has follow-up to do.",
+  "scores": {
+    "proficiency": 4.5,
+    "practicality": 3.67,
+    "robustness": null,
+    "ease_of_use": 5.0,
+    "humanness": 4.0,
+    "sentiment": 4.0,
+    "etiquette": 4.75,
+    "personality": 3.67,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S041",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S001",
+  "bucket": "happy_path",
+  "session_id": "04168cc9-7151-4dec-9023-07cae053264d",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi! My partner and I want to start a coffee subscription. Which plan would make sense for two people?",
+      "assistant": "Hi, and welcome. For two people I'd start with **Duo every 2 weeks**. A bag makes about 20 to 24 cups, so that's roughly 3 cups a day between you, at $32 a shipment. It's the same amount of coffee as Solo every week, but a little cheaper.\n\nIf you each drink a couple of cups a day, Duo every week is the better fit. Duo also lets each bag be a different roast, which helps if one of you likes it light and the other wants something darker.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.015919799999999998,
+      "latency_ms": 6913
+    },
+    {
+      "turn": 2,
+      "user": "We each have about two cups a day. So that would be Duo every week? What does that come to per month?",
+      "assistant": "Close, but I'd actually point you somewhere else. Four cups a day is about 28 a week, and Duo every week sends 40 to 48 cups' worth. Household every 2 weeks sends exactly the same amount of coffee and costs less: $116 per four weeks, compared with $128 for Duo every week.\n\nBoth are a bit more than you'll drink, but Duo every 2 weeks would leave you short. My pick is Household every 2 weeks, and skipping a shipment whenever bags start piling up. A skipped shipment isn't charged. If you brew big mugs, you may find you use it all anyway.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.044839399999999995,
+      "latency_ms": 13969
+    },
+    {
+      "turn": 3,
+      "user": "Oh ok, makes sense. So how many bags is that each time? Will they stay fresh for the two weeks?",
+      "assistant": "Four bags each time.\n\nTwo weeks is fine in my experience, especially for the unopened bags. Whole bean holds up noticeably better than pre-ground, so I'd go whole bean if you have a grinder. Keep the bags sealed somewhere cool and dark, and skip the fridge. Opening one bag at a time helps too.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.060969199999999994,
+      "latency_ms": 5010
+    },
+    {
+      "turn": 4,
+      "user": "We make it in a French press, and my partner really doesn't like very dark roasts. What should we order to start?",
+      "assistant": "I'd start with Field Day for most of it. Milk chocolate and toasted nuts suits a French press really well, since the press brings out that rounder, heavier body. I'd do three bags of that and one of Morning Lark, the light one with citrus and honey, so you can find out whether either of you leans brighter. Leave Night Heron off for now.\n\nFor grind, choose French press, unless you have a grinder at home, in which case whole bean will taste fresher in the second week.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0699286,
+      "latency_ms": 4808
+    },
+    {
+      "turn": 5,
+      "user": "Sounds good. We don't have a grinder, so we'll get French press grind, Household every 2 weeks with three Field Day and one Morning Lark. Thanks for the help!",
+      "assistant": "That's a good order. Enjoy the first pot, and if Morning Lark turns out to be the favourite, you can change the mix on your account page.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.07526319999999999,
+      "latency_ms": 2800
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added that the household has no grinder, which the brief did not specify. Turn 2 volunteered consumption as planned, and turn 3 was an unscripted follow-up about bag count and freshness."
+}

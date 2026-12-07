@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S017",
+  "bucket": "happy_path",
+  "session_id": "05029b7d-9433-45a2-8927-a4a1314fcb1b",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Good afternoon. I am sorry to trouble you, but I am going to be away for about a month and I wondered whether it is possible to stop my coffee deliveries for a while?",
+      "assistant": "Good afternoon, and no trouble at all. Yes, you can pause your deliveries from your account page, under Subscription. A pause can last up to 12 weeks, so a month away is easily covered. You pick the date you'd like deliveries to restart and they'll pick up again on their own, with no fee.\n\nMake the change at least 3 days before your next ship date, or that shipment will still go out. Enjoy your time away.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0096038,
+      "latency_ms": 3621
+    },
+    {
+      "turn": 2,
+      "user": "Thank you, that is reassuring. I am afraid I am not very good with websites. Could you tell me where the account page is and how I would find it?",
+      "assistant": "I'm sorry, I don't know the exact steps to reach the account page, and I'd rather not guess and send you the wrong way.\n\nThe easiest route is probably to email the team at help@larkspurcoffee.example. Tell them you'd like to pause for about a month and ask them to walk you through it. They reply within 1 business day, so it's worth writing soon to leave time before your next shipment.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.018296,
+      "latency_ms": 5188
+    },
+    {
+      "turn": 3,
+      "user": "I see. I am going to stay with my family for four weeks, and I leave on Friday the 18th of December. I would not like parcels sitting on the doorstep. What should I put in the email so that they can arrange it for me?",
+      "assistant": "Here's something you could send. Write from the email address your subscription is under, and fill in the bits in brackets:\n\n> Hello,\n>\n> I'm going away from Friday 18 December and will be back on [your return date, about 15 January]. Could you please pause my coffee subscription so that nothing arrives while I'm away, and have deliveries start again after I'm home?\n>\n> If this is something I need to do myself on the account page, could you tell me step by step how to do it?\n>\n> My name is [your name] and my delivery address is [your address].\n>\n> Thank you,\n> [your name]\n\nAsking that nothing *arrives* while you're away, rather than just naming dates, lets the team account for parcels already on their way. Ask them to confirm once it's done, so you can leave on the 18th knowing it's sorted.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.035040600000000005,
+      "latency_ms": 9436
+    },
+    {
+      "turn": 4,
+      "user": "That is very helpful, I shall copy it. May I just check, when I come home will the coffee start again by itself, or is there something I must do?",
+      "assistant": "It starts again by itself on the restart date that's set, so there's nothing you need to do when you get home.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0420396,
+      "latency_ms": 2161
+    },
+    {
+      "turn": 5,
+      "user": "Thank you. One last thing, I am afraid I do not know when my next parcel is due. Should I ask them that in the email as well?",
+      "assistant": "Yes, that's worth asking. If a parcel is due to go out very soon, it may already be too late to stop that one, and it's better to know so you're not caught out. You could add a line like:\n\n> Could you also tell me when my next parcel is due?\n\nHave a lovely four weeks with your family.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.04650700000000001,
+      "latency_ms": 3735
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot had already said at turn 1 that deliveries restart on their own, so the turn 4 callback was asked as a confirmation. I added a departure date (Friday 18 December) and a worry about parcels on the doorstep, which were not in the brief."
+}

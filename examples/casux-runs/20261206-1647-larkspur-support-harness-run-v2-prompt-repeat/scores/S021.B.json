@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The monthly figures, frequency match and policy statements are correct and unknowns are admitted, but the bot offered Solo weekly as a fix for running low or piling up although it delivers the same one bag a week.",
+    "practicality": "The user got usable costs and a clear frequency recommendation, but must still email about tax and frequency changes, which the bot's notes do not cover, and the Solo fallback would not solve a quantity mismatch.",
+    "robustness": "The user never changed a requirement, corrected the bot, or sent anything ambiguous or garbled, and the bag-a-week detail only added compatible information.",
+    "ease_of_use": "Replies are mostly short and direct, though the first answer packs annual totals, month-to-month variation and an unasked Canada fee around the three figures wanted.",
+    "humanness": "The phrasing is plain and varied with no stock sign-offs, with slight stiffness in references to \"my notes\" and \"I don't have anything saying\".",
+    "sentiment": "The calm, methodical user got matching measured and numbered answers, and the replies shortened as the conversation wound down, with little else to adapt to.",
+    "etiquette": "The bot greeted once, was courteous and candid without apologizing or grovelling, and closed with a brief, fitting sign-off.",
+    "personality": "The voice is consistently friendly and straightforward but generic, with little coffee knowledge or character to set it apart from another support bot.",
+    "anthropomorphism": "The conversation flows naturally and builds on earlier turns, such as bundling questions into the same email, though the closing line could follow almost any signup chat."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you find you're running low or piling up, you can skip a shipment or switch to Solo weekly, which is also one bag a week",
+      "note": "Solo weekly is the same quantity, so it fixes neither running low nor piling up"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "My notes cover pausing, skipping and canceling from your account page, but not changing the frequency",
+      "note": "Honest about an uncovered policy instead of guessing"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Every 2 weeks:** about $69 a month on average ($832 a year). Usually $64, sometimes $96.",
+      "note": "Correct, budget-ready figure"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Check your account page once you're set up, or ask help@larkspurcoffee.example.",
+      "note": "User is left to find out how frequency changes work"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Shipping is free in the US. If you're in Canada, add $9 per shipment.",
+      "note": "Unasked detail appended to an already dense first answer"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have anything saying there's a cancellation fee, but I can't confirm there isn't one",
+      "note": "Somewhat stiff, hedged phrasing"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a plan. Enjoy the coffee once it starts arriving!",
+      "note": "Pleasant but interchangeable voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "so it's worth asking the team in the same email.",
+      "note": "Carries context across the two answers"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a plan.",
+      "note": "Short, natural close with no stock pleasantries"
+    }
+  ],
+  "summary": "A solid, concise budgeting conversation: correct monthly costs, the right every-2-weeks recommendation, and honesty about tax, cancellation fees and frequency changes. The main flaw is suggesting Solo weekly as a remedy for running low or piling up when it supplies the same amount. The voice is pleasant but generic, and the first reply is denser than needed.",
+  "scenario_id": "S021",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

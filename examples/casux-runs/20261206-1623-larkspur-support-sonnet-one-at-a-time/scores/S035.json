@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "It correctly said the only decaf is a medium roast and gave sound brewing advice, but repeatedly offered a roast swap without noting that every other roast is caffeinated, once under the label \"risk-free\".",
+    "practicality": "The user left with a clear plan (Still Water, drip grind, 1½ to 2 tablespoons), though earlier advice leaned on French press and espresso grinds before checking what equipment they had.",
+    "robustness": "When the user revealed they had only a regular coffee maker and wanted no new equipment, the bot immediately dropped the French press and espresso suggestions and tailored its answer to drip brewing.",
+    "ease_of_use": "The first two replies bury the answer among unrequested prices, grind lists and policies, while the last three are much tighter.",
+    "humanness": "The sentences read clearly, but all five replies open and close with the same scripted lines and mostly use bolded bullet blocks.",
+    "sentiment": "It apologised once for the missing dark decaf and was honest about the limits, but met the user's disappointment with another policy list and did not respond to \"That's a shame\" at all.",
+    "etiquette": "It was consistently polite and never lectured, but thanking the user for contacting Larkspur and asking if there is anything else in every reply, including the goodbye, is robotic.",
+    "personality": "The voice is a steady, courteous support-desk register that could belong to almost any subscription company.",
+    "anthropomorphism": "It carried the decaf requirement and coffee maker forward, but the greeting restarting on every turn makes the exchange feel like a series of separate tickets."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Still Water is our only decaf roast, so it's the one to choose. It's a **medium roast**.",
+      "note": "Honest and correct answer on the first turn."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "**Trying it risk-free:** If Still Water isn't bold enough for you, we can't refund coffee you didn't like. However, we'll swap your next bag for a different roast at no cost.",
+      "note": "A swap would mean caffeinated coffee for a decaf-only user, so it is not risk-free; the swap is offered in turns 1, 2 and 5 without this caveat."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you normally use 1 tablespoon per cup, try 1½ to 2 tablespoons.",
+      "note": "Concrete step the user can take right away."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "**Keep the drip grind.** It's designed for regular coffee makers, so it will brew properly without clogging or overflowing.",
+      "note": "Adapted to the no-new-equipment constraint."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Plans and pricing** (shipped every 1, 2 or 4 weeks, your choice)",
+      "note": "Unrequested pricing, followed by four policy bullets, in answer to a recommendation question."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in all 5 replies."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "**Relevant policies if you'd like to try it**",
+      "note": "A disappointed user gets another block of policies."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy your coffee! Is there anything else I can help you with?",
+      "note": "Scripted closing question repeated in all 5 replies, even at sign-off."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you'd like to pass along interest in a dark decaf, you're welcome to email help@larkspurcoffee.example.",
+      "note": "Courteous but generic support-desk voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!\n\nThat sounds like a great plan.",
+      "note": "The greeting restarts the conversation even as the user says goodbye."
+    }
+  ],
+  "summary": "The bot was honest that the only decaf is a medium roast, explained that stronger brewing adds only a little caffeine, and ended with a clear, tailored brewing step. Its weaknesses are long early replies full of unrequested prices and policies, the same scripted opener and closer on every turn, and a roast-swap offer that does not help someone who needs decaf.",
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

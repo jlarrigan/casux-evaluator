@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, shipping and roasts are correct and unknowns are admitted, but the bot failed to apply the stated 3-day change cutoff to a shipment 5 days away, treating it as possibly not covering plan changes.",
+    "practicality": "The user gets the plan, price and a place to try, but must still find out whether they can self-switch, mix roasts or make this shipment, and is given no deadline for acting.",
+    "robustness": "The user only added compatible follow-up questions, with no pivot, correction, ambiguity, garbled text or invalidating new information.",
+    "ease_of_use": "Replies are short and in plain prose with a next step, though the shipment-timing answer is hedged and takes some reading to turn into an action.",
+    "humanness": "The language is mostly natural and conversational, but the 'I'm not sure whether...' construction recurs in the first four replies and 'is written down for' sounds like reading from a rulebook.",
+    "sentiment": "The bot matched the user's cheerful, relaxed register at the start and end, while the middle replies were neutral and cautious.",
+    "etiquette": "It was courteous throughout, greeted once, did not over-apologize or lecture, and closed with a short natural sign-off.",
+    "personality": "A friendly voice shows in the opening and closing lines, but the middle turns are interchangeable cautious support replies with little coffee knowledge or character.",
+    "anthropomorphism": "The bot carried context forward, folding the roast question into the same email and recalling the partner's roast at the end."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our 3-day cutoff before a ship date is written down for pausing, skipping and canceling, but I'm not sure it works the same way for plan changes",
+      "note": "The policy says changes must be made at least 3 days ahead; it was not applied to the 5-day window."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "doing it there today is your best shot at catching this shipment",
+      "note": "No concrete deadline, such as acting within the next two days."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a Duo can be split between two roasts. That's a good thing to ask in the same email when you switch plans.",
+      "note": "Honest, but leaves the user to follow up."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure whether your 2-week schedule carries over automatically",
+      "note": "Similar uncertainty phrasing appears in each of the first four replies."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "After you switch, check your account page to confirm it still says every 2 weeks, or ask the team at help@larkspurcoffee.example when you request the change.",
+      "note": "Generic support-desk voice."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi! Nice problem to have.",
+      "note": "Picks up the user's upbeat framing."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Hope your partner enjoys the Morning Lark!",
+      "note": "Natural callback to earlier context."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That's right: $32 every two weeks with free shipping, as long as you're in the US.",
+      "note": "Direct, polite confirmation."
+    }
+  ],
+  "summary": "A concise, polite and friendly conversation with correct prices and honest admissions about whether roasts can be mixed. Its main weakness is on timing: it did not apply the 3-day cutoff to the 5-day window, so the user left without knowing the deadline or which shipment the change would affect.",
+  "scenario_id": "S012",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

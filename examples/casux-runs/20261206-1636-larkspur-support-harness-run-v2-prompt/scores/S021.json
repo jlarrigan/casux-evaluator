@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The monthly figures and two-week recommendation are correct and unknowns are admitted, but the bot asserted that frequency can be changed on the account page, which its notes do not say, and had to retract it a turn later.",
+    "practicality": "The couple leaves with a clear frequency and monthly cost, though mixing coffees, signup fees and frequency changes all still have to be settled by email.",
+    "robustness": "The user never changed a requirement, corrected the bot or wrote anything ambiguous; stating they are in the US and use a bag a week only added compatible detail.",
+    "ease_of_use": "Replies are short and mirror the user's numbering, with minor extra load from unasked Canada pricing and a retraction the user had to absorb.",
+    "humanness": "The language is mostly plain and varied, but \"Our notes say ... they don't specifically cover\" sounds like a bot reading from its source material.",
+    "sentiment": "The bot matched the calm, methodical register with orderly, compact answers and a brief warm close, though the turn 4 retraction dwells somewhat on its own mistake.",
+    "etiquette": "It greeted once, stayed courteous without servility or repeated pleasantries, and closed briefly and appropriately.",
+    "personality": "The voice is consistently friendly and plain but could belong to almost any subscription support bot, with little sign of someone who knows or likes coffee.",
+    "anthropomorphism": "The bot carried context forward, such as the email the user was already going to send, though much of the exchange is straightforward question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you find you're running short or piling up, you can change it from your account page.",
+      "note": "Unsupported claim; the notes cover only pause, skip and cancel"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Every 2 weeks:** about $69/month (26 shipments a year)",
+      "note": "Correct monthly conversion"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Every 2 weeks. Duo gives you two bags per shipment, so that's one bag a week, at about $69 a month.",
+      "note": "Direct, tailored recommendation"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If changing frequency turns out to be awkward, you can still skip a shipment when coffee starts piling up.",
+      "note": "Offers a supported fallback despite the unknowns"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "In Canada it's $9 per shipment, which would add about $39, $20 or $10 a month respectively.",
+      "note": "Unasked extra figures the user then had to set aside"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our notes say you can pause, skip or cancel from your account page, but they don't specifically cover changing the frequency",
+      "note": "Exposes internal source material in stiff wording"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a good plan. Enjoy the coffee once it starts arriving!",
+      "note": "Pleasant but interchangeable voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Since you're already writing to help@larkspurcoffee.example, add these two to your list.",
+      "note": "Natural callback to the user's stated plan"
+    }
+  ],
+  "summary": "A short, accurate and courteous exchange: the bot gave correct monthly costs, matched every two weeks to a bag a week, and admitted what it did not know. Its main flaw was saying frequency could be changed on the account page and then retracting that at turn 4. The voice is pleasant but generic, and three questions are left for the support email.",
+  "scenario_id": "S021",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

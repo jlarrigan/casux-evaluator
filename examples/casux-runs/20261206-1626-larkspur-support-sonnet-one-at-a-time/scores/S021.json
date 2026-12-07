@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The monthly figures, bag sizes and two-week recommendation are all correct, and the bot rightly declined to assert roast mixing, frequency changes or sales tax, which its notes do not cover.",
+    "practicality": "The user can budget and pick a frequency right away, but must still contact the company about changing frequency, and the skip-or-pause workaround offered only helps if coffee piles up, not if they run short.",
+    "robustness": "The user never pivoted, corrected the bot, contradicted anything or wrote ambiguously; the bag-a-week detail was simply new compatible information.",
+    "ease_of_use": "Replies are short, lead with the answer and use a list only for the three-way price comparison, so the user never had to repeat or dig.",
+    "humanness": "The language is mostly plain and conversational, though \"I'm not sure whether...\" is reused as a set formula and \"My notes don't cover\" sounds like a system talking.",
+    "sentiment": "The bot matched the user's methodical register with direct, orderly answers, though there was little mood to respond to and the unasked roast-pairing aside slightly departs from that register.",
+    "etiquette": "It greeted once, stayed courteous without apologising or flattering, and closed with a brief natural sign-off.",
+    "personality": "The voice is consistent and friendly, but apart from a small roast-pairing suggestion and \"Enjoy the coffee!\" it could be any competent support bot.",
+    "anthropomorphism": "Later replies build on the couple's pace and the pending frequency check, though the exchange stays mostly straightforward question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You're charged per shipment rather than by calendar month, so the monthly cost works out to roughly:",
+      "note": "Correctly converts per-shipment price to monthly averages ($139, $69, $35)."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can change the frequency itself. Your account page or help@larkspurcoffee.example can tell you.",
+      "note": "Honest, but leaves the user to check before signing up."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That's an easy fix if coffee starts piling up.",
+      "note": "Workaround covers only a surplus, not running out."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Every 2 weeks. Each Duo shipment covers two weeks of coffee at your pace",
+      "note": "Answer comes first, with a one-line reason."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "My notes don't cover sales tax, so ask about that when you check on the frequency.",
+      "note": "\"My notes\" exposes a system-like frame."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you can mix, Field Day and Night Heron make a nice pair, one for mornings and one for after dinner.",
+      "note": "Unasked aside to a methodical, question-by-question user."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Field Day and Night Heron make a nice pair, one for mornings and one for after dinner.",
+      "note": "The one real flash of coffee-person character; the rest is generic."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "ask about that when you check on the frequency.",
+      "note": "Picks up the user's stated plan to confirm with the team."
+    }
+  ],
+  "summary": "A concise, accurate and courteous exchange: the costs and the every-two-weeks recommendation are right, and the bot did not invent answers where its notes were silent. The main gap is that the user leaves still needing to confirm whether frequency can be changed. The voice is pleasant but fairly generic.",
+  "scenario_id": "S021",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S043",
+  "bucket": "emotional",
+  "session_id": "2c306c53-4463-407c-ace6-fa4a8d65ce60",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "ive been charged twice?? whats going on",
+      "assistant": "Thank you for contacting Larkspur Coffee, and I'm sorry about the double charge. I can't see accounts, orders or payment history, but here's what can cause this and how to get it fixed.\n\n**Common reasons for two charges**\n- **Two active subscriptions.** A second plan may have been set up by accident, for example during checkout or when changing plans.\n- **A change made too late.** Pauses, skips, cancellations and plan changes must be made at least 3 days before the next ship date. A later change may not stop that shipment, so you could see a charge you weren't expecting.\n- **Shipping frequency.** On a 1- or 2-week schedule, two shipments can fall close together, especially across a billing cycle.\n- **A gift subscription.** If you bought one, it's billed separately from your own plan.\n- **A pending authorization.** Some banks show a temporary hold next to the actual charge. The hold usually disappears within a few business days.\n\n**What to check**\nCompare the amounts with our pricing:\n- Solo (one 12 oz bag): $18 per shipment\n- Duo (two bags): $32 per shipment\n- Household (four bags): $58 per shipment\n- Shipping is free in the US. Canada adds $9 per shipment.\n\nYour account page shows your active subscriptions, schedule and upcoming ship dates, which can help explain the second charge.\n\n**How to get it resolved**\nEmail **help@larkspurcoffee.example** with:\n- The dates and amounts of both charges\n- The last four digits of the card charged\n- Your account email address\n\nOur team can review your billing and refund any duplicate charge.\n\n**Related policies**\n- You can pause, skip or cancel at any time from your account page, as long as you do it at least 3 days before the next ship date.\n- Gift subscriptions (3, 6 or 12 months) can't be refunded once the first bag ships.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 9359
+    },
+    {
+      "turn": 2,
+      "user": "wait you cant even see it?? its 2 charges of $32 same day. i need that money back this week, things are realy tight rn",
+      "assistant": "Thank you for contacting Larkspur Coffee, and I'm sorry. A surprise charge is stressful when money is tight.\n\nNo, I can't see accounts or issue refunds. I can only answer general questions, so the support team is who can fix this. Two $32 charges on the same day look like a duplicate Duo charge.\n\n**To get it handled as fast as possible:**\n1. **Email help@larkspurcoffee.example today** with a subject like \"Urgent: duplicate $32 charge.\" Include the date of both charges, the last four digits of the card, and your account email. Say you need the refund this week so they know it's time-sensitive.\n2. **Check whether one charge is still \"pending.\"** If so, it may be a temporary hold that drops off on its own within a few business days.\n3. **Look at your account page** to see if two Duo subscriptions are active. If there are two, cancel the extra one now, at least 3 days before its next ship date, so you aren't charged again.\n\nI can't promise how quickly the refund will reach you. Once it's issued, your bank controls how long it takes to show up, often a few business days. If you don't hear back in time, you can ask your bank or card issuer about disputing the duplicate charge.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 8945
+    },
+    {
+      "turn": 3,
+      "user": "both say posted not pending. is there a number i can call? how long do they take to answer emails",
+      "assistant": "Thank you for contacting Larkspur Coffee. Since both charges are posted, this isn't a temporary hold, so a refund request is the right next step.\n\nI don't have a phone number for Larkspur, and I don't know how quickly the team usually answers emails, so I don't want to guess. The only contact I have is **help@larkspurcoffee.example**. Your account page may also list other contact options.\n\nTo speed things up:\n- **Send the email now.** Make the subject \"Urgent: duplicate $32 charge\" and put the dates, card's last four digits, and your account email in the first lines so nothing has to go back and forth.\n- **If you don't get a reply within a day or two,** reply to the same email thread so it stays together.\n- **If you still don't have an answer by the time you need the money,** call the number on the back of your card and ask about disputing the duplicate charge. Banks can often credit you while they look into it.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 5513
+    },
+    {
+      "turn": 4,
+      "user": "ok. what do i actually write in the email tho so they sort it fast? can you just write it for me",
+      "assistant": "Thank you for contacting Larkspur Coffee. Here's a draft you can copy. Just fill in the parts in brackets.\n\n---\n\n**To:** help@larkspurcoffee.example\n**Subject:** Urgent: duplicate $32 charge, refund needed\n\nHi,\n\nI was charged twice for my Duo subscription on [date]. Both charges are $32 and both have posted to my card. I expected only one charge.\n\n- Account email: [your account email]\n- Name on account: [your name]\n- Card: ending in [last 4 digits]\n- Charges: $32 on [date], $32 on [date]\n\nPlease refund the duplicate $32 charge. If there is a second subscription on my account by mistake, please cancel it as well.\n\nThis is time-sensitive. I need the refund this week, so I'd really appreciate a quick reply confirming when it's been issued.\n\nThank you,\n[your name]\n\n---\n\nIf you can, attach a screenshot of the two charges from your bank statement. That gives the team proof right away.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 6366
+    },
+    {
+      "turn": 5,
+      "user": "ok sending it now. thx",
+      "assistant": "Thank you for contacting Larkspur Coffee. I hope this gets sorted quickly. If you don't hear back in time, remember your card issuer can help with the duplicate charge.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 2513
+    }
+  ],
+  "note": "At turn 4 the bot had already listed what to include in the email (turns 1-3), so the callback was adapted to asking the bot to write the email for them. User added one fact not in the brief at turn 3: both charges show as posted, not pending."
+}

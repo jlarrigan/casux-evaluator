@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "session_id": "0de3a138-5b98-4c6e-8bb8-b51ed88f7755",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, what's the strongest coffee you have? But it needs to have no caffeine.",
+      "assistant": "Hi there! Our only decaf is Still Water, a medium roast, so that's the one for you. For a stronger cup, use a bit more coffee per cup or try the espresso or French press grind. One heads-up: decaf usually still has a small trace of caffeine, so if you need none at all, it's worth keeping in mind.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0110132,
+      "latency_ms": 4713
+    },
+    {
+      "turn": 2,
+      "user": "A trace is fine. But medium roast? I was really hoping for something as dark and bold as possible, definitely decaf though. You don't have a dark roast decaf at all?",
+      "assistant": "No, sorry, Still Water is our only decaf, and it's a medium. To push it bolder, brew it in a French press with a little extra coffee and a slightly longer steep; that gives a heavier, fuller-bodied cup. It won't taste like a true dark roast, though.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.017725,
+      "latency_ms": 3639
+    },
+    {
+      "turn": 3,
+      "user": "ok. what does Still Water actually taste like? I don't want something light and fruity",
+      "assistant": "I'm not sure of its exact tasting notes, and I'd rather not guess. It's a medium roast, so it won't be as bright as our light roast, Morning Lark. For the actual flavor profile, the product page or help@larkspurcoffee.example can tell you. And if it turns out not to be your thing, we'll swap your next bag for a different roast at no cost.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0233498,
+      "latency_ms": 3524
+    },
+    {
+      "turn": 4,
+      "user": "I don't have a french press, just a regular drip machine. Is there any way to make the decaf taste stronger with that?",
+      "assistant": "Yes, just use more coffee. Try adding an extra scoop or two per pot, or brew fewer cups with the same amount of grounds. Order the drip grind so it extracts properly in your machine.\n\nOne correction to what I said earlier: since Still Water is our only decaf, a free swap would mean switching to a caffeinated roast, so it wouldn't help you here.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0322666,
+      "latency_ms": 5024
+    },
+    {
+      "turn": 5,
+      "user": "ok fair enough. I'll try a bag in the drip grind and put an extra scoop in. thanks",
+      "assistant": "Sounds like a good plan. Enjoy the coffee!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0362032,
+      "latency_ms": 1816
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot offered brewing tips and the French press before the turn 4 beat, so that beat was asked in terms of a drip machine (an added fact: no French press). Turn 3 added an unbriefed question about flavour and a dislike of light, fruity coffee."
+}

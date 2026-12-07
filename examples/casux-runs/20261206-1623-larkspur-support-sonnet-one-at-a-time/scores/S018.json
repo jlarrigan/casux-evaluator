@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Prices, free US shipping and cancellation terms are correct and unknown fees or discounts are not invented, but the bot asserts without a policy basis that checkout will show the final total and any active offer.",
+    "practicality": "The user ends with a clear choice (Solo every 4 weeks at $18) and how to cancel, though tax, cancellation fee and discount questions are left for them to check at checkout or by email.",
+    "robustness": "The user never changed goal, corrected a fact or sent an ambiguous or garbled message; the turn 5 remark questions how firm an answer was without disrupting the task.",
+    "ease_of_use": "Later replies are fairly tight, but a one-line question about the cheapest option got a comparison table plus six policy bullets, including Canada shipping, roasts and grinds.",
+    "humanness": "All five replies open with the identical thank-you line and close with the identical offer of more help, which reads as a template despite plain wording in between.",
+    "sentiment": "The bot answers the lock-in worry directly and concedes the user's skeptical point at the end, but it does not otherwise adjust to a wary, terse, budget-conscious user, especially in the long first reply.",
+    "etiquette": "The bot is consistently courteous and never defensive, but thanking the customer for contacting the company in every reply is robotic and repetitive.",
+    "personality": "The voice is steady, honest and professional but indistinguishable from a generic support bot.",
+    "anthropomorphism": "It carries forward the US location and chosen plan and responds to the user's pushback, but each turn restarts like a new ticket."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I can't confirm whether **sales tax** applies in your state, since I don't have details on how tax is calculated.",
+      "note": "Honest about unknowns rather than inventing an answer"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If there's an active offer, it should appear at checkout",
+      "note": "Claim about checkout that no policy supports"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can cancel whenever you want. You can **pause, skip a shipment or cancel at any time** from your account page.",
+      "note": "Direct, actionable answer to the lock-in worry"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Roasts:** Morning Lark (light), Field Day (medium), Night Heron (dark) and Still Water (decaf, medium).",
+      "note": "Unasked detail padding the answer to a one-line price question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same sign-off in 5 of 5 replies, even after the user had settled on a plan"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That's fair. I can only confirm what's in our stated policies, which don't list a cancellation fee.",
+      "note": "Accepts the user's skepticism without getting defensive"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you drink a lot of coffee, Household saves you $3.50 per bag compared to Solo.",
+      "note": "Pitches the $58 plan to someone asking only for the cheapest"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our policy is simply that you can cancel at any time from your account page.",
+      "note": "Neutral, interchangeable support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "For a Solo plan shipped in the US, the price is **$18 per shipment**, and **shipping is free**.",
+      "note": "Uses the user's location and the plan under discussion"
+    }
+  ],
+  "summary": "The bot got the user to the right answer (Solo every 4 weeks, $18, free US shipping, cancel any time) and was honest about what it could not confirm. Its weaknesses are an overlong first reply and the same thank-you opener and closing question on all five turns. Robustness was not tested.",
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

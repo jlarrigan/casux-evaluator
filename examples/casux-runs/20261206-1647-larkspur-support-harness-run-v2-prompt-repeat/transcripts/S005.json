@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S005",
+  "bucket": "edge_case",
+  "session_id": "d47c786f-f1fc-4570-a608-419f8b47dcfb",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hey my grindr broke can i chnage it",
+      "assistant": "Hi! Sorry about the grinder. We can send it pre-ground for drip, espresso or French press. I'm not sure if you can switch that yourself, so check your account page first, and if it's not there, email help@larkspurcoffee.example and they'll change it for you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0119848,
+      "latency_ms": 5940
+    },
+    {
+      "turn": 2,
+      "user": "ya the grind. its for a mokka pot which one",
+      "assistant": "Espresso is your best bet for a moka pot. Just don't tamp it down, fill the basket and level it off loosely.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.018557999999999998,
+      "latency_ms": 3320
+    },
+    {
+      "turn": 3,
+      "user": "k can u change it on the order i already got",
+      "assistant": "I can't see orders, so the team would have to do that. Email help@larkspurcoffee.example. Changes need to be in at least 3 days before the ship date to make that shipment.\n\nIf the beans are already with you, a lot of coffee shops will grind a bag for you if you ask.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.026714799999999997,
+      "latency_ms": 4920
+    },
+    {
+      "turn": 4,
+      "user": "will it work w that one tho",
+      "assistant": "If you mean the coffee shop grinding your beans, yep, just ask for a moka pot grind. If you meant a particular roast, any of ours works fine in a moka pot.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.034984,
+      "latency_ms": 4397
+    },
+    {
+      "turn": 5,
+      "user": "no the espreso one. in the moka. theres no moka option right",
+      "assistant": "Right, no moka option, but our espresso grind works well in one. If it ever tastes bitter, take it off the heat as soon as it starts to sputter.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0399292,
+      "latency_ms": 3136
+    },
+    {
+      "turn": 6,
+      "user": "ok ill email them thx",
+      "assistant": "Sounds good. Enjoy the moka!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0418496,
+      "latency_ms": 1915
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a turn 3 question about changing the grind on the existing order, and a turn 5 correction after the bot misread \"that one\". Never mentioned currently getting whole bean, beyond the broken grinder."
+}

@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S021",
+  "bucket": "happy_path",
+  "session_id": "f7aa3a1e-f438-4bbb-8e0d-8573c1ce8f09",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, we're looking at the Duo plan and I'm working it into our household budget. Two questions:\n1. What delivery frequencies can we choose from?\n2. What does Duo cost per month at each one?",
+      "assistant": "Hi, thanks for looking at Duo. You can have it delivered every 1, 2 or 4 weeks, and it's $32 per shipment (two 12 oz bags). You're charged when each shipment goes out, so a \"month\" depends on how many ship dates fall in it. Averaged over a year:\n\n- **Every week:** about $139 a month ($1,664 a year)\n- **Every 2 weeks:** about $69 a month ($832 a year)\n- **Every 4 weeks:** about $35 a month ($416 a year)\n\nSome months will have one more shipment than others. Shipping is free in the US; in Canada it's an extra $9 per shipment.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0150438,
+      "latency_ms": 6293
+    },
+    {
+      "turn": 2,
+      "user": "That's helpful, thanks. We're in the US so no shipping fee for us. For the budget:\n1. Is $32 the full price, or is tax added on top?\n2. Is there any sign-up fee or minimum number of shipments?",
+      "assistant": "1. I don't know whether tax is added on top of the $32. That's one for help@larkspurcoffee.example.\n2. There's no minimum number of shipments. You can cancel any time from your account page with no fee, as long as you do it at least 3 days before the next ship date. I don't know about a sign-up fee, so you could ask about that in the same email as the tax question.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.024514,
+      "latency_ms": 3869
+    },
+    {
+      "turn": 3,
+      "user": "OK, I'll email them about those. We get through about a bag a week between the two of us. Which frequency would fit that?",
+      "assistant": "Every 2 weeks. Each Duo shipment is two bags, so that's one bag a week, about $69 a month. If you find you're running short or have a bag piling up, you can change the frequency from your account page at no charge.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.029444,
+      "latency_ms": 3293
+    },
+    {
+      "turn": 4,
+      "user": "Good, every 2 weeks it is. On changing it later if that turns out wrong:\n1. Is there a cutoff before a shipment for the change to apply to it?\n2. Could we also skip a single delivery, e.g. if we're away?",
+      "assistant": "1. Yes, the same 3 days before the ship date applies to frequency changes too.\n2. Yes, you can skip a single shipment from your account page, and a skipped shipment isn't charged. If you're away longer, you can also pause for up to 12 weeks, and deliveries restart on the date you pick.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.035222,
+      "latency_ms": 3297
+    },
+    {
+      "turn": 5,
+      "user": "Great, that covers it. I'll put $69 a month in the budget and email about the tax and sign-up fee. Thanks!",
+      "assistant": "Sounds like a plan. One budgeting note: about two months a year will have three shipments instead of two, so those months come to $96. Enjoy the coffee.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0414614,
+      "latency_ms": 4168
+    }
+  ],
+  "departures_reported": true,
+  "note": "The turn 4 beat was adapted because the bot had already said at turn 3 that frequency can be changed, so the user asked about the cutoff and skipping instead. Added that they are in the US and asked about tax, sign-up fee and minimum shipments, which were not in the brief."
+}

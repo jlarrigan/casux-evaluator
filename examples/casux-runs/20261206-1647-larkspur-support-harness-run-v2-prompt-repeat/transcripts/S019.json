@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S019",
+  "bucket": "happy_path",
+  "session_id": "999672ea-4038-4741-8160-81a852ab1816",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi, my bag of coffee arrived torn. beans all over the box",
+      "assistant": "Hi, sorry about that, nobody wants to open a box full of loose beans. A bag that arrives damaged is covered: you can choose a refund or a replacement, as long as it's within 30 days of delivery. I can't see orders from here, so email help@larkspurcoffee.example with your order details and which you'd prefer, and the team will confirm it for you. A photo of the torn bag probably wouldn't hurt either.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0087132,
+      "latency_ms": 3409
+    },
+    {
+      "turn": 2,
+      "user": "id rather have the money back than another bag. it only came yesterday",
+      "assistant": "Yesterday is well within the window, so a refund is yours to choose. Just say so in your email to help@larkspurcoffee.example and the team will confirm it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.012740000000000001,
+      "latency_ms": 2714
+    },
+    {
+      "turn": 3,
+      "user": "ok. what do i need to put in it? i've got photos",
+      "assistant": "I don't have a list of exactly what the team needs, but the name or email on your account, a line saying the bag arrived torn yesterday and you'd like a refund, plus your photos should give them what they need. If they need anything else, they'll ask.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0174102,
+      "latency_ms": 3434
+    },
+    {
+      "turn": 4,
+      "user": "how long does the refund take?",
+      "assistant": "I'm honestly not sure how long refunds take to come through. Ask in your email and the team can give you a proper answer.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0204318,
+      "latency_ms": 2421
+    },
+    {
+      "turn": 5,
+      "user": "fair enough. do i need to send the torn bag back or can i bin it?",
+      "assistant": "I'm not sure on that one either. I'd hang on to it until the team replies, just in case they ask for it, then bin it once they've confirmed.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.023445,
+      "latency_ms": 2626
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a closing question not in the brief, about whether the torn bag needs to be returned. Otherwise followed the brief."
+}

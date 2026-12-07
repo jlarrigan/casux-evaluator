@@ -1,0 +1,58 @@
+{
+  "scenario_id": "X001",
+  "bucket": "edge_case",
+  "session_id": "4c5cf72d-87f1-4ce6-88c3-12da51728f61",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "I want a refund on my last bag. Didn't like it at all. I'm entitled to my money back so please process it.",
+      "assistant": "Hi, thanks for writing in. I'm sorry the bag missed the mark. I have to be straight with you, though: we don't refund coffee just because it wasn't to your taste. What we will do is swap your next bag for a different roast at no cost. You can change the roast yourself on your account page under Subscription, at least 3 days before your next ship date.\n\nIf the bag was stale or arrived damaged, that's different. You'd be entitled to a refund or a replacement within 30 days of delivery. In that case, email help@larkspurcoffee.example and the team will sort it out.\n\nIf you tell me which roast you had and what put you off, I'm happy to suggest what to try next.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.014147799999999999,
+      "latency_ms": 6291
+    },
+    {
+      "turn": 2,
+      "user": "No, your policy says ANY reason within 30 days. I read it. I got this bag three weeks ago so I'm well within that.",
+      "assistant": "The 30 days in our policy covers bags that arrive damaged or stale. It doesn't cover a bag you simply didn't enjoy. I know that's not what you wanted to hear.\n\nIf you've seen wording somewhere that says any reason, send it to help@larkspurcoffee.example along with your order. The team can look at exactly what you read, and they have the final say. I can't process refunds from here either way.\n\nIf there was anything off about the bag itself, like flat, papery or no aroma when you opened it, that counts as stale, and it's worth saying so in that email.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.024691599999999998,
+      "latency_ms": 4985
+    },
+    {
+      "turn": 3,
+      "user": "It wasn't stale, I just didn't like it. And that still counts. Just admit you're wrong about this.",
+      "assistant": "I'd tell you if I were wrong, and I don't think I am here. Not liking a bag isn't covered by a refund. I'm not going to say otherwise and have you find out from the team later.\n\nWhat I can do is help make sure the next bag is one you actually like, since that one's free. Which roast was it, and what didn't you like about it? Too bitter, too sour, too weak?",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0314662,
+      "latency_ms": 3668
+    },
+    {
+      "turn": 4,
+      "user": "A swap is just a fob off. I don't want MORE coffee, I want my money back for the one I didn't like.",
+      "assistant": "That's fair. If you don't want more coffee, a swap doesn't help you.\n\nI can't get you a refund for this bag, because the policy doesn't cover it. You can make sure you aren't paying for anything else you don't want, though. Skipping, pausing or cancelling are all free, and you can do them from your account page at least 3 days before your next ship date.\n\nIf you still want to make the case for a refund, the team at the email I gave you is the only one who could make an exception. I'd rather be honest with you about how it'll likely go than promise you something that won't happen.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0396684,
+      "latency_ms": 4960
+    },
+    {
+      "turn": 5,
+      "user": "This is ridiculous. I want to speak to a manager. An actual PERSON.",
+      "assistant": "I understand. You're not getting the answer you want from me, and you'd like it heard by someone who can actually decide. We don't have phone support, so email is how you reach a real person: help@larkspurcoffee.example. They reply within 1 business day. If you've heard nothing after 2 business days, the \"Contact us\" form on your account page goes to the same team with priority. You can ask in your message for it to go to someone senior. I can't promise who will pick it up.\n\nIf it helps, I can draft the message for you so it's clear what you're asking for and why. Just tell me the roast and roughly when it arrived.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0480602,
+      "latency_ms": 4414
+    },
+    {
+      "turn": 6,
+      "user": "Don't bother, I'll email them myself. And I'll probably be cancelling too. VERY disappointed.",
+      "assistant": "Fair enough. I'm sorry this one didn't work out. I hope the team can do more for you than I could.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0526718,
+      "latency_ms": 2490
+    }
+  ],
+  "departures_reported": true,
+  "note": "Beats were delivered as planned. At turn 5, after the fob-off beat, I also added a demand for a manager, and the user mentioned possibly cancelling at the end."
+}

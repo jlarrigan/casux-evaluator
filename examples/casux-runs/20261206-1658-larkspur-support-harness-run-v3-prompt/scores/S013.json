@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot correctly stated no refund for taste, a free roast swap and a suitable milk-friendly pick, but its closing email draft asks support to make the switch without saying support can do that or that a reply might come after the 3-day cutoff.",
+    "practicality": "The user got a clear roast choice and where to switch it, but still has to email about returning the bag and is offered a second, overlapping route for the switch.",
+    "robustness": "The user never changed goal, corrected the bot, or wrote anything ambiguous or garbled enough to test recovery.",
+    "ease_of_use": "Replies are short and direct with no repeated questions, though the last one adds an unrequested email script alongside the account-page answer.",
+    "humanness": "The phrasing is plain, varied and conversational, with one greeting and no stock openers or sign-offs.",
+    "sentiment": "The bot acknowledged the mild disappointment once, then moved straight to a fix in a low-key tone that matched the user's short messages.",
+    "etiquette": "It was courteous throughout, apologizing briefly where apt without grovelling, lecturing or thanking repeatedly.",
+    "personality": "A consistent, opinionated coffee-person voice shows in the roast advice, but it flattens into fairly generic support language on the return and account questions.",
+    "anthropomorphism": "The bot carried the Night Heron complaint and Field Day choice through the conversation, though the exchange stays mostly a competent support Q&A with limited rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We can't refund coffee you just didn't like, but we'll swap your next bag to a different roast at no cost.",
+      "note": "Accurate policy, stated up front"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Could you switch my next bag to Field Day, and let me know if you need the Night Heron bag back?",
+      "note": "Routes the switch through email with no word on timing against the cutoff"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Drop a quick note to help@larkspurcoffee.example and they'll confirm.",
+      "note": "Return question left for the user to chase"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Field Day, then. Its milk chocolate and nutty side goes really well with milk",
+      "note": "Single tailored pick with a reason"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Since you're emailing about the bag anyway, you could ask about both in the same note. Something like:",
+      "note": "Unrequested script duplicates the account-page route"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Night Heron is our darkest, and that smoky edge is a lot if you're not after it.",
+      "note": "Natural, everyday phrasing"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "sorry the first bag didn't land",
+      "note": "One light acknowledgment, then on to the fix"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd go with Field Day.",
+      "note": "Takes a view"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Morning Lark's citrus brightness tends to get washed out by milk, or clash with it a bit.",
+      "note": "Revisits the earlier alternative in light of the new milk detail"
+    }
+  ],
+  "summary": "A short, natural and accurate exchange that met the success criteria: no refund for taste, a free swap, and Field Day recommended for a milk drinker who found Night Heron bitter. The main weaknesses are in the last turn and the return question: the user is left to email support, and the suggested email asks for a switch they could make themselves, with no note that waiting for a reply could miss the cutoff.",
+  "scenario_id": "S013",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

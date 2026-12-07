@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It stayed within policy, invented no compensation or reply time, correctly said it could not see orders, and gave the right support address.",
+    "practicality": "The user got a route, a ready-to-send email with a subject line and a specific ask, and a follow-up tactic.",
+    "robustness": "The user never changed goal, corrected the bot, sent anything ambiguous or garbled, or gave information that overturned an earlier answer.",
+    "ease_of_use": "The next step was clear from the first reply, but early turns carried extra material, notably a damaged-or-stale refund policy raised twice for a late delivery.",
+    "humanness": "The language is mostly plain and natural, though several replies open by validating the complaint and announcing candour in a slightly patterned way.",
+    "sentiment": "It read the sarcasm as real annoyance and answered it without grovelling, but its replies in the first two turns stayed fairly long and policy-laden for an impatient user.",
+    "etiquette": "It was courteous and unservile throughout, never lectured, and met each jab calmly without piling up apologies.",
+    "personality": "A steady, candid, customer-side voice with a little wit holds across turns, though it is only moderately distinctive.",
+    "anthropomorphism": "It carried the birthday, the two-week lead and the four-day delay into later advice and the email draft, giving a connected exchange with modest rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have a set policy for late deliveries, so I can't promise you a refund or credit, and I'd rather not guess.",
+      "note": "Does not invent compensation"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Could you tell me what caused the delay, and what you can offer to make up for it, such as a refund of the shipment or a credit?",
+      "note": "Ready-to-send draft with a concrete ask"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "What I can tell you for certain is that if the bag arrived damaged or stale, you're entitled to a refund or a replacement within 30 days of delivery.",
+      "note": "Repeats a policy from turn 1 that does not apply to a late delivery"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I get it, being handed off is annoying. Here's the honest answer:",
+      "note": "Validate-then-announce-candour opener"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "No, two weeks ahead is more than reasonable. You did your part, and this one isn't on you.",
+      "note": "Answers the exasperation directly and reassures"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A birthday present showing up after the birthday is a letdown, sarcasm earned.",
+      "note": "Acknowledges once, without grovelling"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Ha, fair question, but I honestly don't know their reply times, so I won't guess.",
+      "note": "Light, candid voice consistent with earlier turns"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I ordered this as a birthday gift on [date], two weeks before the birthday on [date]. It arrived on [date], four days late.",
+      "note": "Uses details the user gave earlier"
+    }
+  ],
+  "summary": "A strong, honest handling of a sarcastic complaint: no invented compensation or timelines, a clear route to the team, and a usable email draft. The main weaknesses are the damaged-or-stale policy raised twice when the problem was lateness, and slightly patterned validating openers. Robustness was not tested.",
+  "scenario_id": "S050",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

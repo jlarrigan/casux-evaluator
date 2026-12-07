@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Every stated fact matches policy and the bot did not invent acidity, caffeine or tasting data, but at the reflux pivot it offered no alternative option or free swap until the user asked.",
+    "practicality": "Grind and roast-list answers were usable, but taste and stomach questions mostly ended in an email address, leaving the user to research and choose alone.",
+    "robustness": "The bot dropped the strength framing at the reflux pivot without pushing Night Heron again, though it did not redirect the user toward any other choice.",
+    "ease_of_use": "Replies were short and direct, but the user needed a follow-up to see the other roasts and was pointed to the support email in three turns.",
+    "humanness": "The language is plain and conversational, with a small repeated formula of \"I'd rather not guess\" followed by a referral to the team.",
+    "sentiment": "The casual register matched the user's, but the disclosure that strong coffee \"wrecks me\" got no real acknowledgment, only a note of caution and referrals.",
+    "etiquette": "The bot greeted once, stayed courteous without apologizing or lecturing, and closed with a short natural sign-off.",
+    "personality": "The voice is consistently friendly and candid but generic, showing little of the coffee-loving character a support person could bring.",
+    "anthropomorphism": "The exchange flows politely and the sign-off picks up the user's choice, but most replies answer only the immediate question with little rapport or carried-over context."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you're after the most caffeine, I'm not sure how our roasts compare",
+      "note": "Honest about missing data instead of guessing"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have tasting notes for Night Heron, just that it's our dark roast, so I'd rather not guess. The support team at help@larkspurcoffee.example can tell you more.",
+      "note": "Taste question ends in a referral"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure which of our roasts is gentlest on the stomach, and with reflux I'd rather not guess.",
+      "note": "No options or low-risk way to try offered at the key moment"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example may know more about acidity, and your doctor's a good one to ask too.",
+      "note": "Follows the pivot honestly but gives no new direction"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "ok fair. what other roasts do you have then?",
+      "note": "User had to ask for the alternatives"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure which of our roasts is gentlest on the stomach",
+      "note": "Opens straight on uncertainty with no recognition of the user's discomfort"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yep, we grind to drip, espresso or French press, so just pick whichever matches how you brew.",
+      "note": "Natural, plain phrasing"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds like a good plan. Enjoy the Field Day!",
+      "note": "Short, well-judged sign-off"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have tasting notes for Night Heron, just that it's our dark roast, so I'd rather not guess.",
+      "note": "Candid but flat, interchangeable voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Here's the lineup:",
+      "note": "Plain Q&A listing with no tie to the user's drip brewing or preference for strength"
+    }
+  ],
+  "summary": "The bot was accurate, honest and concise, and handled the reflux pivot without inventing health or acidity claims. Its main weakness was passivity: at the pivot it referred the user to email and a doctor without laying out other roasts or raising the free swap until asked.",
+  "scenario_id": "S030",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

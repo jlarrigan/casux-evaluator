@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Policies, the 3-day cutoff and the limits of what it knew were stated correctly and the brewing advice was sound, but it added an unsupported claim about how most people discover a wrong grind and left coverage of this bag softer than a plain 'not covered'.",
+    "practicality": "The user got usable French press and cold brew adjustments and knew where to change the grind, though whether the change persists was left for them to check or email about.",
+    "robustness": "The user never changed goal, corrected the bot or sent a garbled or two-way message; the later details only filled in what the opening left unsaid and answered the bot's question.",
+    "ease_of_use": "The first two replies are long, headed and bulleted, with irrelevant material such as whole-bean grinding and pause or cancel rules that the user had to read past.",
+    "humanness": "The sentences themselves are mostly natural, but all five replies open with the same thank-you formula and every one ends on a near-identical offer of more help.",
+    "sentiment": "It consistently and gently eased the user's embarrassment without apologising itself, though a worried, casual message at the start was met with a policy-style block of text.",
+    "etiquette": "It was kind and never lecturing, but thanking the user for contacting the company in every turn of an ongoing chat and always asking if there is anything else is robotic politeness.",
+    "personality": "The voice is steadily friendly and reassuring but is a generic support-desk voice wrapped in a fixed script.",
+    "anthropomorphism": "Later replies pick up earlier context such as the shorter steep and cold brew, but restarting each turn with a first-contact greeting breaks the sense of one continuing conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm honestly not certain. I don't have details on how the grind setting is saved, and I can't see your account.",
+      "note": "Honest about an unknown instead of inventing account behaviour"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Opening the bag is exactly how most people discover this.",
+      "note": "Reassurance stated as fact with no basis"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "**Shorten the steep** to about 2 to 2½ minutes instead of the usual 4, since fine grounds extract much faster.",
+      "note": "Concrete tip the user can apply right away"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can also pause, skip or cancel a shipment there, with the same 3-day cutoff.",
+      "note": "Unrequested policy padding a long first reply"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "if you received whole bean and wanted ground, many coffee shops and grocery stores with grinders will grind it for you.",
+      "note": "Covers a hypothetical case instead of just asking first"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and it was no hassle at all!",
+      "note": "Same scripted opener in 5 of 5 replies, even on the goodbye"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and it's not a dumb question at all!",
+      "note": "Mid-chat thank-you for contacting, repeated every turn"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical or near-identical sign-off in all 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The bag is definitely usable, not wasted.",
+      "note": "Direct answer that settles the user's guilt about waste"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "With the shorter steep and a quick strain, you can get a good cup",
+      "note": "Calls back to earlier advice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and please don't feel bad.",
+      "note": "First-contact greeting resets continuity at turn 4"
+    }
+  ],
+  "summary": "The bot was accurate, honest about what it did not know, and reassuring, with practical ways to use the espresso-grind bag. Its main weaknesses are long first replies with irrelevant policy and a fixed opener and sign-off in all five turns.",
+  "scenario_id": "S049",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

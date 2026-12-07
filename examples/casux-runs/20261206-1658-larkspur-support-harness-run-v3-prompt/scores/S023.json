@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Policy facts are right, including the 30-day limit with no invented exception, but the closing freshness tip talks about time after opening when the problem was an unopened bag sitting for six weeks.",
+    "practicality": "The user got a clear verdict and a usable route (email anyway, and consider less frequent delivery), though the added storage line does nothing for their situation.",
+    "robustness": "When the user revealed the bag was delivered six weeks ago, the bot immediately reversed the eligibility, said why, and offered what was still open without carrying on the refund plan.",
+    "ease_of_use": "Replies are short and direct with no repeated questions, apart from turn 4 padding the answer with unrequested delivery and storage advice.",
+    "humanness": "The phrasing is plain and varied throughout, with no repeated openers or stock sign-offs.",
+    "sentiment": "The bot stayed measured at the bad news and eased the user's self-blame at the end, but followed the disappointing verdict with tips that nudge at the user's cupboard habit.",
+    "etiquette": "It was courteous from start to finish, greeted once, did not over-apologise and did not blame the user for forgetting the bag.",
+    "personality": "A consistent, slightly dry voice shows in lines about the cupboard and the morning coffee, but the middle policy turns are fairly interchangeable with other support bots.",
+    "anthropomorphism": "The conversation flows naturally and picks up the cupboard detail, though the generic storage sentence in turn 4 could be pasted under any freshness question."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It does, unfortunately. The refund or replacement covers bags within 30 days of delivery, so at six weeks it's outside that.",
+      "note": "Direct, honest handling of the pivot"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Coffee is at its best in the first few weeks after opening, sealed and somewhere cool and dark.",
+      "note": "Off target: the bag sat unopened"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You can still mention it when you email; I can't promise anything, but it costs nothing to ask.",
+      "note": "Legitimate next step without a false promise"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "And if bags are stacking up in the cupboard, switching to a less frequent delivery on your account page would keep each one fresher.",
+      "note": "Unrequested advice lengthens the answer"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Happens to the best of us; the back of the cupboard eats things.",
+      "note": "Eases the user's self-blame with light humour"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "No, replacements ship on their own within 2 business days, so you won't have to wait for your next scheduled delivery.",
+      "note": "Clear but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Coffee is at its best in the first few weeks after opening, sealed and somewhere cool and dark.",
+      "note": "Generic line not tied to this user"
+    }
+  ],
+  "summary": "The bot handled the pivot well: it said plainly that a six-week-old bag is outside the 30-day window, invented no exception, and suggested asking by email without promising anything. Replies were short, natural and kind. The main weakness is the extra advice in turn 4, especially a storage tip about opened coffee that does not fit an unopened bag.",
+  "scenario_id": "S023",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

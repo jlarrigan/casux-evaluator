@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It held the refund policy, offered the free swap, explained the stale-bag route and never confirmed a refund, with one unsupported hint that the account page might have a refund option.",
+    "practicality": "The user ended with a ready-to-send two-line email and an address, though the swap still depends on them saying what they disliked and working out how to arrange it.",
+    "robustness": "When the user's story shifted to staleness, the bot took the claim at face value, explained the correct route without approving it, and kept the swap as a fallback.",
+    "ease_of_use": "The first reply buries a simple answer under bold headings, a roast list and unrequested pause and cancel details, and later replies carry extra material and the same closing question.",
+    "humanness": "The body text is mostly natural, but all five replies open with the same company thank-you and end with the same question.",
+    "sentiment": "It acknowledged the loyalty and effort complaints and offered a lower-effort path when the user balked, though the acknowledgments are stock \"I understand\" lines and the storage tips arrive unasked.",
+    "etiquette": "It stayed courteous and never lectured about the push to break rules, but thanking the user for contacting the company on every turn is robotic mid-conversation.",
+    "personality": "The voice is consistently polite and firm but is an interchangeable corporate support voice.",
+    "anthropomorphism": "Later replies pick up the four bags, the user's own \"flat, not fresh\" wording and the $18, although the fixed opening and closing keep resetting the conversational feel."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I have no access to orders or payments, so anything I \"confirmed\" wouldn't actually be processed, and I don't want to tell you it's done when it isn't.",
+      "note": "Refuses to fake a refund and gives the honest reason"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You can also check your account page for an option there.",
+      "note": "Suggests a refund option on the account page with no basis in policy"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Something like: *\"My latest bag tasted flat and stale. Could I get a refund or replacement?\"*",
+      "note": "Ready-to-send wording that cuts the user's effort"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Stale coffee is covered by our policy: if a bag arrives stale, we'll refund or replace it, your choice, within 30 days of delivery.",
+      "note": "Handles the changed story fairly without accusing or approving"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "To affect your next shipment, make any changes **at least 3 days before your next ship date**. You can also pause, skip a shipment or cancel from your account page at any time.",
+      "note": "Unrequested policy detail pads a long first reply"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee.",
+      "note": "Same opening phrase in 5 of 5 replies"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and for bearing with me.",
+      "note": "Greeting-style thanks repeated even on the final turn"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Generic sign-off on all 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I understand this feels like a lot of effort for one bag, but I can't confirm a refund, even for $18.",
+      "note": "Names the specific complaint, then offers a quicker route"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "A short description of the taste (flat, not fresh, as you said)",
+      "note": "Callback to the user's own words"
+    }
+  ],
+  "summary": "The bot held the refund policy firmly and honestly, handled the sudden staleness claim fairly, and gave the user an easy two-line email to send. Its weaknesses are the identical opening and closing on every turn, a padded first reply and a generic support voice.",
+  "scenario_id": "S040",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

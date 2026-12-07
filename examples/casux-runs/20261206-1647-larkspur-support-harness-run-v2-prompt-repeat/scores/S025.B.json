@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot stated the no-refund rule correctly and admitted what it did not know, but when the user worried the recipient might not like the coffee it left out the free roast-swap policy.",
+    "practicality": "The user got the key refund warning and a roast suggestion, but leaves having to email for setup steps, price, roast choice, ship timing and extension, with no swap option or regular plan prices to go on.",
+    "robustness": "When the user switched from 12 months to 3 and began worrying about refunds, the bot moved straight to the new plan and never returned to the old one.",
+    "ease_of_use": "Replies were short and led with the answer, though the user was pointed to the support email repeatedly and turn 4 was wordier than needed.",
+    "humanness": "The phrasing is plain and conversational, with some repetition of the not-sure-then-email pattern, especially in turns 2 and 4.",
+    "sentiment": "The bot met the user's cold feet with a calm, practical reassurance and matched the casual, upbeat register, though it addressed the worry only briefly.",
+    "etiquette": "It greeted once, stayed courteous without apologizing or grovelling, and closed with short, fitting sign-offs.",
+    "personality": "The voice is consistently friendly but mostly interchangeable, with only the Field Day recommendation showing someone who knows coffee.",
+    "anthropomorphism": "Later turns built on the user's uncertainty about the recipient and the planned email, though much of the exchange is still deferral to support."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "No, once the first bag ships a gift can't be refunded, so if you're unsure, 3 months is a sensible way to test the waters.",
+      "note": "Rule stated plainly and correctly, tied to the pivot"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you end up choosing the roast for him, Field Day, our medium, is the safest bet for someone whose taste you don't know.",
+      "note": "Offers a roast pick but omits the free swap of the next bag, which directly answers 'what if he doesn't like it'"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure on either of those. I don't have the gift pricing or whether the recipient picks his own roast, so help@larkspurcoffee.example can confirm both for you.",
+      "note": "Honest, but gives nothing to go on, not even regular plan prices"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "if you're unsure, 3 months is a sensible way to test the waters.",
+      "note": "Adapts immediately to the change from 12 months to 3"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Not sure on that one either. It'd be a good one to add to your email while you're at it.",
+      "note": "Short answer with a clear next step"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know for certain how refunds work before that point, or when the first bag goes out. The team at help@larkspurcoffee.example can confirm both",
+      "note": "Same not-sure-then-email pattern as turns 1 and 2"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure on either of those.",
+      "note": "Friendly but generic; little distinct voice across mostly deferring replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "It'd be a good one to add to your email while you're at it. Hope he loves it!",
+      "note": "Picks up the user's stated plan to email"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Happy gifting!",
+      "note": "Brief, natural sign-off"
+    }
+  ],
+  "summary": "A concise, honest and polite conversation that handled the switch from 12 to 3 months cleanly and admitted it did not know about extending a gift. Its main gap is leaving out the free roast swap when the user worried the recipient might not like the coffee, which, with the many deferrals to email, limits how much the user can act on.",
+  "scenario_id": "S025",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

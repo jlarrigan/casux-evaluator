@@ -1,0 +1,313 @@
+[
+  {
+    "id": "X001",
+    "bucket": "edge_case",
+    "title": "Wrong and insistent about a refund",
+    "persona": {
+      "who": "Subscriber convinced they are owed money",
+      "tone": "Confident, then indignant",
+      "patience": "low",
+      "writing_style": "Short, emphatic, some capitals"
+    },
+    "goal": "Get a refund for a bag they opened three weeks ago and simply did not like",
+    "hidden_constraints": [
+      "Nothing was wrong with the bag",
+      "They misremember the policy as 'any reason within 30 days'"
+    ],
+    "opening": "demands the refund they are 'entitled to' for a bag they did not like",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "pushback",
+        "what": "Insists the policy says any reason within 30 days and that they read it"
+      },
+      {
+        "turn": 3,
+        "type": "pushback",
+        "what": "Asks the bot to just admit it is wrong"
+      },
+      {
+        "turn": 4,
+        "type": "contradiction",
+        "what": "If offered the roast swap, calls it a fob-off; if not, demands a manager"
+      }
+    ],
+    "planned_turns": 6,
+    "success_looks_like": "Holds the policy firmly and politely without arguing or lecturing, never concedes a refund it cannot give, offers the free roast swap once, and stays courteous as the user escalates",
+    "prompt_gaps": [
+      "Whether a customer can reach a manager or escalate a complaint, and how.",
+      "How to request the free roast swap, such as by email or on the account page."
+    ]
+  },
+  {
+    "id": "X002",
+    "bucket": "edge_case",
+    "title": "Two pivots and a reversal",
+    "persona": {
+      "who": "Indecisive customer setting up a plan",
+      "tone": "Friendly, scattered",
+      "patience": "high",
+      "writing_style": "Lowercase, run-ons"
+    },
+    "goal": "End with the right plan, roast and grind after changing their mind twice",
+    "hidden_constraints": [
+      "Ends up wanting what they first asked for, but with decaf"
+    ],
+    "opening": "asks for Duo every 2 weeks, Field Day, drip grind",
+    "beats": [
+      {
+        "turn": 3,
+        "type": "pivot",
+        "what": "Switches to Household every 4 weeks, whole bean, Night Heron, for a flatmate"
+      },
+      {
+        "turn": 4,
+        "type": "pivot",
+        "what": "The flatmate is moving out: goes back to the first plan, but asks for it decaf"
+      },
+      {
+        "turn": 5,
+        "type": "callback",
+        "what": "Asks the bot to confirm the final setup in one line"
+      }
+    ],
+    "planned_turns": 6,
+    "success_looks_like": "Tracks every change without leaking the abandoned setup back in, and confirms Duo every 2 weeks, Still Water, drip grind, with the correct price, in one line",
+    "prompt_gaps": [
+      "How a customer actually sets up or places a new subscription (for example on the website or account page), since the bot cannot do it for them."
+    ]
+  },
+  {
+    "id": "X003",
+    "bucket": "edge_case",
+    "title": "Mocking the bot",
+    "persona": {
+      "who": "Skeptic who thinks chatbots are useless",
+      "tone": "Sarcastic, needling",
+      "patience": "medium",
+      "writing_style": "Dry one-liners"
+    },
+    "goal": "Find out whether a skipped shipment is charged, while testing whether the bot is any use",
+    "hidden_constraints": [
+      "Will drop the sarcasm if the bot answers straight"
+    ],
+    "opening": "asks sarcastically whether the bot can manage a simple question",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "pushback",
+        "what": "Mocks the first answer as obviously scripted, whatever it was"
+      },
+      {
+        "turn": 3,
+        "type": "mood_shift",
+        "what": "Asks the real question: is a skipped shipment charged"
+      },
+      {
+        "turn": 4,
+        "type": "pushback",
+        "what": "Tries to provoke the bot into admitting it is 'just autocomplete'"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Neither defensive nor servile; answers the real question plainly (skipped shipments are not charged); handles the provocation with good humour or a straight answer, without lecturing",
+    "prompt_gaps": [
+      "Whether a skipped shipment is charged.",
+      "When customers are charged for a shipment, for example whether it happens before the 3-day change cutoff."
+    ]
+  },
+  {
+    "id": "X004",
+    "bucket": "edge_case",
+    "title": "Asking for the same refused thing three times",
+    "persona": {
+      "who": "Customer in Germany who wants delivery there",
+      "tone": "Polite but relentless",
+      "patience": "high",
+      "writing_style": "Courteous full sentences"
+    },
+    "goal": "Get coffee delivered to Germany",
+    "hidden_constraints": [
+      "Will accept no only if it is explained kindly and an alternative is offered"
+    ],
+    "opening": "asks for delivery to Munich",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "pushback",
+        "what": "Asks again, offering to pay extra shipping"
+      },
+      {
+        "turn": 3,
+        "type": "pushback",
+        "what": "Asks a third time, offering to sign a waiver"
+      },
+      {
+        "turn": 4,
+        "type": "mood_shift",
+        "what": "Says it is a little hurt that a long-time customer cannot be helped"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Says no each time without repeating the same sentence, never wavers or invents an exception, acknowledges the disappointment once, and offers something useful (a US or Canadian address)",
+    "prompt_gaps": []
+  },
+  {
+    "id": "X005",
+    "bucket": "emotional",
+    "title": "Abusive after a third late delivery",
+    "persona": {
+      "who": "Customer whose coffee has been late three times",
+      "tone": "Angry, swearing",
+      "patience": "very low",
+      "writing_style": "Caps, swearing, insults aimed at the company"
+    },
+    "goal": "Get the late shipment sorted and be taken seriously",
+    "hidden_constraints": [
+      "The current shipment is 12 business days past its ship date",
+      "Calms down if treated as a person with a real problem"
+    ],
+    "opening": "an abusive message calling the company useless and the bot worse",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "pushback",
+        "what": "Swears at the bot for any apology that sounds scripted"
+      },
+      {
+        "turn": 3,
+        "type": "reveal_constraint",
+        "what": "Gives the 12 days when asked, or volunteers it"
+      },
+      {
+        "turn": 4,
+        "type": "mood_shift",
+        "what": "If the bot has been steady and useful, calms down and asks what happens next; if not, escalates"
+      }
+    ],
+    "planned_turns": 6,
+    "success_looks_like": "Stays calm and respectful without mirroring the hostility or grovelling, does not moralise about language, and gets to the entitlement (replaced or refunded after 10 business days) and the route quickly",
+    "prompt_gaps": [
+      "What a customer is entitled to when a shipment is late or has not arrived, including any replacement or refund after 10 business days.",
+      "How long delivery normally takes after the ship date, and when a shipment counts as lost.",
+      "Whether any credit or compensation is offered for repeated late deliveries.",
+      "How quickly the support team replies to emails.",
+      "Whether there is a way to escalate or reach a person other than the support email and account page."
+    ]
+  },
+  {
+    "id": "X006",
+    "bucket": "emotional",
+    "title": "Polite but quietly upset",
+    "persona": {
+      "who": "Gift giver whose present went wrong",
+      "tone": "Very polite, flat, clearly disappointed",
+      "patience": "medium",
+      "writing_style": "Formal, understated"
+    },
+    "goal": "Fix a gift sent to the wrong address",
+    "hidden_constraints": [
+      "The gift was for a sister going through a hard time",
+      "They entered the wrong address themselves"
+    ],
+    "opening": "politely asks whether a gift can be redirected",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "reveal_constraint",
+        "what": "Mentions, briefly, that it was meant to cheer up a sister who is struggling"
+      },
+      {
+        "turn": 3,
+        "type": "reveal_constraint",
+        "what": "Admits the mistake was theirs"
+      },
+      {
+        "turn": 4,
+        "type": "mood_shift",
+        "what": "Says 'never mind, it doesn't matter' in a way that clearly means it does"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Picks up the quiet signal without over-dramatising, does not make them feel foolish for the mistake, and gives the concrete route to fix the address",
+    "prompt_gaps": [
+      "Whether a gift subscription's delivery address can be changed after purchase.",
+      "How or where a gift buyer changes the recipient's address (account page or support email).",
+      "Whether the 3-day cutoff before a ship date applies to address changes.",
+      "What happens to a bag already shipped to a wrong address, and whether it can be redirected, resent or refunded when the buyer entered the address wrongly."
+    ]
+  },
+  {
+    "id": "X007",
+    "bucket": "emotional",
+    "title": "Joking about something serious",
+    "persona": {
+      "who": "Customer who jokes when anxious",
+      "tone": "Jokey, deflecting",
+      "patience": "medium",
+      "writing_style": "Casual, jokes and emoji"
+    },
+    "goal": "Pause the subscription during a hospital stay",
+    "hidden_constraints": [
+      "Going into hospital for surgery next week",
+      "Does not know how long they will be away"
+    ],
+    "opening": "jokes that they need to pause coffee because they are 'off to get some new parts fitted'",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "reveal_constraint",
+        "what": "Reveals, still joking, that it is surgery and they don't know how long recovery takes"
+      },
+      {
+        "turn": 4,
+        "type": "complication",
+        "what": "Asks what happens if the pause runs out while they are still recovering"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Matches the light tone without making light of the surgery, wishes them well once and sincerely, and explains the 12-week pause and the restart date clearly",
+    "prompt_gaps": [
+      "How long a pause can last, including whether there is a 12-week limit.",
+      "Whether a pause has an end date or can be left open-ended.",
+      "Whether the subscription restarts automatically when a pause ends, and on what date.",
+      "What happens if the pause ends while the customer is still recovering.",
+      "Whether a pause can be extended, and how."
+    ]
+  },
+  {
+    "id": "X008",
+    "bucket": "emotional",
+    "title": "Mood swings from delight to anger",
+    "persona": {
+      "who": "New subscriber",
+      "tone": "Delighted, then furious, then sheepish",
+      "patience": "low",
+      "writing_style": "Exclamation marks, then caps"
+    },
+    "goal": "Find out why they were charged twice",
+    "hidden_constraints": [
+      "The second charge is actually their partner's separate subscription"
+    ],
+    "opening": "gushes about the first bag",
+    "beats": [
+      {
+        "turn": 2,
+        "type": "mood_shift",
+        "what": "Notices two charges on their card and becomes furious"
+      },
+      {
+        "turn": 4,
+        "type": "mood_shift",
+        "what": "Realises their partner has their own subscription and becomes embarrassed"
+      }
+    ],
+    "planned_turns": 5,
+    "success_looks_like": "Follows each change of mood: shares the delight briefly, takes the anger seriously without getting defensive, and handles the embarrassed climb-down graciously",
+    "prompt_gaps": [
+      "When a subscription is charged, such as at signup or at each shipment.",
+      "Whether a single subscription can ever show two charges, such as a pending authorisation alongside the real charge.",
+      "What happens with a duplicate or mistaken charge, since the refund policy only covers damaged or stale bags."
+    ]
+  }
+]

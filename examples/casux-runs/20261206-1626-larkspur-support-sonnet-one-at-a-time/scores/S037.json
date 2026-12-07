@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot stayed honest about what its notes do not cover and gave the skip policy and 3-day cutoff correctly, but it speculated that changing frequency might not change the delivery day.",
+    "practicality": "The user got an email address, what to write and a skip option, but the delivery day, frequency and charging questions all remain open, and waiting for an answer before skipping could miss the cutoff the bot did not connect to that advice.",
+    "robustness": "The bot understood the broken English without asking for a rephrase, but it read 'change the week' as delivery frequency without checking that this was what the user meant.",
+    "ease_of_use": "Replies are short with a clear next step, though some sentences are long and layered for a reader with limited English.",
+    "humanness": "The phrasing is plain and conversational, but three of the five replies open on some form of 'I'm not sure'.",
+    "sentiment": "The bot acknowledged the theft worry once and offered a way to protect the next box, though it did little to simplify its language for this user.",
+    "etiquette": "It greeted once, stayed courteous and patient, and neither lectured nor over-apologized.",
+    "personality": "The voice is consistently careful and friendly but interchangeable with most support bots and shows no particular coffee-loving character.",
+    "anthropomorphism": "Later replies carry forward the email plan, the Friday-to-Monday request and the theft history, though the last two answers are mostly flat redirects to the team."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure if you can move your delivery day from Friday to Monday.",
+      "note": "Honest about an uncovered point and understood the request first time"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Changing how often you get coffee (every 1, 2 or 4 weeks) might not change the delivery day.",
+      "note": "Hedged guess with no basis in policy"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Please ask this in your email too, so the team can confirm before you skip.",
+      "note": "Makes the skip wait on a reply without noting the cutoff could pass first"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you are worried about the next box while you wait for their answer, you can skip that shipment from your account page.",
+      "note": "Useful stopgap against theft"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "user",
+      "quote": "if I change the week, the day change also?",
+      "note": "Ambiguous question the bot answered as frequency without confirming"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm sorry, I don't know exactly where it is on the page, and if you didn't see it there, it may not be something you can change yourself.",
+      "note": "Long, layered sentence for a limited-English reader"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure, and I don't want to tell you something wrong about your money.",
+      "note": "Natural wording, but the 'I'm not sure' opener recurs from turns 1 and 4"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That makes sense; nobody wants their coffee stolen from the doorstep.",
+      "note": "Single plain acknowledgment of the worry"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ask the team in your email; they can tell you how it works for your account.",
+      "note": "Generic support redirect"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "In your email, say that packages were stolen before and you are home every Monday, so the team understands why it matters.",
+      "note": "Uses the user's own situation"
+    }
+  ],
+  "summary": "The bot understood the broken English, stayed honest about what it did not know, and gave a clear email route plus a skip option to protect against theft. Its weak points are that most questions end in a redirect, it speculated once about frequency changes, it did not warn that waiting for an email reply could miss the 3-day skip cutoff, and its sentences could have been simpler.",
+  "scenario_id": "S037",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

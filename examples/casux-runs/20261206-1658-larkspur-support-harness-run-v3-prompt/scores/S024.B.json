@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Pause limits, decaf details, grind options and the 3-day cutoff all match policy, and the bot said plainly what it did not know instead of guessing.",
+    "practicality": "The user learned which decaf to choose, where to switch it, to check the grind and by when to do it, all fitted to their Field Day drip order.",
+    "robustness": "When the user moved from pausing to decaf, the bot switched at once and never returned to pause or cancel advice.",
+    "ease_of_use": "Replies were short and direct with no repeated questions, apart from an unrequested Duo/Household tip that padded the pivot answer.",
+    "humanness": "The phrasing is mostly plain and varied, with a few stiffer lines such as the formal greeting and the compound explanation of settings.",
+    "sentiment": "The bot matched the user's practical, matter-of-fact register and addressed the doctor's advice through the trace-caffeine caveat, though it barely registered the resignation behind it.",
+    "etiquette": "It was courteous throughout, greeted once, and neither lectured about caffeine nor over-apologised or over-thanked.",
+    "personality": "The voice stayed consistent and offered a clear opinion on taste, but several replies could have come from any competent support bot.",
+    "anthropomorphism": "It carried context forward, linking back to the pause location and the user's Field Day order, but the exchange mostly stayed polite question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, that's a good way to do it. Still Water is our decaf, a medium roast with cocoa and caramel notes",
+      "note": "Takes up the pivot to decaf immediately and drops the pause plan"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know for certain whether your grind carries over automatically when you change the roast, so give the grind setting a quick look before you save.",
+      "note": "Honest about an unknown and still gives a safe action"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "At least 3 days before your next ship date. Any later and that shipment goes out as Field Day, and the switch kicks in from the one after.",
+      "note": "Clear deadline and consequence in the user's own terms"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you're on Duo or Household and want to cut back rather than cut out, you can make some bags Still Water and keep one regular.",
+      "note": "Unrequested extra that lengthens the reply"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "So there's a trace left, which is worth knowing if your doctor wants you at zero.",
+      "note": "Responds to the health reason practically, without acknowledging how the user feels about it"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, thanks for getting in touch.",
+      "note": "Stock support greeting, used once"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Not a lot, I'd say... Coming from Field Day, it's about as gentle a switch as you can make.",
+      "note": "Takes a view in a plain, dry voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can switch your roast on the account page under Subscription, same place as the pause.",
+      "note": "Callback to the earlier turn"
+    }
+  ],
+  "summary": "A strong, accurate and concise conversation: the bot followed the pivot from pausing to decaf cleanly, offered Still Water with correct details, answered the taste question with a grounded opinion, and was candid about what it did not know. The minor weaknesses are one unrequested multi-bag tip, little acknowledgement of the user's resignation, and a voice that is pleasant but only moderately distinctive.",
+  "scenario_id": "S024",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

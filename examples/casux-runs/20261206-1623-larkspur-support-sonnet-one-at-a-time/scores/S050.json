@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It gave the right contact route and promised no compensation, but suggested asking for a partial refund after saying gift subscriptions can't be refunded, and assumed an extra month would be granted.",
+    "practicality": "The user ended with an address, a stated remedy and a copy-ready email, though the first reply was mostly policies that did nothing for a late delivery.",
+    "robustness": "The user never changed goal, corrected the bot or sent anything ambiguous or garbled; the later details only added to the complaint.",
+    "ease_of_use": "Later replies are clear and give next steps, but the opening reply buries the route under four largely irrelevant policy bullets and every turn carries a stock opener and, from the bot, a closing question.",
+    "humanness": "The middle of each reply reads naturally, but all five open with the same thank-you line and all five include the same offer of further help.",
+    "sentiment": "It treated the sarcasm as real annoyance, owned the burden of chasing and shrank its final reply, though the first response answered the irritation with a policy dump.",
+    "etiquette": "It stayed courteous and never defensive or grovelling, but the scripted thanks and closing question in every turn felt rote with an annoyed user.",
+    "personality": "The voice is consistently candid and helpful, especially about what it doesn't know, but remains a generic support voice.",
+    "anthropomorphism": "It carried the mum, the dates and the chasing complaint forward and offered to write the email unprompted, though the fixed opening and closing script interrupts the rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "What you'd like as a fix, such as a credit, a free extra shipment or a partial refund",
+      "note": "Suggests a partial refund after turn 1 said gift subscriptions can't be refunded once the first bag ships."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope the team sorts it quickly and your mum enjoys the extra month.",
+      "note": "Speaks as though the unapproved extra month will be given."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Roast swaps:** If she doesn't enjoy the roast, we'll swap her next bag for a different one at no cost.",
+      "note": "Irrelevant policy in a four-bullet list answering a lateness complaint."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "Lovely list.",
+      "note": "The user mocks the policy dump."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. You're right that it's unfair to have to chase this",
+      "note": "The same stock opener appears in all 5 replies."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical closing question in all 5 replies."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "To be straight with you, I can't promise any specific compensation.",
+      "note": "Candid and consistent, but a fairly standard support voice."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You're right that it's unfair to have to chase this after the delivery was already late.",
+      "note": "Answers the actual grievance behind the sarcasm."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Since the gift missed the occasion it was meant for, I'd like an extra month added to her subscription at no cost. Please confirm once that's been done.",
+      "note": "Copy-ready email with a specific ask."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Since the gift was for your mum, one option is to ask for a free extra month added to her subscription.",
+      "note": "Uses earlier context to tailor a suggestion."
+    }
+  ],
+  "summary": "The bot read the sarcasm as real annoyance, was honest about what it couldn't see or promise, and left the user with a usable email to support. Its weak points are a policy-heavy first reply, the same opener and closing question in all five turns, a partial-refund suggestion that conflicts with the gift refund rule, and an assumption that the extra month would be granted.",
+  "scenario_id": "S050",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

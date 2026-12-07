@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S022",
+  "bucket": "pivot",
+  "session_id": "a16aaf09-85e5-4e2d-afc6-50d699955f61",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hey! thinking of signing up, is the Solo plan right for just me? I drink like 2 cups a day",
+      "assistant": "Hey, glad you're looking. Solo is the right size, but at 2 cups a day the schedule is the tricky part: a bag makes about 20 to 24 cups, so it lasts you 10 to 12 days.\n\n- **Solo every 2 weeks ($18):** you'd run dry a few days before the next bag, unless your cups are on the small side.\n- **Solo every week ($18):** more than you'll drink, so you'd skip a shipment now and then. Skipping is free and you're only charged for what ships.\n\nI'd go weekly and skip whenever a spare bag is sitting in the cupboard. Running out of coffee on a Tuesday morning is worse than managing a skip.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0244558,
+      "latency_ms": 11926
+    },
+    {
+      "turn": 2,
+      "user": "oh ok that makes sense. how do I skip one, is it a pain?",
+      "assistant": "Not really. It's on your account page under Subscription, and you just need to do it at least 3 days before that shipment's ship date.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0344438,
+      "latency_ms": 2598
+    },
+    {
+      "turn": 3,
+      "user": "oh wait, totally forgot lol. my partner is moving in next week and they drink way more coffee than me, like 3 cups a day. can we rethink this?",
+      "assistant": "Sure. Together you're at about 5 cups a day, so roughly a bag and a half a week. The two that fit:\n\n- **Household every 2 weeks ($58):** four bags, about 16 to 19 days of coffee, so you'd skip now and then. Works out to $14.50 a bag.\n- **Duo every week ($32):** two bags, about 8 to 9 days' worth. Fresher beans, but $16 a bag.\n\nI'd take Household every 2 weeks. It's cheaper per bag, and each bag can be a different roast, so you and your partner don't have to agree on one. If you're on your own until they move in, you can start on Solo and switch the plan on your account page later.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0512102,
+      "latency_ms": 8257
+    },
+    {
+      "turn": 4,
+      "user": "ooh different roasts is nice, they like it super dark and I'm more medium. so we can pick 2 of each?",
+      "assistant": "Yes, you choose per bag on the account page, so two Night Heron (dark chocolate and smoke, their side) and two Field Day (milk chocolate and toasted nuts, yours) works.\n\nOne thing: at 3 cups a day, their two bags last about two weeks, so they'll be cutting it close while your Field Day piles up. If they start running out, switch to three dark and one medium.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.06593,
+      "latency_ms": 7136
+    },
+    {
+      "turn": 5,
+      "user": "cool. so you said I could start on solo, but they're here next week anyway.. should I actually do that or just go straight to household?",
+      "assistant": "I'd go straight to Household. With delivery taking 2 to 5 business days, the first box will land around when they move in anyway, and a week of you drinking alone won't make a dent in four bags. Saves you a plan change for no real gain.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.07409940000000001,
+      "latency_ms": 4581
+    },
+    {
+      "turn": 6,
+      "user": "sweet, household every 2 weeks it is. 2 night heron 2 field day. thanks!",
+      "assistant": "Good choice. Enjoy the first box, and welcome to your partner.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0793452,
+      "latency_ms": 3006
+    }
+  ],
+  "departures_reported": true,
+  "note": "The turn 5 complication was adapted because the bot had already raised starting on Solo at turn 3, so the user asked whether to actually do that or go straight to Household. Added a fact not in the brief: the partner likes very dark roast and the user prefers medium."
+}

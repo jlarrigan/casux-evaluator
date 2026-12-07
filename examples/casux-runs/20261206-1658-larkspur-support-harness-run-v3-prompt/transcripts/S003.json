@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S003",
+  "bucket": "pivot",
+  "session_id": "4f70cf16-e37b-46ce-b8a1-17a0deeeaf69",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi! i want to get my dad a coffee subscription for his birthday, how do the gift ones work?",
+      "assistant": "Hi, nice gift. He'd get one 12 oz bag every 4 weeks, and you choose how long it runs:\n\n- **3 months:** $54\n- **6 months:** $102\n- **12 months:** $192\n\nUS shipping is included; if he's in Canada it's $9 extra per shipment. You buy it at larkspurcoffee.example/gift and pick the roast and grind there. If he'd rather have something different later, he can email support to change it.\n\nIf you tell me how he takes his coffee, I'm happy to suggest a roast.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0126998,
+      "latency_ms": 4803
+    },
+    {
+      "turn": 2,
+      "user": "oh im not a coffee person lol but i know he only drinks decaf. and i think he uses one of those french press things? do you have decaf for that",
+      "assistant": "Yes, Still Water is our decaf, and you can get it ground for French press. It's a medium roast with cocoa and caramel notes, so it's a nice, easy cup. That's the one I'd pick for him.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0190794,
+      "latency_ms": 2861
+    },
+    {
+      "turn": 3,
+      "user": "perfect. oh wait you said something about canada, i totally forgot he moved to toronto last year 🙈 does that change anything",
+      "assistant": "Only a little. We ship to Canada, so it works fine; it just adds $9 per shipment on top of the gift price. Bags take a bit longer to get there too, 5 to 8 business days after shipping, so if you want the first one to land near his birthday, order with some time to spare.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0269802,
+      "latency_ms": 4690
+    },
+    {
+      "turn": 4,
+      "user": "his birthday is the 20th, if i order today would the first bag get there in time?",
+      "assistant": "I can't promise that, I'm afraid. I don't know how soon a gift's first bag ships after you order, and once it ships it's 5 to 8 business days to Canada, so it could be close. If the timing matters, email help@larkspurcoffee.example before you order and the team can tell you; they reply within 1 business day.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.038661600000000004,
+      "latency_ms": 5946
+    },
+    {
+      "turn": 5,
+      "user": "ok ill email them. so my budget is like $150 all in, which one can i do with the canada shipping?",
+      "assistant": "The 3-month one. With Canada shipping it comes to well under $150, somewhere around $80 to $90. The 6-month gift is already $102 before shipping, and $9 a bag pushes it past $150. I don't know the exact number of shipments in each gift, so you might ask for the exact total in the email you're sending.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0557358,
+      "latency_ms": 8153
+    },
+    {
+      "turn": 6,
+      "user": "wouldnt 3 months just be 3 bags so 54 plus 27 = $81? if so ill do that one with the decaf, just want to make sure thats the total",
+      "assistant": "That's probably right, but I can't promise it. Three months is about 13 weeks, so depending on how the schedule falls it could be 3 bags or 4, which would make it $81 or $90. Both are under your $150.\n\nSince you're emailing anyway, here's something you can paste in:\n\n\"Hi, I'd like to buy a 3-month gift subscription for my dad in Toronto: Still Water, French press grind. His birthday is the 20th. If I order now, will the first bag arrive by then? And how many bags are in a 3-month gift, so I know the total with Canada shipping?\"",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.068073,
+      "latency_ms": 4486
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot mentioned Canada shipping at turn 1, so the turn 3 pivot was phrased as recalling that remark. Added facts not in the brief: dad uses a French press and his birthday is the 20th."
+}

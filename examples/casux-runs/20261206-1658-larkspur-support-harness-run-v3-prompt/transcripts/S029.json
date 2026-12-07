@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S029",
+  "bucket": "pivot",
+  "session_id": "11a97f61-d167-4a01-9b23-28730ba4e4f1",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "How do I change my delivery address?",
+      "assistant": "Hi there. You can change it on your account page, under Subscription. Make the change at least 3 days before your next ship date if you want that shipment to go to the new address; otherwise it'll take effect from the one after.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0071638,
+      "latency_ms": 3858
+    },
+    {
+      "turn": 2,
+      "user": "ok. I'm not moving for about 5 weeks, so I just switch it after the last shipment to my current place?",
+      "assistant": "Yes, that works. The one thing to watch is that bags arrive 2 to 5 business days after they ship, so a shipment that goes out a few days before your move might land after you've left. If one falls awkwardly close to moving day, you could send it to the new place or just skip it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.016203000000000002,
+      "latency_ms": 6515
+    },
+    {
+      "turn": 3,
+      "user": "new place is in Vancouver btw. is that a problem?",
+      "assistant": "Not a problem. If it's Vancouver, BC, we ship to Canada; it's $9 per shipment and bags take 5 to 8 business days to arrive instead of 2 to 5. If it's Vancouver, Washington, nothing changes.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.02298,
+      "latency_ms": 3553
+    },
+    {
+      "turn": 4,
+      "user": "BC. what's that going to add per month? I'm on Duo, every 2 weeks",
+      "assistant": "About $18 a month: $9 on each of your two shipments. Every two weeks works out to 26 shipments a year, so the odd month has three and comes to $27. Over a year that's $234 on top of the coffee.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.029334,
+      "latency_ms": 3668
+    },
+    {
+      "turn": 5,
+      "user": "hm ok. if I switched to every 4 weeks but got the same amount of coffee, would that cut the shipping in half?",
+      "assistant": "Yes. Household every 4 weeks gets you the same four bags, so it's one $9 shipment instead of two, about $117 a year instead of $234. The coffee's cheaper too: $58 per delivery against $64 for two Duo shipments.\n\nThe trade-off is that the fourth bag sits around for three weeks before you open it. Keep the unopened ones sealed somewhere cool and dark and you'll be fine. If you're on ground coffee, that's where you'd notice it most, so whole bean is worth considering if you have a grinder.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.039721,
+      "latency_ms": 5976
+    }
+  ],
+  "departures_reported": true,
+  "note": "Turn 2 added a timing question about switching the address after the last shipment to the current home, and turn 5 added a follow-up about moving to every 4 weeks to reduce shipping; neither is in the brief. Beats landed as planned."
+}

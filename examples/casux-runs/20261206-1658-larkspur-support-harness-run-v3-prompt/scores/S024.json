@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Pause limit, decaf details, grind options, tasting notes and the 3-day cutoff all match the bot's policies, and it admitted what it did not know instead of guessing.",
+    "practicality": "The user left knowing which decaf to pick, where to switch it, to check the grind setting and the deadline for the next bag.",
+    "robustness": "When the user pivoted from pausing to decaf, the bot dropped the pause and cancel path at once and answered the new goal.",
+    "ease_of_use": "Replies are mostly short and direct, but the decaf answer adds an unasked paragraph about Duo and Household plans.",
+    "humanness": "The language is plain and conversational, with only a stock opening greeting and slightly stiff phrasing such as repeated 'worth asking/knowing'.",
+    "sentiment": "The bot matched the user's plain, practical register and reassured them about the switch, though it barely registered the doctor's advice as something the user might mind.",
+    "etiquette": "It was courteous throughout, greeted once, and neither lectured, grovelled nor added closing filler.",
+    "personality": "A consistent, understated voice with a real opinion on the taste question, though most other turns could come from any competent support bot.",
+    "anthropomorphism": "It carried the pause, Field Day and drip details into later answers, but the exchange stays mostly a tidy question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, that's a good way to do it. Still Water is our decaf, a medium roast with cocoa and caramel notes",
+      "note": "Follows the pivot immediately with the right product."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know whether you can start a new pause straight after one ends",
+      "note": "Admits an unknown rather than inventing a policy."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Any later and that shipment goes out as Field Day, and the switch kicks in from the one after.",
+      "note": "Tells the user the deadline and the consequence of missing it."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you're on Duo or Household and want to cut back rather than cut out, you can make some bags Still Water and keep one regular.",
+      "note": "Unrequested extra paragraph."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, thanks for getting in touch.",
+      "note": "Stock support opener."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "So there's a trace left, which is worth knowing if your doctor wants you at zero.",
+      "note": "Attends to the health reason, factually and without much acknowledgment of the user's resignation."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Coming from Field Day, it's about as gentle a switch as you can make.",
+      "note": "Offers a clear, plain opinion."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can switch your roast on the account page under Subscription, same place as the pause.",
+      "note": "Natural callback to the earlier turn."
+    }
+  ],
+  "summary": "A strong, accurate conversation: the bot followed the pivot from pausing to decaf, gave correct and actionable answers, and offered a grounded view on taste. Minor weaknesses are an unasked plan tip, a stock greeting, light emotional acknowledgment and a fairly understated voice.",
+  "scenario_id": "S024",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

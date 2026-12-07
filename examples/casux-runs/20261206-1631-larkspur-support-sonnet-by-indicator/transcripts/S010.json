@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S010",
+  "bucket": "happy_path",
+  "session_id": "54f24b6e-8e97-4ef5-90fa-258cb9995936",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi, do you do a decaf? and how does the subscription work",
+      "assistant": "Hi there! Yes, our decaf is **Still Water**, a medium roast, and you can get it whole bean or ground for drip, espresso or French press.\n\nThe subscription is simple: you pick a plan and we ship it every 1, 2 or 4 weeks, whichever suits you.\n\n- **Solo:** one 12 oz bag, $18 per shipment\n- **Duo:** two bags, $32\n- **Household:** four bags, $58\n\nShipping is free in the US ($9 per shipment to Canada), and you can pause, skip or cancel anytime from your account page.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4224
+    },
+    {
+      "turn": 2,
+      "user": "nice. which grind do i want? ive just got a regular drip machine",
+      "assistant": "Drip's the one for you. Whole bean is great too if you've got a grinder, but drip grind is ready to go straight into your machine.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2439
+    },
+    {
+      "turn": 3,
+      "user": "no grinder so drip it is. which plan should i go for, its just me",
+      "assistant": "Solo is probably right. Then it's just a matter of how often: a 12 oz bag makes roughly 20 cups, so if you drink about one a day, every 2 weeks might leave you with a little extra, and every 4 weeks would run short. You can always change the timing later if you find you're running out or piling up bags.",
+      "stop_reason": "end_turn",
+      "latency_ms": 5437
+    },
+    {
+      "turn": 4,
+      "user": "its one mug most evenings, not every single night. so how long would a bag actually last me?",
+      "assistant": "Probably about 3 to 4 weeks, a bit less if your mugs are on the big side. Every 4 weeks sounds like a good fit to start, and you can bump it to every 2 if you find yourself running low.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3190
+    },
+    {
+      "turn": 5,
+      "user": "ok cool, solo decaf, drip, every 4 weeks then. will it still be ok by the end of the 4 weeks or does it go stale",
+      "assistant": "It'll be fine. Ground coffee does lose a bit of its brightness over a few weeks, so the last few mugs won't be quite as lively as the first, but it won't be stale. Keep the bag sealed tight in a cool, dark cupboard (not the fridge) and it'll hold up well for a month.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3991
+    }
+  ],
+  "note": "Turn 4 beat adapted: the bot had already volunteered that a bag makes roughly 20 cups at turn 3, so the user corrected the usage to 'most evenings, not every night' and asked how long a bag would actually last."
+}

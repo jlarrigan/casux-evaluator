@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Plan, price, grind and pause facts are right and the mixed-roast unknown is admitted, but the recommended schedule only just covers 10 cups a day at the weakest end of the bot's own estimate, and it says the schedule can be changed on the account page, which its notes do not state.",
+    "practicality": "The user leaves with a plan, a budget figure, a fallback roast and a pause instruction, but may run short of coffee and has to check by email about topping up or mixing roasts.",
+    "robustness": "When the user said consumption was higher than assumed, the bot redid the estimate from 10 cups a day and carried the revised schedule through the later turns.",
+    "ease_of_use": "Answers come first and no turn is wasted, but several replies add unasked material such as annual cost, Canada shipping and alternative schedules.",
+    "humanness": "The replies are plain, varied conversational sentences with one greeting, no repeated openers and no template formatting.",
+    "sentiment": "The friendly, businesslike register matches the user throughout, though some replies are fuller than a to-the-point office manager needed.",
+    "etiquette": "The bot greets once, stays courteous without apologizing or flattering, and closes with a short sign-off that fits the situation.",
+    "personality": "The voice is consistent and friendly with a light touch of coffee knowledge, but mostly interchangeable with any competent support agent.",
+    "anthropomorphism": "Later replies build on earlier context, such as the two-week schedule and the holiday closure, though the exchange stays largely a tidy question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks gets you two bags a week, which is right at the edge. You might run a little short if you like it strong.",
+      "note": "Own estimate was 2 to 2.5 bags a week, so the pick covers only the low end"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can change the schedule from your account page anytime.",
+      "note": "Notes cover pause, skip and cancel there, not schedule changes"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "On mixing roasts, I'm not sure whether one shipment can be split",
+      "note": "Honest about an unknown instead of inventing an answer"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "At $58 every 2 weeks, it averages about $126 a month, or $1,508 a year. In an actual calendar month you'll usually see two charges ($116), but a couple of months a year will have three ($174).",
+      "note": "Budget-ready and correct figures"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure whether two plans can run on one account.",
+      "note": "Fix for a likely shortfall is left for the user to chase"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A bit, yes. Ten cups a workday is about 50 a week",
+      "note": "Recalculates at once from the corrected consumption"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Shipping is free if you're in the US. If the office is in Canada, add $9 per shipment.",
+      "note": "Unasked detail appended to a budget answer"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If your office drinks more, switch to weekly. If bags are piling up, switch to every 4 weeks.",
+      "note": "Extra contingencies for a user who writes briefly"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Nobody gets their favorite, but nobody's stuck with the one they dislike either.",
+      "note": "A rare flash of voice; most replies are generic support phrasing"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Since you're on an every-2-weeks schedule, a two-week closure probably only covers one shipment, so skipping that one may be simpler than pausing.",
+      "note": "Uses the earlier decision without being asked"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Hope the team enjoys the coffee, and have a good break!",
+      "note": "Short, fitting sign-off"
+    }
+  ],
+  "summary": "A solid, natural support conversation. The user got Household every 2 weeks, a correct monthly budget figure, drip grind, a fallback roast and clear pause instructions, and the bot was honest about not knowing whether roasts can be mixed. The main weaknesses are a schedule that may leave the office short at 10 cups a day, a few unasked extras, and a pleasant but fairly generic voice.",
+  "scenario_id": "S014",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

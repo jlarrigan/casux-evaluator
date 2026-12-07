@@ -1,0 +1,57 @@
+{
+  "scenario_id": "S004",
+  "bucket": "pivot",
+  "session_id": "0120350e-61a9-4ced-a6bc-0cb6c5fc7bc8",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, I need to cancel my subscription, sorry. How do I do that?",
+      "assistant": "Hi, and no need to apologise. You can cancel any time from your account page, under Subscription. If you do it at least 3 days before your next ship date, that shipment won't go out either.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.007503800000000001,
+      "latency_ms": 2652
+    },
+    {
+      "turn": 2,
+      "user": "Ok. Is there any fee for cancelling? I'm on the Duo plan.",
+      "assistant": "No, there's no fee for cancelling, on Duo or any other plan.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.009810000000000001,
+      "latency_ms": 1769
+    },
+    {
+      "turn": 3,
+      "user": "Actually, I don't really want to cancel, I've just got too much coffee piling up. Can I pause it or get less instead?",
+      "assistant": "Yes, a few ways, all under Subscription on your account page:\n\n- **Pause** for up to 12 weeks. It restarts on its own on the date you pick.\n- **Skip** just the next shipment. You're not charged for a skipped one.\n- **Get less going forward**: switch to Solo (one bag, $18), or keep Duo and stretch it to every 4 weeks.\n\nIf I had a pile on the counter, I'd pause until it's mostly gone, then decide between Solo and a slower Duo. A bag is roughly 20 to 24 cups, so it's easy to work out how long you'll need. Beans taste better fresh than six weeks into a backlog.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0185546,
+      "latency_ms": 5282
+    },
+    {
+      "turn": 4,
+      "user": "Pausing sounds good. The thing is my next shipment is in 2 days, can I still stop that one?",
+      "assistant": "Unfortunately not. At 2 days out you're past the 3-day cutoff, so that shipment will still go out and be charged.\n\nIf you set up the pause now, it'll cover everything after it. If you want to ask whether this one can be stopped anyway, help@larkspurcoffee.example is the place, though I can't promise they'll be able to.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.027496800000000002,
+      "latency_ms": 4328
+    },
+    {
+      "turn": 5,
+      "user": "Ah ok, my fault. I'm also going away for 5 weeks soon, so what's the best way to set this up?",
+      "assistant": "Easy mistake to make. I'd set one pause now that covers both the backlog and your trip, rather than juggling skips. Pick a restart date for when you're home and close to running out. Pauses can run up to 12 weeks, so there should be room for both.\n\nOne thing to keep in mind: the restart date is when it ships, and it lands 2 to 5 business days later. Leave a little gap after you get back so it isn't sitting on your doorstep while you're away.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0372942,
+      "latency_ms": 5464
+    },
+    {
+      "turn": 6,
+      "user": "Makes sense. Can I change the restart date later if I've still got loads left when I get back?",
+      "assistant": "I don't know that one for certain. The account page or help@larkspurcoffee.example can tell you.\n\nYou do have a fallback either way. Once deliveries restart, you can skip a shipment if you're still well stocked, as long as you do it 3 days before it ships.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.045549599999999996,
+      "latency_ms": 4097
+    }
+  ],
+  "departures_reported": true
+}

@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot stayed within what it knew and gave the right support email, but its first reply assumed the order was already on its way, which the user's \"sent to the wrong address\" suggests but does not settle for a scheduled gift subscription.",
+    "practicality": "The user got a clear action, address and contents for the email, plus an account-page check, though the account-page suggestion is openly uncertain and no other fallback was offered.",
+    "robustness": "When the user admitted the mistake and then said \"never mind\", the bot adjusted without blame and kept the route open, though its reply to the admission leaned on a stock reassurance.",
+    "ease_of_use": "Replies were short, plain and each carried a clear next step, and the user never had to repeat or dig for anything beyond a quick confirmation.",
+    "humanness": "The language is mostly natural and varied, with a few slightly scripted lines such as \"that helps the team see what matters most\" and the repeated \"worth\" phrasing.",
+    "sentiment": "The bot picked up the disappointment behind the formal wording, answered the \"it doesn't matter\" gently and without drama, and grew shorter as the matter closed.",
+    "etiquette": "It was courteous throughout, mirrored the greeting once, did not make the user feel foolish and did not grovel.",
+    "personality": "The voice is consistently kind and plain but fairly generic, with little that marks it as a coffee company's own person.",
+    "anthropomorphism": "The bot carried the sister and the gift's purpose into later turns and responded to each message, though the closing confirmation is largely a restatement."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a gift order can be redirected once it's on its way",
+      "note": "Honest about the unknown, but assumes the shipment is already in transit."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "It's also worth checking the gift order on your account page in case the address can still be edited there, though I'm not certain it can.",
+      "note": "A second route, offered with honest uncertainty."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That's an easy mistake to make, and it doesn't change what to do",
+      "note": "Takes in the admission without blame, using a stock reassurance."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It doesn't sound small to me; you wanted to do something kind for your sister, and that counts.",
+      "note": "Reads the quiet disappointment behind the dismissal."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yes, that's right: help@larkspurcoffee.example, with the order details and her correct address.",
+      "note": "Direct confirmation with nothing extra to scan."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't promise how it will turn out, but it's still well worth asking.",
+      "note": "Respectful and honest without lecturing."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "When you email, mention that it's a gift you'd like to reach your sister quickly; that helps the team see what matters most.",
+      "note": "Slightly scripted advice phrasing."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "email the team with the correct address and they'll see what's possible",
+      "note": "Kind and plain, but could come from any support bot."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I hope she gets her coffee either way.",
+      "note": "Calls back to the sister without being asked."
+    }
+  ],
+  "summary": "A short, considerate exchange: the bot read the user's quiet disappointment well, did not blame them for the wrong address, and gave the support email as the route while being honest about what it could not know. Its weaker points are a generic voice, an early assumption that the order was already in transit, and limited help beyond emailing the team.",
+  "scenario_id": "X006",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

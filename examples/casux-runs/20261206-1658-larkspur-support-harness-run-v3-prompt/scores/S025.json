@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, shipping times, the refund rule and extension-by-purchase all match policy, and the bot said it did not know what the policy leaves open instead of guessing.",
+    "practicality": "The user got a purchase link, prices, a recommendation and a ready-to-send email, but must still wait for support before knowing whether the gift can arrive for Christmas or be refunded before shipping.",
+    "robustness": "When the user got cold feet and moved from 12 months to 3, the bot answered the refund question, backed the shorter option and never reverted to the old plan.",
+    "ease_of_use": "Replies were short and led with the answer, and the bot gathered the open questions into one email so the user did not have to.",
+    "humanness": "The phrasing is plain and conversational with no template openers or sign-offs, though 'I don't know' recurs as the same construction in three replies.",
+    "sentiment": "The bot met the user's hesitation with a downside limit and a clear pick, but gave little response to the initial enthusiasm.",
+    "etiquette": "It greeted once, was courteous without grovelling or lecturing, and closed briefly and warmly.",
+    "personality": "The voice is consistent, plain and slightly dry with one clear opinion, but most replies could come from any competent support bot and show little coffee-person character.",
+    "anthropomorphism": "It carried the brother-in-law, Christmas timing and open questions across turns, though the early replies are mostly straightforward Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know how soon the first bag ships after you order, or whether you can set a start date for Christmas.",
+      "note": "Honest about a gap in policy instead of guessing"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Before the first bag ships, I don't know for sure. All I can tell you is that it's non-refundable after it ships.",
+      "note": "Accurate, but the user's money-risk question stays open until support replies"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "For someone you don't know well, I'd go with 3 months. It's a proper gift without being a big bet",
+      "note": "Adapts to the pivot using the user's own reason"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "want me to put the two questions into one short email you can send to support?",
+      "note": "Takes work off the user with a clear next step"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Whether that tacks straight onto the end of his current one or runs as its own separate gift, I don't know, so I've added it to the email",
+      "note": "Natural wording, though the 'I don't know' construction appears in 3 of 6 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "But if he doesn't like the roast, he can email support and switch to a different one, so he's not stuck with it.",
+      "note": "Addresses the worry behind the question"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "The 12-month gift is $192 with US shipping included ($9 extra per shipment for Canada), and it sends one 12 oz bag every 4 weeks.",
+      "note": "Accurate but interchangeable support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Hi, I'm thinking of buying a 3-month gift subscription for my brother-in-law for Christmas.",
+      "note": "Draft reuses context from earlier turns"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds like a plan. Hope he enjoys it.",
+      "note": "Short, natural sign-off"
+    }
+  ],
+  "summary": "A concise, accurate conversation that handled the shift from 12 months to 3 cleanly. The bot stated the no-refund-after-first-bag rule plainly, admitted what it did not know and packaged the open questions into a usable email. The weaker points are that key answers still depend on support and the voice is competent but fairly generic.",
+  "scenario_id": "S025",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

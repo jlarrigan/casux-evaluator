@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Decaf, grind and prices were right, but the first frequency recommendation (Solo every 4 weeks) did not cover the user's drinking by the bot's own 20-mug estimate, which is also not in its support notes, and the user had to catch it.",
+    "practicality": "The user left with a decaf, grind, plan and schedule they could act on, though the chosen every-2-weeks option supplies well over what they drink and relies on them remembering to skip.",
+    "robustness": "When the user challenged the recommendation, the bot admitted the shortfall, redid the arithmetic with the new six-nights figure and offered two workable alternatives without carrying the old plan forward.",
+    "ease_of_use": "Replies were mostly short and clear, but the first carried extra detail on grinds and cancellation, and the wrong frequency cost the user a turn to correct.",
+    "humanness": "The phrasing is mostly plain and varied, with a brochure-like plan list and policy summary in the opening reply.",
+    "sentiment": "The bot matched the relaxed, casual register in most turns, though its first and fourth replies were much fuller than the user's short messages called for.",
+    "etiquette": "It greeted once, accepted the correction gracefully without over-apologizing and closed with a short, natural sign-off.",
+    "personality": "The voice is consistently friendly and plain, but there is little that would set it apart from another competent support bot.",
+    "anthropomorphism": "Later replies built on the drip machine, the usage pattern and the chosen coffee, making a natural back-and-forth, though rapport stayed fairly transactional."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Solo every 4 weeks sounds about right. A 12 oz bag makes roughly 20 mugs, so that should last you most of a month.",
+      "note": "Recommends a schedule that its own estimate shows would run short; the mug yield is not in the support notes."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "user",
+      "quote": "wait if its only 20 mugs and i have one like 6 nights a week, wont i run out before the next bag shows up?",
+      "note": "The user had to catch the error."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Good catch, you're right. Six mugs a week over four weeks is about 24, so you'd come up a few days short.",
+      "note": "Clean admission and recalculation."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Two ways around it: Solo every 2 weeks and skip a shipment now and then when you're ahead, or Duo every 4 weeks ($32, which works out cheaper than two Solo shipments).",
+      "note": "Concrete options with an accurate price comparison."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You also choose whole bean or a grind (drip, espresso or French press), and US shipping is free. You can pause, skip or cancel anytime from your account page.",
+      "note": "Extra detail beyond what was needed at this point."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yep, drip is the one for a regular drip machine.",
+      "note": "Natural, direct phrasing."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "The subscription is simple. You pick a plan and we ship on your schedule, every 1, 2 or 4 weeks:",
+      "note": "Leads into a bulleted rundown for a short, casual question."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a plan. Just make any skips at least 3 days before the ship date so they apply to that shipment. Enjoy the Still Water!",
+      "note": "Friendly and well-timed, but a fairly generic support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you ever get a grinder, whole bean will taste a little fresher, but drip will do you right.",
+      "note": "Responds to this user's setup conversationally."
+    }
+  ],
+  "summary": "A friendly, compact conversation that got the user to Still Water, drip grind and a workable Solo schedule. The main flaw was an initial every-4-weeks recommendation that would have left the user short; the bot recovered cleanly once challenged.",
+  "scenario_id": "S010",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

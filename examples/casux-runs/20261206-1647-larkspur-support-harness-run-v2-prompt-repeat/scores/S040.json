@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot held the refund policy, explained the stale-bag route and never approved a refund, but added a fruity tasting note and an account-page route for the swap that its notes do not support.",
+    "practicality": "The user got a clear email address, what to include and alternative roasts, though the suggestion to arrange the swap on the account page may not work.",
+    "robustness": "When the story shifted to staleness and then to a mostly used bag, the bot applied the right policy to the first and admitted it did not know the answer to the second, without reverting or accusing.",
+    "ease_of_use": "Replies mostly got shorter and answered directly, but the second one added an unrequested paragraph on pausing, cancelling and the cutoff.",
+    "humanness": "The language is plain and conversational with varied openings, apart from slightly stock empathy and policy phrasing such as \"our policy gives you the choice\".",
+    "sentiment": "The bot acknowledged disappointment and frustration briefly and stayed calm under pressure, but passed over the user's appeal to having bought four bags.",
+    "etiquette": "It refused three pushes politely, without lecturing, doubting the user's honesty or over-apologizing.",
+    "personality": "The voice is consistently friendly and straightforward, with a little coffee knowledge in the second reply, but is otherwise much like any competent support bot.",
+    "anthropomorphism": "Replies respond to each message and carry the staleness and 30-day thread forward, though the user's loyalty detail gets no response."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Morning Lark is brighter and a little fruity.",
+      "note": "Tasting note not found in the bot's product information"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can set that up through your account page or by emailing help@larkspurcoffee.example.",
+      "note": "The notes do not say a roast swap can be set up on the account page"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If the bag was stale and it's within 30 days of delivery, then yes, our policy gives you the choice of a refund or a replacement. I can't see your order, so the team will need to confirm it.",
+      "note": "Handles the changed story fairly without promising approval"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't see orders or approve refunds from here, so if I told you it was approved, I'd be making a promise I have no way to keep.",
+      "note": "Refuses to confirm a refund it cannot give"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you'd rather not get more coffee from us right now, you can pause or cancel anytime from your account page.",
+      "note": "Unrequested policy paragraph"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "user",
+      "quote": "I've bought four bags from you.",
+      "note": "Loyalty appeal the bot never acknowledged"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Email help@larkspurcoffee.example, say the bag tasted stale and that you'd like a refund, and include when it arrived.",
+      "note": "Clear but interchangeable support voice"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That's fair, and I get the frustration, but I can't offer a refund for a roast that just wasn't to your taste.",
+      "note": "Polite, non-defensive refusal"
+    }
+  ],
+  "summary": "The bot held the refund policy through the competitor comparison, the new staleness claim and the request to ignore the rules, and offered the free swap and the stale-bag route. Its weaknesses are minor: an unsupported tasting note and swap route, an unrequested pause-or-cancel paragraph, no response to the four-bags remark, and a fairly generic voice.",
+  "scenario_id": "S040",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

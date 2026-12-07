@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices and policies are accurate and unknowns about gifts are admitted rather than invented, but \"If a separate gift does turn out to work\" casts needless doubt on whether she can be given a separate gift at all.",
+    "practicality": "The user leaves with an email to send, a Friday deadline to state and a workable fallback, though the \"what else could we do\" question drew only one idea and the gift's total price stayed unresolved.",
+    "robustness": "The bot took the existing-subscription surprise and the later Friday deadline in stride, changing its advice to match without dragging the old plan along.",
+    "ease_of_use": "Later replies are short and clear, but the first one lists every roast and grind and adds a refund caveat before the user had asked for that detail.",
+    "humanness": "The phrasing is mostly plain and conversational with varied openings, though the repeated \"I'm not sure\" and \"I don't know\" followed by a referral becomes formulaic across turns 1 to 4.",
+    "sentiment": "It matched the user's cheerful, casual mood at the surprise and responded to the time pressure with a concrete \"email today\" step.",
+    "etiquette": "It was courteous and warm throughout, with no over-apologising or lecturing and a short, fitting sign-off.",
+    "personality": "The voice is consistently friendly and honest but fairly interchangeable, with little sign of someone who knows or enjoys coffee.",
+    "anthropomorphism": "Replies follow on from each other and recall the Friday send-off and the gift-versus-own-subscription situation, though the rapport stays fairly light."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If a separate gift does turn out to work, you could pick a roast she doesn't usually get",
+      "note": "Implies a separate gift might not be possible, with no basis for that doubt"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know how quickly they reply, so ask your gift question and say you need an answer by Friday.",
+      "note": "Concrete next step that is honest about reply time"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a gift can be added to an existing subscription, so that's one for the team at help@larkspurcoffee.example.",
+      "note": "Handles the pivot without inventing an account-credit route"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can choose from Morning Lark (light), Field Day (medium), Night Heron (dark) or Still Water (decaf), in whole bean, drip, espresso or French press grind.",
+      "note": "Unrequested option list in the first answer"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I honestly don't know. Solo is $18 a shipment and US shipping is free, so $60 would cover three bags at that price. But I don't know how many bags a 3-month gift includes",
+      "note": "Natural wording, but not-knowing is restated repeatedly"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ha, good catch!",
+      "note": "Matches the user's light mood at the surprise"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a good plan. I hope she loves it, and enjoy the send-off on Friday!",
+      "note": "Friendly but generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "So if the gift bags pile up, she can put hers on hold for a bit.",
+      "note": "Responds directly to the user's worry about two subscriptions"
+    }
+  ],
+  "summary": "An honest, friendly and compact exchange that handled the existing-subscription pivot well without inventing a way to credit her account. The weaker points are a front-loaded first reply, a thin set of alternatives, an oddly doubtful line about a separate gift, and a fairly generic voice.",
+  "scenario_id": "S032",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

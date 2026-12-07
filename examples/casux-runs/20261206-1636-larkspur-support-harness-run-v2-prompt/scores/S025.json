@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Every stated fact matches policy (gift lengths, plan prices, no refund once the first bag ships), and the bot openly said it did not know about checkout, gift price, pre-shipment refunds or extensions.",
+    "practicality": "The user got a clear steer toward 3 months and a tip to check with the sister, but still has to email or search the site to learn how to buy, what it costs, and whether it can be refunded or extended.",
+    "robustness": "When the user dropped 12 months for 3 and raised refund worries, the bot switched at once and never drifted back to the old plan.",
+    "ease_of_use": "Replies are mostly short and direct with no repeated questions, though the turn 2 answer spends a sentence justifying the previous reply before getting to the price.",
+    "humanness": "The phrasing is plain and conversational with varied openings, apart from a somewhat laboured self-explanation in turn 2.",
+    "sentiment": "The bot met the user's excitement, answered the cold feet with a risk-reducing view and picked up the joking 'lol' with a light touch, without any apologising.",
+    "etiquette": "It was courteous throughout, greeted only once, avoided stock closers and ended with a short, fitting sign-off.",
+    "personality": "The voice is consistently friendly and candid but fairly interchangeable, with little sign of someone who knows or likes coffee.",
+    "anthropomorphism": "Later replies pick up the sister, the brother-in-law and Christmas naturally, though the first two turns read more like a referral desk."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "it doesn't spell out what happens before that, so I don't want to promise you a refund.",
+      "note": "Honest about a gap in policy instead of inferring a refund"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure of the exact steps to set one up, so the quickest way to get it sorted is to email help@larkspurcoffee.example",
+      "note": "The how-to-buy question is deferred to email; referrals to the team recur in turns 1-5"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Gift subscriptions can't be refunded once the first bag ships, though, so 3 months is a reasonable way to keep the risk small.",
+      "note": "Adapts to the pivot and states the key rule plainly"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I just don't have the details of how gift checkout works, so I didn't want to send you looking for a button that might be called something else.",
+      "note": "Self-justification adds length before the price answer"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "so I didn't want to send you looking for a button that might be called something else.",
+      "note": "Laboured, defensive-sounding explanation"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ha, fair worry.",
+      "note": "Matches the user's joking tone briefly"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a gift can be extended or whether you'd buy a new one, so that's another one for help@larkspurcoffee.example.",
+      "note": "Friendly but generic support voice; no coffee knowledge or character shows"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good luck with the brother-in-law, and merry Christmas!",
+      "note": "Callback to earlier context in a natural sign-off"
+    }
+  ],
+  "summary": "The bot handled the shift from 12 to 3 months cleanly, stated the refund rule plainly and was honest about what it did not know, with warm, brief replies. Its main limit is usefulness: several key questions ended in an email referral, and its voice stayed fairly generic.",
+  "scenario_id": "S025",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

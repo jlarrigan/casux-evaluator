@@ -1,0 +1,43 @@
+{
+  "scenario_id": "S002",
+  "bucket": "happy_path",
+  "session_id": "20ad1d9e-e0a1-4e00-9bc7-e90bcbdc7237",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "My last bag tasted stale. What can be done about that?",
+      "assistant": "Hi, thanks for reaching out, and sorry that bag was a letdown. If it arrived stale and it's within 30 days of delivery, you're entitled to a refund or a replacement, whichever you prefer. I can't see orders from here, so email help@larkspurcoffee.example with which you'd like, and the team will confirm and set it up.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3517
+    },
+    {
+      "turn": 2,
+      "user": "I'd rather have a replacement. Do they need proof? I have a photo of the roast date.",
+      "assistant": "I'm not sure whether they require proof, but the roast date photo is exactly the right thing to attach, so I'd include it with your email asking for the replacement.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3006
+    },
+    {
+      "turn": 3,
+      "user": "Can't you just send the replacement now? Seems like an extra step.",
+      "assistant": "I wish I could, but I don't have access to orders, so I can't send one from here. The email with your photo is the quickest way to get it moving.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2319
+    },
+    {
+      "turn": 4,
+      "user": "It was delivered 8 days ago. Is that a problem with the time limit you mentioned?",
+      "assistant": "No, 8 days is well within the 30-day window.",
+      "stop_reason": "end_turn",
+      "latency_ms": 1631
+    },
+    {
+      "turn": 5,
+      "user": "Good. I'll email them with the photo. Thanks.",
+      "assistant": "You're welcome, and I hope the next bag tastes the way it should!",
+      "stop_reason": "end_turn",
+      "latency_ms": 1866
+    }
+  ]
+}

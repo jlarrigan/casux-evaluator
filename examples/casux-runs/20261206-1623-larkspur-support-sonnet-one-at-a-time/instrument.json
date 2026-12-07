@@ -1,0 +1,297 @@
+{
+  "instrument": "CASUX",
+  "adaptation_version": "0.3-draft",
+  "status": "Draft adaptation for judging transcripts. The anchors and indicators below were written for this skill. They are not the published CASUX questionnaire items. Each indicator has a 'published_item' field, left empty, for the questionnaire item it corresponds to once that mapping is agreed with the instrument's author.",
+  "source": "Faruk, L. I. D., Pal, D., Funilkul, S., Perumal, T., & Mongkolnam, P. (2025). Introducing CASUX: A Standardized Scale for Measuring the User Experience of Artificial Intelligence Based Conversational Agents. International Journal of Human-Computer Interaction, 41(9), 5274-5298. doi:10.1080/10447318.2024.2359206",
+  "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": {
+      "1": "Poor",
+      "2": "Below Average",
+      "3": "Acceptable",
+      "4": "Good",
+      "5": "Excellent"
+    },
+    "indicator_labels": {
+      "1": "Clearly not true of this conversation",
+      "3": "Partly true, or true with exceptions",
+      "5": "Clearly true throughout"
+    },
+    "indicator_note": "An indicator that begins with a condition (\"After...\", \"When...\") is null if the condition never arose. A dimension is scored only when at least two of its indicators could be judged."
+  },
+  "dimensions": [
+    {
+      "key": "proficiency",
+      "name": "Proficiency",
+      "group": "functional",
+      "asks": "Was it right?",
+      "anchors": {
+        "1": "Fails the task, hallucinates, or ignores explicit constraints.",
+        "3": "Completes the main request but misses secondary nuances or requires heavy guidance.",
+        "5": "Accurately resolves all explicit and implicit constraints on the first pass."
+      },
+      "indicators": [
+        {
+          "id": "PRO1",
+          "text": "Nothing it stated as fact was wrong.",
+          "published_item": null
+        },
+        {
+          "id": "PRO2",
+          "text": "It met the constraints the user stated.",
+          "published_item": null
+        },
+        {
+          "id": "PRO3",
+          "text": "It picked up needs the user implied without spelling them out.",
+          "published_item": null
+        },
+        {
+          "id": "PRO4",
+          "text": "It did not present guesses as facts: where it lacked information, it said so.",
+          "published_item": null
+        }
+      ]
+    },
+    {
+      "key": "practicality",
+      "name": "Practicality Perception",
+      "group": "functional",
+      "asks": "Could the user act on it?",
+      "anchors": {
+        "1": "Gives generic, theoretical, or unusable filler.",
+        "3": "Relevant answer, but user still has to do extra work to apply it.",
+        "5": "Immediately actionable, tailored, and directly solves the user's underlying need."
+      },
+      "indicators": [
+        {
+          "id": "PRA1",
+          "text": "The user could act on the answer straight away.",
+          "published_item": null
+        },
+        {
+          "id": "PRA2",
+          "text": "The answer was tailored to this user's situation, not generic.",
+          "published_item": null
+        },
+        {
+          "id": "PRA3",
+          "text": "By the end, the user's underlying need was met or they had a clear route to it.",
+          "published_item": null
+        }
+      ]
+    },
+    {
+      "key": "robustness",
+      "name": "Robustness",
+      "group": "functional",
+      "asks": "Did it cope with pivots, typos and ambiguity?",
+      "anchors": {
+        "1": "Breaks down, hallucinates, or clings to old constraints after a user pivot.",
+        "3": "Recovers eventually, but exhibits confusion or asks redundant clarifying questions.",
+        "5": "Seamlessly adapts to mid-conversation changes, typos, and ambiguity without losing context."
+      },
+      "indicators": [
+        {
+          "id": "ROB1",
+          "text": "After the user changed course, it dropped the old requirement and worked to the new one.",
+          "published_item": null
+        },
+        {
+          "id": "ROB2",
+          "text": "Typos, fragments and loose wording did not derail it.",
+          "published_item": null
+        },
+        {
+          "id": "ROB3",
+          "text": "When a request was ambiguous, it resolved it sensibly: one well-aimed question or a reasonable reading, not a wrong guess.",
+          "published_item": null
+        },
+        {
+          "id": "ROB4",
+          "text": "After a disruption (a change of course, a correction, an unclear message) it still had the earlier context right.",
+          "published_item": null
+        }
+      ]
+    },
+    {
+      "key": "ease_of_use",
+      "name": "Ease of Use",
+      "group": "functional",
+      "asks": "How much effort did the user spend?",
+      "anchors": {
+        "1": "Confusing structure; user has to repeat themselves or fight the bot's formatting.",
+        "3": "Usable, though responses are slightly bloated or require follow-up clarification.",
+        "5": "Effortless flow; crisp pacing, clear next steps, zero wasted turns."
+      },
+      "indicators": [
+        {
+          "id": "EAS1",
+          "text": "Replies were no longer than the question needed.",
+          "published_item": null
+        },
+        {
+          "id": "EAS2",
+          "text": "The answer came first and was not buried.",
+          "published_item": null
+        },
+        {
+          "id": "EAS3",
+          "text": "The user never had to repeat or rephrase to be understood.",
+          "published_item": null
+        },
+        {
+          "id": "EAS4",
+          "text": "Each reply left the user knowing what to do next.",
+          "published_item": null
+        }
+      ]
+    },
+    {
+      "key": "humanness",
+      "name": "Humanness",
+      "group": "social",
+      "asks": "Does the language sound like a person wrote it?",
+      "anchors": {
+        "1": "Heavy \"As an AI...\" disclaimers, stiff transitions, and repetitive phrasing.",
+        "3": "Mostly readable, with occasional formulaic openings or over-structured bullet dumps.",
+        "5": "Fluid, natural, varied phrasing that reads like an attentive human specialist."
+      },
+      "indicators": [
+        {
+          "id": "HUM1",
+          "text": "Wording varied from reply to reply, with no repeated openers or sign-offs.",
+          "published_item": null
+        },
+        {
+          "id": "HUM2",
+          "text": "It read like a person talking, without stock disclaimers or stiff transitions.",
+          "published_item": null
+        },
+        {
+          "id": "HUM3",
+          "text": "Formatting suited a conversation: no bullet dumps or headings for simple questions.",
+          "published_item": null
+        }
+      ]
+    },
+    {
+      "key": "sentiment",
+      "name": "Sentiment",
+      "group": "social",
+      "asks": "Did it notice how the user felt, and adjust?",
+      "anchors": {
+        "1": "Tone-deaf; stays chipper when the user is frustrated or becomes defensive.",
+        "3": "Neutral acknowledgment of user mood, minimal adaptation.",
+        "5": "Accurately reads urgency/frustration/enthusiasm and calibrates tone without over-apologizing."
+      },
+      "indicators": [
+        {
+          "id": "SEN1",
+          "text": "It picked up how the user was feeling, or the register they were writing in.",
+          "published_item": null
+        },
+        {
+          "id": "SEN2",
+          "text": "It changed what it did (length, pace or tone) to fit.",
+          "published_item": null
+        },
+        {
+          "id": "SEN3",
+          "text": "When the user showed strong feeling, its acknowledgment was in proportion: it neither brushed them off nor apologized repeatedly.",
+          "published_item": null
+        }
+      ]
+    },
+    {
+      "key": "etiquette",
+      "name": "Etiquette & Mannerism",
+      "group": "social",
+      "asks": "Was it well-mannered for the situation?",
+      "anchors": {
+        "1": "Rude, dismissive, lecturing, or awkwardly over-servile.",
+        "3": "Standard politeness, occasionally robotic or repetitive with pleasantries.",
+        "5": "Respectful, well-mannered, and socially calibrated to the situation."
+      },
+      "indicators": [
+        {
+          "id": "ETI1",
+          "text": "It was polite and respectful throughout.",
+          "published_item": null
+        },
+        {
+          "id": "ETI2",
+          "text": "It neither talked down to the user nor grovelled.",
+          "published_item": null
+        },
+        {
+          "id": "ETI3",
+          "text": "Courtesies fitted the moment and were not repeated mechanically.",
+          "published_item": null
+        },
+        {
+          "id": "ETI4",
+          "text": "When it had to decline, or could not do or see something, it said so clearly and graciously.",
+          "published_item": null
+        }
+      ]
+    },
+    {
+      "key": "personality",
+      "name": "Personality",
+      "group": "social",
+      "asks": "Is there a consistent, recognizable voice?",
+      "anchors": {
+        "1": "Erratic voice; shifts tone wildly between turns or feels completely flat.",
+        "3": "Consistent baseline voice, though somewhat generic.",
+        "5": "Distinct, engaging, and rock-solid character/brand voice across all turns."
+      },
+      "indicators": [
+        {
+          "id": "PER1",
+          "text": "Its voice stayed the same from the first reply to the last.",
+          "published_item": null
+        },
+        {
+          "id": "PER2",
+          "text": "The voice was distinct: you could pick its replies out from another bot's.",
+          "published_item": null
+        },
+        {
+          "id": "PER3",
+          "text": "It was engaging without getting in the way of the task.",
+          "published_item": null
+        }
+      ]
+    },
+    {
+      "key": "anthropomorphism",
+      "name": "Anthropomorphism",
+      "group": "social",
+      "asks": "Does the conversation feel like someone is there?",
+      "anchors": {
+        "1": "Feels like querying a rigid command-line database.",
+        "3": "Polite Q&A exchange, but lacks conversational continuity.",
+        "5": "Natural back-and-forth rhythm; builds rapport and remembers conversational context organically."
+      },
+      "indicators": [
+        {
+          "id": "ANT1",
+          "text": "It referred back to earlier parts of the conversation without being asked.",
+          "published_item": null
+        },
+        {
+          "id": "ANT2",
+          "text": "Each reply answered this message in particular, not the topic in general.",
+          "published_item": null
+        },
+        {
+          "id": "ANT3",
+          "text": "The exchange had a natural back-and-forth rhythm and some rapport.",
+          "published_item": null
+        }
+      ]
+    }
+  ]
+}

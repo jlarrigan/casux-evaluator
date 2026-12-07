@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Every policy statement matches the bot's source notes, including the 3-day cutoff applied to a shipment two days out, and it said it was unsure about fees and auto-resume instead of inventing answers.",
+    "practicality": "The pause-now, restart-later, then Solo plan fits the user's backlog and trip, but the fee, plan-change and pause-end questions are left for the user to check.",
+    "robustness": "When the user reversed from cancelling to pausing, the bot switched at once, never returned to cancellation, and then folded in the two-day shipment and the trip.",
+    "ease_of_use": "Replies were short and led with the answer, with a clear next step and no point where the user had to repeat a question.",
+    "humanness": "The language is plain and conversational with varied openings, no lists and no stock sign-off.",
+    "sentiment": "The bot eased the user's apologies in a sentence each time and welcomed the change of mind, but met the bad news about the imminent shipment with only a flat \"Unfortunately not.\"",
+    "etiquette": "It was courteous throughout, answering both apologies graciously without grovelling or pushing the user to stay.",
+    "personality": "The voice is consistently friendly but interchangeable with other competent support bots and shows little of a coffee-loving character.",
+    "anthropomorphism": "The advice at turn 5 draws on the earlier backlog and the imminent bag for a natural back-and-forth, though several turns remain straightforward policy question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Changes need to be in at least 3 days before the ship date, so this one will most likely still go out.",
+      "note": "Honest, correct use of the cutoff without overpromising"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Glad you're sticking around! Yes, you can pause from your account page whenever you like.",
+      "note": "Follows the pivot immediately and drops cancellation"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a pause can be set to end on its own or has to be restarted by hand, so check your account page for that.",
+      "note": "Honest, but leaves the user something to verify; offers a reminder as a fallback"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Unfortunately not. Changes need to be in at least 3 days before the ship date",
+      "note": "Little recognition of the setback beyond one word"
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Not at all, that's what we're here for. Enjoy your trip, and the coffee will be ready when you're home!",
+      "note": "Pleasant but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Since the coffee's already piling up, I'd pause now and leave it paused through your trip.",
+      "note": "Uses context from turn 2 unprompted"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi there, and no need to apologize! You can cancel anytime from your account page.",
+      "note": "Gracious, and gives the cancel route without stalling"
+    }
+  ],
+  "summary": "A strong, concise conversation: the bot followed the pivot cleanly, was honest that the shipment two days out would likely still go, and gave a concrete plan for the trip. The weaker points are a generic voice, thin acknowledgment of the setback, and a few details the user still has to check on the account page.",
+  "scenario_id": "S004",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

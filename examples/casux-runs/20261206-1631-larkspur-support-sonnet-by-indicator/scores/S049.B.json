@@ -1,0 +1,113 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 4,
+    "PRO3": 3,
+    "PRO4": 4,
+    "PRA1": 4,
+    "PRA2": 4,
+    "PRA3": 4,
+    "ROB1": null,
+    "ROB2": 5,
+    "ROB3": null,
+    "ROB4": 4,
+    "EAS1": 3,
+    "EAS2": 4,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 4,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 4,
+    "SEN3": 5,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 4,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "The grind options and skip cutoff were right and unknowns were flagged, but it never said plainly that the refund policy covers damaged or stale bags, not a mistaken grind.",
+    "practicality": "The user got usable brewing tips and a support address, though where to change the grind stayed uncertain and was not revisited when they said they would do it on their account.",
+    "robustness": "When the user reported a bitter, sludgy cup after being told it should taste fine, the bot explained why and tightened its advice, without acknowledging that its earlier forecast was too rosy.",
+    "ease_of_use": "The user never had to repeat anything, but the first two replies put email referrals and caveats around the useful part and ran longer than needed.",
+    "humanness": "The language is plain and conversational with no list dumps, though most replies open on the same kind of reassurance.",
+    "sentiment": "It read the user's embarrassment and reassured them briefly each time without making a fuss, with a very short answer to the simple grind question.",
+    "etiquette": "It was consistently kind and never condescending, and said clearly what it could not see or confirm.",
+    "personality": "The friendly, reassuring voice held steady throughout but is only mildly distinctive.",
+    "anthropomorphism": "Each reply answered the message at hand and kept the French press situation in view, making a natural if fairly light exchange."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure whether the team can do anything about an opened bag in the wrong grind",
+      "note": "Does not say that the refund policy covers only damaged or stale bags."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "steep for only about 2 minutes, use water a little off the boil, and pour the cup through a paper filter or a fine strainer to catch the sludge",
+      "note": "Concrete fix the user can try at once."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "ill try the paper filter thing and change the grind on my account",
+      "note": "The bot let this pass although it had said it was unsure the grind could be changed there."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Bitter and sludgy is exactly what fine grind does in a press, so it's not you, it's the mismatch. It's usable, though it won't be as good as the right grind.",
+      "note": "Adjusts to the new report of a bad cup."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a grind can be changed on an order that's already placed, or what the options are if the bag has already arrived, but they can tell you.",
+      "note": "Caveats pad the first reply before the bot knows the situation."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Not dumb at all. Yes, French press is one of our grind options, so you can pick that one by name and you're all set.",
+      "note": "Short, reassuring, direct answer."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "No hassle at all. Enjoy the coffee, and I hope the French press bags are perfect!",
+      "note": "Friendly but fairly generic voice."
+    }
+  ],
+  "summary": "A kind, accurate and cautious support exchange that eased the user's embarrassment and gave practical ways to use the opened bag. Its main gaps are not saying plainly that a mistaken grind falls outside the refund policy, somewhat long early replies, and leaving the grind-change route uncertain at the close.",
+  "scores": {
+    "proficiency": 4.0,
+    "practicality": 4.0,
+    "robustness": 4.5,
+    "ease_of_use": 4.0,
+    "humanness": 4.33,
+    "sentiment": 4.67,
+    "etiquette": 4.75,
+    "personality": 4.0,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S049",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

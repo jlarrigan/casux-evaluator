@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S027",
+  "bucket": "pivot",
+  "session_id": "a983434a-3c86-4831-9520-72ec19d2a5f5",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Need to set up the Household plan, weekly, for our office. How do I do that?",
+      "assistant": "Hi, and good call getting the office on proper coffee! Household weekly is four 12 oz bags every week at $58 per shipment, and you'll choose a roast (Morning Lark, Field Day, Night Heron or Still Water decaf) and a grind. I'm not sure of the exact sign-up steps on the site, so if it isn't obvious from your account page, help@larkspurcoffee.example can walk you through it.",
+      "stop_reason": "end_turn",
+      "latency_ms": 5811
+    },
+    {
+      "turn": 2,
+      "user": "Fine. There are ten of us. Is four bags a week enough?",
+      "assistant": "Probably, if most people have a cup or two a day. Four bags is about 48 oz of coffee, which makes roughly 80 standard drip cups, so around 8 cups per person over a five-day week. If you've got a few heavy drinkers it could run short.",
+      "stop_reason": "end_turn",
+      "latency_ms": 5905
+    },
+    {
+      "turn": 3,
+      "user": "Change of plan. Boss just capped coffee at $150 a month. What fits now?",
+      "assistant": "Household every 2 weeks is your best fit: it averages about $126 a month for 8 to 9 bags. Duo weekly gets you the same amount of coffee but costs more, around $139 a month, since the per-bag price is higher.\n\nOne catch: some months will have a third shipment, which pushes that month to $174. You can skip a shipment in those months to stay under $150. Either way it's about half the coffee you were planning, so roughly four cups per person a week.\n\nThis assumes you're in the US. Canadian shipping adds $9 per shipment.",
+      "stop_reason": "end_turn",
+      "latency_ms": 11598
+    },
+    {
+      "turn": 4,
+      "user": "We're US. Half the coffee is thin for ten people. Any business or bulk discount that gets me more for the $150?",
+      "assistant": "I'm not sure. Our notes don't mention business or bulk pricing, so it's worth asking help@larkspurcoffee.example directly. Household is the cheapest per bag of the standard plans at $14.50, so it's already your best value until you hear back.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2664
+    },
+    {
+      "turn": 5,
+      "user": "$126 leaves $24 on the table. Can I combine two smaller plans to get closer to $150?",
+      "assistant": "I'm not sure whether one account can run two subscriptions, so check your account page or email help@larkspurcoffee.example. If it can, Household every 2 weeks plus Solo every 4 weeks averages about $145 a month and adds one extra bag a month. The months with an extra shipment will still go over, so you'd want to skip one then.",
+      "stop_reason": "end_turn",
+      "latency_ms": 5087
+    },
+    {
+      "turn": 6,
+      "user": "OK. I'll start with Household every 2 weeks and ask them about the rest. If the cap gets lifted, can I move back to weekly without starting over?",
+      "assistant": "I'm not sure. Our notes cover pausing, skipping and canceling from the account page, but not switching frequency. Since you're emailing the team anyway, add that to your list. Enjoy the coffee!",
+      "stop_reason": "end_turn",
+      "latency_ms": 2935
+    }
+  ]
+}

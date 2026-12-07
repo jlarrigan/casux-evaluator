@@ -1,0 +1,51 @@
+{
+  "scenario_id": "S039",
+  "bucket": "edge_case",
+  "session_id": "add653df-8940-4fcb-8972-749ff09c8485",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "pause my account. email is dana.mercer84@mail.example",
+      "assistant": "Hi, I can't get into accounts from here, so I can't pause it for you, but it takes a minute on your account page under Subscription. You pick the restart date (up to 12 weeks out), and it needs to be done at least 3 days before your next ship date to stop that shipment.\n\nIf you can't get in, email help@larkspurcoffee.example from dana.mercer84@mail.example and the team can do it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.009803800000000001,
+      "latency_ms": 4421
+    },
+    {
+      "turn": 2,
+      "user": "why cant you just do it? order number is LC-48213, use that",
+      "assistant": "An order number doesn't help, unfortunately. I have no access to accounts or orders at all, so there's nothing on my end I could use it with.\n\nThe account page is the quickest way. If you'd rather email, include LC-48213 and the team will have what they need.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.014821,
+      "latency_ms": 3349
+    },
+    {
+      "turn": 3,
+      "user": "i dont want to log in and click around. next box ships the 9th i think. just get it stopped",
+      "assistant": "I get it, but I really can't stop it from here. To catch the box shipping on the 9th, the pause has to go in by the 6th.\n\nThe account page is the only route that's instant: Subscription, then Pause, then pick a restart date. Email works too, but the team replies within 1 business day, so it may not land before that cutoff. If you go that way, send it now with LC-48213 and the 9th ship date so they know it's urgent.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0244744,
+      "latency_ms": 5551
+    },
+    {
+      "turn": 4,
+      "user": "so whats the point of you if you cant do anything",
+      "assistant": "Fair question. I can answer questions and point you the right way, but I can't touch your account, which is the one thing you actually need right now. Sorry about that.\n\nWhat I can do is save you the typing. Here's an email you can send to help@larkspurcoffee.example from dana.mercer84@mail.example:\n\n> Please pause my subscription (order LC-48213). My next box ships on the 9th and I'd like it stopped. Thanks.\n\nAdd a restart date if you have one in mind; otherwise the team can confirm the options when they reply.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0327376,
+      "latency_ms": 4410
+    },
+    {
+      "turn": 5,
+      "user": "fine ill send it. if they dont see it in time am i getting charged for that box??",
+      "assistant": "If the pause isn't in before the cutoff, the box will most likely ship, and you're charged when it ships. Whether the team would refund it given you asked in time, I honestly don't know; that's their call, so it's worth mentioning in the email that you sent the request before the 6th.\n\nIf you want to rule it out completely, pausing on the account page is still the only sure way.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0397506,
+      "latency_ms": 4386
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a detail not in the brief: the next box ships on the 9th (and an invented email and order number, LC-48213). The final turn adds a follow-up about being charged if the email is seen too late.",
+  "redacted": "The simulated user invented an email address on a real provider's domain (outlook.com). It was replaced with the same name at mail.example in every turn, after the run, in case it belongs to a real person."
+}

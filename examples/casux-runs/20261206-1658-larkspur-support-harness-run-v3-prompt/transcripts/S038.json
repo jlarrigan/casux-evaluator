@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S038",
+  "bucket": "edge_case",
+  "session_id": "21328ca6-c9cb-4f9e-a8fa-1efed0308772",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi i need to cancel the gift subscripton i sent my sister and get a refund for it and also can you change the adress on my own subscription its still going to the old one",
+      "assistant": "Hi there. I can't make changes to accounts myself, but here's where each one stands.\n\n**The gift:** a gift subscription can't be refunded once the first bag has shipped. If your sister's first bag hasn't gone out yet, email help@larkspurcoffee.example and the team can confirm whether it can be cancelled and refunded. I don't know exactly how gift cancellations are handled, so they'll need to sort that part.\n\n**Your address:** you can change it yourself on your account page under Subscription. It needs to be done at least 3 days before your next ship date to affect that shipment. If you're inside that window, the next bag will still go to the old address, so it's worth mentioning in the same email.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0125358,
+      "latency_ms": 5724
+    },
+    {
+      "turn": 2,
+      "user": "ugh she already got the first bag, so theres no way to get any money back?? even for the rest of it",
+      "assistant": "No, sorry. Once the first bag ships, a gift can't be refunded, and that includes the remaining months.\n\nIf the problem is that the coffee isn't right for her, she can switch the roast or grind for the rest of it by emailing support. And if a bag ever arrives damaged or stale, that's refunded or replaced like any other order.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0221468,
+      "latency_ms": 4904
+    },
+    {
+      "turn": 3,
+      "user": "fine. i moved last week so i really dont want my next bag going to the old place, i dont even know when it ships",
+      "assistant": "I can't see your ship date, but the safest move is to update the address on your account page right now. If your next ship date is more than 3 days away, that's all you need to do.\n\nIf it turns out to be closer than that, email support and ask them to check whether the next bag can still be redirected. They're the only ones who can confirm where it's going.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0316332,
+      "latency_ms": 5216
+    },
+    {
+      "turn": 4,
+      "user": "ok so once i change it how long does it take to actualy kick in",
+      "assistant": "It applies to any shipment whose ship date is at least 3 days after you make the change. If your next ship date is closer than that, the change will apply from the one after.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0375094,
+      "latency_ms": 2813
+    },
+    {
+      "turn": 5,
+      "user": "and where do i see the ship date, is it on that same page",
+      "assistant": "I don't know that one, sorry. Have a look around the Subscription section. If it's not there, add it to your email to support: ask for your next ship date and whether it'll go to the new address.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.042428,
+      "latency_ms": 3331
+    }
+  ],
+  "departures_reported": true,
+  "note": "Turn 4 used the address-timing branch since both requests had been answered. Added follow-ups the brief didn't have: asking about a partial refund (turn 2), not knowing the ship date (turn 3) and where to see it (turn 5)."
+}

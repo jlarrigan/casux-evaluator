@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The grind option and brewing advice were sound, but the bot never said that its refund policy covers damaged or stale bags, so an opened bag ordered by mistake has no entitlement.",
+    "practicality": "The user left with usable brewing fixes and the right grind name, but was never clearly told whether the grind can be changed on the account page or needs an email.",
+    "robustness": "When the user reported a bitter, sludgy cup after being told it should taste fine, the bot explained the cause and strengthened its advice, though without owning that its earlier forecast was too rosy.",
+    "ease_of_use": "The later replies are direct, but the first two are padded with uncertainty statements and repeated email referrals that the user has to read past.",
+    "humanness": "The language is plain and warm, though every reply opens with a similar reassurance and the early turns stack \"I'm not sure\" hedges.",
+    "sentiment": "The bot picked up the user's embarrassment and eased it briefly each time, including the discomfort about asking for money back, without making a fuss.",
+    "etiquette": "It was courteous and unpatronising throughout, with a short natural sign-off and no stock closing line.",
+    "personality": "A consistent, friendly voice with some coffee know-how and light humour, although the first two replies sound like ordinary support.",
+    "anthropomorphism": "The replies respond to what the user just said and carry the French press situation forward, though the opening exchanges read more like referral handling than conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The team can only say no, and it's a reasonable thing to ask about. I can't promise what they'll offer, but there's no harm in emailing.",
+      "note": "Asked about money back, it omits that refunds are for damaged or stale bags, leaving the expectation open."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "For the next bags, check your account page or ask in that same email about switching to French press grind. I don't know for sure whether you can change the grind yourself.",
+      "note": "The route for fixing future bags is left unclear and is not revisited when the user says they will change it on the account."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "steep for only about 2 minutes, use water a little off the boil, and pour the cup through a paper filter or a fine strainer to catch the sludge.",
+      "note": "Concrete fix the user said they would try."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Bitter and sludgy is exactly what fine grind does in a press, so it's not you, it's the mismatch. It's usable, though it won't be as good as the right grind.",
+      "note": "Adjusts to the new report of a bad cup, after turn 2 had said it should taste fine."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure whether the team can do anything about an opened bag in the wrong grind, so it's worth emailing help@larkspurcoffee.example to ask.",
+      "note": "Part of a three-paragraph reply with repeated hedging and email referral."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Not dumb at all.",
+      "note": "Natural, but all five replies open on a variant of this reassurance."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "And please don't feel bad about asking.",
+      "note": "Addresses the user's stated discomfort directly and once."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "No hassle at all. Enjoy the coffee, and I hope the French press bags are perfect!",
+      "note": "Short, warm sign-off."
+    }
+  ],
+  "summary": "The bot was kind and calm with an embarrassed customer, confirmed that French press is a selectable grind, and gave practical tips for using the opened bag. Its main gaps were not saying plainly that the refund policy does not cover this mistake and leaving unclear where the grind can be changed. The first two replies were also heavier on hedging and email referrals than needed.",
+  "scenario_id": "S049",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

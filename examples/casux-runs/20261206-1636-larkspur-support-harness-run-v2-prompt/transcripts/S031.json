@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S031",
+  "bucket": "pivot",
+  "session_id": "d778a999-9a02-447f-b68f-ef426029d72b",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "how do i skip my next shipment?",
+      "assistant": "Hi there! You can skip your next shipment from your account page. Just make sure you do it at least 3 days before the ship date, or that shipment will still go out.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0067772,
+      "latency_ms": 2183
+    },
+    {
+      "turn": 2,
+      "user": "ok where on the account page? got bags piling up here",
+      "assistant": "I'm honestly not sure exactly where it sits on the page, and I don't want to send you hunting for the wrong button. If it's not jumping out at you, email help@larkspurcoffee.example and the team can point you to it or help sort it out.\n\nIf the bags keep stacking up, it might be worth asking them about switching to a less frequent schedule too. We ship every 1, 2, or 4 weeks.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0137936,
+      "latency_ms": 4387
+    },
+    {
+      "turn": 3,
+      "user": "yeah actually id end up skipping every other one forever. im on solo every 2 weeks, can i just switch to every 4?",
+      "assistant": "Every 4 weeks is definitely an option, and Solo stays at $18 a shipment, so you'd just be getting half as much coffee. I'm not sure whether you can change the schedule yourself on the account page, though, so check there first. If you can't find it, the team at help@larkspurcoffee.example can switch it for you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0208022,
+      "latency_ms": 3365
+    },
+    {
+      "turn": 4,
+      "user": "my next one ships in 4 days. will the change catch that one?",
+      "assistant": "You're still inside the window, since changes need to be in at least 3 days before the ship date, so do it today or tomorrow at the latest. I can't promise how switching the schedule will shift that particular shipment, though. If you want to be sure that bag doesn't come, skip it as well as changing the frequency, or ask the team to confirm when they make the switch.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0294642,
+      "latency_ms": 5059
+    },
+    {
+      "turn": 5,
+      "user": "if i cant find it and email them today, does that count for the 3 days even if they reply late?",
+      "assistant": "I'm not sure, honestly. Our policy only covers changes made at least 3 days out, and it doesn't say whether the date you email counts. In your email, mention that your next shipment goes out in 4 days and that you want it skipped, so the team knows it's time-sensitive and can tell you how they'll handle it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0354628,
+      "latency_ms": 2868
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot raised less frequent schedules at turn 2, so the turn 3 pivot was phrased as agreeing and asking to switch to every 4 weeks. Added a turn 5 follow-up, not in the brief, about whether emailing counts toward the 3-day deadline."
+}

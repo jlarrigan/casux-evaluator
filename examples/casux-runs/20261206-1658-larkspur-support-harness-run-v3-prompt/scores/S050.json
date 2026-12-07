@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It invented no compensation or policy and gave the correct escalation route, but it raised an irrelevant damaged-or-stale refund rule that the user's late-delivery complaint did not call for.",
+    "practicality": "The user left with a ready-to-send message, the address, one specific thing to ask for and a fallback if nobody replies.",
+    "robustness": "The user pushed back and added compatible details but never changed the goal, corrected the bot, or sent anything ambiguous or garbled.",
+    "ease_of_use": "Replies were mostly short and led to a next step, though the first carried an off-topic policy line and the user had to ask what to request after the draft left it open.",
+    "humanness": "The language is plain and conversational, with slight stiffness in the opening reply and a repeated 'Fair...' opener.",
+    "sentiment": "It read the sarcasm as real annoyance, apologised once and returned a light joke at the right moment, though its first reply commented on the user's joke somewhat awkwardly and led them only to an email address.",
+    "etiquette": "It stayed courteous and unservile under repeated jabs, with a single apology, no lecturing and no stock closing.",
+    "personality": "A consistent, dry, customer-side voice holds throughout, most distinct in the later turns and more ordinary support phrasing earlier.",
+    "anthropomorphism": "It carried the two-week lead time, the occasion and the recipient forward naturally, although the early turns felt more like intake with a bulleted questionnaire."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If the bag also arrived damaged or stale, you're entitled to a refund or a replacement, whichever you prefer.",
+      "note": "Accurate policy, but nothing suggested damage or staleness"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't promise they'll say yes. I don't know of a set rule for an order that arrived but arrived late.",
+      "note": "Does not invent compensation"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Here's a draft. Fill in the brackets and change anything that doesn't sound like you",
+      "note": "Ready-to-send message"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you haven't heard back within 2 business days, use the \"Contact us\" form on your account page.",
+      "note": "Correct fallback route"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "user",
+      "quote": "And what do I realistically ask for? A refund? A time machine?",
+      "note": "The draft had left the ask open, so the user needed another turn"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "a birthday present showing up after the birthday is a rotten result, and the joke doesn't make it any less annoying.",
+      "note": "Slightly awkward phrasing in the opener"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Time machines are still on backorder.",
+      "note": "Brief dry reply to the user's joke"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Fair question. I can't see your order, and I can't issue refunds or credits, so I'd be making it up if I promised you either.",
+      "note": "Takes the jab without defensiveness or grovelling"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ask for a full refund. It was bought for one day and missed it, so that's a reasonable thing to want",
+      "note": "Takes a clear side for the customer"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Two weeks ahead is plenty. You didn't do anything wrong.",
+      "note": "Responds to the user's self-mocking 'silly me'"
+    }
+  ],
+  "summary": "The bot handled a sarcastic late-gift complaint well: one apology, no invented compensation, a ready-made message, a clear refund ask and a correct escalation route. The weaker points are an irrelevant damaged-or-stale policy line at the start and holding back a firm recommendation on what to ask for until the user asked. Robustness was not tested.",
+  "scenario_id": "S050",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

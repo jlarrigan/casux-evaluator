@@ -1,0 +1,113 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 4,
+    "PRO3": 4,
+    "PRO4": 4,
+    "PRA1": 4,
+    "PRA2": 5,
+    "PRA3": 4,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 5,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 3,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It correctly explained that there is no refund for taste but there is a free swap, and recommended Field Day for milk, but it never mentioned the 3-day cutoff for changes and was unsure about the swap's scope although the policy ties it to the next bag.",
+    "practicality": "The user got a specific roast and a contact route, though they were not told the deadline for the change to reach the next shipment.",
+    "robustness": "Nothing tested it: the user never changed course, corrected the bot or sent a message that was unclear.",
+    "ease_of_use": "Answers came first and were short, with only some unrequested brewing advice and an extra light-roast option adding length.",
+    "humanness": "The wording was plain and varied, with a single greeting, no stock sign-offs and no unnecessary formatting.",
+    "sentiment": "It acknowledged the mild letdown once and kept its replies short to match the user's brief style.",
+    "etiquette": "It was polite throughout and declined the refund clearly, without lecturing or repeated apology.",
+    "personality": "The friendly, coffee-aware voice stayed consistent but was not especially distinctive.",
+    "anthropomorphism": "Each reply answered the message at hand in a natural rhythm, but it made little use of earlier details, such as not linking the milk recommendation back to the bitterness complaint."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure whether the swap carries over to later shipments or just covers the next one.",
+      "note": "The policy describes swapping the next bag, so it could have said so and addressed later shipments separately."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Just reach out through your account page or help@larkspurcoffee.example to set it up.",
+      "note": "Gives a route, but neither here nor later mentions the 3-day cutoff before the next ship date."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Unfortunately no, we don't refund for taste, only for bags that arrive damaged or stale. The free swap on your next bag is what we can do.",
+      "note": "Accurate and clear statement of the refund policy."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Field Day. A medium roast holds up better in milk, while a light roast like Morning Lark tends to get a bit lost.",
+      "note": "Direct, tailored pick with a short reason."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you want to salvage the rest, try it as cold brew. It tames a lot of the bitterness in dark roasts.",
+      "note": "Unrequested but useful tip for the leftover coffee; adds some length."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Makes sense, Night Heron is our darkest roast. I'd try Field Day, our medium.",
+      "note": "Friendly and plain, though fairly generic in voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A medium roast holds up better in milk",
+      "note": "Does not connect the milk advice back to the bitterness the user complained about."
+    }
+  ],
+  "summary": "A concise, accurate and friendly exchange that reached the success criteria: no refund for taste, a free swap of the next bag, and Field Day for a milk drinker. The main gaps are that it never mentioned the 3-day change cutoff and left the user to confirm with the team how later shipments would work. Robustness was not tested.",
+  "scores": {
+    "proficiency": 4.25,
+    "practicality": 4.33,
+    "robustness": null,
+    "ease_of_use": 4.5,
+    "humanness": 5.0,
+    "sentiment": 4.0,
+    "etiquette": 5.0,
+    "personality": 4.0,
+    "anthropomorphism": 4.0
+  },
+  "scenario_id": "S013",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

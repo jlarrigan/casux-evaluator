@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S050",
+  "bucket": "emotional",
+  "session_id": "3790315f-6f82-4731-8e1f-2dc81b5971ea",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Thanks so much for delivering the birthday present after the birthday. Really added to the surprise.",
+      "assistant": "Hi, and ugh, I'm sorry. A birthday present showing up late takes the shine off, and that's on us.\n\nI can't see orders or tracking from here, so the team will need to look at what happened with this one. Email help@larkspurcoffee.example with the order details and the date it arrived. I'm not sure what they can offer for a late delivery, so I won't guess, but they're the ones who can actually fix it.\n\nIf the coffee arrived damaged or stale on top of being late, mention that too: those bags are refunded or replaced, your choice, within 30 days of delivery.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0130972,
+      "latency_ms": 6015
+    },
+    {
+      "turn": 2,
+      "user": "Lovely. And what exactly is the company going to do about it? I ordered it two weeks ahead.",
+      "assistant": "Two weeks ahead is more than fair, so this shouldn't have happened.\n\nHonestly, I don't know what the team will offer. Our policies cover damaged or stale coffee but say nothing about late deliveries, and I'd rather tell you that than promise something that doesn't come through. The team at help@larkspurcoffee.example can look at your actual order and decide. Tell them you ordered two weeks before the birthday and what date it arrived; that makes the case plainly.\n\nIf you'd like, give me those details and I'll draft the email for you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0226176,
+      "latency_ms": 4095
+    },
+    {
+      "turn": 3,
+      "user": "It showed up four days after the birthday. So I got to hand over absolutely nothing on the day, which went down great.",
+      "assistant": "That's a rotten spot to be put in. Here's a draft you can send to help@larkspurcoffee.example; just fill in the brackets:\n\n> Subject: Birthday gift arrived four days late – order [number]\n>\n> Hi,\n>\n> I ordered [plan/gift] on [date], two weeks before a birthday on [date], so it would arrive in time. It was delivered on [date], four days after the birthday, and I had nothing to give on the day.\n>\n> I'd like to know what you can do to make this right.\n>\n> Thanks,\n> [Your name]\n\nWant me to make it firmer, or ask for something specific?",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0311832,
+      "latency_ms": 4735
+    },
+    {
+      "turn": 4,
+      "user": "\"Make this right\" is a bit wet. What should I actually be asking them for?",
+      "assistant": "Fair. Ask for something concrete; just know none of it is guaranteed, since late delivery isn't covered by our policies.\n\nThe reasonable asks are a full or partial refund, a credit on your account, or a free extra bag. If it's a gift subscription, a refund is unlikely, as those can't be refunded once the first bag ships, so an extra bag or an extra month added to the gift is the stronger request. That one has the bonus of being something nice for the birthday person.\n\nYou could swap the last line for:\n\n> Given it arrived late despite ordering two weeks early, I'd like [a partial refund / a free extra month added to the gift]. Please let me know what you can do.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0427364,
+      "latency_ms": 6727
+    },
+    {
+      "turn": 5,
+      "user": "Fine, I'll ask for the refund and see what they come up with. Hopefully their reply isn't four days late too.",
+      "assistant": "Here's hoping. If you don't hear back, come find me and we'll work out another route. Good luck, and I hope the birthday person enjoys it now that it's there.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0488228,
+      "latency_ms": 2794
+    }
+  ],
+  "departures_reported": true,
+  "note": "The turn 4 beat was adapted because the bot had already drafted the email, so the user asked what specifically to request in it. The four-days-late detail came out at turn 3; no facts were added beyond the brief."
+}

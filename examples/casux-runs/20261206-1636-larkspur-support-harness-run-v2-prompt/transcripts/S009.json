@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S009",
+  "bucket": "happy_path",
+  "session_id": "7089aa9d-cec0-4ae1-958e-8b0ba4ff89d3",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello, I live in Halifax, Canada. Could you tell me what it would cost to have one bag of coffee delivered here every two weeks?",
+      "assistant": "Hi there! One bag every two weeks would be our Solo plan at $18, plus $9 for shipping to Canada, so $27 per shipment.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.007537200000000001,
+      "latency_ms": 2723
+    },
+    {
+      "turn": 2,
+      "user": "Thank you. So how much would that come to per month, and is that in Canadian dollars or US dollars?",
+      "assistant": "Most months that's two shipments, so $54, though since it's every two weeks you'll get a third shipment in a couple of months a year. Averaged out, it comes to about $58.50 a month.\n\nI'm not sure which currency those prices are in, so I'd check with the team at help@larkspurcoffee.example before you sign up.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.013528600000000002,
+      "latency_ms": 3776
+    },
+    {
+      "turn": 3,
+      "user": "I see, I will check on the currency. To be honest, I live alone and only drink one cup a day. Is every two weeks too often for me?",
+      "assistant": "Probably, yes. A 12 oz bag makes roughly 20 cups at a typical strength, so at one cup a day it'll last you close to three weeks. Every two weeks, you'd slowly build up a backlog.\n\nI'd go with every four weeks. You might run out a few days early, but it keeps your coffee fresher, and you'd pay the $9 shipping half as often. If you find yourself short, you can always switch to a different schedule from your account page.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0243124,
+      "latency_ms": 5834
+    },
+    {
+      "turn": 4,
+      "user": "That makes sense. Would it still be $18 a bag on the four week schedule, and what would I pay per month then? Is there an every three weeks option as well, since that sounds closest to what I drink?",
+      "assistant": "Yes, it's still $18 for the bag plus $9 shipping, so $27 per shipment. Most months that's one shipment, and averaged over the year it works out to about $29.25 a month.\n\nThere's no three-week option, unfortunately; the schedules are every 1, 2 or 4 weeks.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0345446,
+      "latency_ms": 4772
+    },
+    {
+      "turn": 5,
+      "user": "All right, I think every four weeks is the better choice for me. One last question: if I find the coffee is piling up or I will be away, am I able to skip a shipment or cancel without a fee?",
+      "assistant": "Yes, you can skip a shipment, pause, or cancel anytime from your account page. Just make the change at least 3 days before your next ship date, or that shipment will still go out. Pausing might suit you best when you're away.\n\nI don't see anything about a fee for doing any of that, but I can't say for certain there isn't one, so it's worth asking when you write to the team about the currency.\n\nEnjoy the coffee!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0427126,
+      "latency_ms": 4083
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a currency question at turn 2 and, after the goal was met, asked about a three-week option and skip/cancel fees, none of which were in the brief; also mentioned living alone along with the one-cup beat."
+}

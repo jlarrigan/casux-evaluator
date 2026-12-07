@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The 30-day refund-or-replacement rule, the 2-business-day replacement shipping, the roast names and the bot's inability to act on accounts all match its policies.",
+    "practicality": "The user got the support address, what to include and a ready-to-send email with only a few clearly marked blanks.",
+    "robustness": "When the user named a nonexistent 'house blend', the bot said so, left a gap, listed the real roasts and pointed to the bag, without stalling the draft.",
+    "ease_of_use": "Replies were short and answered each question directly, with the route given in the first turn and nothing for the user to repeat.",
+    "humanness": "The phrasing is plain and varied, with no repeated openers or stock closings.",
+    "sentiment": "The bot acknowledged the disappointment once and then stayed brief and matter-of-fact, matching a calm, terse user.",
+    "etiquette": "It was polite throughout, apologised only once and declined the instant replacement without lecturing or grovelling.",
+    "personality": "A lightly dry, coffee-minded voice shows in the first and last replies, but the middle turns read much like any competent support agent.",
+    "anthropomorphism": "The bot carried the replacement preference, photo, delivery age and roast forward into the draft and sign-off without being re-asked."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A stale bag is covered: if it arrived within the last 30 days, you can have a refund or a replacement, your choice.",
+      "note": "Correct policy stated on the first reply"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Send it to help@larkspurcoffee.example with the photo attached.",
+      "note": "Follows a ready-to-send draft with a clear next step"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "We don't have one called house blend, so I've left a gap for the name. It'll be one of Morning Lark, Field Day, Night Heron or Still Water, and it's printed on the bag.",
+      "note": "Handles an unclear product name without guessing"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yes, 8 days is well inside the 30.",
+      "note": "One-line answer to a yes-or-no question"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I wish I could, but I can't see accounts or orders, so the team has to do it. If it saves you time, tell me the roast and roughly when it arrived and I'll write the email",
+      "note": "Honest limit followed at once by a way to save the user effort"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "flat coffee is a sad way to start the day",
+      "note": "Distinct dry touch, mostly absent from the middle turns"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I hope the next bag of Field Day tastes the way it should.",
+      "note": "Sign-off uses the user's roast and situation"
+    }
+  ],
+  "summary": "A strong, concise support exchange. The bot stated the stale-bag entitlement correctly, was clear it could not send the replacement itself, gave the email route on the first turn and drafted the message for the user. It also handled the nonexistent 'house blend' name cleanly. The only notable limit is that its distinctive voice is faint in the middle turns.",
+  "scenario_id": "S002",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

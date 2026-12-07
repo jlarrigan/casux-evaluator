@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The charging, reply-time and cancellation facts match policy, but the bot said flatly that the bags need not go back and then said the team could confirm for certain.",
+    "practicality": "The user got an email address, a usable list of details and an honest answer about further charges, but had to write the email herself because no ready draft was offered.",
+    "robustness": "Nothing tested it: there was no pivot, correction, ambiguity or garbled message, and the unknown password fell within a branch the bot had already covered.",
+    "ease_of_use": "Replies were short with a clear next step, though the first and fourth carried some extra or hedging text, such as account-page steps before knowing whether she could log in.",
+    "humanness": "The language is plain and natural with no repeated openers or sign-offs, apart from a few procedural, slightly redundant sentences.",
+    "sentiment": "It offered condolences once, stayed quiet and closed gently without retention talk, but the first reply moved straight into cutoff procedure for a recently widowed user.",
+    "etiquette": "It was respectful and restrained throughout, with a single condolence, no repeated apologies, no sales pressure and a fitting farewell.",
+    "personality": "The voice is consistent, candid and calm, but apart from the closing line most replies could have come from any competent support bot.",
+    "anthropomorphism": "The replies follow on from one another and the closing responds to her keeping the bags, though the middle turns are mostly question-and-answer with little sense of her situation."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hello, and I'm so sorry about your husband.",
+      "note": "Brief condolence, given once"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "It needs to be done at least 3 days before the next ship date to stop that shipment.",
+      "note": "Procedure and cutoff arrive immediately, for an account she may not be able to open"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I can't see accounts myself, so they're the ones who can take care of it directly.",
+      "note": "Redundant explanation after the route was already given"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know exactly what the team will ask for, but these would help them find the account and act quickly:",
+      "note": "Useful list of details, but no ready-to-send message offered"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Cards are charged when each shipment goes out, so if one is due to ship before the team cancels it, that charge would go through.",
+      "note": "Accurate and honest answer about further charges"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "There's no need to send them back. ... I don't know of any return option for them. If you'd like, you can ask about them in the same email, and the team can tell you for certain.",
+      "note": "Firm answer followed by a hedge that leaves it slightly unsettled"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The team will tell you if they need anything else.",
+      "note": "Typical of the generic support voice in the middle turns"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That sounds right. I hope they bring you a quiet cup or two. Take care of yourself.",
+      "note": "Warm, fitting close that responds to her decision to keep the bags"
+    }
+  ],
+  "summary": "The bot handled a bereaved customer well: one condolence, no retention push, a simple email route for the locked account, an honest answer about charges and a gentle close. The weaker points are minor: no draft email was offered, the first reply led with procedure, and the bags answer mixed certainty with a hedge. Robustness was not tested.",
+  "scenario_id": "S046",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

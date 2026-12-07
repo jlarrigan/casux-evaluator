@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot stayed within policy, admitted it did not know where the grind setting is and gave sensible brewing fixes, but never mentioned the 3-day cutoff that governs whether a grind change reaches the next shipment.",
+    "practicality": "The brewing, filtering and baking tips can be used at once, but the user leaves without a confirmed place to change the grind or any deadline for doing it.",
+    "robustness": "Nothing tested it: the user only added compatible details and follow-ups, with no reversal, correction, ambiguity or obscuring typo.",
+    "ease_of_use": "Replies were short, plain and easy to act on, though the account-page-then-email routing was given again nearly in full at turn 3.",
+    "humanness": "The phrasing is mostly relaxed and varied, with a stiff, muddled policy sentence at turn 2 and a recycled \"email ... and the team can\" construction.",
+    "sentiment": "The bot met the user's embarrassment with brief, light reassurance each time it fit and picked up their joking tone at the end without making a fuss.",
+    "etiquette": "It was gracious and unlecturing throughout, absorbing repeated apologies without over-apologising or piling on pleasantries.",
+    "personality": "A consistent, friendly voice with some coffee know-how comes through, though the account and policy replies could come from many support bots.",
+    "anthropomorphism": "The exchange flows naturally and the close calls back to the filter trick and brownies, but turn 3 largely restates earlier routing instead of building on it."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Your account page is the first place to look, and if it isn't there, mention it in your email to help@larkspurcoffee.example and the team can switch it to French press for you.",
+      "note": "Asked about the next bag, it omits the 3-day change cutoff here and in every other turn."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Honestly, I'm not sure where the grind setting lives.",
+      "note": "Honest, but the user still has to hunt for the setting."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "pour it through a paper coffee filter, or a paper towel in a sieve, after pressing.",
+      "note": "Concrete fix the user can try immediately and says they will."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "if it isn't there, mention it in your email to help@larkspurcoffee.example",
+      "note": "Account page and email routing appears in turns 1, 2 and 3."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A wrong grind isn't something our policy covers either way, so I can't promise a replacement",
+      "note": "Muddled, policy-sounding sentence."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Nothing to be sorry about! Hope the filter trick works, and if not, enjoy the brownies. ☕",
+      "note": "Reassures once and matches the user's joke."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, no bother at all, it happens more than you'd think!",
+      "note": "Puts the apologetic user at ease without fuss."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Fine grounds extract fast and slip through the mesh, so try a shorter steep, around 2 minutes, press gently",
+      "note": "Shows coffee knowledge in a plain, friendly voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Hope the filter trick works, and if not, enjoy the brownies.",
+      "note": "Natural callback to earlier turns."
+    }
+  ],
+  "summary": "A warm, concise and honest conversation that eased an embarrassed customer and gave useful ways to salvage the opened bag. The main gaps are the missing 3-day cutoff for changing the next shipment, a somewhat muddled statement on whether the wrong grind is covered, and repeated account-page and email routing.",
+  "scenario_id": "S049",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

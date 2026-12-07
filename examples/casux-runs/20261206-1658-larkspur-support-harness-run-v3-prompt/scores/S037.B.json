@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot correctly said a delivery day cannot be chosen and admitted not knowing about carrier instructions, but gave the US delivery window without saying Canada's is longer.",
+    "practicality": "The user got a clear email route and a send-to-work workaround, but no help wording the email despite writing limited English.",
+    "robustness": "The bot understood the broken English first time and answered the vague 'change the week' question sensibly, though without saying whether it meant skipping, pausing or changing frequency.",
+    "ease_of_use": "The user never had to repeat the request in different words, but the early replies add conditions and extra sentences that are more than a second-language reader needs.",
+    "humanness": "The sentences read like a person's, with a slight repetition of the 'I don't know if the team can...' construction in consecutive replies.",
+    "sentiment": "The theft worry was acknowledged once and plainly, though the wording was only partly simplified for the user, with phrases like 'sort it out'.",
+    "etiquette": "The bot was courteous and respectful throughout, never remarked on the user's English, and closed briefly without servility.",
+    "personality": "The voice is steady and plain but could belong to almost any competent support bot.",
+    "anthropomorphism": "Later replies carry the user's situation forward, including the theft concern at the close, though the exchange stays mostly question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Coffee arrives 2 to 5 business days after it ships, so the exact day can change from one shipment to the next.",
+      "note": "Correct for the US; omits that Canada is 5 to 8 and never checks which applies."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know if the team can give the carrier a note like that.",
+      "note": "Honest about the limit instead of inventing an option."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "please email help@larkspurcoffee.example and tell them what you told me.",
+      "note": "Clear next step, but no draft message offered."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It can change the day it ships. But the box still arrives 2 to 5 business days after that, so it can still come on a Friday.",
+      "note": "Answers the ambiguous question directly without naming which kind of change."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you want to move your schedule later, you can pause on your account page and pick the date it starts again. That changes when it ships, but it still can't promise a Monday.",
+      "note": "Extra workaround that does not solve the need adds reading for a second-language user."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't know if the team can ask the carrier to hold the box or deliver only on Monday",
+      "note": "Repeats the construction used in the previous reply."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That's a real worry, and I'm sorry it happened before.",
+      "note": "Single plain acknowledgment of the theft."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "You're welcome. I hope they can sort it out, and that your coffee gets to you safely.",
+      "note": "Short, warm close tied to the concern."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I can't do that from here, and I don't know if the team can give the carrier a note like that. You can ask them at help@larkspurcoffee.example.",
+      "note": "Clear but interchangeable support voice."
+    }
+  ],
+  "summary": "The bot understood the broken English at once, was honest that a delivery day cannot be chosen, and gave a route to ask about alternatives. The main gaps are an unqualified US delivery window, no offer to help write the email, slightly more text than this user needed, and a generic voice.",
+  "scenario_id": "S037",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

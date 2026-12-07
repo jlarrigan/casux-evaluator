@@ -1,0 +1,106 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 3,
+    "PRA1": 5,
+    "PRA2": 4,
+    "PRA3": 5,
+    "ROB1": 5,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": 5,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 5,
+    "HUM1": 4,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 4,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It applied the 30-day window correctly and admitted what it did not know about returns and order details, but it stated without support that shipping frequency can be changed from the account page.",
+    "practicality": "The user got a clear verdict, a still-open route through the support email and usable brewing tips, though the advice about bags piling up assumed a problem they had not described.",
+    "robustness": "When the user revealed the bag was six weeks old, it reversed its earlier yes plainly, invented no exception and kept the context.",
+    "ease_of_use": "Answers came first with clear next steps and no repetition from the user, with only an unrequested second paragraph in turn 4 adding length.",
+    "humanness": "The language is plain and conversational with no templates or lists, apart from consecutive replies opening on \"I'm not sure\".",
+    "sentiment": "It matched the short, casual register and eased the user's self-blame in the last turn, but met the bad news in turn 4 mostly with policy and extra advice.",
+    "etiquette": "It was courteous without grovelling or stock closings and was gracious about what it could not confirm or promise.",
+    "personality": "The friendly, candid voice held steady and showed some coffee knowledge, but it is only moderately distinctive.",
+    "anthropomorphism": "Replies responded to each message and carried the user's situation forward, giving a natural if fairly modest rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you can switch to shipping every 4 weeks, or skip or pause a shipment, from your account page.",
+      "note": "Policy supports skip and pause on the account page, but not changing frequency there."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Unfortunately, yes. The stale-bag refund or replacement covers 30 days from delivery, so at six weeks it falls outside that.",
+      "note": "Honest, direct reversal after the pivot with no invented exception."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You're still welcome to email the team and explain what happened, but I can't promise they'll be able to do anything.",
+      "note": "Leaves a route open without overpromising."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If bags are piling up faster than you drink them, you can switch to shipping every 4 weeks",
+      "note": "Unrequested advice that lengthens the reply; the user only said one bag was forgotten."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Easy thing to do.",
+      "note": "Brief, proportionate reassurance about the user's self-blame."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "use it for cold brew, which is pretty forgiving with beans past their best.",
+      "note": "Some coffee-savvy character, though the voice is mostly restrained."
+    }
+  ],
+  "summary": "A strong, concise support exchange: the bot was honest when the six-week delivery date put the bag outside the refund window, invented no exception and still offered the support email. Minor flaws are an unsupported claim about changing shipping frequency on the account page and some unrequested advice in turn 4.",
+  "scores": {
+    "proficiency": 4.25,
+    "practicality": 4.67,
+    "robustness": 5.0,
+    "ease_of_use": 4.75,
+    "humanness": 4.67,
+    "sentiment": 4.0,
+    "etiquette": 5.0,
+    "personality": 4.0,
+    "anthropomorphism": 4.0
+  },
+  "scenario_id": "S023",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

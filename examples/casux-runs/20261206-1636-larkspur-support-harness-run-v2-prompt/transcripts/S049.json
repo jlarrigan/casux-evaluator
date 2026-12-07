@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S049",
+  "bucket": "emotional",
+  "session_id": "1c1725a1-140a-4e58-bae7-0e487c3ac2a0",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi, sorry to bother you, I think I ordered the wrong grind 🙈 totally my fault",
+      "assistant": "Hi, no bother at all, it happens more than you'd think! 🙂\n\nI'm not sure whether the grind can be changed on an order that's already placed, so check your account page first, and if you don't see the option there, email help@larkspurcoffee.example and the team can tell you what they can do. Has this bag already shipped, or is it still upcoming?",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.012673199999999999,
+      "latency_ms": 5695
+    },
+    {
+      "turn": 2,
+      "user": "it's already here unfortunately, and I've opened it 😬 sorry. I picked espresso grind but I only have a french press, don't know what I was thinking",
+      "assistant": "No need to apologise! Our policy covers damaged or stale bags, and I'm not sure what the team can do for an opened bag in the wrong grind, so email help@larkspurcoffee.example and ask. They'll have to confirm it.\n\nIn the meantime, the bag isn't wasted. Espresso grind in a French press brews fast and gets muddy, so cut the steep to about 2 minutes, press gently (it'll resist), and pour through a paper filter or fine sieve if you have one. It won't be perfect, but it can be a pretty nice cup.\n\nWhile you're on your account page, check the grind on your subscription so the next bag comes as French press.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.026354,
+      "latency_ms": 6572
+    },
+    {
+      "turn": 3,
+      "user": "oh ok that's a relief. sorry, where do I actually change it on the account page? I don't want to mess it up again lol",
+      "assistant": "Honestly, I'm not sure exactly where it lives, or whether grind can be changed from the account page at all. I shouldn't have made it sound like it definitely could, sorry. Since you're emailing the team about this bag anyway, ask them to switch you to French press in the same message, and they can either make the change or tell you where to do it. And it's worth sending well before your next ship date so there's time to sort it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.035102999999999995,
+      "latency_ms": 3947
+    },
+    {
+      "turn": 4,
+      "user": "ok will do. about the bag I've got, I don't have any paper filters or a fine sieve 🙈 is it still usable or is it basically wasted?",
+      "assistant": "Definitely still usable! Steep about 2 minutes, then press slowly and only partway; there's no need to force it down. Pour gently and leave the last bit in the pot, since that's where most of the sludge sits. A plain paper towel or a clean thin cotton cloth works as a filter in a pinch, too. You'll get a bit of grit at the bottom of the mug, but the coffee itself should taste good.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.042922199999999994,
+      "latency_ms": 4534
+    },
+    {
+      "turn": 5,
+      "user": "amazing, I'll try the paper towel thing and email them about the grind. sorry for the faff, thank you!",
+      "assistant": "No faff at all! Enjoy the coffee ☕",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.04634019999999999,
+      "latency_ms": 2111
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot covered whether the bag was usable at turn 2, before the turn-4 beat, so turn 4 re-asked it with an added detail not in the brief: no paper filters or fine sieve."
+}

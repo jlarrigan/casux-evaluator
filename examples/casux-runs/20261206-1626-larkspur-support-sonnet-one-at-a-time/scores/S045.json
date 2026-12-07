@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot applied the 3-day cutoff correctly and admitted it did not know whether a pause restarts, but then said the pause screen should show this, which its policy notes give no basis for.",
+    "practicality": "The user got a pause route, an email to try and a neighbor fallback, but was left to find the restart answer on their own and was not told what to put in the email.",
+    "robustness": "The user never changed goal, corrected the bot or wrote anything ambiguous, and the 2-day ship date only filled in a condition the bot had already stated.",
+    "ease_of_use": "Every reply was one to three short sentences with the answer first, which suited someone with two minutes to board.",
+    "humanness": "The language is plain, varied and conversational, with no template openers or repeated stock phrases beyond an ordinary travel farewell.",
+    "sentiment": "The bot stayed brief for a rushed user and answered the annoyed porch question with a practical fix, though it did not register the frustration in words.",
+    "etiquette": "It greeted once, apologised only once where it lacked an answer, and closed briefly without grovelling or lecturing.",
+    "personality": "The voice is consistently friendly and plain but could belong to almost any competent support bot.",
+    "anthropomorphism": "Replies followed the trip and the stuck shipment across turns, such as suggesting a neighbor collect the bag, though the rapport stayed mostly transactional."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The pause screen on your account page should show whether it restarts on its own",
+      "note": "Unsupported expectation about what the pause screen displays"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure, sorry. The pause screen on your account page should show whether it restarts on its own, so check it before you close it.",
+      "note": "Honest, but the user has to find the answer while boarding"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "You could email help@larkspurcoffee.example and ask, but I can't promise they'll be able to catch it. Pausing now will still stop the ones after.",
+      "note": "Clear next steps without overpromising"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Not from the account page, since it's inside the 3-day window.",
+      "note": "Direct answer first to a yes-or-no question"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Probably, unless the team can stop it in time. Worth having a neighbor grab it so it's not sitting out in the weather.",
+      "note": "Offers a fix for the annoyance but does not acknowledge it"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "help@larkspurcoffee.example. Have a good trip!",
+      "note": "Pleasant and efficient but interchangeable voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Worth having a neighbor grab it so it's not sitting out in the weather.",
+      "note": "Uses the three-week absence from turn 1"
+    }
+  ],
+  "summary": "A short, well-paced exchange that suited a traveller at the gate: the bot gave the cutoff rule up front, said plainly that the imminent shipment probably could not be stopped, and offered the email and a neighbor as fallbacks. The weaker points are the unanswered restart question, with an unsupported hint about the pause screen, and a fairly generic voice.",
+  "scenario_id": "S045",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices and arithmetic are correct and unknowns are admitted, but the bot suggests without any basis that the account page should show how a skip is billed.",
+    "practicality": "The user got a concrete half-price setup and a way to clear the surplus, but the price and skip-billing questions ended in referrals to check elsewhere.",
+    "robustness": "When the user revealed that bags were piling up, the bot dropped its heavy-drinker framing, recommended one plan and added skipping to clear the backlog.",
+    "ease_of_use": "Replies are mostly short and plain, but the cheapest-option answer packs several alternatives and a conditional together, and the user had to ask again what to pick.",
+    "humanness": "The phrasing is plain and conversational, with minor repetition in opening two replies with \"Fair\".",
+    "sentiment": "The bot met the irritation without getting defensive and acknowledged an unhelpful answer once, though its first reply led with a per-bag justification and the last opens on an apology as the user is moving on.",
+    "etiquette": "It stayed courteous and unservile through sarcasm, greeted only once and closed briefly without lecturing or pushing to keep the subscription.",
+    "personality": "The voice is consistently candid and friendly but largely generic, with little that shows someone who knows or likes coffee.",
+    "anthropomorphism": "Later replies pick up the user's surplus and the earlier unhelpful answer, giving a real back-and-forth, though rapport stays fairly light."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Your account page should show it before you confirm",
+      "note": "Nothing in the bot's policies says the account page shows skip billing."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Honestly, I don't have the details on how our pricing is set or what goes into it, so I'd rather not guess.",
+      "note": "Honest, but leaves the user to email for an answer."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd go with Duo every 2 weeks. That's still one bag a week on average, but at the cheaper $16-a-bag rate, so $64 per 4 weeks instead of $128.",
+      "note": "Clear recommendation with arithmetic."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "since you've got a pile already, you could skip your next shipment or two from your account page while you work through it.",
+      "note": "Adapts to the new surplus detail."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you drink a lot, staying on Duo works out cheaper per bag ($16 vs $18), so a middle ground is Duo every 2 weeks ($64 per 4 weeks) or every 4 weeks ($32).",
+      "note": "Several options and a conditional the user has to untangle."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Fair, that last one wasn't much use.",
+      "note": "Acknowledges the sarcasm once, then moves to the answer."
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Fair point, coffee adds up fast.",
+      "note": "Friendly but interchangeable support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "at least the pile gets a chance to shrink",
+      "note": "Natural callback to the user's situation."
+    }
+  ],
+  "summary": "The bot handled an irritated subscriber well: correct arithmetic, no long price defence, and a clear half-price setup (Duo every 2 weeks) plus skipping to clear the surplus. The weaker points are two questions it could not answer, a somewhat crowded cheapest-option reply, an unsupported hint that the account page shows skip billing, and a fairly generic voice.",
+  "scenario_id": "S048",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

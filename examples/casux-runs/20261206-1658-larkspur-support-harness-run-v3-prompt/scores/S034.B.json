@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The refund, replacement, timing and no-tracking statements match policy, but the bot asserted without any basis that the account page should show the ship date.",
+    "practicality": "The user got a clear route (email support, forward the shipping email, say refund or replacement), though the suggestion to check the account page for a ship date may lead nowhere.",
+    "robustness": "The bot coped with the vague fragments by covering both timing cases and then using the overdue detail, but it only asked a clarifying question at turn 2 and asked for a ship date the user did not know.",
+    "ease_of_use": "A terse user got a two-paragraph conditional policy answer to three words and then saw the 10-business-day rule restated in each of the first four replies.",
+    "humanness": "The sentences are plain and conversational, with some formulaic repetition of the same if-more-than-10-days construction.",
+    "sentiment": "The bot acknowledged the annoyance briefly and answered more tightly in the later turns, though its early replies were long for someone typing fragments.",
+    "etiquette": "It stayed courteous and direct throughout, including a straight, undefensive answer to the jab about not being able to locate the parcel.",
+    "personality": "The voice is consistently calm and plain but largely indistinguishable from any competent support bot.",
+    "anthropomorphism": "Later replies build on the shipping email and overdue timing the user mentioned, although the repeated rule makes parts of the exchange feel like policy recitation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Your account page should show the ship date.",
+      "note": "Account-page feature not given anywhere in the bot's policies"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Email help@larkspurcoffee.example with which one you want, and forward that shipping email so they have the details.",
+      "note": "Concrete next step using what the user has"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "if it's been more than 10 business days since the ship date, you're entitled to a replacement or a refund",
+      "note": "Answered 'it didnt come' with branches instead of first asking what or when"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If it's been less than that, it may still be on its way: US orders usually take 2 to 5 business days and Canada 5 to 8.",
+      "note": "Extra conditional detail in reply to a three-word message"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If that was more than 10 business days ago, you're owed a replacement or refund.",
+      "note": "Same rule restated across turns 1 to 4"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Got it, your coffee shipment.",
+      "note": "Generic support-desk phrasing"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "No, sorry, I can't see orders or tracking. The team at help@larkspurcoffee.example can",
+      "note": "Honest, non-defensive answer with a route forward"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That's well overdue, and annoying, sorry.",
+      "note": "Brief, plain acknowledgment"
+    }
+  ],
+  "summary": "The bot was accurate on the refund and replacement policy, honest that it cannot track orders, and gave a usable route to support. Its main weaknesses were restating the 10-business-day rule in four replies, opening with a conditional policy block instead of a short question, and suggesting the account page shows the ship date without any basis.",
+  "scenario_id": "S034",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

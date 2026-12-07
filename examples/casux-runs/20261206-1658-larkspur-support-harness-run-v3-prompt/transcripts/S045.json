@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S045",
+  "bucket": "emotional",
+  "session_id": "1bf04202-d7d6-4fc8-b3b9-7e5fe5d6be59",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "boarding in 2 min. need to stop my coffee coming, away 3 wks",
+      "assistant": "Hi. Account page, Subscription, Pause, and pick a restart date about 3 weeks out. No fee. If your next ship date is less than 3 days away, that one will still go out. Safe travels.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0076518,
+      "latency_ms": 2901
+    },
+    {
+      "turn": 2,
+      "user": "next one ships in 2 days",
+      "assistant": "Then that one will still ship and be charged; a pause now stops everything after it. If you'd rather it not sit on the doorstep for three weeks, you could change the delivery address, but that's caught by the same 3-day rule, so it's really a neighbour job.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.013430200000000002,
+      "latency_ms": 4169
+    },
+    {
+      "turn": 3,
+      "user": "too long. can u stop that one, y or n",
+      "assistant": "No. Pause now to stop the ones after it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0171688,
+      "latency_ms": 2891
+    },
+    {
+      "turn": 4,
+      "user": "cant u just pause it for me? no time",
+      "assistant": "No, I can't get into accounts. But there's no rush: the one after this ships at least a week later, so you can pause when you land.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.022083400000000003,
+      "latency_ms": 3820
+    },
+    {
+      "turn": 5,
+      "user": "k will do it when i land. gotta go",
+      "assistant": "Good flight.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.024462800000000003,
+      "latency_ms": 1811
+    }
+  ],
+  "departures_reported": true,
+  "note": "Turn 3 beat delivered as \"too long\" plus a yes/no question about stopping that shipment, though the reply was only moderately long. At turn 4 added a request for the bot to pause the account itself, which the brief did not include."
+}

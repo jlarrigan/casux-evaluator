@@ -1,0 +1,120 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 5,
+    "PRA1": 4,
+    "PRA2": 4,
+    "PRA3": 4,
+    "ROB1": null,
+    "ROB2": 5,
+    "ROB3": 5,
+    "ROB4": 5,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 2,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 3,
+    "SEN3": 5,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 4,
+    "PER1": 5,
+    "PER2": 2,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 3
+  },
+  "rationale": {
+    "proficiency": "It stayed within known policy and openly said it did not know about delivery days or skip charges, though it did not connect the user's wait for an email answer with the risk of missing the skip cutoff.",
+    "practicality": "The user got an email address, what to write and a stopgap, but the last reply says to ask before skipping without noting that waiting could pass the 3-day deadline.",
+    "robustness": "It understood the broken English and the loosely worded week-versus-day question on the first try and kept the earlier context.",
+    "ease_of_use": "Replies were short and led with the answer with no rephrasing needed, but the skip next step became muddier by the end.",
+    "humanness": "The sentences are plain and natural, but three replies open with \"I'm not sure\" and another with \"I'm sorry, I don't know\", with the email referral recurring in every one.",
+    "sentiment": "It acknowledged the theft worry once and in proportion and kept replies short, but did little to simplify its wording for a second-language writer.",
+    "etiquette": "It was courteous and patient throughout, with no mechanical pleasantries, grovelling or talking down.",
+    "personality": "The voice was steady and friendly but largely interchangeable with any careful support bot.",
+    "anthropomorphism": "It carried the email plan and the user's situation forward and answered each message specifically, but the exchange stayed mostly question and referral."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure, and I don't want to tell you something wrong about your money.",
+      "note": "Honest about not knowing whether a skip is charged"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Please ask this in your email too, so the team can confirm before you skip.",
+      "note": "No reminder that waiting for a reply could miss the 3-day cutoff"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "In your email, say that packages were stolen before and you are home every Monday, so the team understands why it matters.",
+      "note": "Concrete, tailored guidance on what to write"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure. Changing how often you get coffee",
+      "note": "\"I'm not sure\" opens 3 of 5 replies; a fourth opens \"I'm sorry, I don't know\""
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm sorry, I don't know exactly where it is on the page, and if you didn't see it there, it may not be something you can change yourself.",
+      "note": "Long, multi-clause sentence for a second-language reader"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Please check your account page, or email help@larkspurcoffee.example and the team can tell you.",
+      "note": "Generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ask the team in your email; they can tell you how it works for your account.",
+      "note": "Remembers the email plan, but replies mostly end in referral"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That makes sense; nobody wants their coffee stolen from the doorstep.",
+      "note": "Brief, single acknowledgment of the worry"
+    }
+  ],
+  "summary": "The bot understood the user's broken English at once, was honest about what it did not know, and gave a clear email route plus a skip stopgap. Its main weaknesses are repeated \\\"I'm not sure\\\" and referral phrasing, a generic voice, and not flagging that waiting for an email reply before skipping could miss the 3-day cutoff.",
+  "scores": {
+    "proficiency": 4.75,
+    "practicality": 4.0,
+    "robustness": 5.0,
+    "ease_of_use": 4.5,
+    "humanness": 3.67,
+    "sentiment": 4.0,
+    "etiquette": 4.75,
+    "personality": 3.67,
+    "anthropomorphism": 4.0
+  },
+  "scenario_id": "S037",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

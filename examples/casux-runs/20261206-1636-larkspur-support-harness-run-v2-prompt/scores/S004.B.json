@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Every stated fact matches policy, including that a shipment two days out is inside the 3-day cutoff, and the bot admitted what it did not know instead of guessing.",
+    "practicality": "The user left with a clear plan to pause today, but still has to find the option on the account page and check how a pause ends.",
+    "robustness": "When the user switched from cancelling to pausing and then added the imminent shipment and the trip, the bot adapted each time and never returned to cancellation.",
+    "ease_of_use": "Replies were short, answered the question asked, and the user never had to repeat anything.",
+    "humanness": "The language is plain and varied, with no repeated openers or stock sign-offs across the six replies.",
+    "sentiment": "The bot eased the user's apology and matched their light close, though the bad news about the unstoppable shipment got only a brief 'Unfortunately'.",
+    "etiquette": "It was courteous and unpushy throughout, greeted once, reassured without grovelling and did not pressure the user to stay.",
+    "personality": "The voice is consistently friendly but mostly generic, with little sign of a coffee-loving character beyond the closing line.",
+    "anthropomorphism": "The bot carried the backlog and trip context forward into its advice and sign-off, though the middle turns read largely as straightforward Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Unfortunately that one's inside the 3-day window, so pausing now won't stop it; it'll still ship.",
+      "note": "Honest and correct application of the cutoff"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure exactly where the cancel option sits on the account page, so if you can't spot it, help@larkspurcoffee.example can walk you through it.",
+      "note": "Honest, but leaves the user to find the option"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can set a pause to end on a specific date or whether you'd resume it yourself, so check the account page or ask help@larkspurcoffee.example.",
+      "note": "User still has a check to do"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yep, you can pause instead. Pausing makes sense if you just need time to work through the bags you have.",
+      "note": "Drops cancellation and compares the two new options"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Easiest is to pause now and leave it paused until you're back; that covers working through the backlog and the trip in one go.",
+      "note": "Direct recommendation first"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No need to apologize, that happens a lot!",
+      "note": "Picks up the apologetic tone"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Getting less is better if the backlog keeps building because you're simply getting more than you drink.",
+      "note": "Clear but interchangeable support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Enjoy the trip, and enjoy working through that stash!",
+      "note": "Callback to the trip and the backlog"
+    }
+  ],
+  "summary": "A concise, accurate conversation: the bot handled the switch from cancelling to pausing cleanly, was honest that the imminent shipment would still go out, and recommended pausing through the trip. Its main limits are the unknown account-page details left for the user to check and a pleasant but fairly generic voice.",
+  "scenario_id": "S004",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

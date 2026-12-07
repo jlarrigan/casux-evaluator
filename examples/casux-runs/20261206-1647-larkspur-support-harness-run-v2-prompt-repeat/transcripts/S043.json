@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S043",
+  "bucket": "emotional",
+  "session_id": "f1c7a4c3-4b6c-4d10-82f5-2416a33def8a",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi i think ive been charged twice?? whats going on",
+      "assistant": "Hi, sorry about the scare! I can't see accounts or charges from here, so I can't tell you what happened. Your account page should show your recent shipments and charges. If it looks like a double charge, email help@larkspurcoffee.example and the team can look into it and sort it out.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0082132,
+      "latency_ms": 4818
+    },
+    {
+      "turn": 2,
+      "user": "you cant see it?? theres two $32 charges on my card same day. i really need that money back this week, things are tight right now",
+      "assistant": "No, I really can't, and I know that's frustrating when money's tight. Two $32 charges on the same day is worth getting checked right away.\n\nThe quickest route is to email help@larkspurcoffee.example now and say up front that you need it resolved this week. Include the date and amount of both charges and the email on your account so the team can find it without back-and-forth. I can't tell you how long a refund takes, so ask them directly about timing.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.019271,
+      "latency_ms": 6539
+    },
+    {
+      "turn": 3,
+      "user": "ok but why would it charge me twice? i only get one bag i think",
+      "assistant": "I honestly don't know. I can't see your account, so the team will have to check.\n\nOne thing to look at, though: $32 is our price for the Duo plan, which is two bags per shipment. Solo, the one-bag plan, is $18. Your account page will show which plan you're on, and it's worth mentioning in your email either way.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.028315,
+      "latency_ms": 4046
+    },
+    {
+      "turn": 4,
+      "user": "wait $32 is 2 bags?? im pretty sure im meant to be on the 1 bag one. can u just tell me what to write in the email so they actualy deal with it fast",
+      "assistant": "Sure, here's one you can copy and fill in:\n\n---\n\nSubject: Charged twice, need refund this week\n\nHi,\n\nI was charged $32 twice on [date] (two charges, same day). I believe I'm on the Solo plan (one bag, $18), so I'm not sure why I'm being charged $32 at all.\n\nCould you please:\n1. Check why there are two charges and refund the duplicate\n2. Confirm which plan I'm on and switch me to Solo if it's wrong\n3. Let me know when the refund will reach my card. I need it back this week if at all possible.\n\nAccount email: [your email]\n\nThanks,\n[your name]\n\n---\n\nIf your bank app shows the last four digits of the card or any reference on the charges, add those too.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0366578,
+      "latency_ms": 5142
+    },
+    {
+      "turn": 5,
+      "user": "ok sending it now. should i call my bank too or just wait for them?",
+      "assistant": "I'm honestly not sure which is better. That's between you and your bank, and I don't know how a bank dispute would affect the team's side of things. If you're worried about timing, you could call your bank and ask what they'd suggest while you wait for a reply. Good luck, I hope it gets sorted quickly.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.043453,
+      "latency_ms": 3769
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added that the user believes they should be on the one-bag plan, prompted by the bot's mention of plan prices; this was not in the brief."
+}

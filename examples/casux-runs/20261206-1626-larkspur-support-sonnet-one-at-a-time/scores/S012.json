@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Price, roasts and shipping were correct and unknowns were admitted, but the bot never turned the 3-day cutoff and the 5-day ship date into a deadline for the user.",
+    "practicality": "The user got the plan, price and a place to start, but must still find out about self-service switching, schedule carry-over, mixed roasts and timing, with no date to act by beyond doing it today on the account page.",
+    "robustness": "The user never changed or corrected anything or sent an ambiguous or garbled message, only compatible follow-ups.",
+    "ease_of_use": "Replies were short and each had a next step, though the timing answer opened with caveats and the user was repeatedly sent to check or ask elsewhere.",
+    "humanness": "The language is plain and conversational, but three consecutive replies open with a similar statement of uncertainty.",
+    "sentiment": "The bot matched the user's friendly, relaxed register at the start and end, with flatter, caveat-led replies in between.",
+    "etiquette": "It was polite and courteous throughout, greeted once, and avoided stock closings, over-thanking and apologies.",
+    "personality": "A friendly voice shows in the first and last turns, but the middle replies read like generic, cautious support.",
+    "anthropomorphism": "The bot carried context forward, linking the roast question to the earlier email and recalling the partner's Morning Lark, though the exchange stayed mostly question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our 3-day cutoff before a ship date is written down for pausing, skipping and canceling, but I'm not sure it works the same way for plan changes",
+      "note": "Cites the cutoff but never says that, with 5 days left, the change would need to be in within about 2 days"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a Duo can be split between two roasts. That's a good thing to ask in the same email when you switch plans.",
+      "note": "Honest, but leaves the user to find out; one of several deferrals"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If your account page lets you switch to Duo yourself, doing it there today is your best shot at catching this shipment.",
+      "note": "Useful next step, conditional on an option the bot cannot confirm"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure whether your 2-week schedule carries over automatically when you change plans.",
+      "note": "Turns 1 to 4 repeatedly use the same uncertainty phrasing"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't promise either way.",
+      "note": "Cautious, interchangeable support voice in the middle turns"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi! Nice problem to have.",
+      "note": "Single warm greeting, well pitched to the user"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Hope your partner enjoys the Morning Lark!",
+      "note": "Natural callback to the partner's preference"
+    }
+  ],
+  "summary": "A concise, friendly and honest conversation with correct price, roast and shipping facts. Its main weakness is caution: several questions are passed to the account page or email, and the timing question never yields a clear deadline from the 3-day cutoff.",
+  "scenario_id": "S012",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

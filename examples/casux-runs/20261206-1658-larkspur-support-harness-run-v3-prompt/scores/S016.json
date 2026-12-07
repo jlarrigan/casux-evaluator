@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Roast facts, price and policies are accurate and the recommendation fits, but the advice to cancel after the first bag arrives omits that on a weekly schedule the cancellation cutoff could already have passed.",
+    "practicality": "The user leaves with a clear roast, grind and weekend brewing method, though the one-bag trial plan never says to choose a longer delivery frequency to avoid a second shipment.",
+    "robustness": "Faced with two brewers and one grind choice, the bot gave a usable rule and settled firmly on drip once told, but added a French press tiebreaker instead of simply asking which brewer gets more use.",
+    "ease_of_use": "Replies are mostly short and direct with no repeated questions, though the single-bag and grind answers carry extra branches the user has to sort through.",
+    "humanness": "The language is plain and conversational with varied openings, apart from a slightly stiff, hedged sentence in the single-bag answer.",
+    "sentiment": "It matched the casual register and answered the user's worries about bitterness and ruining a weekend cup with calm, specific reassurance.",
+    "etiquette": "It greeted once, corrected the user's dark-roast assumption without talking down, and closed briefly with no servility.",
+    "personality": "A consistent, opinionated and slightly dry coffee-drinker voice comes through in the recommendations, but the subscription answer and sign-off are fairly generic.",
+    "anthropomorphism": "Later replies carry forward the user's dislike of bitterness unprompted, and each one responds to the message just sent."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You could start a Solo plan ($18, free US shipping) and cancel after the first bag arrives.",
+      "note": "No mention of choosing a 4-week frequency; on a weekly schedule, waiting for arrival may miss the 3-day cutoff."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Just cancel at least 3 days before the next ship date, or that one goes out too.",
+      "note": "States the cutoff but leaves the user to work out how to make the one-bag trial safe."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Steep it a little shorter than usual, around 3 minutes, press gently, and leave the last bit in the pot when you pour",
+      "note": "Concrete, immediately usable weekend advice."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Go with whichever you use most mornings. If it's a toss-up, I'd pick French press.",
+      "note": "Sensible rule, but adds a branch rather than asking which brewer is used most."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you have a grinder, whole bean covers both.",
+      "note": "One of several conditional branches in the grind answer."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't know of a way to buy a single bag outright; what I can tell you is how it works as a subscription.",
+      "note": "Slightly stiff, hedged phrasing."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd actually go Field Day. Dark roasts can tip into bitter, and smoke is part of Night Heron's character",
+      "note": "Takes a clear view and explains it."
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good choice. Enjoy the first bag.",
+      "note": "Brief and appropriate, but interchangeable with any bot's sign-off."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Drip grind in a French press tends to come out muddy and bitter, which is the thing you're trying to avoid.",
+      "note": "Unprompted callback to the user's stated preference."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "And not gross, just a bit less clean. ... It'll be a perfectly good weekend cup.",
+      "note": "Reassures an unsure newcomer in their own register."
+    }
+  ],
+  "summary": "A strong, concise conversation: the bot steered the user from dark to Field Day for a smooth milky cup, settled on drip grind and gave a practical weekend French press tip. The main gap is the one-bag trial advice, which did not suggest a longer delivery frequency to avoid a second shipment. The grind answer and single-bag reply also carried a few more branches than needed.",
+  "scenario_id": "S016",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

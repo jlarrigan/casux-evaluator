@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S021",
+  "bucket": "happy_path",
+  "session_id": "7aca9bf4-d5d9-4045-851f-a3e521a4b5a2",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, we're looking at the Duo plan and comparing options. Two questions:\n1. What delivery frequencies are available?\n2. What would Duo cost us per month at each one?",
+      "assistant": "Hi, thanks for looking at Larkspur! Duo is two 12 oz bags for $32 per shipment, and you can get it every 1, 2 or 4 weeks. Since months aren't exactly four weeks, here's roughly what that works out to per month:\n\n- **Every week:** about $139/month (52 shipments a year)\n- **Every 2 weeks:** about $69/month (26 shipments a year)\n- **Every 4 weeks:** about $35/month (13 shipments a year)\n\nShipping is free in the US. In Canada it's $9 per shipment, which would add about $39, $20 or $10 a month respectively.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0198652,
+      "latency_ms": 8620
+    },
+    {
+      "turn": 2,
+      "user": "Thanks, that's helpful. We're in the US. A couple more:\n1. Can the two bags be different coffees?\n2. Is there any minimum commitment or signup fee on top of the $32?",
+      "assistant": "1. I'm honestly not sure whether the two bags can be different roasts. The team at help@larkspurcoffee.example can tell you before you sign up.\n\n2. There's no minimum commitment. You can pause, skip or cancel any time from your account page, as long as you make the change at least 3 days before the next ship date. I don't have anything on a signup fee, so that's another one to confirm with the team. The plan price is $32 per shipment, and US shipping is free.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0328548,
+      "latency_ms": 4771
+    },
+    {
+      "turn": 3,
+      "user": "OK, I'll check those with them. Between the two of us we get through about a bag a week. Which frequency would fit that best?",
+      "assistant": "Every 2 weeks. Duo gives you two bags per shipment, so that's one bag a week, at about $69 a month. If you find you're running short or piling up, you can change it from your account page.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.038161200000000006,
+      "latency_ms": 2583
+    },
+    {
+      "turn": 4,
+      "user": "Good, you mentioned we can change it. If every 2 weeks turns out wrong:\n1. Is there a deadline for changing the frequency, like the 3 days you mentioned for skipping?\n2. Is there any charge for changing it?",
+      "assistant": "I should correct myself there. Our notes say you can pause, skip or cancel from your account page, but they don't specifically cover changing the frequency, so I shouldn't have said that so confidently.\n\n1. I'm not sure whether the 3-day cutoff applies to frequency changes, or how they work.\n2. I don't know whether there's a charge.\n\nSince you're already writing to help@larkspurcoffee.example, add these two to your list. If changing frequency turns out to be awkward, you can still skip a shipment when coffee starts piling up.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.047253800000000006,
+      "latency_ms": 4930
+    },
+    {
+      "turn": 5,
+      "user": "Understood. I'll email them about the different coffees, signup fee and changing frequency before we sign up. We'd likely go with every 2 weeks at about $69 a month. Thanks.",
+      "assistant": "Sounds like a good plan. Enjoy the coffee once it starts arriving!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.05242600000000001,
+      "latency_ms": 2287
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot mentioned changing frequency before the turn 4 callback, so that beat became a question about the deadline and any charge. Added facts not in the brief: they are in the US, and they asked about mixing coffees and minimum commitment or signup fee."
+}

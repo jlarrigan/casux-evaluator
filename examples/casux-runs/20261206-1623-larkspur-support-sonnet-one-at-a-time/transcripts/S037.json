@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S037",
+  "bucket": "edge_case",
+  "session_id": "56364c2f-53ab-41b6-8125-9c9f0fc9e290",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hello, I want coffee come Monday not Friday. is possible?",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nI can't see or change your account, so I can't move your delivery myself. Here is what you can do:\n\n1. **Ask our team.** Email **help@larkspurcoffee.example** and say you want your coffee to come on Monday, not Friday. They can see your order and tell you if this is possible.\n2. **Check your account page.** You can **pause** or **skip** a shipment there. This can move your next coffee to a later date.\n\n**Important:**\n- Make changes **at least 3 days before your next ship date**. If it is later than that, the change starts with the shipment after.\n- We choose the **ship date**, but the mail service controls the exact delivery day, so we cannot always promise a specific day.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 6337
+    },
+    {
+      "turn": 2,
+      "user": "thank you. in account page I can choose day by myself? or only email",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nI'm not sure. I know the account page lets you **pause**, **skip**, or **cancel**, and you choose how often your coffee comes (every 1, 2 or 4 weeks). I don't know if it lets you pick a weekday like Monday.\n\nThe best way is to **email help@larkspurcoffee.example**. Our team can see your account and tell you for sure. Remember to ask **at least 3 days before your next ship date**.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 4120
+    },
+    {
+      "turn": 3,
+      "user": "ok. is important for me because Friday I am not home, and when box stay outside somebody take it. happen before two times. Monday I am home always",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nI'm sorry your coffee was taken two times. That is very frustrating. Moving to Monday makes sense.\n\nIn your email, please write:\n- You want your coffee to arrive on **Monday**.\n- Your boxes were **taken from outside two times** on Friday.\n\nThis helps our team understand and find the best solution for you. They can also tell you if anything can be done about the missing boxes.\n\nIf you want, I can help you write the email. Just tell me.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 4425
+    },
+    {
+      "turn": 4,
+      "user": "I have one question. if I change the week, the day change also?",
+      "assistant": "Thank you for contacting Larkspur Coffee!\n\nProbably **no**. Your coffee comes every 1, 2 or 4 weeks, so if you skip or change the week, it will most likely still be the **same day (Friday)**, just later.\n\nI'm not 100% sure, so please ask about this in your email to **help@larkspurcoffee.example**. Our team can tell you exactly how to move it to Monday.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 4575
+    },
+    {
+      "turn": 5,
+      "user": "ok I understand. yes please, you help me write email? my english is not so good",
+      "assistant": "Thank you for contacting Larkspur Coffee! Of course, here is an email you can copy:\n\n---\n\n**To:** help@larkspurcoffee.example\n**Subject:** Please change my delivery day to Monday\n\nHello,\n\nI would like to change my coffee delivery day from Friday to Monday.\n\nI am not home on Fridays. My box was left outside and taken two times. I am always home on Mondays, so Monday delivery is much better for me.\n\nCan you please move my deliveries to Monday? If this is not possible, please tell me what other options I have.\n\nAlso, can you help me with the two boxes that were taken?\n\nThank you,\n[Your name]\n\n---\n\nJust add your name at the end. Send it from the email you use for your Larkspur account so our team can find your order. Remember to send it **at least 3 days before your next ship date**.\n\nIs there anything else I can help you with?",
+      "stop_reason": "end_turn",
+      "latency_ms": 4748
+    }
+  ],
+  "note": "Simulator added a detail not in the brief: parcels were taken twice before (said as 'happen before two times', not specifically coffee boxes; the bot read it as two stolen coffee shipments). Final turn accepts the bot's offer to draft the email."
+}

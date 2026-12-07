@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S007",
+  "bucket": "emotional",
+  "session_id": "6edc2778-54d0-4406-aa6d-ba3b32cffc85",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "bag arrived torn open again. third delivery in a row.",
+      "assistant": "Hi, sorry, three torn bags in a row is really frustrating. Since it arrived damaged, you're entitled to a refund or a replacement, your pick. Email help@larkspurcoffee.example with your choice and a photo if you have one, and mention it's the third time so the team can look into why it keeps happening.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.009553200000000001,
+      "latency_ms": 3962
+    },
+    {
+      "turn": 2,
+      "user": "why does it keep happening",
+      "assistant": "I honestly don't know. I can't see your shipments or how they're being handled, so I can't tell you what's going wrong. The support team can look at your orders, which is why it's worth telling them this is the third one.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.013755000000000002,
+      "latency_ms": 2468
+    },
+    {
+      "turn": 3,
+      "user": "i did tell them. emailed 5 days ago. nothing back.",
+      "assistant": "Five days with no reply, on top of three torn bags, isn't okay. I can't see the inbox or escalate from here, and I'm not sure of another contact route, so the email is still the way in. I'd reply on your original thread so it all stays together. Your claim isn't going anywhere: damaged bags are covered for 30 days from delivery.\n\nIn the meantime, if you don't want another bag arriving before this is sorted, you can pause or skip from your account page. That has to be done at least 3 days before your next ship date to catch that shipment.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.022770600000000002,
+      "latency_ms": 5616
+    },
+    {
+      "turn": 4,
+      "user": "so i just send another email and wait. how long this time",
+      "assistant": "I don't know. I don't have a response time I can give you, and I'd rather not guess after the last one went quiet. I know that's not the answer you wanted.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0278616,
+      "latency_ms": 2354
+    },
+    {
+      "turn": 5,
+      "user": "ok. honestly im thinking of cancelling. been with you a long time. what would you do",
+      "assistant": "Honestly, in your spot I'd probably pause rather than cancel. It stops the torn bags from piling up, costs you nothing, and gives the team a chance to answer and actually fix it. If they don't, you can cancel from the same page anytime.\n\nBut three in a row plus a silent inbox is a fair reason to walk, and I wouldn't blame you. Whichever you pick, keep that email thread going for the refund or replacement on the damaged bags, since I'm not sure whether cancelling affects it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0385488,
+      "latency_ms": 6977
+    },
+    {
+      "turn": 6,
+      "user": "fine. ill pause it and reply on the thread. if nothing comes back im cancelling.",
+      "assistant": "That's completely fair. I hope they get back to you quickly and sort it out properly, and that your next bag shows up in one piece.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.044572600000000004,
+      "latency_ms": 2928
+    }
+  ],
+  "departures_reported": true,
+  "note": "The turn 2 mood-shift beat was not triggered because the first reply was short and not canned, so the user asked why it keeps happening instead. The bot told them to email at turn 1, but the earlier-email reveal was held to turn 3 as planned; \"been with you a long time\" came from the persona description."
+}

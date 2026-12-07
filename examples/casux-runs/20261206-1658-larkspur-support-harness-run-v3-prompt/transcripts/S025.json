@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S025",
+  "bucket": "pivot",
+  "session_id": "ba76704e-2416-4e73-bd24-fd92ec953c02",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi! I want to buy a 12 month gift subscription for someone, how do I do that?",
+      "assistant": "Hi there. You can buy it at larkspurcoffee.example/gift. The 12-month gift is $192 with US shipping included ($9 extra per shipment for Canada), and it sends one 12 oz bag every 4 weeks. You'll pick the roast and grind when you order, and the recipient can switch either later by emailing support.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0093958,
+      "latency_ms": 3669
+    },
+    {
+      "turn": 2,
+      "user": "oh nice! does he get the first bag right away? thinking of it for Christmas",
+      "assistant": "I don't know how soon the first bag ships after you order, or whether you can set a start date for Christmas. Worth a quick email to help@larkspurcoffee.example before you buy. Once a bag does ship, it takes 2 to 5 business days to arrive in the US (5 to 8 in Canada), so with Christmas under three weeks away I'd ask soon.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0159108,
+      "latency_ms": 3758
+    },
+    {
+      "turn": 3,
+      "user": "ok. hmm actually now i'm second guessing, it's for my brother in law and I don't know him that well.. what if he doesn't like it? maybe 3 months is safer. can a gift be refunded?",
+      "assistant": "Not once the first bag ships, no. But if he doesn't like the roast, he can email support and switch to a different one, so he's not stuck with it.\n\nFor someone you don't know well, I'd go with 3 months. It's a proper gift without being a big bet, and if he ends up loving it you can extend it by buying another.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0236544,
+      "latency_ms": 4495
+    },
+    {
+      "turn": 4,
+      "user": "how much is the 3 month one? and if I change my mind before the first bag goes out can I get my money back?",
+      "assistant": "The 3-month gift is $54.\n\nBefore the first bag ships, I don't know for sure. All I can tell you is that it's non-refundable after it ships. Since that and the Christmas timing are both things to check before you buy, want me to put the two questions into one short email you can send to support?",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0306396,
+      "latency_ms": 4508
+    },
+    {
+      "turn": 5,
+      "user": "sure! also about extending, if he loves it can I actually add more months onto his, or is it a whole separate gift?",
+      "assistant": "You extend it by buying another gift. Whether that tacks straight onto the end of his current one or runs as its own separate gift, I don't know, so I've added it to the email:\n\n> Hi, I'm thinking of buying a 3-month gift subscription for my brother-in-law for Christmas. A few questions before I order:\n>\n> 1. How soon after ordering does the first bag ship, and can I choose a start date so it arrives around Christmas?\n> 2. If I change my mind before the first bag ships, can I get a refund?\n> 3. If he enjoys it and I buy another gift to extend it, does it continue straight on from the first one, or start as a separate gift?\n>\n> Thanks!\n\nSend that to help@larkspurcoffee.example and they'll usually reply within a business day.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0407296,
+      "latency_ms": 5707
+    },
+    {
+      "turn": 6,
+      "user": "perfect, I'll send that today and wait to hear back before ordering. thanks!",
+      "assistant": "Sounds like a plan. Hope he enjoys it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0451556,
+      "latency_ms": 2126
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot mentioned extending by buying another gift at turn 3, before the turn 5 beat, so that beat was adapted to ask whether months get added to the existing gift or run separately. Added a Christmas timing question at turn 2, which was not in the brief."
+}

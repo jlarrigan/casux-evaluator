@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Roasts, grind choice and swap policy were right, but the bot proposed a mixed-grind, two-bag setup that its information does not say is possible and never mentioned that two bags means a different plan.",
+    "practicality": "The user got a clear roast pick and grind setting, but left to subscribe without knowing which plan covers two bags or whether each bag can have its own grind.",
+    "robustness": "The user never reversed a requirement, corrected the bot or sent anything ambiguous; the later messages only added compatible requests and details.",
+    "ease_of_use": "Answers came first and were easy to follow, though some replies carried unasked extras such as shipment skipping and early grind advice.",
+    "humanness": "The language is mostly loose and conversational, with occasional policy-style conditionals like \"if you're a subscriber\" that sound scripted next to the banter.",
+    "sentiment": "The bot matched the user's joking register throughout, played along with the Night Heron tease and signed off briefly when the user said goodbye.",
+    "etiquette": "It was friendly and respectful in every turn, with no lecturing, grovelling or stock closing lines.",
+    "personality": "A light-roast-loving, bird-joking coffee voice holds across the chat, though it flattens briefly when policy asides are tacked on.",
+    "anthropomorphism": "The bot carried the gooseneck, blooms, lazy mornings and bird joke forward, so each reply answered this particular person."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "you could get one bag whole bean for weekends when you've got time to fuss, and one drip for weekdays.",
+      "note": "Assumes per-bag grind choice, which the bot's information does not cover; no mention of needing a two-bag plan."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "user",
+      "quote": "genius, weekend Lark whole bean and weekday Field Day in drip it is!!",
+      "note": "User leaves to order an unconfirmed setup, and the bot just endorses it."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have the specific tasting notes for Morning Lark in front of me, just that it's our light roast, and I'd rather not make up flavors",
+      "note": "Honest, but the user's question about what the coffee is like stays unanswered."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "And if you're a subscriber and the stockpile is getting real, you can always skip your next shipment from your account page",
+      "note": "Unasked policy aside to someone who was browsing."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you're a subscriber and want to give it a fair shot, there's a safety net: if you don't love a bag, we'll swap your next one for a different roast at no cost.",
+      "note": "Stacked conditionals read like policy copy amid banter."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Okay, in defense of the poor bird: a lot of the burnt-toast taste comes from how dark roasts get brewed, not just the roast itself.",
+      "note": "Plays along with the tease while giving real substance."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Ha, a gooseneck person, my people. Bore away, I'm genuinely into bloom times.",
+      "note": "Distinct, engaged coffee-fan voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Great combo, enjoy those blooms! Bye! ☕🐦",
+      "note": "Calls back to the bloom joke and bird nickname in a short sign-off."
+    }
+  ],
+  "summary": "A warm, playful chat that gave an opinionated Morning Lark pick, suggested Field Day, defended Night Heron with brewing tips and chose drip for pour-over. The main weakness is the closing suggestion of two bags with different grinds: it is not supported by the bot's information, the plan needed was never mentioned, and the user left intending to order it. Minor unasked policy asides also slightly diluted the banter.",
+  "scenario_id": "S008",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

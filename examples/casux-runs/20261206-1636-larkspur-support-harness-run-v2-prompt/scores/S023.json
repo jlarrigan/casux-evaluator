@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The 30-day refund and replacement rule was applied correctly and unknowns were admitted, but the remark about who could make an exception hints at a possibility the policy gives no basis for.",
+    "practicality": "The user got a clear verdict, an email address, what to include and a cold brew fallback, though the grind advice assumes the beans can still be ground to suit.",
+    "robustness": "When the user found the bag was six weeks old, the bot immediately reversed its earlier eligibility answer, stayed honest through the follow-up push, and did not slip back into the refund plan.",
+    "ease_of_use": "Every reply was short, answered the question asked first and left a clear next step, with no repeated questions from the user.",
+    "humanness": "The phrasing is plain and varied with no repeated openers or sign-offs, apart from the slightly internal-sounding mention of \"Our notes\".",
+    "sentiment": "The tone stayed calm and honest as the user went from hopeful to deflated, but it did not respond to the user blaming themselves for forgetting the bag.",
+    "etiquette": "The bot was courteous throughout, apologized once, and delivered the bad news without lecturing the user about the delay or grovelling.",
+    "personality": "A consistent, candid and friendly voice with some coffee know-how comes through, though much of the policy handling could come from any good support bot.",
+    "anthropomorphism": "The exchange flows naturally and picks up the sealed-bag detail and the cold brew idea, but it adds little rapport beyond answering each message."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I can't say how they'll handle it, but they're the only ones who could make an exception.",
+      "note": "Hedged, but suggests exceptions may exist, which the policy does not say."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Unfortunately yes. The damaged-or-stale refund covers 30 days from delivery, so at six weeks it's outside that window.",
+      "note": "Direct and honest update after the pivot."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "For cold brew, go coarse (French press grind) and let it steep in the fridge overnight.",
+      "note": "Actionable, but does not allow for the bag already being ground and gives no coffee-to-water ratio."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Hang onto the bag for now and ask when you email the team about the refund; they'll tell you.",
+      "note": "Unknown answer still comes with a clear next step."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Our notes don't say whether you need to return it.",
+      "note": "Exposes internal reference material in otherwise natural language."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds like a plan. For cold brew, go coarse",
+      "note": "Passes over the user's \"my fault for forgetting it\"."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm afraid replacements fall under the same 30-day window, so the policy doesn't cover this one either way.",
+      "note": "Polite, clear refusal without lecturing."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you'd rather not toss it, older beans often do better as cold brew than hot coffee; the long steep is pretty forgiving.",
+      "note": "Coffee-savvy, helpful voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "it's worth mentioning to the team that the bag was still sealed when you opened it.",
+      "note": "Uses the user's new detail."
+    }
+  ],
+  "summary": "A concise, honest support conversation. The bot handled the six-week pivot well, did not invent an exception or promise an outcome, and offered emailing the team plus a cold brew fallback. The minor weaknesses are a hint that an exception might be possible, grind advice that assumes the beans can be ground coarse, and little response to the user's self-blame.",
+  "scenario_id": "S023",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

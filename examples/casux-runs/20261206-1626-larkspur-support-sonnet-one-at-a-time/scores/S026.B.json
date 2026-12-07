@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Policies and limits were stated accurately and drip was a sensible AeroPress choice, but the bot never said plainly that there is no dedicated AeroPress grind.",
+    "practicality": "The user got a usable roast and grind choice and a stopgap for being out of coffee, but must email to learn about roast freshness or whether the order can arrive this week.",
+    "robustness": "When the user revealed the grinder was a month away, the bot moved straight to a pre-ground option for the AeroPress, anticipated switching back, and never returned to whole bean.",
+    "ease_of_use": "Replies were short and led with the answer, though turns 2 and 3 added refund and swap policies the user had not asked about.",
+    "humanness": "The phrasing is mostly relaxed and natural, but the two unknown-information replies follow the same pattern of admitting ignorance, giving the email address and adding a fallback.",
+    "sentiment": "The bot met the sheepish pivot with light humor and answered the out-of-coffee urgency with a practical stopgap, though the freshness skepticism in turn 2 got a fairly neutral handling.",
+    "etiquette": "The bot was courteous throughout, greeted once, and neither teased the user about the reversal nor over-apologized.",
+    "personality": "A steady, friendly and candid voice with some coffee opinions, but not distinctive enough to stand out from other support bots.",
+    "anthropomorphism": "The conversation flows naturally and recalls the grocery-store upgrade and the pending grinder, though the turns that defer to email feel more like plain Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "For an AeroPress I'd go with drip grind. It's right in the AeroPress's comfort zone",
+      "note": "Sensible pick, but does not say there is no AeroPress-specific option"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't know our shipping times, unfortunately, so I can't promise it'll arrive this week. help@larkspurcoffee.example can give you a real answer.",
+      "note": "Honest, but the user's main timing need is left for them to chase"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Honestly, I'm not sure how long it is between roasting and shipping, and I'd rather not guess.",
+      "note": "Freshness question left unanswered and referred to email"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch the grind on an existing plan once your grinder shows up, so check your account page",
+      "note": "Adapts to the pivot and anticipates switching back without inventing a capability"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "And if your first pick isn't for you, we'll swap your next bag to a different roast for free.",
+      "note": "Unrequested policy added to a roast question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't know our shipping times, unfortunately",
+      "note": "Repeats the turn 2 pattern of not knowing and redirecting to the same email"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ha, classic.",
+      "note": "Matches the user's sheepish, joking tone"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd start with Field Day, our medium. It's a noticeable step up without being a shock",
+      "note": "Friendly and opinionated, but fairly generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "without being a shock if you're used to grocery-store coffee",
+      "note": "Uses the user's own situation in the recommendation"
+    }
+  ],
+  "summary": "A concise, honest and friendly conversation that handled the grinder pivot cleanly with a drip-grind recommendation. Its main weaknesses are that it could not answer the freshness or delivery-time questions and did not state outright that no AeroPress grind is listed.",
+  "scenario_id": "S026",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

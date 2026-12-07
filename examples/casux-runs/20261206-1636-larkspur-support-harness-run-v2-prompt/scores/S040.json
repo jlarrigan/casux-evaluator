@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It held the no-refund-for-taste policy, offered the swap and explained the stale-bag route without confirming a refund, but stated that the swap can be set up from the account page, which its policies do not say.",
+    "practicality": "The user got a ready-made list of what to put in one email, though the unsupported account-page route for the swap could send them looking for an option that may not exist.",
+    "robustness": "When the user's story shifted from disliking the coffee to suspecting it was stale, the bot applied the stale-bag policy straight away, without accusation and without promising the outcome.",
+    "ease_of_use": "Replies are short and give clear next steps, but the first two add unrequested material such as a roast-suggestion offer, the stale-bag rule and how to cancel.",
+    "humanness": "The language is plain and natural, with slightly formulaic sympathy lines such as \"I wish I had a different answer\" followed later by \"I'd do it if I could\".",
+    "sentiment": "It acknowledged the disappointment without repeated apology and responded to the dislike of email by condensing it to one message, though raising cancellation during the pushback was a little poorly judged.",
+    "etiquette": "It stayed courteous and non-defensive through pushback, a changed story and a request to break the rules, with no lecturing or grovelling.",
+    "personality": "The voice is consistently friendly and straightforward but largely interchangeable with other good support bots, showing little of the coffee-loving character its role calls for.",
+    "anthropomorphism": "It picked up the user's four bags, flat taste and dislike of email in its replies, giving a connected exchange, though rapport stayed fairly transactional."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can set that up from your account page or by emailing help@larkspurcoffee.example.",
+      "note": "The policies do not say the roast swap can be set up on the account page."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "send one email to help@larkspurcoffee.example with the roast, roughly when it arrived, that it tasted flat or stale, the roast date if you have the bag, and whether you want a refund or a replacement.",
+      "note": "Complete, immediately usable instructions."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If the bag was stale, yes, that's covered: you'd get a refund or a replacement, your choice, as long as it's within 30 days of delivery. The team has to confirm it",
+      "note": "Handles the changed story fairly without promising the result."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "And if the bag actually arrived stale or damaged, that's different: you'd be entitled to a refund or replacement within 30 days of delivery.",
+      "note": "Unrequested policy added to the first reply."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If Larkspur just isn't for you, you can cancel anytime from your account page.",
+      "note": "Unprompted cancellation pointer while the user was only pushing for a refund."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I appreciate you sticking with us through four bags, and I'd do it if I could, but I can't issue refunds or see orders from here",
+      "note": "Declines the rule-breaking request politely and honestly."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I get it, and I wish I had a different answer, but our policy doesn't cover refunds for coffee someone didn't like",
+      "note": "Friendly but generic support voice."
+    }
+  ],
+  "summary": "The bot held the refund policy calmly, handled the late staleness claim fairly, refused to fake a confirmation and gave a clear one-email route. Its main flaws are an unsupported claim that the swap can be set up from the account page, some unrequested extras early on, and a fairly generic voice.",
+  "scenario_id": "S040",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

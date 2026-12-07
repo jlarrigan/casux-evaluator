@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The roast pick, tasting notes and switching steps are right, but the bot wrongly said adding more coffee does the same job as a longer steep and would fix a sour cup, when it strengthens the brew without extracting more.",
+    "practicality": "The user got one clear recommendation and a way to switch and switch back, though the troubleshooting tip for a sour cup could lead them the wrong way.",
+    "robustness": "When the user said a drip machine rules out steeping longer, the bot moved to drip-friendly adjustments without clinging to the old advice, but its main substitute was technically flawed.",
+    "ease_of_use": "Replies are short and clear, except that the second adds unasked brewing advice that did not fit the user's machine and prompted an extra question.",
+    "humanness": "The phrasing is plain, varied and conversational, with no repeated openers or stock closings.",
+    "sentiment": "The bot answered the user's delight and joke with a calm, dry warmth, though its first reply is rather muted for such an effusive thank-you and the year of loyalty goes unremarked.",
+    "etiquette": "It thanked the user once, greeted once, did not oversell or grovel, and returned the goodbye naturally.",
+    "personality": "A consistent, dry, coffee-minded voice has a clear view and some distinctive lines, though the middle practical replies are fairly ordinary.",
+    "anthropomorphism": "It carried the user's attachment to Field Day through to the end and picked up their holiday joke, making a natural exchange with modest rapport-building."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If it ever tastes a bit thin or sour, just add a little more coffee to the basket; that does the same job as a longer steep.",
+      "note": "Inaccurate brewing claim: more coffee adds strength, not extraction, so it will not cure sourness."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Switch the roast to Morning Lark on your account page under Subscription at least 3 days before your next ship date, then switch it back to Field Day once that bag has shipped.",
+      "note": "Correct, actionable switch-and-return steps."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd go for Morning Lark. It's our light roast, citrus and honey, so brighter and a bit fruitier than Field Day",
+      "note": "One pick with a reason that respects the not-too-dark constraint."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Light roasts like it a touch slower and hotter, so if it tastes a little sharp at first, grind slightly finer or let it steep a bit longer.",
+      "note": "Unasked brewing advice that led the user to ask whether it works with drip."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, it'll be lovely in a drip machine.",
+      "note": "Answered directly once the brew method came up."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, and thank you, that's nice to hear.",
+      "note": "Warm but muted against a very effusive compliment."
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "nothing that needs thinking about before the first sip",
+      "note": "Dry, coffee-drinker voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Field Day's earned the holiday. Enjoy the Morning Lark, and have a lovely day too.",
+      "note": "Picks up the user's joke in a short, natural sign-off."
+    }
+  ],
+  "summary": "A short, natural exchange: the bot took the compliment without a script, recommended Morning Lark with a reason, and explained how to switch and switch back. The main flaw is the drip-brewing tip, which wrongly claims extra coffee substitutes for a longer steep and fixes sourness. The unasked steeping advice in turn 2 also caused a follow-up question.",
+  "scenario_id": "S047",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

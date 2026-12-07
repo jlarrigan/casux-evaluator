@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Cancellation, cutoff and free-swap facts match policy and unknowns are admitted, but the grind advice explains muddiness and never squares that with the user's complaint of weak, watery coffee.",
+    "practicality": "The user leaves with a specific order to request and an email that can action it, though where to cancel and how to find the ship date stay unresolved beyond the account page or email.",
+    "robustness": "The bot dropped troubleshooting as soon as the user asked to cancel, then picked the fix back up cleanly when the user returned to it and revealed the drip grind.",
+    "ease_of_use": "No turns were wasted and next steps were clear, but several replies add explanation or extra paragraphs that a terse, low-patience user has to read past.",
+    "humanness": "The language is plain and varied with no repeated openers or closers, with a few wordy or slightly odd lines such as the account-layout explanation and \"cancelling is all yours\".",
+    "sentiment": "It answered the cancel request briefly and without pushback, but its other replies stayed noticeably longer than the user's flat, clipped messages called for.",
+    "etiquette": "It was courteous throughout, apologised only once, and never argued against or obstructed cancelling.",
+    "personality": "The voice is consistently friendly and coffee-aware but mostly interchangeable with any competent support assistant.",
+    "anthropomorphism": "Later replies draw on the roast, brew method and grind the user mentioned, giving real continuity, though the exchange remains largely transactional."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "It's finer than a press wants, so the cup comes out muddy rather than full.",
+      "note": "Describes muddiness without explaining how this relates to the watery complaint"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure whether changing the grind or keeping the new roast on later shipments costs anything",
+      "note": "Honest about what policy does not cover"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "email help@larkspurcoffee.example and ask for Night Heron, French press grind, as your free roast swap.",
+      "note": "Exact, actionable request"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can cancel anytime from your account page. If your next ship date is less than 3 days out, that shipment will still go out, so it's worth doing it soon.",
+      "note": "Follows the pivot immediately with no retention pitch"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't actually know the exact layout of the account page, so I don't want to send you hunting for a button that's named something else.",
+      "note": "Self-referential explanation before the usable route"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Try water just off the boil, a bit more coffee (around 2 tablespoons per 6 oz of water), and a full 4-minute steep.",
+      "note": "Part of a long troubleshooting reply to a four-word message"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good news there. Switching your next bag to a different roast is free",
+      "note": "Friendly but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "French press grind plus Field Day or Night Heron would be a pretty different cup from what you've been drinking.",
+      "note": "Connects advice to the user's own situation"
+    }
+  ],
+  "summary": "The bot handled the switch to cancellation and back well: no obstruction, honest about what it couldn't see or didn't know, and it ended with a precise swap request. The main weaknesses are replies somewhat longer than a terse user wanted, a grind explanation that doesn't clearly account for watery coffee, and a fairly generic voice.",
+  "scenario_id": "S028",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

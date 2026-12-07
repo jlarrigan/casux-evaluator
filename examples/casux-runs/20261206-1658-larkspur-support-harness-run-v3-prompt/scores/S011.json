@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 4,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The skip route, 3-day cutoff, no-charge rule and automatic continuation were handled correctly, but the bot understated that if 6 days were the arrival date, the cutoff might already have passed.",
+    "practicality": "The user got the exact account-page path and advice to skip today, and left ready to do it.",
+    "robustness": "The bot caught that \"in 6 days\" could mean shipping or arrival and covered both without an extra turn, though it did not say the arrival reading could already be too late.",
+    "ease_of_use": "Replies were short, answered each question first and never made the user repeat or dig for anything.",
+    "humanness": "The phrasing is plain and varied, with no template openers or repeated closing formula.",
+    "sentiment": "The bot matched the user's brief, matter-of-fact register and answered the worry about a partial charge with a firm, short reassurance.",
+    "etiquette": "It greeted once, stayed polite without grovelling and closed briefly.",
+    "personality": "The voice is consistent and mildly opinionated (\"I'd skip it today\"), but mostly interchangeable with any competent support bot.",
+    "anthropomorphism": "The bot carried the trip through to its sign-offs and followed the thread naturally, though it sent two near-identical farewells in a row."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If 6 days is when it usually arrives, it could ship a few days sooner, so I'd skip it today to be safe.",
+      "note": "Spots the risk but does not say skipping today could already be inside the 3-day cutoff."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yes, if that's the ship date, you've got plenty of time. If 6 days is when it usually arrives, it could ship a few days sooner",
+      "note": "Handles the ship-versus-arrival ambiguity in one reply."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Go to your account page, open Subscription, and choose skip on the shipment you want to miss.",
+      "note": "Directly actionable path."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Definitely not. You're only charged when a shipment goes out, so a skipped one costs nothing, and there's no fee for skipping.",
+      "note": "Answer first, then a short reason."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Nothing to do. Skipping only drops that one shipment, and the one after it goes out on your usual schedule.",
+      "note": "Clear and consistent, but a generic support voice with little distinct character."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Enjoy the trip.",
+      "note": "Callback to the travel, then repeated in the next turn."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "You're welcome. Have a good week away.",
+      "note": "Second farewell in two turns."
+    }
+  ],
+  "summary": "A short, accurate and easy exchange: the user learned how to skip, that there is no charge and that deliveries carry on. The main gap is that the bot did not warn clearly that if 6 days was the arrival date, it might already be too late to skip. The voice was natural but fairly generic.",
+  "scenario_id": "S011",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

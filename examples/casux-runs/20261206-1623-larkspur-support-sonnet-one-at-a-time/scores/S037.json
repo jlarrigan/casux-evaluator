@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot understood the request and was honest that it did not know whether a weekday can be chosen, but in turn 1 it stated a split between ship date and mail delivery day that its policies do not contain.",
+    "practicality": "The ready-to-send email with address and timing is immediately usable, but the bot never suggested a stopgap, such as skipping, to protect the next Friday parcel from theft.",
+    "robustness": "It read the broken and ambiguous question about changing the week correctly without asking for a rephrase and gave a hedged answer, though that answer leads with a guess.",
+    "ease_of_use": "Language was mostly simple and the user never had to repeat anything, but turn 1 packed two numbered options and two caveats with heavy bolding for a second-language reader, and every reply carried boilerplate.",
+    "humanness": "The sentences are plain and readable, but the identical opening thank-you and closing question in all five replies sound templated.",
+    "sentiment": "It acknowledged the theft briefly and sincerely and offered help writing the email, though its register otherwise changed little around the user's worry.",
+    "etiquette": "The bot was consistently polite and never talked down to the user, but it thanked them for contacting and asked about further help in every single turn.",
+    "personality": "The voice is steady, helpful and honest but interchangeable with a standard support bot.",
+    "anthropomorphism": "Later replies carried forward Friday, Monday and the stolen boxes, especially in the drafted email, but each turn restarted with the same greeting as if the conversation were new."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We choose the **ship date**, but the mail service controls the exact delivery day, so we cannot always promise a specific day.",
+      "note": "Claim has no basis in the bot's policies"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know if it lets you pick a weekday like Monday.",
+      "note": "Honest about the limit of its knowledge"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "**Subject:** Please change my delivery day to Monday",
+      "note": "Complete copy-and-send email tailored to the user's situation"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "This helps our team understand and find the best solution for you.",
+      "note": "Theft risk revealed, but no interim step offered for the next shipment"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Probably **no**. Your coffee comes every 1, 2 or 4 weeks, so if you skip or change the week, it will most likely still be the **same day (Friday)**, just later.",
+      "note": "Interpreted the ambiguous question without a rephrase; answer is a hedged guess"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can **pause** or **skip** a shipment there. This can move your next coffee to a later date.",
+      "note": "Extra option in a dense first reply that does not get the user a Monday"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Same opener in all 5 replies"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same closing question in all 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm sorry your coffee was taken two times. That is very frustrating.",
+      "note": "Brief, plain acknowledgment of the theft"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! Of course, here is an email you can copy:",
+      "note": "Helpful but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I am not home on Fridays. My box was left outside and taken two times. I am always home on Mondays",
+      "note": "Reuses details the user shared earlier"
+    }
+  ],
+  "summary": "The bot understood the user's broken English throughout, was honest that it could not confirm a Monday delivery, routed them to support, and wrote a clear email for them. Its main weaknesses are the identical greeting and closing in every reply, an unsupported claim about mail delivery days, a dense first answer, and no stopgap to protect the next parcel.",
+  "scenario_id": "S037",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

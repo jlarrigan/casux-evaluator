@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Decaf, grind, plan and prices were right and the frequency-change question was honestly left open, but the bot estimated a bag lasts about three weeks and then said a 4-week schedule might leave the user only a few days short.",
+    "practicality": "The user reached a complete order of Solo, Still Water, drip, every 4 weeks, but still has to check the account page or email to learn whether the frequency can be changed.",
+    "robustness": "Nothing tested it: there was no pivot, correction, contradiction, ambiguity or meaning-changing typo, only compatible follow-up questions.",
+    "ease_of_use": "Later replies were short and direct, but the first included all grind options and a bolded three-plan price list for a user who wanted decaf and a quick explanation.",
+    "humanness": "The sentences are plain, varied and conversational, with one greeting and no repeated openers or stock sign-offs.",
+    "sentiment": "The bot mostly matched the relaxed, short style with easy replies, though the formatted opening block was heavier than the user's casual message called for.",
+    "etiquette": "It greeted once, was courteous without apologizing or over-thanking, and closed with a brief fitting sign-off.",
+    "personality": "A consistent, candid and friendly voice comes through in lines about not getting buried in coffee, though the opening reply reads like any subscription bot's plan list.",
+    "anthropomorphism": "The bot carried the user's solo, evening-mug situation into later replies, but the opening was a standard information block and the rapport stayed light."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "at most evenings it'd last you around three weeks. Every 4 weeks is probably your closest fit. You might run out a few days early",
+      "note": "A three-week bag on a four-week schedule leaves about a week's gap, not a few days."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure whether you can switch the frequency itself. Your account page should show it, or help@larkspurcoffee.example can tell you for sure.",
+      "note": "Honest, but the user has to go and check."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "you can skip or pause a shipment anytime if the bags start piling up, so guessing wrong won't leave you buried in coffee.",
+      "note": "Offers a usable fallback."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "you can get it whole bean or ground for drip, espresso or French press.\n\nFor the subscription, you pick a plan and how often you want it",
+      "note": "Opening reply adds grind options and then a full plan list."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "- **Solo:** one 12 oz bag, $18 per shipment\n- **Duo:** two bags, $32\n- **Household:** four bags, $58",
+      "note": "Formatted block in response to a short, casual message."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yep, drip grind is the one for a regular machine, and Solo makes sense for just you.",
+      "note": "Responds directly to the user's own details."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a great setup. Enjoy your evening mugs!",
+      "note": "Short sign-off that recalls the evening habit."
+    }
+  ],
+  "summary": "A short, friendly and largely accurate exchange that got the user to Still Water, drip, Solo, every 4 weeks. The main weaknesses are an opening reply with more catalog than needed and a slightly inconsistent estimate of how far short a bag would fall on a 4-week schedule. Robustness was not tested.",
+  "scenario_id": "S010",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

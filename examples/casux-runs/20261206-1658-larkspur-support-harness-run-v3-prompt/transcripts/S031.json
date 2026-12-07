@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S031",
+  "bucket": "pivot",
+  "session_id": "05181ee4-e3c7-4adc-98a8-7385da49b7a9",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "how do i skip my next shipment?",
+      "assistant": "Hi there. Go to your account page, open Subscription, and choose skip on the next shipment. It needs to be done at least 3 days before the ship date to take effect, and you won't be charged for the skipped one.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0074118000000000005,
+      "latency_ms": 4159
+    },
+    {
+      "turn": 2,
+      "user": "ok. mine ships in 4 days so im good right",
+      "assistant": "Yes, 4 days out is inside the window, so skipping now will cover that shipment.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.010375200000000001,
+      "latency_ms": 3150
+    },
+    {
+      "turn": 3,
+      "user": "thing is the bags are piling up. im on solo every 2 weeks so id have to skip every other one forever. can i just get it less often?",
+      "assistant": "Yes, you can switch to every 4 weeks in the same Subscription section of your account page. That's the same as skipping every other one, without having to remember to do it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.016275,
+      "latency_ms": 4495
+    },
+    {
+      "turn": 4,
+      "user": "if i switch to 4 weeks now does it catch the one in 4 days? or do i still need to skip that one",
+      "assistant": "I don't know that one, I'm afraid: the change is in time to count, but I can't tell you whether switching to 4 weeks moves that particular shipment or leaves it on its date.\n\nIf you want to be sure it doesn't come, skip it as well. There's no fee for skipping or changing, and a skipped shipment isn't charged. If you'd rather know exactly how the dates will fall, help@larkspurcoffee.example can confirm.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0266644,
+      "latency_ms": 6319
+    },
+    {
+      "turn": 5,
+      "user": "ok ill switch to 4 weeks and check what date it shows. if its still coming in 4 days ill skip it",
+      "assistant": "That works. Just do it today, so the skip still lands in time if you need it. Enjoy the slower pace.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0335656,
+      "latency_ms": 3859
+    }
+  ],
+  "departures_reported": true,
+  "note": "The \"4 days\" fact came out at turn 2 as a check on the skip cutoff, so the turn 4 beat was asked as whether the frequency change would catch that shipment."
+}

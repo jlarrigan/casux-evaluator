@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "It recommended a suitable light roast, confirmed drip grind and admitted it did not know how a one-off switch works, but it also promised to pass praise to the roasting crew, which nothing shows it can do.",
+    "practicality": "The user got one clear pick with a reason and a grind choice, but for the switch and switch-back had only the account page or email, with no mention of the 3-day cutoff that would affect timing.",
+    "robustness": "The user never changed, corrected or contradicted anything and wrote nothing ambiguous or garbled; the one-time-switch question was a compatible follow-up.",
+    "ease_of_use": "Every reply was short, led with the answer and needed no repetition or clarification from the user.",
+    "humanness": "The sentences are plain, varied and conversational, with no template openers, lists or stock sign-offs.",
+    "sentiment": "The bot met the user's delight and playfulness with matching warmth, eased the worry about dark roast and losing Field Day, and closed briefly.",
+    "etiquette": "It thanked the user once, stayed courteous without gushing and returned the goodbye in a fitting way.",
+    "personality": "The voice is consistently friendly and coffee-aware, with a few playful touches, though much of it could come from any cheerful support bot.",
+    "anthropomorphism": "Later replies picked up the year of loyalty, the fear of dark roast and the attachment to Field Day, giving a natural back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'll pass the love along to the roasting crew!",
+      "note": "Promises an action the bot has no shown ability to carry out"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure how a one-time roast switch works on a subscription",
+      "note": "Admits the gap instead of inventing a process"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "the best bet is to check your account page or email help@larkspurcoffee.example and the team can set it up the way you want.",
+      "note": "Leaves the user to arrange it, with no timing guidance about the 3-day cutoff"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd point you to Morning Lark, our light roast.",
+      "note": "One clear recommendation rather than a list"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Just pick drip grind (or whole bean if you have a grinder) and you're set.",
+      "note": "Crisp next step"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Totally understandable, nobody's taking your Field Day away!",
+      "note": "Reads the attachment and reassures playfully"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "so it'll feel like a genuine change without going anywhere near dark and scary territory.",
+      "note": "Echoes the user's own wariness"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi! That's so nice to hear. Field Day is a great everyday cup",
+      "note": "Friendly but fairly interchangeable voice"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "You too! Enjoy the Lark ☕",
+      "note": "Short, fitting sign-off"
+    }
+  ],
+  "summary": "A warm, concise exchange: the bot received the compliment naturally, recommended Morning Lark with a reason and confirmed it suits a drip machine. The weaker points are that it could not explain the one-time switch and omitted the 3-day cutoff, and it casually promised to pass the praise to the roasting crew.",
+  "scenario_id": "S047",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

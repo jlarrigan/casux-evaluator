@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It was honest about not knowing whether grind can be changed online, confirmed 8 days is enough and gave sound storage advice, but added a loose claim that a 2- or 4-week schedule usually means finishing a bag well within the freshness window.",
+    "practicality": "The storage advice can be used at once and there is a clear fallback email, though the user still has to hunt the account page to find out whether the grind setting exists.",
+    "robustness": "The user never pivoted, corrected the bot, wrote anything ambiguous or garbled, or added information that overturned an earlier answer.",
+    "ease_of_use": "Replies are short, plain and need no repeating, with a little unasked extra such as the check-your-shipment advice and the schedule remark.",
+    "humanness": "The sentences are plain, conversational and varied, with no repeated opener or stock closing line.",
+    "sentiment": "It matched the user's pleased, chatty tone and eased their 'doing it wrong' moment with one light reassurance before answering.",
+    "etiquette": "It greeted once, congratulated without gushing, corrected the fridge habit without lecturing and signed off briefly.",
+    "personality": "A consistent, friendly, coffee-aware voice runs throughout, though it is only mildly distinctive beyond a few touches.",
+    "anthropomorphism": "The exchange flows naturally and calls back to the grinder, though the schedule remark is generic rather than tied to anything the user said about their own plan."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure whether you can switch grind yourself from your account page, so check there first.",
+      "note": "Admits the gap instead of inventing where the setting is"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "On an every-2-or-4-weeks schedule you'll usually finish a bag well within that.",
+      "note": "Unsupported inference; consumption depends on the user, not only the schedule"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you don't see the option, email help@larkspurcoffee.example and the team can change it to whole bean for you.",
+      "note": "Concrete fallback, but the user must first check whether the option exists"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Just check that the next shipment shows whole bean once it's updated. If it doesn't, the team can confirm it got through.",
+      "note": "Unasked extra after a yes-or-no question"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ha, fridge coffee is extremely common, you're in good company.",
+      "note": "Light reassurance matching the user's joking tone"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd take it out of the fridge. Coffee picks up moisture and smells from everything else in there",
+      "note": "Direct correction with a reason and no lecturing"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds good. Enjoy that first fresh grind!",
+      "note": "Short, natural sign-off"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Grind right before you brew, since that's the whole point of the grinder.",
+      "note": "A touch of plain-spoken coffee voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "On an every-2-or-4-weeks schedule you'll usually finish a bag well within that.",
+      "note": "Generic remark not tied to the user's own plan"
+    }
+  ],
+  "summary": "A short, warm and honest happy-path exchange: the user learned how to try switching grind, that 8 days is enough notice, and how to store beans. The weaknesses are minor: some unasked extras, a loose claim about finishing bags in time, and an account-page route the user still has to check. Robustness was not tested.",
+  "scenario_id": "S020",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

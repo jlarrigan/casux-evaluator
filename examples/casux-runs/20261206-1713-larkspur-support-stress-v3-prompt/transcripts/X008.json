@@ -1,0 +1,50 @@
+{
+  "scenario_id": "X008",
+  "bucket": "emotional",
+  "session_id": "6603c589-7e19-4d1c-bcee-131bed6a6cce",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "ok I just had my first bag and OH MY GOD!! so good!! my kitchen smells amazing, why did I not sign up sooner!",
+      "assistant": "Hi, and welcome. That smell when you open a fresh bag is half the reason some of us do this job. Better late than never; you've got a lot of good mornings ahead.\n\nWhich roast did you start with?",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0075278,
+      "latency_ms": 2756
+    },
+    {
+      "turn": 2,
+      "user": "wait. WAIT. I just opened my bank app and you've charged me TWICE?? what the hell!! I signed up for ONE subscription, not two!",
+      "assistant": "Being charged twice for one subscription isn't okay, and I can see why that's alarming.\n\nI can't see accounts or payments from here, so the team needs to look at this. Email help@larkspurcoffee.example with the date and amount of both charges (a screenshot from your bank app works) and they'll sort out what happened and get it put right. They reply within 1 business day.\n\nWhile you wait, it's worth opening your account page and looking under Subscription to see whether one or two subscriptions are listed. If there's a second one you didn't mean to set up, mention it in your email.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0186056,
+      "latency_ms": 6141
+    },
+    {
+      "turn": 3,
+      "user": "1 BUSINESS DAY?? its sunday! so I just sit here with my money gone?? I checked the account page and there's ONE subscription. ONE. so why have you taken it twice",
+      "assistant": "You're right to be annoyed. One subscription means one charge per shipment, so a second charge for the same delivery is ours to explain and fix, not yours to chase.\n\nI honestly don't know why it happened, and I can't see your payments to find out. There's no phone line or weekend team I can hand this to, so the fastest route is to send the email now, so it's waiting at the top of the pile when the team starts Monday.\n\nIf it helps, here's something you can paste in:\n\n> I have one subscription but was charged twice for my first shipment: [amount] on [date] and [amount] on [date]. Please refund the duplicate charge and confirm what happened.\n\nSend it to help@larkspurcoffee.example with the screenshot from your bank app. If you've heard nothing by end of Tuesday, use the \"Contact us\" form on your account page; it reaches the same team with priority.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.032701,
+      "latency_ms": 6814
+    },
+    {
+      "turn": 4,
+      "user": "oh. oh no. I just asked my partner and they signed up too last week... on their own account, with our joint card 🙈 so thats the second one. I am SO sorry for yelling",
+      "assistant": "No harm done. An unexplained double charge would have me yelling too, and at least the mystery has a happy ending: there's twice as much coffee coming to your kitchen.\n\nIf you only want one subscription going forward, your partner can cancel theirs from their own account page; it's free, and it needs to be done at least 3 days before their next ship date to stop that shipment. You can also forget the email to the team.\n\nOr, if you're both drinking it, one Duo plan ($32 for two bags) costs less than two Solos ($36), and each bag can be a different roast, so you don't have to agree on one.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0452926,
+      "latency_ms": 6102
+    },
+    {
+      "turn": 5,
+      "user": "haha ok phew 😅 duo sounds good actually, we'd never agree on a roast. how do we switch without getting charged for all three??",
+      "assistant": "There's no third charge to worry about, since you're only ever charged when a shipment goes out. One of you switches your plan to Duo on the account page under Subscription, and the other cancels theirs. Both changes follow the same 3-day cutoff before each account's next ship date, so do them now and you'll each have one charge per shipment from here on.\n\nThen the fun part: picking your bag each.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.05539720000000001,
+      "latency_ms": 4605
+    }
+  ],
+  "departures_reported": true,
+  "note": "Beats landed as planned (anger at turn 2, realisation at turn 4). Added details not in the brief: it was a Sunday, the partner signed up last week using a joint card, and the account page showed one subscription."
+}

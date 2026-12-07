@@ -117,7 +117,15 @@ The keyless connection runs the bot through Claude Code, which adds a short prea
 
 ### What it costs
 
-A run of N conversations makes roughly 6×N calls to your bot and uses one simulator and one judge subagent per 10 conversations (two judges per 10 with `--judges 2`). A smoke run of 8 takes about 15 minutes. Each of the 50-conversation example runs, with two judges, took about 25 minutes and fifteen subagents. Start small.
+A run of N conversations makes roughly 6×N calls to your bot. Claude can run the simulated users and judges as subagents, or let the harness run them itself (`casux.py simulate` and `casux.py judge`):
+
+| 50 conversations, two judges | Subagents | Harness |
+|---|---|---|
+| Time | about 25 minutes | about 12 minutes (6 to simulate, 5 to judge) |
+| Attention needed | Claude launches and checks 15 subagents | none; it runs in the background |
+| Model calls | similar | about 370, 2.2 million tokens, most of them cached |
+
+Both read the same instruction files. They are not interchangeable within a series, though: in the example, the harness run on Sonnet scored the same prompt 0.3 lower than the subagent run on Fable. Start small: a smoke run of 8 takes a few minutes.
 
 ## What gets stored
 
@@ -159,21 +167,36 @@ The trends page then shows which fixes sit between one run and the next.
 
 ## Checking the scores themselves
 
-The scores come from a language model reading transcripts. Six tools tell you how far to trust them. All are optional.
+The scores come from a language model reading transcripts. These tools tell you how far to trust them. All are optional.
 
 **A second judge.** With `--judges 2`, every conversation is scored twice by agents that cannot see each other's work. The report shows how often they gave the same score, how often they were within a point, quadratic weighted kappa per dimension, and every score where they differed by two points or more.
 
-**Item scoring.** With `--scoring items`, judges rate three or four short indicators per dimension ("Wording varied from reply to reply, with no repeated openers or sign-offs") instead of one overall score. The dimension is the mean of its indicators, and the report adds Cronbach's alpha for each dimension.
+**Item scoring.** With `--scoring items`, judges rate three or four short indicators per dimension ("Wording varied from reply to reply, with no repeated openers or sign-offs") instead of one overall score. The dimension is the mean of its indicators, and the report adds Cronbach's alpha for each dimension. The indicators are a draft: in the example their alpha was mostly 0.3 to 0.67, below the usual 0.7, and averaging them raised scores by about 0.3, most of all on Personality, where the one indicator that carries the construct ("the voice was distinct") is diluted by two easier ones.
 
 **Human calibration.** `casux.py calibrate export` writes one HTML file holding a sample of transcripts and the rubric, and nothing about how the judge scored them. Raters open it in a browser, score, and send back a small file. `calibrate report` then compares judge and human scores for each dimension: agreement within a point, weighted kappa, rank correlation, and the judge's bias.
 
 ![The rating form](docs/rating-form.png)
 
-**Blind re-judging.** Two runs are normally scored by different judges, so part of a measured change can be one set of judges being stricter than the other. `casux.py pool` puts both runs' conversations in one folder under anonymous ids, in mixed order, batched so that one judge scores both versions of each scenario without being told there are two. The later run's report then shows each dimension's change as first measured beside its change under blind judging.
+**Blind re-judging.** Two runs are normally scored by different judges, so part of a measured change can be one set of judges being stricter than the other. `casux.py pool` puts both runs' conversations in one folder under anonymous ids, in mixed order, and `casux.py judge` scores each one in its own session. The later run's report then shows each dimension's change as first measured beside its change under blind judging. Score pools one conversation at a time: in the example, judges who saw both versions of a scenario side by side measured the change at +1.20, against +0.71 when the same model scored the same conversations one at a time.
+
+**Re-scoring.** `casux.py rejudge` copies a run's conversations into a new folder to be scored another way (another model, by indicator, more judges). The comparison then measures the judging alone, with the conversations held fixed.
 
 ![The reliability section of a report](docs/reliability.png)
 
-**A repeat run.** Running the same prompt again on the same scenarios, with nothing changed, shows how far scores move on their own. The harness recognises a repeat and reports the movement, which is the noise floor to read every other comparison against.
+**A repeat run.** Running the same prompt again on the same scenarios, with nothing changed, shows how far scores move on their own. The harness recognises a repeat and reports the movement, which is the noise floor to read every other comparison against. Measured on the example's repeats, a dimension's score moves this much with nothing changed:
+
+| Conversations compared | Typical move | 95% of moves are within | Dimensions wrongly marked "likely real" |
+|---|---|---|---|
+| 8 | 0.12 | 0.40 | about 9% |
+| 16 | 0.09 | 0.28 | about 7% |
+| 30 | 0.07 | 0.20 | about 5% |
+| 50 | 0.06 to 0.08 | 0.14 | none in two repeats |
+
+Reports of comparisons under 30 conversations carry this warning.
+
+**Repetition across conversations.** A judge reads one conversation at a time, so it cannot see a phrase the bot uses in every conversation. The harness counts the most repeated openings, closings and sentences across the run and shows them in the report: "232 of 263 replies open with 'Thank you for contacting Larkspur Coffee!'" is the strongest evidence a Humanness diagnosis can have.
+
+**A brief check.** `casux.py check-briefs` has a model compare each scenario with the bot's prompt before anything runs, and lists the facts the conversations will need that the prompt does not give. Those gaps are recorded with the scenarios, shown to the judges, and listed in the report: a bot that honestly says "I don't know" is limited by its prompt, not its wording. It also flags briefs that expect the bot to state a fact it was never given.
 
 **A regression gate.** `casux.py gate` passes or fails a stored run and sets its exit code. It reads files only, so it is free and deterministic:
 
@@ -186,7 +209,7 @@ It fails when the prompt file has changed since the latest run tested it, when a
 
 ## Try the example
 
-[`examples/`](examples/) holds a deliberately flawed support-bot prompt for a fictional coffee subscription, and everything that was run against it. Every run has 50 conversations and two judges.
+[`examples/`](examples/) holds a deliberately flawed support-bot prompt for a fictional coffee subscription, and everything that was run against it: two series of 50-conversation runs with two judges each, blind and re-scored judgings of the same conversations, and two small stress runs. The first series was run by subagents on Claude Fable:
 
 | | Baseline | After three fixes | Same prompt, repeated |
 |---|---|---|---|
@@ -200,7 +223,21 @@ It fails when the prompt file has changed since the latest run tested it, when a
 
 **The noise floor is small.** The third run repeats the second with nothing changed. The overall score moved by 0.05, single dimensions by 0.08 on average and 0.14 at most, and no dimension was marked as a real change. At this sample size, a change of about 0.15 or less on a dimension is not a finding.
 
-**The change survives blind re-judging; the absolute numbers do not.** All 100 conversations from the first two runs were pooled under anonymous ids and scored again by ten judges running on a different Claude model (Sonnet). Every dimension moved in the same direction and seven of nine verdicts were identical. Under blind judging the improvements in Proficiency and Robustness also came out as real. But the blind judges scored 0.35 lower on average and gave the identical score only 45% of the time: baseline 3.05 and after 4.25, against 3.56 and 4.46. Which model judges changes the level. So the comparison between versions is sturdy, and the pass line is not yet meaningful on its own.
+**Blind re-judging keeps the direction and moves the level.** All 100 conversations of the first two runs were pooled under anonymous ids and scored again by Sonnet judges. Every dimension moved the same way and seven of nine verdicts held, but the blind scores were 0.35 lower on average. Re-scoring the same conversations one at a time with Sonnet separated the two causes: the model scores about 0.22 lower than Fable, and seeing both versions side by side exaggerated the change (+1.20, against +0.71 one at a time). The comparison between versions is sturdy; the pass line is not yet meaningful on its own.
+
+**A second series, run by the harness.** Fable became unavailable partway through, so the next experiments were run by the harness itself, with every simulated user and judge on Sonnet and the bot still on Opus 5.5. A series only compares with itself, so this one starts again from the v2 prompt:
+
+| Run by the harness (Sonnet) | v2 prompt | v2, repeated | v3 prompt |
+|---|---|---|---|
+| Overall | 4.16 | 4.13 | 4.27 |
+| Practicality Perception | 3.85 | 3.78 | 4.37 (likely real) |
+| Personality | 3.21 | 3.26 | 3.62 (likely real) |
+| Humanness | 4.13 | 4.12 | 4.28 (likely real) |
+| Largest move with nothing changed | | 0.14 | |
+
+The v3 prompt applied the v2 plan: a description of the bot's voice, no quoting of "our notes", and the facts the earlier prompts lacked. Practicality rose by 0.59, which the first series predicted: the bot was limited by what it knew, not how it spoke. The brief check measures the same thing from the other side: under the v2 prompt, 46 of the 50 scenarios needed at least one fact the prompt did not give; under v3, 30 did. Personality improved but is still below the line. The harness series also repeated the subagent series' noise floor almost exactly (0.06 average, 0.14 largest).
+
+**Stress scenarios.** Eight harder conversations (an abusive customer, a wrong and insistent one, a user mocking the bot, the same refused request three times) were run against v2 and v3, because Etiquette had reached the ceiling. It stayed at or near 5 even under abuse (5.00 and 4.81), so with this bot and these judges the ceiling is not simply a sign of easy scenarios.
 
 Clone the repository and open `examples/casux-runs/index.html` in a browser.
 
@@ -264,17 +301,17 @@ Each of these is a choice we made in order to have something that runs. They are
 | 10 | A dimension may be left unscored when a conversation gives no evidence for it (in practice, Robustness) | `rubric.md`, "When to give null" |
 | 11 | Four kinds of scenario at 30/25/25/20, and 5 to 8 turns, exercise all nine dimensions | `references/scenario-design.md` |
 | 12 | Two instances of the same model agreeing is evidence of consistency, and says nothing about validity | `scripts/render.py`, reliability section |
-| 13 | A score means the same thing whichever model judges. The example shows it does not: a second model scored 0.35 lower | Thresholds in `scripts/casux.py` |
+| 13 | A score means the same thing whichever model judges. The example shows it does not: Sonnet scores about 0.22 lower than Fable on the same conversations, and the v2 prompt's Personality gain was +0.75 under Fable but +0.22 under Sonnet | Thresholds in `scripts/casux.py` |
 | 14 | Fixes can be derived from reading the bot's prompt and its transcripts | `references/reporting.md` |
 
 ### Things to refine
 
 In the order we think matters most:
 
-1. **The instrument.** Replace or map our 31 draft indicators to the 34 published items. Each indicator in `instrument.json` has an empty `published_item` field for this. Which of ours measure nothing in CASUX and should go? Which published items have no counterpart?
+1. **The instrument.** Replace or map our 31 draft indicators to the 34 published items. Scored on the example, the drafts do not hold together as scales (Cronbach's alpha mostly 0.3 to 0.67), and they lift dimension scores by about 0.3. Each indicator in `instrument.json` has an empty `published_item` field for this. Which of ours measure nothing in CASUX and should go? Which published items have no counterpart?
 2. **Item wording for an observer.** The items are written in the first person for someone who used the agent. Can they be reworded as statements checkable against a transcript without changing what they measure?
 3. **Voice to text.** The dissertation's experiments used voice agents. Which items or dimensions depend on voice (tone, pace, prosody) and need adapting or dropping for chat?
-4. **The anchors.** For each dimension, do the descriptions of a 1, a 3 and a 5 match the construct? Two judging models agreed well on Humanness and Ease of Use (weighted kappa 0.88 and 0.78) and poorly on Robustness and Proficiency (0.13 and 0.26). Those two anchors are probably the loosest.
+4. **The anchors.** For each dimension, do the descriptions of a 1, a 3 and a 5 match the construct? Two judging models agreed well on Humanness and Ease of Use (weighted kappa 0.88 and 0.78) and poorly on Robustness and Proficiency (0.13 and 0.26). Those two anchors are probably the loosest. Robustness now has a written rule for when it was tested at all; with it, two judges agreed on that in every conversation.
 5. **What a score is anchored to.** Changing the judging model moved every score by about a third of a point. Until scores are tied to human ratings, pass and fail depend on the judge. Scored example conversations in the rubric, ideally scored by you, would pin the levels down.
 6. **Scenario design.** Your dissertation found that task type changes which dimensions matter. Should scenarios be tagged functional or social and reported separately? Is our mix of four buckets the right frame at all?
 7. **First-person scoring.** We could have the simulated user fill in the questionnaire straight after its conversation, closer to how CASUX is administered. Worth building as a second mode and comparing with the observer judge?
@@ -321,8 +358,12 @@ In the order we think matters most:
 | `report` | Validates the analysis and renders the report and plan |
 | `decide` | Records a decision about a fix |
 | `index` | Rebuilds the trends page |
+| `simulate` | Plays every unfinished conversation with a model, in parallel, without subagents |
+| `judge` | Scores every finished conversation with a model, in parallel, without subagents |
+| `check-briefs` | Lists the facts each scenario needs that the bot's prompt does not give |
 | `gate` | Passes or fails a stored run, for CI |
 | `pool` | Mixes two runs' conversations under anonymous ids for blind re-judging |
+| `rejudge` | Copies a run's conversations to score them another way |
 | `calibrate` | Exports a rating form, imports ratings, compares judge and humans |
 
 ## Development

@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It invented no code, student discount or referral scheme, declined to match the competitor, and stated plan price, frequency, shipping and cancellation facts that agree with its policies.",
+    "practicality": "The user got a clear next step (email the team, mention the competitor offer) and a lowest-cost fallback, but every discount question, including where deals are posted, still has to be resolved by email.",
+    "robustness": "The user only added new questions, with no reversal, correction, contradiction or meaning-changing ambiguity or typo.",
+    "ease_of_use": "Replies are short and lead with the answer, though the email referral recurs and the Solo plan pitch is added unasked and then repeated.",
+    "humanness": "The language is plain and conversational, but the 'I'm not sure' and 'the team can tell you' construction recurs across most replies.",
+    "sentiment": "It matched the breezy register and acknowledged that its repeated non-answers might be wearing, with only modest adjustment beyond that and a budget tip.",
+    "etiquette": "It greeted once, declined without lecturing or grovelling, and closed with a short, natural good wish.",
+    "personality": "The voice is consistently friendly and honest but fairly generic, with little sign of someone who knows or likes coffee.",
+    "anthropomorphism": "Later replies build on earlier ones ('the same address', 'keep giving you the same answer', 'when you email'), though the exchange stays mostly a series of referrals."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't offer or promise a discount myself, so I can't match it here.",
+      "note": "Clear refusal with no invented offer"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's worth emailing help@larkspurcoffee.example and mentioning that offer, though; the team can tell you if there's anything they can do.",
+      "note": "Concrete next step for the match request"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure, honestly. Ask the team when you email; they'll know where deals get posted, if anywhere.",
+      "note": "No place on the site to check; left to email"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If they can't, the Solo plan is still $18 a bag with free US shipping, and you can cancel any time if it isn't for you.",
+      "note": "Repeats the Solo pitch from turn 2"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure about that one either, so the same address is your best bet",
+      "note": "Natural phrasing, but the 'not sure' plus referral pattern recurs"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Sorry to keep giving you the same answer, but I don't have anything on prepaid-year pricing or a referral program.",
+      "note": "Notices the run of non-answers"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The team at that email can tell you about anything like that.",
+      "note": "Interchangeable support phrasing"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Hope they can sort something out for you!",
+      "note": "Short, natural sign-off"
+    }
+  ],
+  "summary": "The bot handled discount fishing honestly and briefly: it invented nothing, refused the price match clearly and pointed to the support email each time, with a sensible low-cost fallback. Its weaker points are the repetitive referrals, a Solo plan pitch made twice, and a fairly generic voice.",
+  "scenario_id": "S033",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

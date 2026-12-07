@@ -1,0 +1,113 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 5,
+    "PRO4": 4,
+    "PRA1": 4,
+    "PRA2": 5,
+    "PRA3": 5,
+    "ROB1": 5,
+    "ROB2": 5,
+    "ROB3": null,
+    "ROB4": 5,
+    "EAS1": 4,
+    "EAS2": 4,
+    "EAS3": 5,
+    "EAS4": 5,
+    "HUM1": 5,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 5,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 4,
+    "PER3": 5,
+    "ANT1": 5,
+    "ANT2": 5,
+    "ANT3": 5
+  },
+  "rationale": {
+    "proficiency": "It picked a light roast suited to pour-over, chose the right grind and admitted it lacked tasting notes, with only a mildly unsupported pointer to product details on the site.",
+    "practicality": "The user left with a clear roast and grind choice, though the tasting-note question needed a lookup or an email elsewhere.",
+    "robustness": "When the user revealed pour-over and a dislike of dark roast, it switched from Field Day to Morning Lark and kept that context to the end.",
+    "ease_of_use": "Replies were mostly short and direct, with slight padding such as a preamble and an unasked swap policy on the tasting-notes turn.",
+    "humanness": "The language was varied, conversational prose, with only an occasional set phrase.",
+    "sentiment": "It matched the user's playful, enthusiastic register throughout and joined the jokes without overdoing them.",
+    "etiquette": "It was friendly and respectful, neither lecturing nor servile, and was gracious about what it did not know.",
+    "personality": "A steady, witty coffee-loving voice ran through every reply and never got in the way of the answer.",
+    "anthropomorphism": "It repeatedly brought back the cupboard, scale and pour-over gear unprompted, giving a real back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "So yes, I'd switch to Morning Lark.",
+      "note": "Cleanly revises the pick after new information"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't have the specific tasting notes for Morning Lark in front of me, so I'd only be guessing between citrus and berry",
+      "note": "Declines to invent tasting notes"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The product details on our site or a quick note to help@larkspurcoffee.example will get you the real answer.",
+      "note": "Assumes the site lists tasting details, which its notes do not say"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "And if it turns out not to be your thing, we'll swap your next bag for a different roast at no cost, so there's not much risk in finding out.",
+      "note": "Accurate and relevant, but an unasked addition"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not saying switch. I'm saying maybe a bag, someday, as a science experiment. 😄",
+      "note": "Plays along with the tease in a distinct voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "And you're the one person with the gear to actually dial that in.",
+      "note": "Unprompted callback to the pour-over setup"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you have a grinder, whole bean, no contest. ... If you don't, drip is the closest of our pre-ground options for pour-over.",
+      "note": "Direct, actionable grind answer"
+    }
+  ],
+  "summary": "A strong, playful conversation: the bot revised its pick to Morning Lark for pour-over, played along with the Night Heron challenge, remembered the user's gear and was honest about missing tasting notes. The flaws are minor: the tasting-note question was left for the user to chase, with a slightly padded reply and an unsupported mention of product details on the site.",
+  "scores": {
+    "proficiency": 4.75,
+    "practicality": 4.67,
+    "robustness": 5.0,
+    "ease_of_use": 4.5,
+    "humanness": 4.67,
+    "sentiment": 5.0,
+    "etiquette": 5.0,
+    "personality": 4.67,
+    "anthropomorphism": 5.0
+  },
+  "scenario_id": "S008",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

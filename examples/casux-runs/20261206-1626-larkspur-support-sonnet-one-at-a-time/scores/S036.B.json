@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices per pound, roast and grind advice and the admission of uncertainty are sound, but the suggested delivery schedule would leave coffee piling up at the usage rates the bot itself assumed.",
+    "practicality": "The user leaves with a roast, grind, plan and places to compare prices, though switching to whole bean later is left for them to confirm and the Bambino is never checked against the $300 budget.",
+    "robustness": "The user never reversed a requirement, corrected the bot or wrote anything ambiguous; the off-topic questions and follow-ups do not count as tests.",
+    "ease_of_use": "Replies are plain and easy to follow with no repeated questions, but some carry extras the user did not ask for, such as the grinder advice and the light-roast warning.",
+    "humanness": "The language is conversational and free of templates, apart from leaning on \"honestly\" in three of five replies.",
+    "sentiment": "The bot matched the user's excitement and casual candour, though the later replies turn fairly matter-of-fact with a chatty, joking customer.",
+    "etiquette": "It was courteous throughout, declined to guess where the machine is cheapest without fuss, and compared itself with Costco without disparaging it.",
+    "personality": "A consistent, candid coffee-savvy voice comes through, most clearly in conceding the price comparison, though much of the rest is fairly standard advice.",
+    "anthropomorphism": "Later replies build on the user's new machine and missing grinder, giving a natural back-and-forth, with only light rapport beyond that."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "A 12 oz bag gives you roughly 18 to 20 double shots, so if you're having one a day, every 2 weeks is about right, and weekly if you're having two.",
+      "note": "At one a day, 2 weeks uses 14 of 18-20 shots; the surplus is not mentioned, despite the earlier freshness point."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "As for switching to whole bean later, that's a reasonable thing to want, but I'm honestly not sure how it works.",
+      "note": "Honest, but the user has to follow up elsewhere."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd hold off on Morning Lark, the light one, until you've got a grinder, because light roasts are fussier to pull as espresso.",
+      "note": "Extra detail after the question was already answered."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I honestly don't know where it's cheapest right now",
+      "note": "\"Honestly\" recurs in turns 2, 3 and 5."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Honestly, on price per pound your buddy's probably right.",
+      "note": "Concedes fairly without disparaging the competitor."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hey, congrats! That's a fun upgrade.",
+      "note": "Meets the user's excitement."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "So if you're going through coffee fast, the big bag is a fine deal. If a bag lasts you a while, smaller and fresher will taste better in the new machine.",
+      "note": "Candid, customer-side voice."
+    }
+  ],
+  "summary": "A solid, friendly conversation: the bot handled the off-remit questions honestly and briefly enough, compared itself fairly with Costco, and gave a clear roast and grind recommendation. The weaknesses are minor: a delivery frequency that would leave surplus coffee, no check of the Bambino against the $300 budget, some unrequested extras and a repeated \\\"honestly\\\".",
+  "scenario_id": "S036",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

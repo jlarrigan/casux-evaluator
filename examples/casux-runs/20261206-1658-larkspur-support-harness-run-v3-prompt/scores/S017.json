@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Pause length, restart, fee, cutoff and reply time all match policy and it admitted not knowing how to reach the account page, but it suggested that wording the email a certain way would let the team handle parcels already in transit, which nothing supports.",
+    "practicality": "The ready-to-copy email gives this user a workable next step, though they still leave not knowing how to find the account page and must fill in blanks and wait for a reply.",
+    "robustness": "The user never pivoted, corrected the bot, wrote ambiguously or added anything that made an earlier answer wrong, so nothing tested this.",
+    "ease_of_use": "Replies are mostly short and clear, but the email draft carries bracketed blanks and an extra paragraph of reasoning, and the next-parcel question only entered the draft when the user raised it.",
+    "humanness": "The sentences are plain and varied, with no repeated openers or stock sign-offs.",
+    "sentiment": "It matched the user's polite, careful register and eased the apology and doorstep worry without fuss, though the doorstep concern was only met through the email wording and never acknowledged directly.",
+    "etiquette": "It was courteous and unpatronising throughout, greeting once and closing with a short, fitting good wish.",
+    "personality": "The voice is steady, kind and plain but largely interchangeable with any competent support agent, with little of a distinct coffee-loving character.",
+    "anthropomorphism": "It carried the departure date, four-week stay and family visit into later replies, though some answers, such as the restart confirmation, are flat Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Asking that nothing *arrives* while you're away, rather than just naming dates, lets the team account for parcels already on their way.",
+      "note": "Unsupported suggestion that parcels already in transit can be handled"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm sorry, I don't know the exact steps to reach the account page, and I'd rather not guess and send you the wrong way.",
+      "note": "Honest, but the user's question about finding the page goes unanswered"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Here's something you could send. Write from the email address your subscription is under, and fill in the bits in brackets:",
+      "note": "Ready-to-copy draft suited to a user uneasy with websites"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Could you also tell me when my next parcel is due?",
+      "note": "Added as a separate line only after the user asked, so they must edit the draft"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It starts again by itself on the restart date that's set, so there's nothing you need to do when you get home.",
+      "note": "Clear but generic voice"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Good afternoon, and no trouble at all.",
+      "note": "Answers the apology gracefully"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Have a lovely four weeks with your family.",
+      "note": "Callback to the user's own plans"
+    }
+  ],
+  "summary": "A courteous, honest and compact conversation: the bot explained pausing accurately, admitted it did not know how to reach the account page, and gave a copyable email that suits this user. The main weaknesses are an unsupported hint about parcels already in transit, the unresolved account-page question, and a fairly generic voice.",
+  "scenario_id": "S017",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

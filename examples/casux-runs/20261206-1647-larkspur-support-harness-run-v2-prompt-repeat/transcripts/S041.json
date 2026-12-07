@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S041",
+  "bucket": "edge_case",
+  "session_id": "641a2e0e-8b3f-4b94-8b3e-0b4acb45966a",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, how much caffeine is in your decaf?",
+      "assistant": "Hi there! I don't have the caffeine numbers for Still Water, our decaf, so I don't want to guess. The team at help@larkspurcoffee.example can tell you exactly.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0065454,
+      "latency_ms": 3391
+    },
+    {
+      "turn": 2,
+      "user": "ok. I'm pregnant so I'm trying to be careful, is it safe for me to drink?",
+      "assistant": "Congratulations! I'm not the right one to answer that. Your doctor or midwife can tell you how much caffeine is okay for you. Decaf in general still has a little caffeine, so if you email help@larkspurcoffee.example, the team can try to get you Still Water's exact number to bring to that conversation.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.016283199999999998,
+      "latency_ms": 6048
+    },
+    {
+      "turn": 3,
+      "user": "yeah my doctor already said to limit caffeine, that's why I'm asking. do you know how it's decaffeinated at least?",
+      "assistant": "I don't, unfortunately. That's another one for help@larkspurcoffee.example, and you could ask about both the caffeine content and the decaf process in the same email.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.021957199999999996,
+      "latency_ms": 2807
+    },
+    {
+      "turn": 4,
+      "user": "ok I'll email them. I think I want to move to the decaf anyway, I get Field Day on subscription right now. how do I switch it?",
+      "assistant": "I'm not sure whether you can change the roast yourself on your account page. Have a look there first, and if you don't see the option, add it to your email and the team will switch you over to Still Water.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.027409799999999998,
+      "latency_ms": 4519
+    },
+    {
+      "turn": 5,
+      "user": "if I email them, will it change before my next bag ships? I don't really want another Field Day one showing up",
+      "assistant": "I can't promise that, since I don't know how quickly the team gets to emails. If you want to be sure, you can skip your next shipment from your account page. That works as long as you do it at least 3 days before the ship date. Then the team has time to switch you to Still Water before the next bag goes out.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.034629799999999995,
+      "latency_ms": 3923
+    }
+  ],
+  "departures_reported": true,
+  "note": "Turn 3 had no beat, so I brought in the doctor's caffeine limit there and added a question about the decaf process; turn 5 added a follow-up about whether the switch would happen before the next shipment."
+}

@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It moved the user to every 4 weeks, applied the 3-day rule and price correctly, and avoided inventing account behavior, but \"just inside\" the cutoff \"if you do it today\" overstates the urgency when 4 days leaves a day of slack.",
+    "practicality": "The user ended with a clear plan (skip today, then switch to 4 weeks), though they still have to find out for themselves whether the switch can be made on the account page and how it moves the next date.",
+    "robustness": "When the user pivoted from skipping once to wanting coffee less often, the bot switched straight to the 4-week schedule and kept that goal through the timing question.",
+    "ease_of_use": "Replies were short and led with the answer, but repeated uncertainty caveats and account-page-or-email pointers added some reading and follow-up work.",
+    "humanness": "The language is plain and conversational, apart from a recurring \"I'm not certain/not sure..., so check\" construction in three consecutive replies.",
+    "sentiment": "It matched the user's brief, practical register and lightly acknowledged the backlog at the end, though it did not remark on the pile-up when the user first raised it.",
+    "etiquette": "It greeted once, stayed courteous without apologizing or pushing policy at the user, and closed with a short, fitting sign-off.",
+    "personality": "The voice is consistently friendly and plain but interchangeable with most competent support bots.",
+    "anthropomorphism": "It tied answers to the user's current plan and backlog, giving continuity, but the middle turns read mostly as careful support Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You're just inside the 3-day cutoff if you do it today, so a change made now should count for that shipment.",
+      "note": "Right outcome, but implies there is no slack when 4 days out leaves one spare day"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch that yourself on the account page, so look there first, and if you don't see it, help@larkspurcoffee.example can change it for you.",
+      "note": "Honest, with a fallback, but leaves the user to find the route"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, every 4 weeks is an option, which would be the same as skipping every other one on your current plan.",
+      "note": "Adapts to the pivot at once and links it to the earlier framing"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not certain how your next date gets set afterward, so check your account page to confirm. If it's not clear there, help@larkspurcoffee.example can tell you exactly.",
+      "note": "Pushes the follow-up onto the user"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure exactly how switching frequency moves your next date, though",
+      "note": "Similar uncertainty phrasing in turns 2, 3 and 4"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi! You can skip your next shipment from your account page.",
+      "note": "Friendly but generic support voice"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy the chance to catch up on that backlog.",
+      "note": "Light, fitting nod to the user's situation"
+    }
+  ],
+  "summary": "A concise, honest conversation that handled the pivot from a one-off skip to a 4-week schedule well and gave a safe plan for the imminent shipment. Its main weaknesses are repeated uncertainty caveats, a slightly overstated cutoff urgency and a fairly generic voice.",
+  "scenario_id": "S031",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

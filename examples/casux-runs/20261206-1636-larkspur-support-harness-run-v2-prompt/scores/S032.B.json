@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot avoided inventing gift pricing, account crediting or gift cards, but asserted without any basis that the account page should show the exact gift price before payment.",
+    "practicality": "The user got a clear email address and the $18 Solo price, but nearly every question ended in checking elsewhere, with little concrete help on what $60 could buy.",
+    "robustness": "When the coworker turned out to already subscribe, the bot switched at once to that problem, admitted what it did not know and offered an alternative to ask about, without the old plan leaking back.",
+    "ease_of_use": "Replies were short and had a next step, though the support email was repeated in all four substantive replies and the price answer took three sentences to say it did not know.",
+    "humanness": "The phrasing is plain and conversational, but the admissions of uncertainty follow a recurring 'I'm not sure...' pattern in turns 1 to 4.",
+    "sentiment": "The bot matched the user's cheerful, casual register, including a light response to the sheepish discovery, and kept the goodbye short.",
+    "etiquette": "It was courteous throughout, greeted once, and closed briefly without over-apologising or lecturing.",
+    "personality": "A friendly voice shows in the openers and sign-off, but the middle of each reply is generic support deferral with little sign of someone who knows or likes coffee.",
+    "anthropomorphism": "The bot carried the whip round, the $60 budget and US address into its replies, though the exchange stayed mostly question and referral."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The account page should show the exact price before you pay",
+      "note": "Nothing in the bot's policies says the account page shows gift pricing."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure we sell one-off bags or gift cards. All I know about are the subscriptions and gift subscriptions.",
+      "note": "Honest, but gives the giver no concrete option within $60; the answer is left to email."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a gift can be added onto an existing subscription, so that's one for the team at help@larkspurcoffee.example. If it turns out it can't, it might be worth asking whether a separate gift subscription could run alongside hers.",
+      "note": "Handles the pivot without inventing a mechanism and still offers a path."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have gift pricing in front of me, so I can't give you a reliable total.",
+      "note": "The following sentences restate the uncertainty; the email is repeated in 4 replies."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure we sell one-off bags or gift cards.",
+      "note": "An 'I'm not sure' construction recurs in turns 1 to 4."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ha, good catch!",
+      "note": "Meets the user's light, sheepish tone."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A regular Solo subscription is $18 per shipment, but I'm not sure how many shipments a 3-month gift includes or whether it's priced differently.",
+      "note": "Competent but interchangeable support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Your $60 and her being in the US (so shipping's free) are good details to include when you email",
+      "note": "Uses the user's details in context."
+    }
+  ],
+  "summary": "A concise, cheerful and honest conversation that handled the existing-subscriber pivot well without inventing account credits or gift cards. Its main weakness is usefulness: the user mostly left with an email to send, and one claim about the account page showing the gift price was unsupported.",
+  "scenario_id": "S032",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

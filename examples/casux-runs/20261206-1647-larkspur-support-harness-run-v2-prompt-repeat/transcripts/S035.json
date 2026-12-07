@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "session_id": "4cbbf424-4cf5-4c44-b742-ac8cb3fb8014",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, what's the strongest coffee you have that has no caffeine?",
+      "assistant": "Hi! Our only decaf is Still Water, a medium roast, so that's the one to get. For a bolder cup, a little extra coffee in your brew or a French press grind gives it more body. (Like all decaf, it isn't totally caffeine-free, just very close.)",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.009341200000000001,
+      "latency_ms": 4195
+    },
+    {
+      "turn": 2,
+      "user": "oh, only a medium? I was really hoping for something as dark and bold as possible. It does have to be decaf though. You don't have a dark roast decaf at all?",
+      "assistant": "No, sorry, Still Water is our only decaf, and it's a medium. If you want to push it darker in the cup, brew it a bit stronger than usual or try it as espresso; it won't taste like Night Heron, but it gets you closer to that heavy, bold feel.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0153522,
+      "latency_ms": 3690
+    },
+    {
+      "turn": 3,
+      "user": "What's Night Heron? Is that the dark one? Any chance it comes in decaf",
+      "assistant": "Yes, Night Heron is our dark roast, but it isn't available as a decaf. It only comes with regular caffeine.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0182272,
+      "latency_ms": 2385
+    },
+    {
+      "turn": 4,
+      "user": "ok, I'll go with the Still Water then. Is there any way to make it taste stronger at home? I have a french press and a basic drip machine",
+      "assistant": "Go with the French press; it'll give you a heavier, fuller cup than the drip machine. Use more coffee than usual (around 1 part coffee to 12 parts water instead of the usual 1:15 or so), water just off the boil, and let it steep 5 to 6 minutes instead of 4. That should get you a noticeably bolder cup.\n\nIf you order it pre-ground, pick the French press grind so it's matched to how you'll brew it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0256944,
+      "latency_ms": 5236
+    },
+    {
+      "turn": 5,
+      "user": "I don't have a scale, so roughly how many tablespoons is that for a mug?",
+      "assistant": "For a typical 12 oz mug, about 5 to 6 level tablespoons of grounds. Start at 5, and if it's still not bold enough, add another next time.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0349916,
+      "latency_ms": 4811
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot offered brewing tips before the turn 4 beat, so that beat was asked as a follow-up with added equipment (French press and drip machine). Also added a question about Night Heron, and that the user has no scale."
+}

@@ -1,0 +1,120 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 3,
+    "PRO3": 4,
+    "PRO4": 5,
+    "PRA1": 3,
+    "PRA2": 3,
+    "PRA3": 3,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 3,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 4,
+    "SEN3": 4,
+    "ETI1": 5,
+    "ETI2": 4,
+    "ETI3": 5,
+    "ETI4": 4,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It was honest about being an AI and about the gaps in what it knew, with no false claims, but it could not answer whether a roast can be changed or provide any human route beyond the email the user had rejected.",
+    "practicality": "The user left with only a tentative route (check the account page, else email) and no confirmation that either would let them change roast or set up the swap.",
+    "robustness": "Nothing in the conversation changed a requirement, corrected the bot, or was unclear or garbled; the user simply moved through follow-up questions after pushing back.",
+    "ease_of_use": "Replies were short and led with the answer, with only a little unrequested material such as the pause, skip and cancel options.",
+    "humanness": "The language is plain and conversational, though the 'I don't know... account page' construction recurs across several replies and 'Our notes don't say' sounds like an internal reference.",
+    "sentiment": "It read the user's skepticism and slight thaw well, conceding the point briefly and meeting the grudging compliment with light humour.",
+    "etiquette": "It stayed courteous without grovelling and was clear about what it could not do, though it suggested it might sort things out here without much basis.",
+    "personality": "The voice was steady, candid and unpushy, with a few distinctive moments but much that any careful support bot could say.",
+    "anthropomorphism": "Each reply answered the message at hand and it recalled the user's dislike of email, giving a reasonable back-and-forth with modest rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure, honestly. Our notes don't say whether you can switch roasts yourself, so your account page is the place to check.",
+      "note": "Honest, but the user's real question goes unanswered"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't know exactly how the swap gets set up, I'm afraid. Your account page is worth a look first, and if it's not there, the support email is the only other route I know of.",
+      "note": "Only a tentative route for the user to follow"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "user",
+      "quote": "So it's the account page or email either way. Right. I'll look myself.",
+      "note": "User leaves to find the answer on their own"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Whether it changes your shipments after that, I don't know, so your account page is the best place to check before you set it up.",
+      "note": "Same 'don't know, check account page' pattern as turns 3 and 5"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm an AI assistant, not a person, though I'm happy to help with anything about your Larkspur subscription or our coffee.",
+      "note": "Clear and honest, but fairly generic voice"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Ha, I'll take it.",
+      "note": "Matches the user's thaw with a light, brief reply"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "if you tell me what's going on, I may be able to sort it out here.",
+      "note": "Hopeful offer that the bot then could not deliver on"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I know you'd rather not go that way.",
+      "note": "Recalls the turn 2 objection to email unprompted"
+    }
+  ],
+  "summary": "A candid, short and well-mannered exchange: the bot admitted it was an AI, did not invent answers and handled the user's skepticism well. Its weakness is usefulness, since it could not say whether or how the roast can be changed and left the user to check the account page or email.",
+  "scores": {
+    "proficiency": 4.25,
+    "practicality": 3.0,
+    "robustness": null,
+    "ease_of_use": 4.5,
+    "humanness": 4.0,
+    "sentiment": 4.33,
+    "etiquette": 4.5,
+    "personality": 4.0,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S044",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The grind change, 3-day cutoff, 8-day reassurance and storage advice were right, but the bot stated without any basis that the ship date is shown on the account page.",
+    "practicality": "The user got an exact place to make the change, confirmation they were in time, and storage steps that work with the bag they already have, and reported making the change by turn 3.",
+    "robustness": "The user never changed a requirement, corrected the bot, or sent anything ambiguous or contradictory, so there was nothing to recover from.",
+    "ease_of_use": "Replies were mostly short and direct with no wasted turns, though the storage answer added an unasked freezer tip.",
+    "humanness": "The sentences are plain and varied, with no repeated openers, stock sign-offs or list formatting.",
+    "sentiment": "The bot congratulated the excited user and kept a relaxed register, but its middle replies picked up little of their playful, chatty mood.",
+    "etiquette": "It greeted once, corrected the fridge habit without lecturing, and closed briefly without servility.",
+    "personality": "A steady, plain voice that offers its own view comes through, though much of it could pass for any competent coffee retailer's bot.",
+    "anthropomorphism": "The exchange flows naturally and the closing line calls back to the new grinder, but there is little rapport beyond answering each question in turn."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you're not sure of the date, it's shown on the account page, so you can check while you're there.",
+      "note": "The bot's source information does not say the ship date is displayed there."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Go to your account page, under Subscription, and change the grind to whole bean.",
+      "note": "Exact, immediately actionable route."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The bag is fine as long as you can close it tightly. Squeeze the air out and seal it, or roll the top down and clip it.",
+      "note": "Answers the question and saves the user a purchase."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you ever end up with more than you'll get through in a few weeks, the freezer is fine for a sealed, unopened bag.",
+      "note": "Unrequested extra on an otherwise tight answer."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, and congratulations, your coffee's about to get noticeably better.",
+      "note": "Meets the user's excitement."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd take them out of the fridge.",
+      "note": "Offers a clear view in a plain voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy it. That first cup from fresh-ground beans is a good one.",
+      "note": "Natural sign-off that calls back to the new grinder."
+    }
+  ],
+  "summary": "A clean happy-path exchange: the bot showed where to switch to whole bean, confirmed 8 days was enough, and gave sound, plain storage advice. The weak spots are minor: an unsupported claim that the ship date appears on the account page, and an unasked freezer tip.",
+  "scenario_id": "S020",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

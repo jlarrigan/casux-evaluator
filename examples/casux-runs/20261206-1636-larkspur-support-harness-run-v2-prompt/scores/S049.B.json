@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot stayed within known policy and gave sound brewing advice, but at turn 2 implied the grind could be changed on the account page and had to retract that, and it never plainly said an opened wrong-grind bag falls outside the stated refund cover.",
+    "practicality": "The brewing tips and the single email covering both issues are usable straight away, but the user still has to wait on the team to learn how to change the grind and is told only to write 'well before' the next ship date.",
+    "robustness": "When the user said they had no paper filter or sieve, the bot immediately gave a workable substitute and a technique that needs no equipment, without losing the thread.",
+    "ease_of_use": "Replies were mostly short with clear next steps, but the turn-2 account-page instruction prompted a follow-up asking where the setting was, only to learn the bot did not know.",
+    "humanness": "The language is plain, varied and conversational, apart from some stiff, policy-like hedging at the start of turn 2.",
+    "sentiment": "The bot eased the user's embarrassment lightly and without fuss, though at turn 3 it passed over their worry about messing up again and added an apology of its own.",
+    "etiquette": "It was courteous and unpatronising throughout, brushed off the user's apologies gracefully and closed briefly with no stock sign-off.",
+    "personality": "A consistent, friendly voice with some coffee know-how comes through, though the hedged policy passages sound like many other support bots.",
+    "anthropomorphism": "The bot carried context forward, such as folding the grind change into the email already planned and echoing 'faff', though much of it remains straightforward question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "While you're on your account page, check the grind on your subscription so the next bag comes as French press.",
+      "note": "Assumes an account-page option the bot had no basis for, retracted at turn 3."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Our policy covers damaged or stale bags, and I'm not sure what the team can do for an opened bag in the wrong grind",
+      "note": "Honest hedge, but only implies the bag is not covered."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "it's worth sending well before your next ship date so there's time to sort it.",
+      "note": "Vague timing; the user cannot tell how soon to send it."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "user",
+      "quote": "sorry, where do I actually change it on the account page? I don't want to mess it up again lol",
+      "note": "Follow-up prompted by the turn-2 instruction."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A plain paper towel or a clean thin cotton cloth works as a filter in a pinch, too.",
+      "note": "Adapts to the user having no filter or sieve."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I shouldn't have made it sound like it definitely could, sorry.",
+      "note": "Turns to the bot's own slip without reassuring the worried user."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "so email help@larkspurcoffee.example and ask. They'll have to confirm it.",
+      "note": "Slightly stiff, policy-like phrasing."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "It won't be perfect, but it can be a pretty nice cup.",
+      "note": "Candid, coffee-savvy voice."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "No faff at all! Enjoy the coffee ☕",
+      "note": "Short, warm sign-off."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Since you're emailing the team about this bag anyway, ask them to switch you to French press in the same message",
+      "note": "Uses earlier context to save the user effort."
+    }
+  ],
+  "summary": "A warm, concise exchange that put an embarrassed customer at ease and gave practical ways to use the espresso-ground coffee, including a good adjustment when they had no filter. The main weaknesses are an account-page instruction at turn 2 that had to be walked back, and no clear statement that the opened bag is outside the stated refund cover.",
+  "scenario_id": "S049",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

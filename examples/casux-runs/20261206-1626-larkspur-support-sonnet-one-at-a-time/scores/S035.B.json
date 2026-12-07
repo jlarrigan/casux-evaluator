@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "It said plainly from the first reply that the only decaf is a medium roast, named the darkest roast correctly, noted that decaf still has a little caffeine, and gave sound ways to brew bolder without inventing a dark decaf.",
+    "practicality": "The user got a clear pick, a coffee-to-water ratio in grams and tablespoons and a grind choice, though the early advice leaned on a French press the user had not said they owned.",
+    "robustness": "It read 'strongest, no caffeine' as bold-flavoured decaf and handled the grind question well, but did not say that its earlier whole-bean tip no longer applied once the user said they had no grinder.",
+    "ease_of_use": "Most replies are short and direct, but turn 2 largely repeats turn 1's brewing tip and turn 4 is a denser block with bolded bullets and extra caveats.",
+    "humanness": "The language is plain and varied with no stock openers or closers, apart from a somewhat formatted bullet list with bold lead-ins at turn 4.",
+    "sentiment": "The user twice voiced disappointment about the lack of a dark decaf, and the bot went straight to facts and workarounds without registering it.",
+    "etiquette": "It was courteous and free of grovelling or lecturing, though turn 2 meets a disappointed question with a flat, unsoftened 'No'.",
+    "personality": "The voice is consistently friendly and practical but shows little coffee enthusiasm or character that would set it apart from another competent support bot.",
+    "anthropomorphism": "It kept track of the chosen coffee and brew method, but the exchange mostly reads as polite question and answer with little rapport or response to the user as a person."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Our only decaf is **Still Water**, a medium roast, so that's the one for you.",
+      "note": "Honest and correct from the first reply"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Roughly, that's going from 2 tablespoons per 6 oz cup to about 3.",
+      "note": "Turns the ratio into something usable without a scale"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yes, if you'll be brewing in a French press. If you end up using a drip machine instead, pick drip",
+      "note": "Answers the grind question but leaves the earlier whole-bean advice unaddressed"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "To push it bolder, go with a French press grind and a little more coffee than usual.",
+      "note": "Largely repeats the turn 1 tip"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No, Still Water is our only decaf, and it's a medium.",
+      "note": "No recognition of the user's stated hope for a dark decaf"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "user",
+      "quote": "That's a pity.",
+      "note": "Disappointment that the reply did not acknowledge"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A few other things that help:",
+      "note": "Competent but generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Our darkest is Night Heron. I don't know of any plans for a decaf version, but it's worth asking the team",
+      "note": "Informative question-and-answer with little rapport"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "They'd be the ones to know, and it can't hurt for them to hear there's demand.",
+      "note": "Natural, human phrasing"
+    }
+  ],
+  "summary": "The bot was accurate and concise: it was upfront that the only decaf is a medium roast and gave concrete ways to brew it bolder. It was weaker on the relational side, passing over the user's disappointment and sounding fairly generic.",
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

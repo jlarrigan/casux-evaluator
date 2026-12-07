@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S010",
+  "bucket": "happy_path",
+  "session_id": "72453da9-e6b8-494d-ace5-9823f297686b",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hey do you guys have a decaf? and how does the subscription thing work",
+      "assistant": "Hi there! Yes, we do: Still Water is our decaf, a medium roast.\n\nThe subscription is simple. You pick a plan and we ship on your schedule, every 1, 2 or 4 weeks:\n\n- **Solo:** one 12 oz bag, $18 per shipment\n- **Duo:** two bags, $32\n- **Household:** four bags, $58\n\nYou also choose whole bean or a grind (drip, espresso or French press), and US shipping is free. You can pause, skip or cancel anytime from your account page.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0093852,
+      "latency_ms": 3417
+    },
+    {
+      "turn": 2,
+      "user": "nice. i've just got a regular drip machine so i guess the drip grind?",
+      "assistant": "Yep, drip is the one for a regular drip machine. If you ever get a grinder, whole bean will taste a little fresher, but drip will do you right.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0136038,
+      "latency_ms": 2732
+    },
+    {
+      "turn": 3,
+      "user": "cool no grinder here. which plan should i do? its just me, one mug most evenings",
+      "assistant": "Solo every 4 weeks sounds about right. A 12 oz bag makes roughly 20 mugs, so that should last you most of a month. If bags start piling up, you can always skip a shipment.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.020365599999999998,
+      "latency_ms": 4526
+    },
+    {
+      "turn": 4,
+      "user": "wait if its only 20 mugs and i have one like 6 nights a week, wont i run out before the next bag shows up?",
+      "assistant": "Good catch, you're right. Six mugs a week over four weeks is about 24, so you'd come up a few days short.\n\nTwo ways around it: Solo every 2 weeks and skip a shipment now and then when you're ahead, or Duo every 4 weeks ($32, which works out cheaper than two Solo shipments). Duo means one bag sits unopened for a couple of weeks. That's fine, just keep it sealed somewhere cool and dark.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0314794,
+      "latency_ms": 5537
+    },
+    {
+      "turn": 5,
+      "user": "ok i'll do solo every 2 weeks and just skip when it piles up. thanks!",
+      "assistant": "Sounds like a plan. Just make any skips at least 3 days before the ship date so they apply to that shipment. Enjoy the Still Water!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.037583399999999996,
+      "latency_ms": 3122
+    }
+  ],
+  "departures_reported": true,
+  "note": "The turn 4 callback was adapted: the bot had already said a bag makes about 20 mugs, so the user asked whether they'd run out before the next shipment, adding that \"most evenings\" means about six nights a week (not in the brief)."
+}

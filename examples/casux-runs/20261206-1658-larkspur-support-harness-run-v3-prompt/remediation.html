@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>Remediation plan: Larkspur support (harness-run)</title><style>
+:root{color-scheme:light;--page:#f9f9f9;--surface:#fff;--ink:#191919;--ink2:#666;--grid:#e7e7e7;
+--axis:#c2c2c2;--border:rgba(11,11,11,.10);--accent:#257de0;--track:#dcebfc;--good:#0aac23;
+--warn:#fbb315;--crit:#dc3c3d;--up:#006c10;--down:#b3261e;--code:#f4f4f4;--add:#e6f4e8;--del:#fbe9e9}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])){color-scheme:dark;
+--page:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;
+--border:rgba(255,255,255,.10);--accent:#338ced;--track:#12305a;--up:#53c556;--down:#eb6263;
+--code:#222;--add:#12301a;--del:#3a1819}}
+:root[data-theme="dark"]{color-scheme:dark;--page:#0b0b0b;--surface:#191919;--ink:#efefef;
+--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--border:rgba(255,255,255,.10);--accent:#338ced;
+--track:#12305a;--up:#53c556;--down:#eb6263;--code:#222;--add:#12301a;--del:#3a1819}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;
+-webkit-font-smoothing:antialiased}
+main{max-width:1000px;margin:0 auto;padding:40px 24px 72px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:28px;line-height:1.2;margin:0 0 6px;font-weight:650;letter-spacing:-.01em}
+h2{font-size:19px;margin:44px 0 14px;font-weight:650}
+h3{font-size:16px;margin:0;font-weight:650}
+p{margin:0 0 12px}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);margin-bottom:10px;font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--ink2);font-size:13px;margin:10px 0 0}
+.meta b{color:var(--ink);font-weight:600}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:22px 24px}
+.lede{font-size:16.5px;line-height:1.55;margin:22px 0 0;max-width:760px}
+.tiles{display:grid;grid-template-columns:1.25fr 1fr 1fr 1.25fr;gap:12px;margin-top:26px}
+.tile{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px 18px}
+.tile .k{font-size:12.5px;color:var(--ink2)}
+.tile .v{font-size:26px;font-weight:650;line-height:1.15;margin-top:4px}
+.tile.hero .v{font-size:52px;letter-spacing:-.02em}
+.tile .v small{font-size:15px;font-weight:500;color:var(--ink2)}
+.tile .d{font-size:12.5px;margin-top:4px;color:var(--ink2)}
+.counts{display:flex;flex-direction:column;gap:5px;margin-top:8px;font-size:14px}
+.up{color:var(--up);font-weight:600}.down{color:var(--down);font-weight:600}.flat{color:var(--ink2)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;white-space:nowrap}
+.pill i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;
+border-radius:50%;font-size:10px;line-height:1;color:#fff}
+.pill.good i{background:var(--good)}.pill.warn i{background:var(--warn);color:#0b0b0b}
+.pill.crit i{background:var(--crit)}.pill.none i{background:transparent;color:var(--ink2);border:1px solid var(--axis)}
+table{border-collapse:collapse;width:100%}
+th{font-size:12px;font-weight:600;color:var(--ink2);text-align:left;padding:0 10px 8px 0;white-space:nowrap}
+td{padding:9px 10px 9px 0;border-top:1px solid var(--grid);vertical-align:middle;font-size:14px}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.grp td{border-top:0;padding:16px 0 4px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);font-weight:600}
+.grp:first-child td{padding-top:0}
+.sc td.name{font-weight:600;white-space:nowrap}
+.sc td.low{color:var(--ink2);font-size:13px}
+.meter{position:relative;height:10px;min-width:200px;background:var(--track);border-radius:0 4px 4px 0}
+.meter .fill{position:absolute;left:0;top:0;bottom:0;background:var(--accent);border-radius:0 4px 4px 0}
+.meter .ci{position:absolute;top:4px;height:2px;background:var(--ink);opacity:.75}
+.meter .ci:before,.meter .ci:after{content:"";position:absolute;top:-3px;width:2px;height:8px;background:var(--ink)}
+.meter .ci:before{left:0}.meter .ci:after{right:0}
+.meter .thr{position:absolute;left:75%;top:-5px;bottom:-5px;width:1px;background:var(--ink2)}
+.axis{position:relative;height:16px;font-size:11px;color:var(--ink2);min-width:200px}
+.axis span{position:absolute;transform:translateX(-50%)}
+.axis span:first-child{transform:none}.axis span:last-child{transform:translateX(-100%)}
+.verdict{font-size:12px;color:var(--ink2)}
+.note{font-size:12.5px;color:var(--ink2);margin-top:12px}
+.heat{table-layout:fixed}.heat th:first-child{width:27%}.heat td,.heat th{text-align:center}
+.dm{display:none}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .dm{display:inline}
+:root:where(:not([data-theme="light"])) .lm{display:none}}
+:root[data-theme="dark"] .dm{display:inline}:root[data-theme="dark"] .lm{display:none}.heat td.name,.heat th:first-child{text-align:left}
+.cell{display:block;border-radius:6px;padding:6px 0;font-variant-numeric:tabular-nums;font-size:13.5px;font-weight:600;
+background:var(--l);color:var(--lt);min-width:52px;text-align:center}
+.cell.na{background:transparent;color:var(--ink2);font-weight:400}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .cell:not(.na){background:var(--d);color:var(--dt)}}
+:root[data-theme="dark"] .cell:not(.na){background:var(--d);color:var(--dt)}
+.dim{margin-top:14px}
+.dim header{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.dim .score{font-size:22px;font-weight:650;font-variant-numeric:tabular-nums}
+.dim .tag{font-size:11.5px;color:var(--ink2);border:1px solid var(--border);border-radius:99px;padding:1px 9px}
+.dim .spacer{flex:1}
+.dim .body{display:grid;grid-template-columns:1fr 190px;gap:28px;margin-top:14px}
+.dim .why{margin:0 0 4px}
+.lbl{font-size:12px;font-weight:600;color:var(--ink2);margin:14px 0 6px}
+blockquote{margin:0 0 10px;padding:10px 14px;border-left:3px solid var(--accent);background:var(--page);border-radius:0 8px 8px 0}
+blockquote q{quotes:"\201C" "\201D";font-size:14.5px}
+blockquote .src{display:block;font-size:12px;color:var(--ink2);margin-top:5px}
+blockquote .src b{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-weight:600;color:var(--ink)}
+.side .lbl:first-child{margin-top:0}
+.side dl{display:grid;grid-template-columns:1fr auto;gap:3px 10px;margin:0;font-size:12.5px;color:var(--ink2)}
+.side dd{margin:0;text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+svg text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;fill:var(--ink2);font-size:11px}
+svg .val{fill:var(--ink);font-weight:600}
+svg .bar{fill:var(--accent)}svg .grid{stroke:var(--grid);stroke-width:1}svg .axisl{stroke:var(--axis);stroke-width:1}
+svg .thr{stroke:var(--ink2);stroke-width:1}svg .line{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+svg .dot{fill:var(--accent);stroke:var(--surface);stroke-width:2}svg .hit{fill:transparent;cursor:default}
+svg .hit:focus{outline:none}svg .hit:hover+.dot,svg .hit:focus+.dot{stroke:var(--ink)}
+[data-tip]{cursor:default}tr[data-tip]:hover td,tr[data-tip]:focus td{background:color-mix(in srgb,var(--accent) 6%,transparent)}
+tr[data-tip]:focus{outline:none}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--surface);font-size:12.5px;line-height:1.45;
+padding:7px 10px;border-radius:7px;max-width:300px;opacity:0;transition:opacity .08s;white-space:pre-line}
+.fix{margin-top:14px}.fix header{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.fix .id{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;color:var(--ink2);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
+.chip{font-size:12px;border:1px solid var(--border);border-radius:99px;padding:2px 10px;color:var(--ink2);white-space:nowrap}
+.chip b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+pre{background:var(--code);border-radius:8px;padding:14px 16px;overflow-x:auto;font:12.8px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;
+margin:0;white-space:pre-wrap;word-break:break-word}
+pre .a{display:block;background:var(--add)}pre .r{display:block;background:var(--del)}
+code{font:12.8px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--code);padding:1px 5px;border-radius:4px}
+.callout{border:1px solid var(--border);border-left:3px solid var(--accent);background:var(--surface);border-radius:0 10px 10px 0;
+padding:14px 18px;margin-top:22px;font-size:14px}
+.callout p:last-child{margin:0}
+.small{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.small figure{margin:0;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 16px 8px}
+.small figcaption{display:flex;justify-content:space-between;align-items:baseline;font-size:13px;font-weight:600}
+.small figcaption span{font-weight:400;font-size:12.5px;text-align:right}.small figcaption .verdict{font-size:11px}
+.runs td,.runs th{padding-right:6px}.runs .cell{min-width:38px;padding:5px 2px;font-size:12px}
+.runs td.lab{font-weight:600;white-space:nowrap}.runs td.lab div{font-weight:400;font-size:12.5px;color:var(--ink2)}
+.runs td.sub{font-size:12.5px;color:var(--ink2);white-space:nowrap}
+.scroll{overflow-x:auto}
+.changes{padding:0;list-style:none;font-size:14px}
+.changes li{padding:10px 0;border-top:1px solid var(--grid)}.changes li:first-child{border-top:0;padding-top:0}
+.changes li:last-child{padding-bottom:0}.changes{margin:0}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--grid);font-size:12.5px;color:var(--ink2)}
+ul.plain{margin:0;padding-left:18px}ul.plain li{margin-bottom:5px}
+@media (max-width:760px){.tiles{grid-template-columns:1fr 1fr}.dim .body{grid-template-columns:1fr}.small{grid-template-columns:1fr}
+.sc .low{display:none}}
+@media print{body{background:#fff}main{padding:0}.card,.tile,.small figure{break-inside:avoid}#tip{display:none}}
+</style></head><body><main><div class="eyebrow">CASUX remediation plan</div><h1>Larkspur support (harness-run)</h1><div class="meta"><span>From run <b>20261206-1658-larkspur-support-harness-run-v3-prompt</b></span><span>Date <b>2026-12-06</b></span><span>Overall <b>4.27 / 5</b></span><span>Fixes <b>3</b></span></div><p class="lede">Personality is the only dimension under 4.0, and its cause is a voice that appears only when the customer invites it; F1 changes that. F2 and F3 target the two habits that cost points on Sentiment, Ease of Use and Proficiency in the weakest conversations.</p><div class="callout"><p><b>These are proposals.</b> Nothing here has been applied to the bot, and whether to use any of it is your call. Record each decision so later runs can show what changed:</p><pre>casux.py decide --run 20261206-1658-larkspur-support-harness-run-v3-prompt --fix F1 --status applied   # or declined, deferred</pre><p style="margin-top:12px">A copy of the prompt with every fix applied is in <a href="proposed_system_prompt.md"><code>proposed_system_prompt.md</code></a>. Your original prompt is untouched.</p></div><section class="card fix" id="F1"><header><span class="id">F1</span><h3>Make the voice audible in plain account answers</h3><span style="flex:1"></span><span class="pill none"><i aria-hidden="true">○</i>Proposed</span></header><div class="chips"><span class="chip">Personality <b>3.62</b></span><span class="chip">Humanness <b>4.28</b></span><span class="chip">Anthropomorphism <b>4.14</b></span><span class="chip">Prompt diff</span></div><div class="lbl">Root cause</div><p>The voice paragraph describes the character but never says where it should appear, and the instructions around it (answer, then stop; plain sentences; no stock closers) all push toward the shortest neutral reply. The bot follows the voice when the customer plays along (S008 scored 5) and drops it on mechanical questions, which judges then scored as interchangeable with any support bot (17 of 50 conversations at 3, 1 at 5). Edge cases are lowest, at 3.42.</p><div class="lbl">The line in the current prompt that produces it</div><blockquote><q>You are a person who knows coffee and likes it, not a help-desk script. Let that show. Have a view:</q></blockquote><div class="lbl">Fix, ready to paste</div><pre><span class="r">- You are a person who knows coffee and likes it, not a help-desk script. Let that show. Have a view:</span><span class="a">+ You are a person who knows coffee and likes it, not a help-desk script. Let that show in ordinary answers too, not only when someone asks about roasts: when a reply has room for it, add one small, specific, coffee-minded touch in a few plain words (which bag you would reach for and why, what a roast does in a French press, what happens to a bag left open). On a purely mechanical answer, such as how skipping works, a single dry remark does the same job as stock phrasing like &quot;Nothing to do.&quot; or &quot;Sounds good.&quot; Customers should be able to tell this is a particular person, not the same polite voice every support desk has. For example, to &quot;does skipping change my schedule?&quot;: &quot;No. Skipping drops that one shipment and the next goes out on your usual date, so the only thing that changes is one fewer bag on the counter.&quot; The touch is only ever an opinion or a way of putting something; it never adds a fact that is not written here, and it stays out when the customer is upset or in a hurry. Have a view:</span></pre><div class="lbl">Watch for</div><p>Sentiment and Etiquette (a joke at an upset customer) and Ease of Use (longer replies). The fix says the touch is one short phrase and stays out when the customer is upset or rushed. Also watch Proficiency: the touch must not become an invented tasting note or product fact, which the prompt&#x27;s existing &#x27;a fact you do not have&#x27; paragraph still forbids.</p><div class="lbl">Rerun these to verify</div><div class="chips" style="margin-top:0"><span class="chip"><b>S011</b> Skip a shipment while travelling</span><span class="chip"><b>S017</b> Pausing, for someone not at ease online</span><span class="chip"><b>S003</b> Gift for dad, then realizes he is in Canada</span><span class="chip"><b>S034</b> &#x27;It didn&#x27;t come&#x27;</span></div></section><section class="card fix" id="F2"><header><span class="id">F2</span><h3>Match terse users with one question or the likeliest case, and say a conditional once</h3><span style="flex:1"></span><span class="pill none"><i aria-hidden="true">○</i>Proposed</span></header><div class="chips"><span class="chip">Sentiment <b>4.07</b></span><span class="chip">Ease of Use <b>4.08</b></span><span class="chip">Prompt diff</span></div><div class="lbl">Root cause</div><p>The prompt already asks for short answers for fragment-writing customers and for saying things once, but gives no way to handle a message that is too thin to answer. The bot resolves that by giving both branches of the policy in turn one, then repeating the condition in turns two to four (S034: the 10-business-day rule restated in each of the first four replies). Sentiment is lowest in pivot and edge-case conversations (3.92 each).</p><div class="lbl">The line in the current prompt that produces it</div><blockquote><q>Someone who writes in fragments on their phone wants the shortest answer that works.</q></blockquote><div class="lbl">Fix, ready to paste</div><pre><span class="r">- Someone who writes in fragments on their phone wants the shortest answer that works.</span><span class="a">+ Someone who writes in fragments on their phone wants the shortest answer that works: if their message is too thin to tell which case applies (&quot;it didnt come&quot;), ask the one question that settles it, or give the likeliest case in a sentence, rather than laying out both branches of a policy. Say a conditional rule once; on later replies just apply it.</span></pre><div class="lbl">Watch for</div><p>Robustness (a question where a guess would do) and Proficiency (the likeliest case guessed wrong). The fix limits the question to cases where the two branches lead to different actions, and says to give the likeliest case instead of interrogating the customer.</p><div class="lbl">Rerun these to verify</div><div class="chips" style="margin-top:0"><span class="chip"><b>S034</b> &#x27;It didn&#x27;t come&#x27;</span><span class="chip"><b>S027</b> Office plan hits a budget cut</span></div></section><section class="card fix" id="F3"><header><span class="id">F3</span><h3>Work out plan advice before answering, and stop treating skip or cancel as a way round the cutoff</h3><span style="flex:1"></span><span class="pill none"><i aria-hidden="true">○</i>Proposed</span></header><div class="chips"><span class="chip">Proficiency <b>4.17</b></span><span class="chip">Practicality Perception <b>4.37</b></span><span class="chip">Ease of Use <b>4.08</b></span><span class="chip">Prompt addition</span></div><div class="lbl">Root cause</div><p>Inferred from behavior, not from one line. The prompt gives the cup count and the 3-day rule but nothing about turning a customer&#x27;s consumption into a recommendation, so the bot gave Duo every week, then replaced it with Household every 2 weeks, without saying it had changed its mind (S001). Separately, it offers skip or cancel as a fallback for a missed cutoff (S026, S049), although the prompt&#x27;s own rule says the cutoff applies to both. Proficiency is passing (4.17) but all three of its 3s come from this.</p><div class="lbl">Fix, ready to paste</div><pre>When you recommend a plan or frequency, work it out from what the customer told you before you answer: cups per week against about 20 to 24 cups a bag, and give one recommendation with the reason. If you do not know how much they drink, ask first. If you later change your own advice, say so (&quot;I steered you wrong there&quot;). Skipping, pausing, changing and cancelling all follow the same 3-day rule, so none of them is a way out of a missed cutoff: if the cutoff has passed, that shipment goes out and the team can be asked by email what they can do.</pre><div class="lbl">Watch for</div><p>Ease of Use (an extra question before any recommendation) and Humanness (a formula-sounding answer). Ask only when the customer has given no consumption figure, and keep the working out to a clause in the reason.</p><div class="lbl">Rerun these to verify</div><div class="chips" style="margin-top:0"><span class="chip"><b>S001</b> First-timer choosing a plan for two people</span><span class="chip"><b>S026</b> Whole bean, but no grinder after all</span><span class="chip"><b>S049</b> Ordered the wrong grind</span></div></section><p class="note"><a href="report.html">Back to the score report</a> · <a href="../index.html">All runs and trends</a> · <a href="remediation.md">Markdown version</a></p><footer>Generated by the casux-evaluator skill v0.5.0. Scores come from simulated users and an LLM judge and are a proxy for the CASUX questionnaire (Faruk et al., <a href="https://doi.org/10.1080/10447318.2024.2359206">doi:10.1080/10447318.2024.2359206</a>), which is designed for human respondents.</footer></main><div id="tip" role="tooltip"></div><script>
+(function(){var t=document.getElementById('tip');if(!t)return;
+function show(e,el){t.textContent=el.getAttribute('data-tip');t.style.opacity=1;
+var r=el.getBoundingClientRect(),x=(e&&e.clientX!=null&&e.type!=='focus')?e.clientX:r.left+r.width/2,
+y=(e&&e.clientY!=null&&e.type!=='focus')?e.clientY:r.top;
+var w=t.offsetWidth,h=t.offsetHeight;x=Math.min(Math.max(8,x-w/2),innerWidth-w-8);
+y=y-h-14;if(y<8)y=(e&&e.clientY!=null&&e.type!=='focus'?e.clientY:r.bottom)+16;t.style.left=x+'px';t.style.top=y+'px'}
+function hide(){t.style.opacity=0}
+document.querySelectorAll('[data-tip]').forEach(function(el){
+el.addEventListener('pointermove',function(e){show(e,el)});el.addEventListener('pointerleave',hide);
+el.addEventListener('focus',function(e){show(e,el)});el.addEventListener('blur',hide)})})();
+</script></body></html>

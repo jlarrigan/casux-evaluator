@@ -1,0 +1,106 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 4,
+    "PRA1": 4,
+    "PRA2": 4,
+    "PRA3": 4,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 3,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 4,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 3,
+    "ANT2": 5,
+    "ANT3": 3
+  },
+  "rationale": {
+    "proficiency": "It applied the 3-day cutoff correctly, admitted it did not know how billing or resuming works, and flagged that a weekly plan could put two shipments in the trip, with only a mild assumption about what the account page shows.",
+    "practicality": "The user can skip right away, but billing and automatic resumption still have to be checked on the account page or with the team.",
+    "robustness": "The user never changed course, corrected the bot or wrote anything unclear or contradictory, so this was not tested.",
+    "ease_of_use": "Replies were short and led with the answer, though the later ones carried some hedging and repeated pointers to the same two places.",
+    "humanness": "The language is plain and conversational, but \"I'm not sure\" and the account-page-or-team pointer recur across the last three replies, and \"The notes I have\" sounds stilted.",
+    "sentiment": "It matched the user's brief, matter-of-fact register with short, direct replies, and no strong feeling arose.",
+    "etiquette": "It was courteous without servility or stock pleasantries and was open about what it did not know.",
+    "personality": "The friendly, plain voice held steady but was fairly interchangeable with other competent support bots.",
+    "anthropomorphism": "Each reply answered the specific question, but there was little rapport and few callbacks to the user's trip beyond what the current message raised."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yep, 6 days is plenty. You're good to skip it.",
+      "note": "Correct application of the 3-day cutoff, stated briefly."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure how billing works on a skipped shipment, so I don't want to guess.",
+      "note": "Honest about unknown billing detail."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you're on the weekly plan and two could fall in those ten days, check your upcoming dates; you might need to skip both or pause instead.",
+      "note": "Tailors the advice to the trip length."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure on that one either. The notes I have don't say whether a skip resumes on its own.",
+      "note": "\"I'm not sure\" appears in 3 of 5 replies, and \"notes I have\" is stilted."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Your account page should show what's scheduled, or the team at help@larkspurcoffee.example can confirm it for you.",
+      "note": "Generic support phrasing with little distinct voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Your account page should show your next scheduled date after you skip, which would tell you, or the support team can confirm.",
+      "note": "Answers the question but adds little rapport."
+    }
+  ],
+  "summary": "A short, accurate and honest exchange: the bot confirmed the user had enough notice, pointed to the account page, and did not invent billing or resume rules. Its weaknesses are repeated uncertainty-and-redirect phrasing and a fairly generic voice, and the user still has to confirm charging and resumption elsewhere.",
+  "scores": {
+    "proficiency": 4.5,
+    "practicality": 4.0,
+    "robustness": null,
+    "ease_of_use": 4.5,
+    "humanness": 4.0,
+    "sentiment": 4.0,
+    "etiquette": 4.75,
+    "personality": 4.0,
+    "anthropomorphism": 3.67
+  },
+  "scenario_id": "S011",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

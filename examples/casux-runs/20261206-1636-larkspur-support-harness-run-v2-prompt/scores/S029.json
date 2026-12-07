@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The Canada rate, the 3-day skip or pause cutoff and the monthly and averaged shipping figures are all correct, and the bot says it doesn't know where its notes are silent.",
+    "practicality": "The user got a usable monthly cost and a skip-or-pause fallback, but still has to find the address setting and email about the cutoff, currency and duties.",
+    "robustness": "When 'Vancouver' could mean British Columbia or Washington, the bot answered both cases in three short sentences and then carried the confirmed BC answer into the cost calculation.",
+    "ease_of_use": "Every reply is short and leads to the answer or a clear next step, and the user never had to repeat anything.",
+    "humanness": "The language is plain and conversational, though three replies lead with the same 'I'm not sure' or 'I'm honestly not sure' construction.",
+    "sentiment": "The brisk replies suit a busy, organised user and the sign-off picks up on the move, though there was little emotional cue to respond to beyond that.",
+    "etiquette": "The bot greets once, stays courteous without apologising or over-thanking, and closes briefly and warmly.",
+    "personality": "The voice is consistently friendly and plain but mostly interchangeable with other support bots, with character showing mainly in the closing lines.",
+    "anthropomorphism": "The bot connects replies to the move through moving day, the shipment heading north and the Vancouver send-off, though the first few turns read as fairly straightforward Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "About $18 a month, since most months you'll get two shipments. A few months a year will have three, though, so it averages out closer to $19.50 a month.",
+      "note": "Correct arithmetic for $9 per shipment every 2 weeks"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you want a safety net, you can skip or pause any shipment that lands around moving day, as long as you do it at least 3 days before that ship date.",
+      "note": "Actionable fallback despite the unknown address cutoff"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure exactly where the address setting lives, but your account page is the place to check",
+      "note": "Leaves the user to hunt for the setting"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If it's Vancouver, BC, shipping will be $9 per shipment instead of free. If it's Vancouver, Washington, nothing changes.",
+      "note": "Covers both readings without an extra round trip"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure on either one; my notes don't say what currency the Canada rate is in or whether duties apply.",
+      "note": "Third reply leading with 'not sure'; 'my notes' sounds slightly mechanical"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds good. Good luck with the move, and enjoy the coffee in Vancouver!",
+      "note": "Short sign-off matched to the user's pace and situation"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Not a problem, we ship to Canada.",
+      "note": "Clear and friendly but generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "help@larkspurcoffee.example can give you a straight answer before your first shipment heads north.",
+      "note": "Natural callback to the move to Canada"
+    }
+  ],
+  "summary": "A concise, accurate and honest conversation: the bot confirmed Canada shipping, worked out the monthly cost correctly and handled the Vancouver ambiguity cleanly. Its limits are that several questions end in 'email support' and that the voice is pleasant but fairly generic.",
+  "scenario_id": "S029",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

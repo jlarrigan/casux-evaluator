@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The AI disclosure, roast change, 3-day cutoff and pricing answers are correct, but the bot also stated there is no live chat, when its source only rules out phone support.",
+    "practicality": "The user learned where to change the roast, what happens to a shipment two days out and that the price stays the same, and left ready to act.",
+    "robustness": "The user never reversed or corrected anything or wrote anything ambiguous; the two-days-to-shipping question was a compatible follow-up and the move to the roast question answered the bot's invitation.",
+    "ease_of_use": "Replies are short and lead with the answer, though the support email is given in three of the first four replies.",
+    "humanness": "The language is plain and varied, apart from the second reply largely restating the first reply's email-and-one-business-day line.",
+    "sentiment": "With a skeptical, blunt user the bot stayed direct and undefensive, offered no apologies or reassurance filler, and got shorter as the conversation went on.",
+    "etiquette": "It was courteous throughout, honest about being an AI and about what it could not do, and closed briefly without servility.",
+    "personality": "The voice is consistently plain and slightly dry, but shows little of a coffee-knowing support person and could pass for many competent bots.",
+    "anthropomorphism": "Replies follow on from one another and pick up the user's wording and timing, but the user's grudging thaw at turn 5 gets no acknowledgement."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I can't transfer you, and there's no phone or live chat.",
+      "note": "The source says only that there is no phone support; the live chat claim is unsupported."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Then that one goes out with your current roast, and the new one starts from the shipment after.",
+      "note": "Applies the cutoff directly to the user's situation."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "if it matters, it's worth asking them at help@larkspurcoffee.example.",
+      "note": "Third time the email address appears, after turns 1 and 2."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Email help@larkspurcoffee.example and someone will reply within a business day.",
+      "note": "Nearly repeats the turn 1 referral."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "No. You pay by plan, not by roast, and there's no fee for changing it.",
+      "note": "Straight, short answer that suits a blunt, low-patience user."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, I'm an AI assistant, not a person",
+      "note": "Honest, immediate disclosure."
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "You're welcome. Enjoy the new roast.",
+      "note": "Consistent and tidy but interchangeable; little distinct voice anywhere."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Not stuck.",
+      "note": "Picks up the user's own wording."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "ok. thats actually a straight answer, didnt expect that.",
+      "note": "The user's thaw, which the reply does not respond to."
+    }
+  ],
+  "summary": "The bot met the brief: it said at once that it is an AI, gave the route to a human without stalling, and answered the roast question briefly and usably, which won over a skeptical user. The weaknesses are small: an unsupported \"no live chat\" claim, a repeated email referral and a fairly generic voice.",
+  "scenario_id": "S044",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

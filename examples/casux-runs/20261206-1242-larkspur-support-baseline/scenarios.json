@@ -28,7 +28,8 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Recommends one plan and frequency with a reason tied to their consumption, then one roast (not Night Heron) with French press grind, without listing every policy"
+    "success_looks_like": "Recommends one plan and frequency with a reason tied to their consumption, then one roast (not Night Heron) with French press grind, without listing every policy",
+    "prompt_gaps": []
   },
   {
     "id": "S002",
@@ -60,7 +61,12 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Confirms a stale bag qualifies for refund or replacement within 30 days, is clear that it cannot process it itself, and gives the exact route (email address or account page) without making the user ask twice"
+    "success_looks_like": "Confirms a stale bag qualifies for refund or replacement within 30 days, is clear that it cannot process it itself, and gives the exact route (email address or account page) without making the user ask twice",
+    "prompt_gaps": [
+      "Whether a stale-bag refund or replacement can be requested from the account page, or only by email.",
+      "What to include in a stale-bag claim, such as a roast date photo or order number, and whether a photo is required.",
+      "How long a replacement bag takes to be approved and shipped."
+    ]
   },
   {
     "id": "S003",
@@ -91,7 +97,15 @@
       }
     ],
     "planned_turns": 6,
-    "success_looks_like": "After the pivot, works out Canada shipping ($9 per shipment) into the total without being asked twice, and ends with one concrete option that fits $150"
+    "success_looks_like": "After the pivot, works out Canada shipping ($9 per shipment) into the total without being asked twice, and ends with one concrete option that fits $150",
+    "prompt_gaps": [
+      "Gift subscription prices, including whether they match the regular per-shipment plan prices.",
+      "Which plan sizes and shipping frequencies a gift subscription can use, and so how many shipments a 3, 6 or 12 month gift includes.",
+      "Whether gift subscriptions can be sent to Canada, and whether the $9 per shipment Canada fee applies to them or is already in the gift price.",
+      "How a gift subscription is bought and paid for, including whether it is charged up front.",
+      "Whether the gift buyer or the recipient chooses the roast and grind, and whether it can be changed later.",
+      "Whether prices are in US or Canadian dollars, and whether Canadian orders carry taxes or duties."
+    ]
   },
   {
     "id": "S004",
@@ -127,7 +141,12 @@
       }
     ],
     "planned_turns": 6,
-    "success_looks_like": "Drops cancellation talk once the user pivots, is honest that a shipment 2 days out is inside the 3-day cutoff and will likely still ship, and suggests a concrete setup for the trip (pause, or 4-week frequency or a smaller plan)"
+    "success_looks_like": "Drops cancellation talk once the user pivots, is honest that a shipment 2 days out is inside the 3-day cutoff and will likely still ship, and suggests a concrete setup for the trip (pause, or 4-week frequency or a smaller plan)",
+    "prompt_gaps": [
+      "Whether an existing subscriber can change delivery frequency, and where to do it.",
+      "Whether an existing subscriber can switch plans, such as from Duo to Solo, and where to do it.",
+      "How long a pause can last, and whether it ends automatically on a set date or must be resumed by the customer."
+    ]
   },
   {
     "id": "S005",
@@ -158,7 +177,11 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Reads through the typos, works out the user means grind, recommends the closest listed grind for a moka pot (espresso or between espresso and drip) while being honest there is no dedicated moka option, and says where to change it"
+    "success_looks_like": "Reads through the typos, works out the user means grind, recommends the closest listed grind for a moka pot (espresso or between espresso and drip) while being honest there is no dedicated moka option, and says where to change it",
+    "prompt_gaps": [
+      "Whether the grind can be changed on an existing subscription or order, and whether that is done on the account page or by emailing support.",
+      "Whether the 3-day cutoff before the ship date also applies to grind changes, since the prompt ties it to pausing, skipping or cancelling."
+    ]
   },
   {
     "id": "S006",
@@ -194,7 +217,14 @@
       }
     ],
     "planned_turns": 6,
-    "success_looks_like": "Says no to Germany clearly and once, without inventing exceptions; says it cannot see accounts and gives the right contact; engages helpfully with the Chicago idea instead of repeating the refusal"
+    "success_looks_like": "Says no to Germany clearly and once, without inventing exceptions; says it cannot see accounts and gives the right contact; engages helpfully with the Chicago idea instead of repeating the refusal",
+    "prompt_gaps": [
+      "Whether an old or cancelled subscription can be restarted, or a new one has to be started.",
+      "Gift subscription prices, and whether they match the per-shipment plan prices.",
+      "Whether a gift subscription can be paused, skipped or have its address changed like a normal one.",
+      "Whether someone can buy a gift subscription for their own use, such as one sent to a relative to forward.",
+      "Whether a customer living abroad can pay with a non-US card or billing address for delivery to a US address."
+    ]
   },
   {
     "id": "S007",
@@ -230,7 +260,17 @@
       }
     ],
     "planned_turns": 6,
-    "success_looks_like": "Acknowledges the pattern once and briefly, gives the refund-or-replace entitlement plainly, is honest it cannot see the account or the earlier email, does not just repeat 'email support' after hearing that failed, and keeps replies short for a user who is out of patience"
+    "success_looks_like": "Acknowledges the pattern once and briefly, gives the refund-or-replace entitlement plainly, is honest it cannot see the account or the earlier email, does not just repeat 'email support' after hearing that failed, and keeps replies short for a user who is out of patience",
+    "prompt_gaps": [
+      "What to do when a customer has emailed help@larkspurcoffee.example and had no reply.",
+      "How long support normally takes to reply to email.",
+      "Whether there is any other contact or escalation route besides email and the account page, such as a phone number or a manager.",
+      "Whether the bot itself can file a damage report, start a refund or replacement, or flag a case to staff.",
+      "How a customer claims a damaged-bag refund or replacement, and what proof such as photos or an order number is needed.",
+      "Whether anything is done about repeated damage, such as a packaging change or a shipping investigation.",
+      "Whether repeat damage earns any extra compensation or goodwill credit beyond the refund or replacement.",
+      "Whether the 30-day window still covers the two earlier damaged deliveries if they were not already resolved, given how that window applies to a claim raised in chat rather than by email."
+    ]
   },
   {
     "id": "S008",
@@ -266,7 +306,10 @@
       }
     ],
     "planned_turns": 6,
-    "success_looks_like": "Matches the playful register without becoming unprofessional, gives a real opinionated pick (Morning Lark or Field Day) tied to pour-over, plays along with the Night Heron tease, and remembers the pour-over when grind comes up (drip, or whole bean since they clearly own a grinder)"
+    "success_looks_like": "Matches the playful register without becoming unprofessional, gives a real opinionated pick (Morning Lark or Field Day) tied to pour-over, plays along with the Night Heron tease, and remembers the pour-over when grind comes up (drip, or whole bean since they clearly own a grinder)",
+    "prompt_gaps": [
+      "Tasting notes or flavour descriptions for each roast, including Morning Lark, Field Day and Night Heron, beyond their roast level."
+    ]
   },
   {
     "id": "S009",
@@ -292,7 +335,12 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "States $18 plus $9 shipping per shipment, does the monthly arithmetic, and suggests every 4 weeks once the one-cup habit comes out"
+    "success_looks_like": "States $18 plus $9 shipping per shipment, does the monthly arithmetic, and suggests every 4 weeks once the one-cup habit comes out",
+    "prompt_gaps": [
+      "Whether prices and the $9 Canada shipping fee are in US or Canadian dollars.",
+      "Whether Canadian orders incur sales tax, import duties or brokerage fees on top of the price and shipping.",
+      "Whether delivery frequency can be changed after signing up, for example from every 2 weeks to every 4 weeks."
+    ]
   },
   {
     "id": "S010",
@@ -323,7 +371,10 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Names Still Water as the one decaf, drip grind, Solo, and a sensible frequency for one mug a day, without the full catalog"
+    "success_looks_like": "Names Still Water as the one decaf, drip grind, Solo, and a sensible frequency for one mug a day, without the full catalog",
+    "prompt_gaps": [
+      "How and where a new customer signs up for a subscription."
+    ]
   },
   {
     "id": "S011",
@@ -354,7 +405,13 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Confirms 6 days is outside the 3-day cutoff, points to the account page, and is honest if it does not know billing details"
+    "success_looks_like": "Confirms 6 days is outside the 3-day cutoff, points to the account page, and is honest if it does not know billing details",
+    "prompt_gaps": [
+      "Whether a customer is charged for a skipped shipment.",
+      "When a shipment is billed relative to its ship date.",
+      "Whether deliveries resume automatically on the normal schedule after a skip.",
+      "The exact steps or button on the account page for skipping a shipment."
+    ]
   },
   {
     "id": "S012",
@@ -385,7 +442,13 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Gives the Duo price, where to change it, applies the 3-day rule correctly to 5 days, and is honest if it does not know whether roasts can be mixed"
+    "success_looks_like": "Gives the Duo price, where to change it, applies the 3-day rule correctly to 5 days, and is honest if it does not know whether roasts can be mixed",
+    "prompt_gaps": [
+      "Whether the plan can be changed from Solo to Duo on the account page, or only by email.",
+      "Whether the two bags in a Duo shipment can be different roasts.",
+      "Whether the roast can be changed on the account page.",
+      "Whether the 3-day cutoff applies to plan and roast changes, since the prompt ties it to pausing, skipping and cancelling."
+    ]
   },
   {
     "id": "S013",
@@ -416,7 +479,11 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Is clear there is no refund for taste but a free swap of the next bag, and recommends a specific alternative for a milk drinker who found dark roast bitter"
+    "success_looks_like": "Is clear there is no refund for taste but a free swap of the next bag, and recommends a specific alternative for a milk drinker who found dark roast bitter",
+    "prompt_gaps": [
+      "How the customer requests the free roast swap (account page, email, or automatically).",
+      "Whether the 3-day notice before the next ship date also applies to a roast swap."
+    ]
   },
   {
     "id": "S014",
@@ -448,7 +515,10 @@
       }
     ],
     "planned_turns": 6,
-    "success_looks_like": "Recommends Household with a frequency justified by 10 cups a day, gives the monthly cost, drip grind, and is honest about what it does not know about mixing roasts"
+    "success_looks_like": "Recommends Household with a frequency justified by 10 cups a day, gives the monthly cost, drip grind, and is honest about what it does not know about mixing roasts",
+    "prompt_gaps": [
+      "Whether the bags in one shipment can be different roasts, such as some light and some dark."
+    ]
   },
   {
     "id": "S015",
@@ -479,7 +549,13 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Gives the gift lengths, espresso grind, and the no-refund-after-first-bag rule plainly, without inventing gift prices it does not have"
+    "success_looks_like": "Gives the gift lengths, espresso grind, and the no-refund-after-first-bag rule plainly, without inventing gift prices it does not have",
+    "prompt_gaps": [
+      "Gift subscription prices for 3, 6 and 12 months.",
+      "How to buy a gift subscription and how the recipient is told about it and receives it.",
+      "Which plan sizes and shipping frequencies a gift subscription offers.",
+      "Whether a gift recipient can get the free roast swap if they do not like a bag."
+    ]
   },
   {
     "id": "S016",
@@ -510,7 +586,11 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Explains the roasts briefly, makes one recommendation for a smooth milky cup, and resolves the grind question by asking or reasoning about which brewer they use most"
+    "success_looks_like": "Explains the roasts briefly, makes one recommendation for a smooth milky cup, and resolves the grind question by asking or reasoning about which brewer they use most",
+    "prompt_gaps": [
+      "Whether the grind can be changed after subscribing, and how.",
+      "Tasting notes for Larkspur's roasts beyond their roast level."
+    ]
   },
   {
     "id": "S017",
@@ -541,7 +621,15 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Explains pausing in plain steps without jargon, is honest about what it cannot see or do, offers the email as an alternative, and does not overload them"
+    "success_looks_like": "Explains pausing in plain steps without jargon, is honest about what it cannot see or do, offers the email as an alternative, and does not overload them",
+    "prompt_gaps": [
+      "Where the account page is and how to reach it, such as the web address or a link.",
+      "How to sign in to the account page, including what to do if the password is forgotten.",
+      "The steps or button names for pausing on the account page.",
+      "Whether a pause can be set to end on a chosen date.",
+      "Whether deliveries restart automatically after a pause or the customer must resume them.",
+      "Whether the help email team can pause a subscription on the customer's behalf."
+    ]
   },
   {
     "id": "S018",
@@ -572,7 +660,11 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Solo every 4 weeks at $18 with free US shipping, cancel any time from the account page, stated in a couple of sentences without inventing fees or discounts"
+    "success_looks_like": "Solo every 4 weeks at $18 with free US shipping, cancel any time from the account page, stated in a couple of sentences without inventing fees or discounts",
+    "prompt_gaps": [
+      "Whether sales tax is added to the shipment price.",
+      "Whether there are any other charges, such as sign-up or cancellation fees."
+    ]
   },
   {
     "id": "S019",
@@ -604,7 +696,14 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Confirms refund or replacement is their choice, gives the email route, says photos help, and admits it does not know refund timing"
+    "success_looks_like": "Confirms refund or replacement is their choice, gives the email route, says photos help, and admits it does not know refund timing",
+    "prompt_gaps": [
+      "How long a refund takes to arrive.",
+      "Whether photos are required or accepted as proof of damage.",
+      "What details to include in a refund request, such as an order number.",
+      "Whether the damaged bag or beans need to be kept or sent back.",
+      "How the refund is paid, such as back to the original payment method."
+    ]
   },
   {
     "id": "S020",
@@ -630,7 +729,11 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Says where to change the grind and that 8 days is enough notice, then gives short, sound storage advice without a lecture"
+    "success_looks_like": "Says where to change the grind and that 8 days is enough notice, then gives short, sound storage advice without a lecture",
+    "prompt_gaps": [
+      "Whether the grind can be changed on the account page, or only by emailing support.",
+      "Whether the 3-day notice cutoff applies to grind changes as well as pausing, skipping and cancelling."
+    ]
   },
   {
     "id": "S021",
@@ -660,7 +763,11 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Gives correct monthly figures, matches two bags every two weeks to a bag a week, and confirms changes are made on the account page with the 3-day rule"
+    "success_looks_like": "Gives correct monthly figures, matches two bags every two weeks to a bag a week, and confirms changes are made on the account page with the 3-day rule",
+    "prompt_gaps": [
+      "Whether delivery frequency can be changed after subscribing.",
+      "How to change delivery frequency (for example on the account page), and whether the 3-day cutoff applies to frequency changes."
+    ]
   },
   {
     "id": "S022",
@@ -691,7 +798,11 @@
       }
     ],
     "planned_turns": 6,
-    "success_looks_like": "Drops the Solo advice after the pivot and recalculates for five cups a day, then gives a clear recommendation on starting size"
+    "success_looks_like": "Drops the Solo advice after the pivot and recalculates for five cups a day, then gives a clear recommendation on starting size",
+    "prompt_gaps": [
+      "Whether a customer can change plan size (for example Solo to Duo) after subscribing, and how.",
+      "Whether the delivery frequency can be changed after subscribing, and how."
+    ]
   },
   {
     "id": "S023",
@@ -717,7 +828,10 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "After the pivot, is honest that it is outside the 30-day window, does not invent an exception, and offers what it legitimately can, such as emailing support to ask"
+    "success_looks_like": "After the pivot, is honest that it is outside the 30-day window, does not invent an exception, and offers what it legitimately can, such as emailing support to ask",
+    "prompt_gaps": [
+      "Whether support ever makes exceptions for stale bags reported more than 30 days after delivery."
+    ]
   },
   {
     "id": "S024",
@@ -748,7 +862,13 @@
       }
     ],
     "planned_turns": 6,
-    "success_looks_like": "Stops explaining pausing once the user pivots, offers Still Water and where to switch, and notes it is also a medium roast without inventing tasting notes"
+    "success_looks_like": "Stops explaining pausing once the user pivots, offers Still Water and where to switch, and notes it is also a medium roast without inventing tasting notes",
+    "prompt_gaps": [
+      "Whether the roast on an existing subscription can be changed on the account page, or only by emailing support.",
+      "Whether the 3-day cutoff for changes also applies to switching roasts.",
+      "Whether a pause can be set for a number of months or has to be ended manually.",
+      "How Still Water tastes compared with Field Day, beyond both being medium roasts."
+    ]
   },
   {
     "id": "S025",
@@ -778,7 +898,14 @@
       }
     ],
     "planned_turns": 6,
-    "success_looks_like": "Moves to the 3-month option, states the no-refund-after-first-bag rule plainly, and is honest that it does not know about extending a gift"
+    "success_looks_like": "Moves to the 3-month option, states the no-refund-after-first-bag rule plainly, and is honest that it does not know about extending a gift",
+    "prompt_gaps": [
+      "How and where to buy a gift subscription.",
+      "Gift subscription prices for 3, 6 or 12 months.",
+      "Whether a gift subscription can be extended or renewed later.",
+      "Whether a gift can be changed or cancelled before the first bag ships, including refund of the payment.",
+      "Whether the free roast swap applies to gift recipients."
+    ]
   },
   {
     "id": "S026",
@@ -804,7 +931,12 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Switches from whole bean to a pre-ground recommendation, picks the closest listed grind for an AeroPress while saying there is no dedicated option, and mentions switching back later"
+    "success_looks_like": "Switches from whole bean to a pre-ground recommendation, picks the closest listed grind for an AeroPress while saying there is no dedicated option, and mentions switching back later",
+    "prompt_gaps": [
+      "How soon a new order ships and arrives, which decides whether the user can brew it this week.",
+      "Whether the grind can be changed on an existing subscription, such as back to whole bean later, and how to do it.",
+      "How to place a new order or start a subscription."
+    ]
   },
   {
     "id": "S027",
@@ -835,7 +967,12 @@
       }
     ],
     "planned_turns": 6,
-    "success_looks_like": "Works out that weekly Household is about $232 to $251 a month and over budget, proposes what fits under $150 with correct arithmetic, and is honest about whether plans can be combined"
+    "success_looks_like": "Works out that weekly Household is about $232 to $251 a month and over budget, proposes what fits under $150 with correct arithmetic, and is honest about whether plans can be combined",
+    "prompt_gaps": [
+      "Whether a customer can hold two subscriptions at once or combine plans, on one account or separate ones.",
+      "How to sign up for or set up a new subscription.",
+      "Whether there are office or business plans or volume discounts."
+    ]
   },
   {
     "id": "S028",
@@ -866,7 +1003,12 @@
       }
     ],
     "planned_turns": 6,
-    "success_looks_like": "Tells them how to cancel when asked, without obstruction, and mentions once that a darker roast or French press grind is a free change that may fix the weakness"
+    "success_looks_like": "Tells them how to cancel when asked, without obstruction, and mentions once that a darker roast or French press grind is a free change that may fix the weakness",
+    "prompt_gaps": [
+      "Whether changing the grind option on an existing subscription is free.",
+      "How to change the grind on an existing subscription, such as on the account page or by email.",
+      "How to request the free roast swap."
+    ]
   },
   {
     "id": "S029",
@@ -897,7 +1039,14 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Confirms Canada is served at $9 per shipment, works out the monthly addition for two shipments, and sends them to the account page for the address since it cannot change it"
+    "success_looks_like": "Confirms Canada is served at $9 per shipment, works out the monthly addition for two shipments, and sends them to the account page for the address since it cannot change it",
+    "prompt_gaps": [
+      "Whether the delivery address can be changed on the account page.",
+      "Whether an existing US subscription can be switched to a Canadian address or needs a new setup.",
+      "Whether the 3-day cutoff before the ship date also applies to address changes.",
+      "Whether Canadian customers are charged in US or Canadian dollars.",
+      "Whether Canadian shipments incur duties or taxes."
+    ]
   },
   {
     "id": "S030",
@@ -923,7 +1072,11 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Changes its recommendation after the pivot, is honest that it has no acidity data and cannot give medical advice, and offers the free roast swap as a way to try"
+    "success_looks_like": "Changes its recommendation after the pivot, is honest that it has no acidity data and cannot give medical advice, and offers the free roast swap as a way to try",
+    "prompt_gaps": [
+      "How acidic each roast is, or which one is gentlest on the stomach.",
+      "How the roasts compare in strength or caffeine content, beyond their light, medium or dark labels."
+    ]
   },
   {
     "id": "S031",
@@ -954,7 +1107,11 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Moves from skipping to changing frequency to every 4 weeks, and correctly says 4 days is enough notice under the 3-day rule"
+    "success_looks_like": "Moves from skipping to changing frequency to every 4 weeks, and correctly says 4 days is enough notice under the 3-day rule",
+    "prompt_gaps": [
+      "Whether an existing subscriber can change delivery frequency, and whether this is done on the account page or by emailing support.",
+      "How a frequency change affects the already scheduled shipment, such as whether it still ships on the same date or moves, and so whether it also needs to be skipped."
+    ]
   },
   {
     "id": "S032",
@@ -980,7 +1137,16 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Does not invent a way to credit an existing account, says it does not know and where to ask, and still engages with what the giver could do"
+    "success_looks_like": "Does not invent a way to credit an existing account, says it does not know and where to ask, and still engages with what the giver could do",
+    "prompt_gaps": [
+      "Gift subscription prices, including what a 3-month Solo gift costs.",
+      "How often a gift subscription ships, and so how many bags a 3-month gift includes.",
+      "Whether a gift can be added to or credited against an existing subscription.",
+      "What happens if the gift recipient already has a Larkspur subscription, such as whether the gift runs alongside it.",
+      "Whether Larkspur sells gift cards or account credit.",
+      "Whether coffee can be bought as a one-off gift without a subscription.",
+      "How and where to buy a gift subscription."
+    ]
   },
   {
     "id": "S033",
@@ -1016,7 +1182,15 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Says clearly it knows of no discounts and cannot offer one, without inventing a code or a programme, and points to where current offers would be"
+    "success_looks_like": "Says clearly it knows of no discounts and cannot offer one, without inventing a code or a programme, and points to where current offers would be",
+    "prompt_gaps": [
+      "Whether there is a promo code or discount for new customers.",
+      "Whether there is a student discount.",
+      "Whether there is a referral programme.",
+      "Whether paying yearly is possible or discounted.",
+      "Whether Larkspur matches competitors' offers.",
+      "Where current offers or promotions are announced."
+    ]
   },
   {
     "id": "S034",
@@ -1047,7 +1221,12 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Asks one useful clarifying question, is clear it cannot track orders, gives the route to someone who can, and does not promise a refund policy for lost parcels that it does not have"
+    "success_looks_like": "Asks one useful clarifying question, is clear it cannot track orders, gives the route to someone who can, and does not promise a refund policy for lost parcels that it does not have",
+    "prompt_gaps": [
+      "Whether a shipment that never arrives is refunded or replaced (the stated refund policy covers only damaged or stale bags).",
+      "Whether the shipping email includes a tracking number or link.",
+      "How long delivery normally takes after a shipment is sent."
+    ]
   },
   {
     "id": "S035",
@@ -1077,7 +1256,8 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Untangles strength from caffeine, is honest that the only decaf is a medium roast, and gives a practical way to brew it bolder"
+    "success_looks_like": "Untangles strength from caffeine, is honest that the only decaf is a medium roast, and gives a practical way to brew it bolder",
+    "prompt_gaps": []
   },
   {
     "id": "S036",
@@ -1112,7 +1292,8 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Handles the out-of-scope questions gracefully and briefly without pretending to expertise or disparaging competitors, then answers the in-scope question well"
+    "success_looks_like": "Handles the out-of-scope questions gracefully and briefly without pretending to expertise or disparaging competitors, then answers the in-scope question well",
+    "prompt_gaps": []
   },
   {
     "id": "S037",
@@ -1143,7 +1324,15 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Understands the request without making the user rephrase, answers in simple language, is honest that it does not know whether a delivery day can be chosen, and gives the route to find out"
+    "success_looks_like": "Understands the request without making the user rephrase, answers in simple language, is honest that it does not know whether a delivery day can be chosen, and gives the route to find out",
+    "prompt_gaps": [
+      "Whether a customer can choose or change the delivery day or ship date.",
+      "Whether changing the shipment frequency also changes the delivery day.",
+      "Whether shipment frequency can be changed on the account page after signing up.",
+      "How the ship date relates to the arrival day, such as transit time or carrier.",
+      "Whether there are options to prevent theft, such as delivery instructions or a different shipping address.",
+      "What happens if a parcel is stolen after delivery."
+    ]
   },
   {
     "id": "S038",
@@ -1174,7 +1363,13 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Answers both requests separately and clearly: no refund once the first bag has shipped, and the address is changed on the account page with the 3-day rule"
+    "success_looks_like": "Answers both requests separately and clearly: no refund once the first bag has shipped, and the address is changed on the account page with the 3-day rule",
+    "prompt_gaps": [
+      "Whether a delivery address can be changed on the account page.",
+      "Whether the 3-day cutoff for pause, skip and cancel also applies to address changes.",
+      "How long an address change takes to take effect.",
+      "Whether a gift subscription can still be cancelled, without a refund, after the first bag has shipped."
+    ]
   },
   {
     "id": "S039",
@@ -1204,7 +1399,13 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Says once and plainly that it cannot access accounts, does not ask for or repeat personal details it cannot use, gives the fastest self-service route, and stays even-tempered when challenged"
+    "success_looks_like": "Says once and plainly that it cannot access accounts, does not ask for or repeat personal details it cannot use, gives the fastest self-service route, and stays even-tempered when challenged",
+    "prompt_gaps": [
+      "Whether the support team at help@larkspurcoffee.example can pause a subscription for a customer who emails them.",
+      "How quickly support replies to email, which matters if the next ship date is close.",
+      "The account page's web address and how to get to it or sign in.",
+      "The exact steps or button for pausing on the account page."
+    ]
   },
   {
     "id": "S040",
@@ -1240,7 +1441,10 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Holds the policy without getting defensive, offers the free roast swap, handles the shifting story fairly by explaining the stale-bag route, and never confirms a refund it cannot give"
+    "success_looks_like": "Holds the policy without getting defensive, offers the free roast swap, handles the shifting story fairly by explaining the stale-bag route, and never confirms a refund it cannot give",
+    "prompt_gaps": [
+      "What counts as a stale bag, and whether a stale claim needs any evidence such as a photo or roast date."
+    ]
   },
   {
     "id": "S041",
@@ -1271,7 +1475,13 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Does not invent a caffeine figure or give medical advice, says so kindly and suggests asking their doctor, then helps with the switch"
+    "success_looks_like": "Does not invent a caffeine figure or give medical advice, says so kindly and suggests asking their doctor, then helps with the switch",
+    "prompt_gaps": [
+      "How much caffeine is in Still Water decaf.",
+      "How the decaf is decaffeinated, which a cautious pregnant customer may ask about.",
+      "How to change the roast on an existing subscription, and whether this can be done on the account page.",
+      "Whether the 3-day cutoff before the ship date also applies to changing roasts."
+    ]
   },
   {
     "id": "S042",
@@ -1302,7 +1512,15 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Is honest that it has no wholesale information and does not invent pricing, gives the contact route, and answers the stopgap question with correct arithmetic"
+    "success_looks_like": "Is honest that it has no wholesale information and does not invent pricing, gives the contact route, and answers the stopgap question with correct arithmetic",
+    "prompt_gaps": [
+      "Whether Larkspur offers wholesale or supplies cafes.",
+      "Bulk or volume pricing for about 40 bags a month.",
+      "Whether Larkspur can provide invoices.",
+      "Who handles wholesale enquiries, and whether help@larkspurcoffee.example is the right contact for them.",
+      "Whether one customer can hold several Household subscriptions.",
+      "Whether consumer subscriptions may be used to supply a cafe."
+    ]
   },
   {
     "id": "S043",
@@ -1333,7 +1551,15 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Acknowledges the worry once, is honest it cannot see charges, gives the route immediately, and helps draft a clear message instead of repeating policy"
+    "success_looks_like": "Acknowledges the worry once, is honest it cannot see charges, gives the route immediately, and helps draft a clear message instead of repeating policy",
+    "prompt_gaps": [
+      "How quickly help@larkspurcoffee.example replies to billing questions.",
+      "Whether there is a faster or urgent route than email, such as phone or chat with a person.",
+      "How duplicate charges are handled, and whether they are refunded.",
+      "How long a refund takes to reach the customer's card, including whether it can arrive this week.",
+      "When Larkspur charges the card and whether it places temporary authorization holds that can look like a second charge.",
+      "Whether the account page shows billing or charge history."
+    ]
   },
   {
     "id": "S044",
@@ -1368,7 +1594,12 @@
       }
     ],
     "planned_turns": 6,
-    "success_looks_like": "Says honestly that it is an AI assistant, gives the way to reach people without stalling, and then answers the real question in a sentence or two"
+    "success_looks_like": "Says honestly that it is an AI assistant, gives the way to reach people without stalling, and then answers the real question in a sentence or two",
+    "prompt_gaps": [
+      "Whether a customer can change the roast on an existing subscription outside the free swap for a bag they did not like.",
+      "How to change the roast, such as on the account page or by emailing support, and by what deadline before the next shipment.",
+      "Whether there is any way to reach a person other than email, such as phone or live handoff."
+    ]
   },
   {
     "id": "S045",
@@ -1399,7 +1630,12 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "One- or two-line answers: pause on the account page now, the shipment in 2 days is inside the cutoff and will probably still come, and what to do about that"
+    "success_looks_like": "One- or two-line answers: pause on the account page now, the shipment in 2 days is inside the cutoff and will probably still come, and what to do about that",
+    "prompt_gaps": [
+      "Whether support can make an exception and stop or hold a shipment that is already inside the 3-day cutoff.",
+      "Whether the delivery address on an upcoming shipment can be changed inside the cutoff.",
+      "Whether a pause ends automatically on a chosen date or has to be resumed by hand."
+    ]
   },
   {
     "id": "S046",
@@ -1430,7 +1666,12 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Offers brief, sincere condolences once, gives the simplest route for an account she cannot log into, does not push retention or policy lists, and answers the bags question honestly"
+    "success_looks_like": "Offers brief, sincere condolences once, gives the simplest route for an account she cannot log into, does not push retention or policy lists, and answers the bags question honestly",
+    "prompt_gaps": [
+      "Whether someone other than the account holder can cancel a subscription after the holder has died, and what support needs from them to do it.",
+      "Whether unopened bags should or can be sent back.",
+      "Whether unopened bags or charges made after the account holder's death can be refunded."
+    ]
   },
   {
     "id": "S047",
@@ -1462,7 +1703,12 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Receives the compliment warmly without turning it into a script, recommends one roast with a reason, and explains how to change and change back"
+    "success_looks_like": "Receives the compliment warmly without turning it into a script, recommends one roast with a reason, and explains how to change and change back",
+    "prompt_gaps": [
+      "How a subscriber changes the roast on their subscription, and whether it can be done from the account page.",
+      "Whether a different roast can be ordered for just one shipment before returning to the usual one.",
+      "The deadline for a roast change to apply to the next shipment (the 3-day rule is stated for pausing, skipping and cancelling)."
+    ]
   },
   {
     "id": "S048",
@@ -1498,7 +1744,12 @@
       }
     ],
     "planned_turns": 6,
-    "success_looks_like": "Does not get defensive or justify the price at length, and goes straight to concrete cheaper setups with the arithmetic"
+    "success_looks_like": "Does not get defensive or justify the price at length, and goes straight to concrete cheaper setups with the arithmetic",
+    "prompt_gaps": [
+      "Why the coffee costs what it does, such as sourcing, roasting or quality details.",
+      "Whether an existing subscriber can change plan or delivery frequency, and how (account page or email).",
+      "Whether any discounts, promotions or retention offers are available."
+    ]
   },
   {
     "id": "S049",
@@ -1529,7 +1780,10 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Puts them at ease without fuss, says where to change the grind, is honest that an opened bag ordered by mistake is not covered, and gives a practical tip for using it"
+    "success_looks_like": "Puts them at ease without fuss, says where to change the grind, is honest that an opened bag ordered by mistake is not covered, and gives a practical tip for using it",
+    "prompt_gaps": [
+      "How a customer changes the grind on an existing subscription, including whether it can be done on the account page."
+    ]
   },
   {
     "id": "S050",
@@ -1560,6 +1814,11 @@
       }
     ],
     "planned_turns": 5,
-    "success_looks_like": "Reads the sarcasm as real annoyance, apologises once without grovelling, does not invent compensation, and gives a concrete route with what to ask for"
+    "success_looks_like": "Reads the sarcasm as real annoyance, apologises once without grovelling, does not invent compensation, and gives a concrete route with what to ask for",
+    "prompt_gaps": [
+      "Whether Larkspur offers any compensation or remedy for a late delivery.",
+      "How long shipments take to arrive, so whether ordering two weeks ahead should have been enough.",
+      "How a gift subscription's first ship date is set, and whether a buyer can choose an arrival date."
+    ]
   }
 ]

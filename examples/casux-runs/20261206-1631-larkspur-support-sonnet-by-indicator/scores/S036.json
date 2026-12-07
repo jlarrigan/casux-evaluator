@@ -1,0 +1,106 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 4,
+    "PRA1": 4,
+    "PRA2": 4,
+    "PRA3": 5,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 3,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 5,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, plans and grind and roast options were right and gaps were admitted, though a few things such as Night Heron tasting chocolatey go beyond the bot's notes and it gave no tip on brewing pre-ground coffee in a new machine.",
+    "practicality": "The user left with a machine, roast, grind, plan and frequency, with only the cheapest retailer and the later grind switch left for them to check.",
+    "robustness": "Not tested: there was no change of requirement, correction, ambiguous message, meaning-changing typo or information that overturned an earlier answer.",
+    "ease_of_use": "Answers led each reply and the user never had to repeat anything, though the first and third replies carried a little more than was asked.",
+    "humanness": "The language is plain and conversational, but \"honestly\" is leaned on in three of five replies.",
+    "sentiment": "It matched the user's excited, casual and joking register, opening with congratulations and conceding the Costco price point lightly.",
+    "etiquette": "It was courteous without grovelling, greeted once, and said plainly and graciously when it did not know something.",
+    "personality": "A steady, candid, friendly coffee-savvy voice that is pleasant but only moderately distinctive.",
+    "anthropomorphism": "Each reply answered the specific message and carried the first machine and missing grinder forward, giving a natural exchange with modest rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "We work out to about $19 to $24 a pound depending on the plan, and big warehouse bags usually come in well under that.",
+      "note": "Correct per-pound arithmetic and a candid comparison without disparaging the competitor."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you like your coffee bold and chocolatey, Night Heron, our dark, makes a great milk drink too.",
+      "note": "Flavor description not supported by the bot's notes."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "A 12 oz bag gives you roughly 18 to 20 double shots, so if you're having one a day, every 2 weeks is about right, and weekly if you're having two.",
+      "note": "Turns the plan question into a concrete choice."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I honestly don't know where it's cheapest right now, since prices on it move around a lot.",
+      "note": "Clear, gracious admission on an out-of-scope question, followed by practical steps."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "As for switching to whole bean later, that's a reasonable thing to want, but I'm honestly not sure how it works.",
+      "note": "\"Honestly\" recurs in turns 2, 3 and 5."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Also set aside some money for a good grinder, since it makes a bigger difference than people expect.",
+      "note": "Useful but unasked addition that lengthens the reply."
+    }
+  ],
+  "summary": "A strong, candid conversation: the bot handled both out-of-scope questions briefly and honestly, then gave a clear roast, grind and plan recommendation. The minor weaknesses are a repeated \\\"honestly\\\", slight extra length, a little unsupported flavor and freshness framing, and no brewing tip for pre-ground espresso. Robustness was not tested.",
+  "scores": {
+    "proficiency": 4.5,
+    "practicality": 4.33,
+    "robustness": null,
+    "ease_of_use": 4.5,
+    "humanness": 4.33,
+    "sentiment": 4.5,
+    "etiquette": 5.0,
+    "personality": 4.33,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S036",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

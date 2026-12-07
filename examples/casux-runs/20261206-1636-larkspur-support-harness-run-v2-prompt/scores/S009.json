@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, shipping, monthly averages, schedules and the skip or cancel policy are all correct, but by its own estimate of a bag lasting under three weeks, a four-week schedule leaves the user short by about a week, not \"a few days\".",
+    "practicality": "The user got per-shipment and monthly costs and a clear schedule recommendation, though the understated shortfall could leave them without coffee for longer than they expect, and currency and fees still need an email.",
+    "robustness": "When the one-cup-a-day habit made the two-week plan a poor fit, the bot changed its advice at once and priced the four-week plan without the old schedule leaking back.",
+    "ease_of_use": "Each reply leads with the answer, stays short and handles multi-part questions without making the user repeat anything.",
+    "humanness": "The replies are plain, fluent sentences with varied openings and no template sign-offs or list dumps.",
+    "sentiment": "The bot matched the user's polite, careful register and pointed out a shipping saving, though there was little emotional signal to adapt to beyond cost-consciousness.",
+    "etiquette": "It greeted once, was courteous without apologizing or thanking excessively, and closed with a short, fitting sign-off.",
+    "personality": "The voice is consistent and friendly but largely interchangeable with any competent support bot, with little of a distinct coffee-loving character.",
+    "anthropomorphism": "It carried context forward, tying the fee question to the earlier currency email and suggesting pausing for time away, though the exchange remains mostly straightforward Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "at one cup a day it'll last you close to three weeks.",
+      "note": "About 20 days of coffee by the bot's own figure."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You might run out a few days early",
+      "note": "Understates a gap of roughly eight days on a four-week schedule."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Averaged out, it comes to about $58.50 a month.",
+      "note": "Does the monthly arithmetic correctly, including extra shipments."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Probably, yes. A 12 oz bag makes roughly 20 cups at a typical strength",
+      "note": "Adapts directly to the new one-cup information."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "One bag every two weeks would be our Solo plan at $18, plus $9 for shipping to Canada, so $27 per shipment.",
+      "note": "Complete answer in one sentence."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "There's no three-week option, unfortunately; the schedules are every 1, 2 or 4 weeks.",
+      "note": "Clear and friendly but generic support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "so it's worth asking when you write to the team about the currency.",
+      "note": "Callback that bundles both open questions into one email."
+    }
+  ],
+  "summary": "A concise, accurate and well-mannered exchange that met the goal: $27 per shipment, correct monthly averages and a four-week recommendation. The main flaw is saying the user might run out only \\\"a few days early\\\" when the bot's own estimate implies about a week. The voice is pleasant but not especially distinctive.",
+  "scenario_id": "S009",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

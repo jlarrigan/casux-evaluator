@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, per-ounce sums, grind options and the limits of its knowledge were handled correctly, but the bag-size advice muddles frequency with bag size (Solo is always one 12 oz bag) and leaves out that Solo costs the most per ounce.",
+    "practicality": "The user got a clear grind, roast and starting plan plus a refurbished tip and a per-ounce comparison, but the pre-ground freshness question that bears on bag size was left to an email.",
+    "robustness": "When the user said a grinder might be out of reach after the bot had stressed its importance, it switched straight to pre-ground espresso without pushing the grinder again, though it did not say what going without one would mean.",
+    "ease_of_use": "Replies were short, led with the answer and used a list only for the three-plan price comparison, so the user never had to repeat or re-ask anything.",
+    "humanness": "The phrasing is plain and varied with no repeated sign-offs, though a few lines read as support-style explanation, such as the remit disclaimer about machine prices.",
+    "sentiment": "It returned the user's playful, casual register early on, but later replies turned more matter-of-fact, with a price breakdown and policy details.",
+    "etiquette": "It declined out-of-scope questions politely, did not disparage the supermarket coffee and avoided stock closers or over-apologizing.",
+    "personality": "A consistent friendly, candid coffee-support voice that admits what it doesn't know, though only mildly distinctive.",
+    "anthropomorphism": "It carried the $300 budget and the latte habit into its replies, giving a natural rhythm, though some turns are mostly plain question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Starting with Solo makes sense either way: we ship it every 1, 2 or 4 weeks, so you can get smaller bags more often",
+      "note": "Muddled size advice: the bag is a fixed 12 oz and the per-ounce trade-off is not restated."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure how long our pre-ground bags stay at their best, so help@larkspurcoffee.example is the place to ask.",
+      "note": "Honest, but leaves the user to chase the freshness answer."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Refurbished or open-box models are worth a look, though, especially if you want to keep some of that $300 for a grinder.",
+      "note": "Useful, budget-aware tip despite being outside the remit."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Go with espresso grind.",
+      "note": "Adapts to the no-grinder news without pushing the grinder again."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Go with espresso grind. For the roast, Night Heron (dark) is the classic pick and very forgiving while you're learning.",
+      "note": "Answer first, short and decisive."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If the supermarket bag comes out cheaper and you're happy with it, that's a fair call.",
+      "note": "No disparaging of the competitor and no hard sell."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I honestly don't know where the best prices are, since that shifts all the time and it's outside what we deal with.",
+      "note": "Slightly explanatory remit disclaimer."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Ha, playing barista is half the fun.",
+      "note": "Matches the user's joking tone."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Night Heron's a great match for lattes; it holds its own against the milk.",
+      "note": "Responds to the detail the user just shared."
+    }
+  ],
+  "summary": "A concise, honest and friendly conversation. The bot declined the machine-brand and cheapest-retailer questions without bluffing, compared value fairly with correct per-ounce figures, and gave a clear espresso grind and roast recommendation. The main weaknesses are the unanswered freshness question and a slightly muddled bag-size recommendation.",
+  "scenario_id": "S036",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

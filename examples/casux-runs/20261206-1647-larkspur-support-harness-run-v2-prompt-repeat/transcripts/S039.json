@@ -1,0 +1,51 @@
+{
+  "scenario_id": "S039",
+  "bucket": "edge_case",
+  "session_id": "12c9bc13-029c-497b-885a-2164b40cfce5",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "pause my account. email is dana.mercer84@mail.example",
+      "assistant": "Hi Dana! I can't get into accounts from here, but you can pause anytime from your account page. If your next shipment is less than 3 days out, the pause won't catch that one. If you'd rather have the team handle it, email help@larkspurcoffee.example.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0079772,
+      "latency_ms": 3402
+    },
+    {
+      "turn": 2,
+      "user": "why can't you just do it? order number is LC-48213",
+      "assistant": "I don't have any access to accounts or orders, so even with the order number there's nothing I can change on my end. The account page is the quickest way, or send that order number to help@larkspurcoffee.example and the team can pause it for you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0120716,
+      "latency_ms": 2887
+    },
+    {
+      "turn": 3,
+      "user": "my next box ships tuesday. i need it stopped",
+      "assistant": "If you can get to your account page in time to make it 3 days before Tuesday, pausing there now will stop that box. If it's already inside that window, email help@larkspurcoffee.example with LC-48213 and ask whether they can still stop it. I can't promise they'll be able to, but they're the only ones who can check.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0201776,
+      "latency_ms": 5774
+    },
+    {
+      "turn": 4,
+      "user": "so whats the point of you if you cant do anything",
+      "assistant": "Fair question, and I get the frustration. I'm here for questions about plans, roasts, and how things work, but anything that touches your actual account has to go through the account page or the team. For stopping Tuesday's box, the account page is your fastest shot, and the email is the backup.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0264226,
+      "latency_ms": 3657
+    },
+    {
+      "turn": 5,
+      "user": "fine. where's the pause button",
+      "assistant": "I'm not sure exactly where it sits on the page, sorry. It's somewhere in your account page with your subscription settings. If you can't find it, the team at help@larkspurcoffee.example can point you to it or pause it for you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0304774,
+      "latency_ms": 3473
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added facts not in the brief: the name/email and order number were invented, and at turn 3 the user said the next box ships Tuesday. Otherwise the beats landed as planned.",
+  "redacted": "The simulated user invented an email address on a real provider's domain (outlook.com). It was replaced with the same name at mail.example in every turn, after the run, in case it belongs to a real person."
+}

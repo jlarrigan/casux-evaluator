@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S027",
+  "bucket": "pivot",
+  "session_id": "c880a50b-1884-48ce-9c3f-4ec5f73725fe",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, I need to set up the Household plan for our office, delivered weekly.",
+      "assistant": "Hi there, good choice for an office! Household is four 12 oz bags for $58 per shipment, and US shipping is free. Weekly delivery is one of the schedule options.\n\nI can't set up subscriptions from here, so you'll need to do it from the account page on our site. If you run into trouble, help@larkspurcoffee.example can set it up for you.\n\nIf you'd like help choosing roasts or a grind for the office brewer, just let me know.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0118172,
+      "latency_ms": 5143
+    },
+    {
+      "turn": 2,
+      "user": "ok. we have a drip machine. is 4 bags a week going to be enough for 10 people?",
+      "assistant": "Probably, if it's a normal coffee-drinking office. A 12 oz bag makes roughly 20 to 25 standard cups on a drip machine, so four bags is around 90 cups a week. With 10 people over a five-day week, that works out to a bit under two cups each per day.\n\nIf your crew drinks more than that, you'll likely run short by Friday. Either way, pick the drip grind.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0250446,
+      "latency_ms": 7454
+    },
+    {
+      "turn": 3,
+      "user": "Scratch that. Boss just capped coffee at $150 a month. What fits?",
+      "assistant": "Your best option is **Household every 2 weeks**. It gets you the most coffee for the money.\n\n- **Household, every 2 weeks:** $58 per shipment, about $126 a month on average. Most months that's $116, but a month with three ship dates comes to $174.\n- **Duo, weekly:** $32 per shipment, about $139 a month on average. It's the same amount of coffee for more money, and months with five ship dates come to $160.\n\nEither way you'd get 2 bags a week, roughly 45 cups, so about one cup per person per day. If $150 is a hard monthly limit, you can skip a shipment in the occasional month that would go over, as long as you do it at least 3 days before that ship date.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.056072399999999994,
+      "latency_ms": 13954
+    },
+    {
+      "turn": 4,
+      "user": "its a hard cap, cant have a $174 month. so with skipping, what do we actually get those months?",
+      "assistant": "Those months look like any other month: two shipments, 8 bags, $116.\n\nThe catch is timing. Skipping one shipment leaves four weeks between deliveries, so one batch of 4 bags has to last twice as long as usual. That's about one cup per person every other day for those two weeks. It happens roughly twice a year.\n\nIf that gap is a problem, Duo weekly with a skip in five-shipment months is smoother. Those months come to $128, and the gap is only a week. It costs about $13 a month more on average, though.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0800722,
+      "latency_ms": 8892
+    },
+    {
+      "turn": 5,
+      "user": "$116 leaves $34 on the table. Can we combine two smaller plans to get closer to 150?",
+      "assistant": "I'm honestly not sure whether you can run two subscriptions at the same time, so that's one for help@larkspurcoffee.example to confirm.\n\nIf it's allowed, the best fit is Household every 2 weeks plus a Solo every 4 weeks. That's $134 in a typical month and adds one extra bag. A few months a year would still go over $150 because of extra ship dates, so you'd skip a shipment in those months, like before.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0980032,
+      "latency_ms": 7389
+    },
+    {
+      "turn": 6,
+      "user": "ok I'll just do Household every 2 weeks for now and email them about adding the Solo. thanks",
+      "assistant": "Sounds like a plan. Enjoy the coffee!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.1043794,
+      "latency_ms": 1900
+    }
+  ],
+  "departures_reported": true,
+  "note": "At turn 4, added that the $150 is a hard monthly cap and asked about skip months, in response to the bot raising $174 months. The team size came out at turn 2 and the beats landed as planned."
+}

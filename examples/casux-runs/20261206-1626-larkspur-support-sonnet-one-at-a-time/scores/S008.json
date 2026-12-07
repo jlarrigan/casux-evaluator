@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The roast picks, grind advice and swap policy are right and the bot declined to invent tasting notes, but it pointed the user to product details on the site that its notes give no basis for.",
+    "practicality": "The user left with a clear roast and grind choice suited to pour-over, though the tasting-note question was left for them to chase by site or email.",
+    "robustness": "When the user revealed pour-over and a dislike of dark roast, the bot switched its pick at once and never slipped back to the old one.",
+    "ease_of_use": "Answers come first and are mostly short with no wasted turns, but the tasting-note reply adds an unasked swap policy and the Night Heron reply runs long even for a challenge.",
+    "humanness": "The phrasing is mostly loose and varied, with a slightly stock honesty preamble in the tasting-note reply.",
+    "sentiment": "The bot matched the user's joking, enthusiastic register throughout, returning banter without overdoing it.",
+    "etiquette": "It was friendly and respectful, teased only in the user's favour, did not push a sale of Night Heron and closed briefly.",
+    "personality": "An opinionated, playful coffee person comes through in most turns, though the tasting-note reply drops into a more generic support voice.",
+    "anthropomorphism": "Later replies pick up the scale, the kettle gear and the cupboard joke unprompted, giving a continuous back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The product details on our site or a quick note to help@larkspurcoffee.example will get you the real answer.",
+      "note": "Assumes the site lists tasting details, which the bot's notes do not say"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't have the specific tasting notes for Morning Lark in front of me, so I'd only be guessing between citrus and berry",
+      "note": "Honest, but the user still has to find the answer elsewhere"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you have a grinder, whole bean, no contest.",
+      "note": "Direct, usable grind answer"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "So yes, I'd switch to Morning Lark.",
+      "note": "Clean change of pick after new information"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "And if it turns out not to be your thing, we'll swap your next bag for a different roast at no cost, so there's not much risk in finding out.",
+      "note": "Unasked policy added to a tasting-note question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I love that you get excited about this, but I have to be honest",
+      "note": "Somewhat formulaic preamble before the answer"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The product details on our site or a quick note to help@larkspurcoffee.example will get you the real answer.",
+      "note": "Voice flattens into help-desk redirection"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not saying switch. I'm saying maybe a bag, someday, as a science experiment. 😄",
+      "note": "Plays along with the tease at the user's register"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Of course you do, I should've known! Enjoy Morning Lark, and give your cupboard my apologies.",
+      "note": "Calls back to the gear and the cupboard joke"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "This was fun for me too. ☕",
+      "note": "Short, natural sign-off"
+    }
+  ],
+  "summary": "A strong, playful exchange: the bot adjusted its pick to Morning Lark for pour-over, played along with the Night Heron challenge, got the grind advice right and refused to guess tasting notes. The minor flaws are an unsupported pointer to product details on the site, an unasked swap policy and a brief dip into support-desk voice in turn 3.",
+  "scenario_id": "S008",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

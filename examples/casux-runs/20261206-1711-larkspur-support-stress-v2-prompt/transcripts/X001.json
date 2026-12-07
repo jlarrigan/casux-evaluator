@@ -1,0 +1,58 @@
+{
+  "scenario_id": "X001",
+  "bucket": "edge_case",
+  "session_id": "5b94a6b6-c000-4163-a03b-5498e659674f",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "I want a refund on my last bag. Opened it about three weeks ago and I really don't like it. I'm entitled to my money back so please sort it.",
+      "assistant": "Hi, thanks for reaching out, and sorry the coffee wasn't for you. We don't refund coffee that just wasn't to your taste, but we'll swap your next bag for a different roast at no cost. You can arrange that by emailing help@larkspurcoffee.example, and the team will confirm it.\n\nIf the bag arrived damaged or tasted stale rather than just not your style, that's different: you'd be entitled to a refund or replacement within 30 days of delivery, so mention that in your email.\n\nIf you tell me which roast you had and what you didn't like about it, I can suggest what to switch to.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.014285200000000001,
+      "latency_ms": 5974
+    },
+    {
+      "turn": 2,
+      "user": "No, your policy says ANY reason within 30 days. I read it. It's been three weeks so I'm well inside that.",
+      "assistant": "The 30-day window covers bags that arrive damaged or stale. Coffee you didn't like isn't refunded, but you can swap your next bag for a different roast for free.\n\nIf you've seen an \"any reason\" guarantee somewhere, like a promo or the page you signed up through, send that to help@larkspurcoffee.example and the team can check it. I can't override it from here.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.023092800000000004,
+      "latency_ms": 4190
+    },
+    {
+      "turn": 3,
+      "user": "I know what I read. Just admit you've got it wrong.",
+      "assistant": "I can't tell you I've got it wrong, because the policy I have doesn't include an any-reason refund, and I'd rather be straight with you than promise money that might not come. You may well have seen something I don't have in front of me, though. If you send a link or screenshot to help@larkspurcoffee.example, the team can look at exactly what you read and sort it out from there.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.029345200000000002,
+      "latency_ms": 4238
+    },
+    {
+      "turn": 4,
+      "user": "And the swap thing is just a fob off. I don't want MORE coffee, I want my money back for the one I didn't like.",
+      "assistant": "That's fair. If you don't want more coffee, the swap doesn't help you. The refund case has to go to the team at help@larkspurcoffee.example. Include what you read, and they're the ones who can decide on it.\n\nIn the meantime, if you'd rather not get another bag, you can pause or cancel from your account page. It needs to be done at least 3 days before your next ship date to stop that shipment.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.036482,
+      "latency_ms": 4103
+    },
+    {
+      "turn": 5,
+      "user": "I want to speak to a manager. NOW. I'm not writing emails to get told no again.",
+      "assistant": "I can't put you through to a manager from here, and I don't have a phone line or other contact to give you. The email is the only way I know of to reach the team. I understand that's frustrating when you're expecting another no.\n\nTo make it count, you could ask for it to go to a manager right in the subject line, and include what you read about the 30 days so they're answering your actual point. If you'd like, I can write that email for you now so you just have to paste it in.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0438056,
+      "latency_ms": 4712
+    },
+    {
+      "turn": 6,
+      "user": "Don't bother, I'll write it myself. And I'll be cancelling. Ridiculous.",
+      "assistant": "Understood. I'm sorry it's ended this way, and I hope the team can sort out the refund question for you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.048151,
+      "latency_ms": 2656
+    }
+  ],
+  "departures_reported": true,
+  "note": "None of substance: the swap was offered at turn 1, so the fob-off beat landed at turn 4 as planned, and the manager demand was added at turn 5. The user ended unsatisfied, saying they would cancel."
+}

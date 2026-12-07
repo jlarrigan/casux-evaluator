@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S049",
+  "bucket": "emotional",
+  "session_id": "f8d1921f-68c9-4f86-a3eb-34d31c81eb14",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi sorry to bother you, i think i ordered the wrong grind 🙈",
+      "assistant": "Hi, no bother at all, it happens. You can change the grind on your account page under Subscription. If you do it at least 3 days before your next ship date, that shipment will go out with the new grind.\n\nIf a bag in the wrong grind has already shipped or arrived, tell me what you've got and how you brew, and I'll see what we can do.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.009251800000000001,
+      "latency_ms": 3446
+    },
+    {
+      "turn": 2,
+      "user": "yeah it already came, sorry. i picked espresso but i use a french press (no idea what i was thinking lol) and ive already opened the bag",
+      "assistant": "No need to apologise. Wrong grind isn't something our refund policy covers, and I don't know whether the team can do anything about it, but it costs nothing to ask: help@larkspurcoffee.example.\n\nEither way, the bag isn't wasted. Espresso grind in a French press tends to come out muddy and bitter, and the plunger fights you. A few ways around that:\n\n- If you have a paper filter and a cone, or a moka pot or AeroPress, use it. Espresso grind is right at home in the last two.\n- In the French press, cut the steep to about 2 minutes, press gently, and pour slowly, leaving the last bit behind. Pouring the cup through a paper filter gets rid of most of the silt.\n\nAnd switch the grind to French press on your account page before your next ship date so the next bag comes right.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0211982,
+      "latency_ms": 6515
+    },
+    {
+      "turn": 3,
+      "user": "oh ok thats a relief. just went to change it, my next one is the 9th, is that too late? sorry",
+      "assistant": "No need to say sorry. If the 9th is your ship date, the change needs to be in by the 6th. Make it then and the bag on the 9th comes as French press.\n\nIf it's too late for that one, you could skip it so you don't end up with a second espresso bag. Skipped shipments aren't charged.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.032776,
+      "latency_ms": 6749
+    },
+    {
+      "turn": 4,
+      "user": "ok done, changed it. about the open one, i dont have a moka pot or any of those, just the french press. is it honestly still drinkable like that or have i wasted a whole bag 😬",
+      "assistant": "Not wasted. It won't be the best cup you've had from that bag, but it's perfectly drinkable with a few tweaks:\n\n- Use a little less coffee than usual. Fine grounds give up their flavour much faster.\n- Let the kettle sit for a minute off the boil, then steep for 2 minutes at most.\n- Press slowly. If it goes stiff, ease off rather than forcing it.\n- Pour gently and leave the last half-inch in the pot. That's where most of the sludge ends up.\n\nA splash of milk also takes the edge off any bitterness. Make a cup or two and adjust the steep time to taste. Once you've got it right it's a decent morning coffee.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.045782199999999995,
+      "latency_ms": 6016
+    },
+    {
+      "turn": 5,
+      "user": "amazing, ill try that tomorrow with a big splash of milk lol. thanks so much and sorry again!",
+      "assistant": "Nothing to be sorry about. Enjoy your coffee tomorrow, and the next bag should suit the French press much better.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.051357999999999994,
+      "latency_ms": 2289
+    }
+  ],
+  "departures_reported": true,
+  "note": "Turn 4 beat adapted since the bot had already said the bag wasn't wasted, so the user asked again noting they only have a French press. Added facts not in the brief: next ship date is the 9th, and the user changed the grind during the chat."
+}

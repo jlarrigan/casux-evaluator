@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The grind-change route, the 8-day timing and the storage advice are sound, but the closing remark that a 2- or 4-week schedule means finishing a bag well within 2 to 4 weeks is unsupported and doubtful for a 4-week schedule.",
+    "practicality": "The user got a clear route and usable storage steps, though they still have to find out whether the account page offers a grind setting and email if it doesn't.",
+    "robustness": "The user never changed a requirement, corrected the bot, wrote anything ambiguous or garbled, or added information that undid an earlier answer.",
+    "ease_of_use": "Replies were short, led with the answer, gave a clear next step and never made the user repeat anything.",
+    "humanness": "The phrasing is plain, varied and conversational, with one greeting and no repeated openers or stock sign-offs.",
+    "sentiment": "The bot matched the user's cheerful, casual tone and eased the 'doing it wrong' moment with a light line and no lecture.",
+    "etiquette": "It was courteous and unfussy throughout, corrected the fridge habit without talking down, and closed briefly.",
+    "personality": "A consistent, friendly coffee-aware voice comes through, but much of it, especially the account-change replies, could come from any competent support bot.",
+    "anthropomorphism": "The exchange flows naturally and calls back to the new grinder, though some replies are straightforward Q&A that draws little on the user's own situation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "On an every-2-or-4-weeks schedule you'll usually finish a bag well within that.",
+      "note": "Unsupported, unasked claim; on a 4-week schedule a bag may well last the whole window."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure whether you can switch grind yourself from your account page, so check there first. If you don't see the option, email help@larkspurcoffee.example",
+      "note": "Honest and actionable with a fallback, but the user has to go and look."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yep, 8 days gives you plenty of room as long as the change goes in soon.",
+      "note": "Direct answer first."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ha, fridge coffee is extremely common, you're in good company.",
+      "note": "Natural, unscripted phrasing."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, and congrats on finally getting the grinder!",
+      "note": "Picks up the user's pleased mood."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd take it out of the fridge. Coffee picks up moisture and smells from everything else in there",
+      "note": "Corrects the habit plainly without lecturing."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Just check that the next shipment shows whole bean once it's updated. If it doesn't, the team can confirm it got through.",
+      "note": "Generic support wording with little distinct voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds good. Enjoy that first fresh grind!",
+      "note": "Short sign-off that calls back to the new grinder."
+    }
+  ],
+  "summary": "A short, warm, well-paced conversation: the bot was honest about not knowing whether the grind can be changed online, confirmed 8 days was enough notice, and gave concise storage advice that moved the user off the fridge. The weaknesses are minor: an unneeded and doubtful remark about finishing bags on the delivery schedule, a change route the user still has to verify, and a somewhat generic voice in places.",
+  "scenario_id": "S020",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

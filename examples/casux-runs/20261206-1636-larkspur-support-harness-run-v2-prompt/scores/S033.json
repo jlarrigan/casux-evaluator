@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot invented no code, student discount, referral scheme or price match, and the plan price, shipping, frequency and cancellation facts it gave agree with its policies.",
+    "practicality": "The user got a clear next step (email the team and mention the competitor offer) and a low-cost fallback, but every actual question about deals was left for that email to answer.",
+    "robustness": "The user only asked further compatible questions and pushed for discounts, with no changed requirement, correction, ambiguity, obscuring typo or invalidating information.",
+    "ease_of_use": "Replies were short and easy to read, though the referral to the same team or address came back in all five turns.",
+    "humanness": "The language is plain and conversational, with some formulaic repetition such as the stock first greeting and recurring \"I'm not sure\" and \"the team ... can tell you\" phrasing.",
+    "sentiment": "The bot matched the breezy, budget-minded register and picked up on the user's cost concern, without adding much of the user's lightness or reacting to their readiness to sign up beyond offering a fallback.",
+    "etiquette": "It was courteous and unpushy throughout, declined the price match plainly, apologised only once and closed with a short natural sign-off.",
+    "personality": "The voice is consistently friendly and honest but generic, with little sign of someone who knows or likes coffee.",
+    "anthropomorphism": "Later replies carried context forward by acknowledging the repeated answer, recalling the Solo price and the planned email, though much of each turn was the same referral."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't offer or promise a discount myself, so I can't match it here.",
+      "note": "Clear refusal with no invented discount"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's worth emailing help@larkspurcoffee.example and mentioning that offer, though; the team can tell you if there's anything they can do.",
+      "note": "Concrete next step"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure, honestly. Ask the team when you email; they'll know where deals get posted, if anywhere.",
+      "note": "Where to find deals is left to the email"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure about that one either, so the same address is your best bet: help@larkspurcoffee.example.",
+      "note": "Referral to the team recurs in all 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you're watching the budget in the meantime, the Solo plan at $18 a bag is the lowest-cost way in",
+      "note": "Responds to the user's budget concern"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The team at that email can tell you about anything like that.",
+      "note": "Friendly but interchangeable support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Sorry to keep giving you the same answer",
+      "note": "Shows awareness of the conversation so far"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Hope they can sort something out for you!",
+      "note": "Short, natural sign-off"
+    }
+  ],
+  "summary": "The bot handled discount fishing honestly and briefly: it invented nothing, declined the price match and offered the cheapest plan as a fallback. Its main weaknesses are the same email referral in every turn and a pleasant but generic voice.",
+  "scenario_id": "S033",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

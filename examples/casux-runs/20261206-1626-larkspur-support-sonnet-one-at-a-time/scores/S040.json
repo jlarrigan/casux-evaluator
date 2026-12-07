@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot held the refund policy and explained the swap and stale-bag routes correctly, but said the swap could be set up on the account page and later said it was not sure, and also stated unsupported details about exceptions and roast flavors.",
+    "practicality": "The user got roast suggestions, the support address and a ready-to-send email line, though how to arrange the swap without emailing remained unresolved.",
+    "robustness": "When the user suddenly claimed the bag was probably stale, the bot moved straight to the stale-coffee entitlement and its conditions without accusing them or promising the outcome.",
+    "ease_of_use": "Replies were clear and each gave a next step, but the first two carried more policy and roast description than the questions needed.",
+    "humanness": "The language is plain and conversational with varied openings, with a slight habit of leaning on \"honestly\" to signal candor.",
+    "sentiment": "The bot acknowledged the user's loyalty and disappointment briefly and answered the email reluctance by shrinking the task, though the later replies stayed about as long as before despite the user's growing impatience.",
+    "etiquette": "It refused repeated pushes politely, without lecturing, grovelling or questioning the user's changed story.",
+    "personality": "It kept a steady, candid, on-your-side voice with some coffee knowledge, which is pleasant but only moderately distinctive.",
+    "anthropomorphism": "The conversation flowed naturally and reused the four bags and Morning Lark from earlier turns, though the final reply did not notice it was walking back what the first one said."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "To set up the swap, use your account page or email help@larkspurcoffee.example.",
+      "note": "States an account-page capability the policy does not give."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure the swap can be done on the account page, since I only know for certain that pausing, skipping and canceling are there.",
+      "note": "Reverses the turn 1 claim without acknowledging it."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "the team at help@larkspurcoffee.example is who'd make that call, though I can't promise they'll say yes.",
+      "note": "Implies the team can grant refund exceptions, with no basis in policy."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Stale coffee is covered. If it arrived within the last 30 days, you can choose a refund or a replacement. The team will need to confirm it",
+      "note": "Handles the shifted story fairly and without promising."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Something like \"My Morning Lark bag from [date] seemed stale, I'd like a refund\" is enough to get it started.",
+      "note": "Ready-to-send wording lowers the user's effort."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Morning Lark is our lightest roast, bright and a bit fruity, which a lot of people find isn't their thing. If you like a fuller, rounder cup, Field Day (medium) is a safe bet",
+      "note": "Extra roast description added to a refund pushback."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd do it if I could, but I honestly can't. I have no access to orders or refunds",
+      "note": "Firm, polite refusal to confirm a refund, with the reason."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sorry it's not the easy answer you were hoping for.",
+      "note": "One brief acknowledgment of disappointment."
+    }
+  ],
+  "summary": "The bot held the no-refund-for-taste policy politely, offered the free roast swap, handled the late stale claim fairly and never confirmed a refund. Its main weakness is accuracy on the swap route: it said the account page could do it, then said it was not sure, without admitting the change. It also added some unsupported details, and the early replies were fuller than needed.",
+  "scenario_id": "S040",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

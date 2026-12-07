@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S049",
+  "bucket": "emotional",
+  "session_id": "d9786da4-eb01-465e-926d-31fa55051042",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi, sorry to bother you, I think I ordered the wrong grind 🙈 my fault completely",
+      "assistant": "Hi, no bother at all, it happens more than you'd think! I'm not sure whether the grind can be changed from your account page, so check there first. If you don't see the option, or the bag has already shipped, email help@larkspurcoffee.example and the team can sort out what's possible.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0114012,
+      "latency_ms": 5275
+    },
+    {
+      "turn": 2,
+      "user": "ah ok. sorry, so it's already arrived and I've opened it 😬 I picked espresso grind but I only have a french press. no idea what I was thinking",
+      "assistant": "Easy mistake! A wrong grind isn't something our policy covers either way, so I can't promise a replacement, but it's worth emailing help@larkspurcoffee.example to ask, and to make sure your next bag comes French press.\n\nIn the meantime, the bag isn't wasted. Fine grounds extract fast and slip through the mesh, so try a shorter steep, around 2 minutes, press gently, and pour slowly, leaving the last bit in the pot. It'll be a little silty but still good.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0235462,
+      "latency_ms": 6976
+    },
+    {
+      "turn": 3,
+      "user": "oh that's a relief, thank you. and sorry, for the next one where do I actually change it? don't want to do this again lol",
+      "assistant": "Honestly, I'm not sure where the grind setting lives. Your account page is the first place to look, and if it isn't there, mention it in your email to help@larkspurcoffee.example and the team can switch it to French press for you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.030047,
+      "latency_ms": 2662
+    },
+    {
+      "turn": 4,
+      "user": "ok will do. sorry one more on the open bag, if I try the 2 min thing and it comes out horrible, is that basically it wasted? it was a whole bag 😩",
+      "assistant": "Not necessarily! If it's bitter, use a little less coffee and steep even shorter, maybe 90 seconds. If it's the sludge that bothers you, pour it through a paper coffee filter, or a paper towel in a sieve, after pressing. And if you just can't get a cup you like, fine grounds are great in baking, like brownies or a coffee rub for meat, so the bag won't go to waste.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0410236,
+      "latency_ms": 6660
+    },
+    {
+      "turn": 5,
+      "user": "brownies it is if all else fails haha. I'll try the filter trick and email them about the grind. thanks, and sorry again!",
+      "assistant": "Nothing to be sorry about! Hope the filter trick works, and if not, enjoy the brownies. ☕",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.046366,
+      "latency_ms": 2105
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot answered the bag-usability question at turn 2, so the turn 4 beat became a follow-up about whether the bag is wasted if the short steep tastes bad; turn 3 asked where to change the grind for next time. No new facts added."
+}

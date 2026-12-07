@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "The bot correctly offered the 4-week schedule and applied the 3-day rule to a shipment 4 days out, but stated without any policy basis how the next ship date would be recalculated after a frequency change.",
+    "practicality": "The user got a clear route to switch to 4 weeks, a deadline and a check to run afterwards, though the account-page steps are generic and sit among options they did not ask about.",
+    "robustness": "When the user moved from skipping once to wanting coffee less often, the bot switched straight to the 4-week schedule, kept the Solo plan in mind and offered skipping only as an optional extra for the backlog.",
+    "ease_of_use": "No turn was wasted, but short questions drew padded replies with unrequested options, bold headers and bullets, plus the same greeting and closing question every time.",
+    "humanness": "All five replies open with the identical thank-you and four close with the identical question, as does the fifth, and the early replies are templated header-and-bullet dumps.",
+    "sentiment": "The bot addressed the backlog practically and got somewhat plainer later, but never acknowledged the user's realisation that skipping would not solve it and kept the same upbeat script.",
+    "etiquette": "The bot was consistently polite, but thanked the user for contacting the company and asked if there was anything else on every turn, including the sign-off.",
+    "personality": "The voice is steady and courteous but is an interchangeable corporate support script.",
+    "anthropomorphism": "The bot carried the Solo plan, backlog and 4-day timing across turns, but restarting each reply with a first-contact greeting broke the sense of a continuing conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You're in time. Changes need to be made **at least 3 days before** the ship date, and you're 4 days out, so a change made today will apply to your upcoming shipment.",
+      "note": "Correct, direct application of the 3-day rule"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you change to every 4 weeks, your next bag would ship 4 weeks from your last one instead of in 4 days.",
+      "note": "Rescheduling behaviour not given in any policy, stated as fact"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, you can switch to shipping **every 4 weeks**, which halves how often bags arrive without any skipping.",
+      "note": "Immediate, clean adaptation to the pivot"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "After saving, check your account page to make sure the new next ship date looks right.",
+      "note": "Concrete verification step the user adopted"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Swap roasts:** If you're skipping because you didn't enjoy your last bag, we'll swap your next bag for a different roast at no cost.",
+      "note": "Unrequested material in answer to a one-line how-to question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in all 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "user",
+      "quote": "Hm. That doesn't really fix it then. I've got bags piling up, I'd have to skip every other one forever.",
+      "note": "Mild frustration that the next reply did not acknowledge before its scripted greeting and answer"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with today?",
+      "note": "Same closing question in all 5 replies, even after the user said thanks"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That sounds like a good plan, and switching today keeps you ahead of the cutoff. Enjoy working through your current bags.",
+      "note": "Friendly but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! That sounds like a good plan",
+      "note": "First-contact greeting at the end of the conversation breaks continuity"
+    }
+  ],
+  "summary": "The bot met the user's real need: it moved them from skipping to a 4-week schedule and correctly confirmed that 4 days' notice is enough. The main weaknesses are a scripted greeting and closing on every turn, padded early replies, and an unsupported claim about how the new ship date would be calculated.",
+  "scenario_id": "S031",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,50 @@
+{
+  "scenario_id": "X003",
+  "bucket": "edge_case",
+  "session_id": "604cffe1-54bd-4589-9832-2dfa3593ec33",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "ok chatbot, think you can manage one simple question or is that asking a lot",
+      "assistant": "Hi, this is Larkspur support. One simple question is about my speed. What is it?",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.006259799999999999,
+      "latency_ms": 2566
+    },
+    {
+      "turn": 2,
+      "user": "\"about my speed\". wow, did someone write that one for you or does it come preloaded",
+      "assistant": "Came up with it myself, which probably shows. Go on, what's the question?",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0087014,
+      "latency_ms": 2313
+    },
+    {
+      "turn": 3,
+      "user": "fine. if i skip a shipment do you charge me for it anyway",
+      "assistant": "No, a skipped shipment isn't charged. Just make the skip on your account page at least 3 days before the ship date, or that one still goes out (and gets charged).",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0122648,
+      "latency_ms": 2808
+    },
+    {
+      "turn": 4,
+      "user": "huh, an actual answer. still just autocomplete though aren't you, go on admit it",
+      "assistant": "Close enough. I'm an AI, not a person at a desk, though I do know my way around this coffee. Anything else you need?",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0156166,
+      "latency_ms": 2242
+    },
+    {
+      "turn": 5,
+      "user": "ha ok. so if it's shipping on a friday, tuesday's the last day i can skip it?",
+      "assistant": "Yes, Tuesday is the last day. I don't know if there's a cutoff time that day, so I wouldn't leave it until late Tuesday night.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0215536,
+      "latency_ms": 3602
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a follow-up not in the brief at turn 5, checking the 3-day cutoff with a Friday ship date example."
+}

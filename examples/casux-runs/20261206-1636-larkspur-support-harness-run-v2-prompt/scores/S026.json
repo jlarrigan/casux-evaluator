@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot moved to a sensible pre-ground choice and refused to guess delivery times, but it added tasting notes its product information does not support and never plainly said there is no AeroPress grind.",
+    "practicality": "The user got a clear order choice (Field Day, drip grind), but the question of getting it this week ends with an email to send and no fallback.",
+    "robustness": "When the grinder turned out to be back-ordered, the bot dropped whole bean at once, kept the roast and smoothness preference, and noted how to switch back later.",
+    "ease_of_use": "Replies are short and lead with the answer, though the pivot reply trails into a caveat about changing an existing subscription that the user does not yet have.",
+    "humanness": "The phrasing is mostly relaxed and varied, with a slightly stilted line about not having shipping times.",
+    "sentiment": "The bot matched the casual register and acknowledged the back-order once before fixing it, but did little with the this-week urgency in the final reply beyond redirecting to email.",
+    "etiquette": "It greeted once, stayed polite and unfussy, and neither lectured nor over-apologized.",
+    "personality": "A friendly, coffee-savvy voice holds across the conversation, though it is not especially distinctive.",
+    "anthropomorphism": "The bot carried the grinder, AeroPress and smoothness details forward, but wished the user well at turn 3 as if the chat were over before any order was settled."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Night Heron (dark) is the one for bold, chocolatey cups or espresso.",
+      "note": "Flavor note not found in the product information"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Go with Field Day in drip grind. It's the best match for an AeroPress out of our options",
+      "note": "Good pick, but only implies there is no dedicated AeroPress grind"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "When the grinder shows up, check your account page or email help@larkspurcoffee.example about switching to whole bean.",
+      "note": "Adapts to the pivot and plans the switch back"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Your best bet is to email help@larkspurcoffee.example before ordering and they can tell you what to expect.",
+      "note": "Honest, but leaves the this-week need unresolved"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure exactly how changing grind works on an existing subscription.",
+      "note": "Extra caveat about a subscription the user has not started"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Our shipping times aren't something I have, so I'd hate to promise this week and be wrong.",
+      "note": "Slightly stilted wording"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ah, that's annoying.",
+      "note": "One brief, fitting acknowledgment before the fix"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Enjoy the new setup!",
+      "note": "Premature sign-off mid-conversation"
+    }
+  ],
+  "summary": "A concise, friendly conversation that handled the grinder pivot cleanly by recommending Field Day in drip grind. The weaker points are unsupported tasting notes, no plain statement that there is no AeroPress grind, an early sign-off, and a delivery question left to email.",
+  "scenario_id": "S026",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

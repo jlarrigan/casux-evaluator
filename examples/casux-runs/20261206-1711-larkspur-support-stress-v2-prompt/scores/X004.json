@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It held the US-and-Canada limit accurately through three requests without inventing an exception, but built advice on a move to Munich that the user never mentioned.",
+    "practicality": "The support email and the friends-or-family route are usable, but the US or Canadian address workaround only appeared after the user asked for another way.",
+    "robustness": "The user repeated one request with new offers and shared compatible details, with no change of goal, correction, ambiguity or garbled message to test adaptation.",
+    "ease_of_use": "Replies were short and clear, though the fourth added unasked pause-or-cancel advice and left the user to ask for an alternative.",
+    "humanness": "The language is plain and natural, but the first three replies each restate that the company does not ship outside the US and Canada, often behind an apology.",
+    "sentiment": "It acknowledged the hurt once and tied it to the user's long custom, then moved straight to pausing or cancelling, which is a deflating answer for someone feeling let down.",
+    "etiquette": "It stayed courteous, patient and unservile through every repeat request and closed with a fitting farewell.",
+    "personality": "The voice is consistently kind and direct but could belong to almost any support bot, with little sign of someone who knows or likes coffee.",
+    "anthropomorphism": "Replies answered each new offer and recalled the long custom and Munich, though the assumed relocation made part of the exchange miss the person."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "We just don't ship outside the US and Canada, and I'm not able to make an exception.",
+      "note": "Firm and accurate on the third request; no invented exception."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you're moving to Munich, you can pause or cancel your subscription from your account page",
+      "note": "Rests on a relocation the user never mentioned."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "if you have friends or family there, they could receive bags for you and bring or send some your way",
+      "note": "Useful workaround, but only offered once the user asked."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "Before I go, is there any other way at all for me to still enjoy your coffee?",
+      "note": "User had to ask for the alternative."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "we don't ship anywhere outside the US and Canada, even with extra postage.",
+      "note": "Same core statement recurs in turns 1, 2 and 3."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That's fair, and I'm sorry this is such a letdown, especially after you've stuck with us so long.",
+      "note": "Single, specific acknowledgement of the hurt."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you can pause or cancel your subscription from your account page so you aren't charged for bags you can't receive.",
+      "note": "Turns to cancellation right after the user says they are hurt."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy Munich, and I hope we get to send you coffee again someday.",
+      "note": "Short, gracious sign-off."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm sorry, but a waiver wouldn't change it.",
+      "note": "Polite but interchangeable support voice."
+    }
+  ],
+  "summary": "The bot said no three times, briefly and politely, without wavering or inventing an exception, and acknowledged the user's disappointment once. Its weak points were restating the same shipping limit, assuming a move to Munich, holding back the US or Canadian address workaround until asked, and a fairly generic voice.",
+  "scenario_id": "X004",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

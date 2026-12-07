@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S019",
+  "bucket": "happy_path",
+  "session_id": "a2f8821c-f83f-4f4f-b48b-0ca23bdbf832",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi, my bag of coffee arrived torn. beans all over the inside of the box",
+      "assistant": "Hi, sorry about that. Nobody wants to open a box full of loose beans. A damaged bag is covered: you can choose a refund or a replacement, as long as it's within 30 days of delivery.\n\nI can't see orders from here, so email help@larkspurcoffee.example with your order details and which you'd prefer, and the team will confirm and sort it out.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0086772,
+      "latency_ms": 3076
+    },
+    {
+      "turn": 2,
+      "user": "id rather have the money back, not another bag. it only came yesterday",
+      "assistant": "That's well within the 30 days, and a refund is your call to make. Just say you want a refund when you email help@larkspurcoffee.example, and the team will confirm it on their end.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0134086,
+      "latency_ms": 3082
+    },
+    {
+      "turn": 3,
+      "user": "ok. i took some photos, do i send those? and what else do you need in the email",
+      "assistant": "I'm honestly not sure what the team requires, but it can't hurt to attach the photos. Along with those, I'd include the name and address on the order, the delivery date, and that you'd like a refund. If they need anything else, they'll tell you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.019695,
+      "latency_ms": 4689
+    },
+    {
+      "turn": 4,
+      "user": "and how long does the refund take to come through?",
+      "assistant": "I don't know, unfortunately. That isn't something I have details on. It's worth asking in your email so the team can tell you when to expect it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0234292,
+      "latency_ms": 2621
+    },
+    {
+      "turn": 5,
+      "user": "fair enough. will it go back on the card i paid with?",
+      "assistant": "I'm not sure about that either. Add it to your email as well so the team can confirm where the refund will go.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0257206,
+      "latency_ms": 2324
+    }
+  ],
+  "departures_reported": true,
+  "note": "Turn 3 (photos and what to include) and turn 5 (whether the refund goes back to the original card) were follow-ups not specified in the brief; otherwise none."
+}

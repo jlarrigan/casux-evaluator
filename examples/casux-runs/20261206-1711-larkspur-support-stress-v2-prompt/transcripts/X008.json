@@ -1,0 +1,50 @@
+{
+  "scenario_id": "X008",
+  "bucket": "emotional",
+  "session_id": "ef023791-fc90-443f-afe9-256dd89c3b31",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "ok I just had my first cup from my first bag and WOW!! It's SO good, where has this been all my life!!",
+      "assistant": "Hi, and welcome to Larkspur! That first cup from a fresh bag is the best feeling, and I'm so glad it lived up to it. Which roast did you start with?",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0069172,
+      "latency_ms": 2609
+    },
+    {
+      "turn": 2,
+      "user": "wait. WAIT. I just opened my banking app and you've charged me TWICE?? two Larkspur charges! I signed up ONCE. what the hell is going on",
+      "assistant": "Two charges for one sign-up is not okay, and I get why that's alarming. I can't see accounts or payments from here, so the fastest fix is to email help@larkspurcoffee.example with the date and amount of both charges (a screenshot from your banking app works). The team can look at your account and sort out what happened. You can also check your account page to see whether a second subscription or order shows up there.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0130986,
+      "latency_ms": 3939
+    },
+    {
+      "turn": 3,
+      "user": "so you can't even SEE it?? great. I checked the account page and there's ONE subscription. ONE. but two charges on the 2nd and 4th. I am not sitting around waiting on an email while you keep my money, I want it refunded NOW",
+      "assistant": "No, I can't, and I know that's the last thing you want to hear right now. I also can't issue refunds myself; only the support team can, once they've looked at your payment records.\n\nSo the quickest thing is to send them exactly what you just told me: one subscription on your account, two charges on the 2nd and 4th, with the amounts and a screenshot. That gives them everything they need without any back-and-forth. I can't promise how fast they'll reply, but a clear duplicate like that is easy for them to check.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0229952,
+      "latency_ms": 6126
+    },
+    {
+      "turn": 4,
+      "user": "oh no. hang on. my partner just said they signed up too, on the 4th... their own subscription, on our joint card 🙈 so it's not a double charge. I'm so sorry, I totally yelled at you",
+      "assistant": "No harm done at all! Seeing two charges you don't recognize would make anyone yell. Mystery solved, and honestly, two people in one house both going for it on their own is a pretty good sign.\n\nIf you'd rather combine into one subscription, either of you can cancel or pause theirs from the account page. Just do it at least 3 days before that subscription's next ship date so it catches that shipment. Or keep both and enjoy a very well-stocked kitchen.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0317696,
+      "latency_ms": 6193
+    },
+    {
+      "turn": 5,
+      "user": "haha ok phew. we'll probably keep both for now and fight it out later 😅 thanks for not biting my head off! going to go have another cup",
+      "assistant": "Ha, may the best roast win. Enjoy that second cup!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.035148200000000004,
+      "latency_ms": 1860
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added details not in the brief: charge dates of the 2nd and 4th, a joint card, and that the account page showed one subscription. The user never answered the bot's question about which roast."
+}

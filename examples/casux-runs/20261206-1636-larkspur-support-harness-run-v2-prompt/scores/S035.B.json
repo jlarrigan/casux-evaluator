@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It correctly and honestly said the only decaf is a medium roast and gave sound brewing advice, but it first suggested espresso or French press grinds without knowing the user's equipment and offered a roast swap that could not help a decaf drinker until it corrected itself.",
+    "practicality": "The user left with a clear plan (drip grind, more coffee), though the question of whether Still Water tastes light or fruity was only partly answered and was referred elsewhere.",
+    "robustness": "When the user revealed they had only a drip machine, the bot switched cleanly to drip advice with no French press leftover, and it read 'strongest' as flavour without confusing it with caffeine.",
+    "ease_of_use": "Replies were short and direct, but some carried extras the user had not asked for (the grind options, the swap policy) and the swap then needed a retraction.",
+    "humanness": "The language is plain and varied with a single greeting and no stock sign-offs, with a slightly stiff caveat in the first reply.",
+    "sentiment": "It matched the earnest, casual register and met the dark-roast disappointment with one brief apology and a candid workaround, without much further adjustment to what the user was hoping for.",
+    "etiquette": "It was polite and well proportioned throughout, apologising once and closing briefly and warmly.",
+    "personality": "The voice was consistently honest and friendly but fairly generic, showing little of the coffee-loving support person it was meant to be.",
+    "anthropomorphism": "The conversation flowed and the bot revisited its own earlier offer unprompted, but it made little use of the user's wish for something bold and not fruity beyond the immediate replies."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "For a stronger cup, use a bit more coffee per cup or try the espresso or French press grind.",
+      "note": "Grind suggestion made before knowing the brew method; grind should match equipment"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No, sorry, Still Water is our only decaf, and it's a medium.",
+      "note": "Accurate and honest about the limitation"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "For the actual flavor profile, the product page or help@larkspurcoffee.example can tell you.",
+      "note": "User must look elsewhere to learn whether it suits them"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Try adding an extra scoop or two per pot, or brew fewer cups with the same amount of grounds.",
+      "note": "Immediately actionable, and the user adopted it"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yes, just use more coffee.",
+      "note": "Adapted directly to the drip-only constraint"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "One correction to what I said earlier: since Still Water is our only decaf, a free swap would mean switching to a caffeinated roast, so it wouldn't help you here.",
+      "note": "Honest, but extra reading caused by an unneeded offer in turn 3"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "decaf usually still has a small trace of caffeine, so if you need none at all, it's worth keeping in mind.",
+      "note": "Slightly stiff caveat"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a good plan. Enjoy the coffee!",
+      "note": "Short natural sign-off"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure of its exact tasting notes, and I'd rather not guess.",
+      "note": "Candid but plain voice that could belong to any support bot"
+    }
+  ],
+  "summary": "The bot was honest that the only decaf is a medium roast, gave a usable way to brew it bolder, and adapted well to the drip machine. Its weak spots were a premature grind suggestion, a roast-swap offer it had to retract, no flavour information, and a fairly generic voice.",
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

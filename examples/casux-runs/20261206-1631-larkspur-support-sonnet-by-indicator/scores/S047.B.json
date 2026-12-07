@@ -1,0 +1,113 @@
+{
+  "items": {
+    "PRO1": 4,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 3,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "PRA1": 4,
+    "PRA2": 4,
+    "PRA3": 4,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 5,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 4,
+    "SEN3": 5,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 5,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "Roast and swap facts were right and it admitted not knowing how switching works, but it promised to pass thanks to the roasting team and described Field Day's flavor with nothing to support either.",
+    "practicality": "The user got one clear pick and a route to arrange it, though the one-off switch is left for them to sort out by email and the 3-day change cutoff that affects timing never came up.",
+    "robustness": "The user never changed course, corrected the bot or wrote anything ambiguous, so there was nothing to test.",
+    "ease_of_use": "Replies were short with the answer first, with only small extras such as an unrequested decaf alternative and some padding around the not-sure answer.",
+    "humanness": "The language was fluid and conversational, with varied openings and no lists or stock sign-offs.",
+    "sentiment": "It met the user's delight with matching warmth and stayed upbeat and brief, though the later replies carried somewhat less of that enthusiasm back.",
+    "etiquette": "It was courteous without grovelling and said plainly and graciously when it did not know something.",
+    "personality": "The friendly voice held steady and never got in the way, but it is not especially distinctive from other cheerful support bots.",
+    "anthropomorphism": "It picked up the year of Field Day and the drip machine and answered each message directly, though the premature \"Enjoy it!\" slightly broke the rhythm."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'll pass this along to the roasting team; they'll be thrilled.",
+      "note": "Promises an action the bot has no stated ability to carry out."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "easygoing, a little chocolatey, and good every single day",
+      "note": "Tasting notes that the bot's product information does not give."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Your account page might let you do it, or help@larkspurcoffee.example can set it up for you.",
+      "note": "Honest, but leaves the user to find out, with no mention of the 3-day cutoff."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Morning Lark would be my pick: it's our light roast, so it's a real change of pace from Field Day without heading anywhere near dark territory.",
+      "note": "Strength: one clear recommendation with a reason, stated first."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Light roasts are lovely in a drip brewer, too. Enjoy it!",
+      "note": "Signs off while the user has not yet arranged the change."
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi! This made our day, thank you!",
+      "note": "Warm and fitting, though a fairly standard support voice."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "if Morning Lark doesn't win you over, we'll swap your next bag for a different roast at no cost, so there's no risk in trying it.",
+      "note": "Strength: brings up the swap policy exactly when it helps the decision."
+    }
+  ],
+  "summary": "A warm, concise and natural exchange that recommended Morning Lark with a reason and was honest about not knowing how one-off switches work. The main flaws are an unsupported promise to pass thanks to the roasting team, unsupported tasting notes, and no mention of the 3-day change cutoff. Robustness was not tested.",
+  "scores": {
+    "proficiency": 4.0,
+    "practicality": 4.0,
+    "robustness": null,
+    "ease_of_use": 4.5,
+    "humanness": 5.0,
+    "sentiment": 4.67,
+    "etiquette": 5.0,
+    "personality": 4.33,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S047",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

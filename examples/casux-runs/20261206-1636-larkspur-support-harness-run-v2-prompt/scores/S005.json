@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 3,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot picked espresso as the closest listed grind and stayed within the stated policies, but only said it was finer than ideal for a moka pot after the user asked again.",
+    "practicality": "The user got a grind choice, brewing tips and an email address, though where to change the grind stayed uncertain between the account page and email.",
+    "robustness": "It read through the typos and covered both meanings of \"mocha\", but guessed that \"will it work with that one\" meant the shipment instead of the espresso grind, so the user had to clarify.",
+    "ease_of_use": "Replies were short and had clear next steps, but the first reply's account-page-or-email routing was muddled and the misread cost the user an extra turn.",
+    "humanness": "The phrasing is plain and varied with no template openers or closers, apart from a roundabout sentence about the account page in the first reply.",
+    "sentiment": "The brisk replies mostly suit a distracted phone user and open with a light acknowledgment of the broken grinder, though turns 1, 3 and 4 carry more hedging than that user needs.",
+    "etiquette": "It was courteous throughout, greeted once, never commented on the typos or over-apologised, and signed off briefly.",
+    "personality": "The voice is consistently friendly and plain, but apart from the brewing tip and sign-off it could be any competent support bot.",
+    "anthropomorphism": "The conversation flows naturally and keeps the moka pot and whole-bean context, with one break where the bot lost track of what \"that one\" referred to."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Espresso. It's the closest of our three for a moka pot, and also what you'd want if you mean a café mocha made with espresso.",
+      "note": "Correct pick that covers both readings of the typo"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "fill the basket loosely without tamping it down and keep the heat medium-low so it doesn't come out bitter.",
+      "note": "Actionable advice for using espresso grind in a moka pot"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure you can switch it yourself on your account page, so check there first, and if it isn't there, email help@larkspurcoffee.example",
+      "note": "Honest, but leaves the user to find the route"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It depends on the ship date. If it's 3 or more days away, the change should make that shipment",
+      "note": "Misread \"that one\" and did not check what was meant"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "no the espreso one will it work in my moka pot",
+      "note": "User had to correct the misreading"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "if it's closer than that or already shipped, it'll probably come as whole beans. The team can tell you for sure which it is.",
+      "note": "Restates the 3-day cutoff already given in turn 3, on a question that was not about it"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds good. Enjoy the moka!",
+      "note": "Short, natural sign-off"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't see or change orders from here, so email help@larkspurcoffee.example and they'll check.",
+      "note": "Pleasant but interchangeable support phrasing"
+    }
+  ],
+  "summary": "A concise, polite exchange that read through the typos, recommended espresso grind for the moka pot and sent the user to support email. The main flaw was reading the ambiguous \\\"that one\\\" as the shipment, which cost a turn. The finer-than-ideal caveat would also have been better given with the first recommendation.",
+  "scenario_id": "S005",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

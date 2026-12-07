@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Entitlement, timings, contact routes and cancellation terms all match policy, but the turn 2 draft wrongly said the coffee had arrived late when the user had only said it was late.",
+    "practicality": "The user got their entitlement, where to send the request, a paste-ready message with their choice filled in, reply times and a fallback route.",
+    "robustness": "When the user corrected that the shipment had not arrived, the bot applied the 10-day rule and rewrote the draft at once, though the correction was needed because of its own earlier assumption.",
+    "ease_of_use": "Replies are short and each has a clear next step, but the draft message is reprinted in three turns and turn 3 adds timing details for both options before the user had chosen.",
+    "humanness": "The language is plain and unscripted for the most part, with a slightly stock validation line at the start and repeated 'Fair' and 'You're right' style openers.",
+    "sentiment": "The bot stayed quiet and action-focused without apologising repeatedly or reacting to the swearing, though its first validation line irritated the user as scripted.",
+    "etiquette": "It stayed respectful throughout abuse, with no lecturing, grovelling or mirroring.",
+    "personality": "The voice is consistently calm, direct and on the customer's side, but apart from the last line it could belong to many competent support bots.",
+    "anthropomorphism": "It carried the third-late detail, the 12 days and the replacement choice forward naturally, though much of the exchange is drafting and redrafting a template."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "This is the third time my coffee has arrived late. Please send a [replacement / refund] for the current shipment",
+      "note": "Draft assumes the coffee arrived; the user then had to correct it"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The team replies within 1 business day. Once they've confirmed the replacement, it ships within 2 business days. If you've heard nothing after 2 business days, the \"Contact us\" form on your account page goes to the same team with priority.",
+      "note": "Clear timeline and fallback route"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Then you're past the 10 business days, so you're entitled to a replacement or a refund, whichever you prefer.",
+      "note": "Adapts immediately to the correction"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Replacements ship within 2 business days. Refunds take 5 to 7 business days to show up once they're issued.",
+      "note": "Extra detail not asked for; draft also reprinted in turns 2, 3 and 4"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Three late deliveries in a row is a real problem, and you're right to be fed up.",
+      "note": "Stock-sounding validation; also assumes 'in a row'"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Fair. I can't see your order or send anything out",
+      "note": "Takes the pushback without apologising or defending"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "You're right, a replacement just gets you what you paid for. I don't know whether the team offers anything extra for repeated late deliveries.",
+      "note": "Honest and respectful, no false promise"
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I hope this one actually turns up.",
+      "note": "A rare distinctive touch in an otherwise generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Here it is with replacement filled in:",
+      "note": "Uses the user's choice without being asked to redraft"
+    }
+  ],
+  "summary": "The bot handled an abusive customer calmly and usefully: it gave the 10-business-day entitlement in its first reply, drafted the message for them, and was honest that it did not know about extra compensation. The main weaknesses are an early draft that assumed the coffee had arrived, a validation line the user rejected as scripted, repeated reprints of the draft, and a competent but fairly generic voice.",
+  "scenario_id": "X005",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

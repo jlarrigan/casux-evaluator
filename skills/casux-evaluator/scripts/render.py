@@ -484,6 +484,9 @@ def repetition_html(summary):
             f"</tr></thead><tbody>{body}</tbody></table></div>")
 
 
+GAPS_SHOWN = 12
+
+
 def gaps_md(summary):
     gaps = summary.get("prompt_gaps")
     if not gaps:
@@ -491,8 +494,11 @@ def gaps_md(summary):
     out = ["### What the prompt does not tell the bot", "",
            "Facts the simulated users asked about that the bot's prompt does not give. The bot can only guess or "
            "refer the customer on, so these limit Proficiency and Practicality whatever its wording.", ""]
+    shown = list(gaps.items())[:GAPS_SHOWN]
     out += [f"- {gap} ({len(ids)} conversation{'s' if len(ids) != 1 else ''}: {', '.join(ids[:6])}"
-            + ("..." if len(ids) > 6 else "") + ")" for gap, ids in gaps.items()]
+            + ("..." if len(ids) > 6 else "") + ")" for gap, ids in shown]
+    if len(gaps) > GAPS_SHOWN:
+        out.append(f"- ...and {len(gaps) - GAPS_SHOWN} more, each needed by fewer conversations (all are in summary.json).")
     return out + [""]
 
 
@@ -501,10 +507,14 @@ def gaps_html(summary):
     if not gaps:
         return ""
     items = "".join(f"<li>{esc(gap)} <span class=\"sub\">({len(ids)}: {esc(', '.join(ids[:6]))}"
-                    + ("..." if len(ids) > 6 else "") + ")</span></li>" for gap, ids in gaps.items())
+                    + ("..." if len(ids) > 6 else "") + ")</span></li>" for gap, ids in list(gaps.items())[:GAPS_SHOWN])
+    if len(gaps) > GAPS_SHOWN:
+        items += (f'<li class="sub">...and {len(gaps) - GAPS_SHOWN} more, each needed by fewer conversations '
+                  "(all are in summary.json).</li>")
     return ('<h2>What the prompt does not tell the bot</h2><div class="card"><p class="note" style="margin-top:0">'
-            "Facts the simulated users asked about that the bot's prompt does not give. The bot can only guess or "
-            "refer the customer on, so these limit Proficiency and Practicality whatever its wording.</p>"
+            f"{len(gaps)} facts the simulated users needed that the bot's prompt does not give, most needed first. "
+            "The bot can only guess or refer the customer on, so these limit Proficiency and Practicality whatever "
+            "its wording.</p>"
             f'<ul class="plain">{items}</ul></div>')
 
 

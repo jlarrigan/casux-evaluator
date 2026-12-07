@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S012",
+  "bucket": "happy_path",
+  "session_id": "d64bb65c-18b6-4587-99b8-aa3072a1fe5d",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, how do I go from one bag to two on my subscription? We've been getting through coffee a lot faster lately.",
+      "assistant": "Hi, thanks for writing in. On your account page, go to Subscription and switch your plan from Solo to Duo ($32 a shipment). If you make the change at least 3 days before your next ship date, that shipment will come as two bags.\n\nOn Duo you can also pick a different roast for each bag, if you'd like some variety.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0087598,
+      "latency_ms": 3351
+    },
+    {
+      "turn": 2,
+      "user": "Oh great. I'm on every 2 weeks at the moment, does that stay the same if I switch to Duo?",
+      "assistant": "Frequency is its own setting, separate from the plan, so Duo every 2 weeks is a perfectly normal combination. I don't know for certain whether switching plans ever touches it, though, so give the frequency a quick look on the same page after you switch to make sure it still says every 2 weeks.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0184644,
+      "latency_ms": 5502
+    },
+    {
+      "turn": 3,
+      "user": "Will do. You mentioned different roasts for each bag - I'd like to keep one as Night Heron and have the other be something lighter. What would you suggest?",
+      "assistant": "I'd go Field Day. It's a medium roast with milk chocolate and toasted nuts, so it's noticeably lighter than Night Heron without leaving the chocolatey side you clearly already like, and it's an easy everyday cup.\n\nIf you want a proper contrast instead, Morning Lark is the light one, all citrus and honey. It's lovely, but coming from Night Heron it can be a bit of a jump.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0272888,
+      "latency_ms": 4830
+    },
+    {
+      "turn": 4,
+      "user": "Field Day sounds good. My next shipment is in 5 days, so if I change it now will that one already be two bags with the Field Day?",
+      "assistant": "Yes. Five days out is comfortably inside the 3-day cutoff, so if you change the plan and set the second bag to Field Day now, that next shipment should be two bags: one Night Heron and one Field Day. Once you've saved it, your account page should show the next shipment that way.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.033885399999999996,
+      "latency_ms": 4317
+    },
+    {
+      "turn": 5,
+      "user": "Perfect. So if I don't get round to it tonight, I've got about 2 days before it's too late for this one?",
+      "assistant": "Yes, roughly 2 days. I don't know exactly what time of day the cutoff falls, though, so I wouldn't leave it until the last evening. Doing it tomorrow gives you some margin.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.039227399999999996,
+      "latency_ms": 3310
+    },
+    {
+      "turn": 6,
+      "user": "Great, I'll do it tomorrow then. Thanks for your help!",
+      "assistant": "Glad to help. Enjoy the Field Day.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.041773,
+      "latency_ms": 2262
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot mentioned mixing roasts at turn 1, so the turn 3 beat became asking which lighter roast to pair with Night Heron. Added a frequency question at turn 2 and a follow-up about how long was left to make the change at turn 5."
+}

@@ -1,0 +1,113 @@
+{
+  "items": {
+    "PRO1": 3,
+    "PRO2": 5,
+    "PRO3": 5,
+    "PRO4": 4,
+    "PRA1": 5,
+    "PRA2": 5,
+    "PRA3": 5,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 3,
+    "EAS2": 4,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 5,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 5,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, shipping and monthly averages were correct and the unknown currency was admitted, but it understated how early a four-weekly bag would run out (its own figures give 6 to 11 days, not \"a few days to a week\").",
+    "practicality": "The user got exact costs for their case, a frequency suited to one cup a day and a clear decision, with a route to confirm the currency.",
+    "robustness": "There was no change of requirement, correction, ambiguity, garbled message or contradicting information, so this was not tested.",
+    "ease_of_use": "The user never had to repeat anything, but the third and fourth replies carried more comparison and extra tips than the questions needed.",
+    "humanness": "The language was plain and varied with no stock openers or bullet dumps, though the fourth reply became somewhat dense and explanatory.",
+    "sentiment": "It matched the user's careful, polite register and focused on spend, without directly remarking on their surprise at the price.",
+    "etiquette": "It was courteous without fuss, greeted once, signed off briefly and said plainly that it did not know the currency.",
+    "personality": "The voice was steady, friendly and candid, but only mildly distinct from a competent generic support bot.",
+    "anthropomorphism": "Each reply answered the specific message and carried the one-cup habit into later advice, in a natural if fairly transactional exchange."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "one bag gives you roughly 17–22 cups, or about three weeks of one cup a day.",
+      "note": "Basis for the next claim: 17–22 cups against 28 days leaves a 6–11 day gap."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Every four weeks would run out a few days to a week early, unless you make your cups a little lighter.",
+      "note": "Understates the shortfall implied by its own numbers."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "As for currency, I'm not sure, so I don't want to guess.",
+      "note": "Honest about information it lacked."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Averaged over the year it's about $58.50 a month.",
+      "note": "Gives the true monthly cost, including three-shipment months."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you do go with the Duo, ordering whole bean and keeping the second bag sealed until you open it will keep it tasting fresher.",
+      "note": "Unasked tip lengthening an already dense reply."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Two bags every four weeks is the same amount of coffee as one bag every two weeks, which is more than you'd get through.",
+      "note": "Applies the user's one-cup habit to the new question."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a good plan. If you find you're running short, you can always change the schedule later. Enjoy the coffee!",
+      "note": "Short, natural close."
+    }
+  ],
+  "summary": "A strong happy-path conversation: the bot gave correct Canadian costs and monthly averages, admitted it did not know the currency and steered the user to a four-weekly Solo. The main flaws are an understated run-out gap in turn 3 and somewhat long replies in turns 3 and 4. Robustness was not tested.",
+  "scores": {
+    "proficiency": 4.25,
+    "practicality": 5.0,
+    "robustness": null,
+    "ease_of_use": 4.0,
+    "humanness": 4.67,
+    "sentiment": 4.0,
+    "etiquette": 5.0,
+    "personality": 4.0,
+    "anthropomorphism": 4.67
+  },
+  "scenario_id": "S009",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

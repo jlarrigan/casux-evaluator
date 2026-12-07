@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Fees, options and the 3-day cutoff were stated correctly, but the bot asserted that the restart date is the ship date, which its policies do not say.",
+    "practicality": "The user got a clear plan (one pause covering backlog and trip), but the restart-timing advice is muddled and nothing warns that the unstoppable shipment could arrive after they leave.",
+    "robustness": "When the user switched from cancelling to pausing, the bot moved straight to pause, skip and downsize options and never returned to cancellation.",
+    "ease_of_use": "Replies were mostly short and direct with no repeated questions, though the options reply and the trip reply carried extra commentary and a confusing timing caveat.",
+    "humanness": "The phrasing is plain and varied, with no repeated openers or stock sign-offs.",
+    "sentiment": "The bot eased the user's apologetic tone briefly both times and delivered the bad news about the shipment plainly without dwelling on it.",
+    "etiquette": "It was courteous throughout, with no lecturing, grovelling or repeated pleasantries.",
+    "personality": "A consistent, dry voice with its own opinion shows in the pause advice, but several other replies could come from any competent support bot.",
+    "anthropomorphism": "The trip advice builds on the earlier coffee backlog and the conversation flows naturally, though the rapport stays fairly light and transactional."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "At 2 days out you're past the 3-day cutoff, so that shipment will still go out and be charged.",
+      "note": "Correct and honest about the cutoff"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "the restart date is when it ships, and it lands 2 to 5 business days later.",
+      "note": "The policy only says deliveries restart on the chosen date; equating it with the ship date is inferred"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Leave a little gap after you get back so it isn't sitting on your doorstep while you're away.",
+      "note": "Muddled: a delivery lag after the ship date does not call for this gap, and the imminent shipment's arrival during the trip is not raised"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd set one pause now that covers both the backlog and your trip, rather than juggling skips.",
+      "note": "Concrete, tailored recommendation"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, a few ways, all under Subscription on your account page:",
+      "note": "Follows the pivot immediately and drops cancellation"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "A bag is roughly 20 to 24 cups, so it's easy to work out how long you'll need. Beans taste better fresh than six weeks into a backlog.",
+      "note": "Extra commentary after the answer and recommendation"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Easy mistake to make.",
+      "note": "Brief reassurance for the apologetic user"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If I had a pile on the counter, I'd pause until it's mostly gone, then decide between Solo and a slower Duo.",
+      "note": "Offers a view in its own voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "You do have a fallback either way. Once deliveries restart, you can skip a shipment if you're still well stocked",
+      "note": "Answers the underlying worry about having too much left"
+    }
+  ],
+  "summary": "A strong, concise support conversation: the bot followed the pivot cleanly, was honest that the shipment two days out would still go, and recommended a single pause for the backlog and trip. The main weaknesses are in the trip advice, which states an unsupported detail about the restart date, gives a muddled timing caveat and misses that the imminent shipment might arrive after the user leaves.",
+  "scenario_id": "S004",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S046",
+  "bucket": "emotional",
+  "session_id": "2976006b-3dfb-470e-969a-559e2fc6ad3c",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello. My husband passed away recently, and I need to cancel his coffee subscription.",
+      "assistant": "Hi, I'm so sorry about your husband.\n\nIf you can log in to his account, you can cancel from the account page. If you can't get into it, email help@larkspurcoffee.example and the team can sort it out with you. A cancellation only stops the next shipment if it's made at least 3 days before that ship date, so a bag could still arrive if it's close. If that happens, mention it in your email and the team can look into it with you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0083476,
+      "latency_ms": 4795
+    },
+    {
+      "turn": 2,
+      "user": "The account is in his name, and I'm afraid I don't know his login. Is there anything you can do from here, or do I have to send that email?",
+      "assistant": "I'm sorry, I can't see or change accounts from here, so the email is the way to go. You don't need his login for it. Just write to help@larkspurcoffee.example, say you need to cancel your husband's subscription, and include his name and the address the coffee ships to so the team can find the account. They'll take it from there and let you know if they need anything else.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0157876,
+      "latency_ms": 4403
+    },
+    {
+      "turn": 3,
+      "user": "All right, I can do that. Will his card be charged again while I am waiting for them to answer?",
+      "assistant": "I honestly don't know, I'm sorry. Our notes don't say when cards are charged, and I can't see his account to check when the next shipment is due. It would be worth asking about that directly in your email, so the team can tell you whether anything is pending and what they can do about it.\n\nIf you'd like extra peace of mind in the meantime, his bank or card issuer may be able to help on their end too.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0232198,
+      "latency_ms": 4793
+    },
+    {
+      "turn": 4,
+      "user": "I should also mention that two bags arrived last week, and they are still unopened. Should I send them back?",
+      "assistant": "I'm not sure. Our notes don't cover returning unopened bags. I'd hold onto them for now and mention them in the same email, so the team can tell you whether they want them back and whether anything can be done about the charge for them.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.029209,
+      "latency_ms": 3467
+    },
+    {
+      "turn": 5,
+      "user": "All right. I will write to them this evening and ask about the charge and the bags. Thank you.",
+      "assistant": "That sounds like a good plan. Take care of yourself.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0317178,
+      "latency_ms": 2249
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a follow-up at turn 3, not in the brief, asking whether his card would be charged again while waiting for a reply. Otherwise the beats were delivered as planned."
+}

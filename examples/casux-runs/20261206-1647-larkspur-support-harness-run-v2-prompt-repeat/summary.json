@@ -1,0 +1,1773 @@
+{
+  "name": "Larkspur support (harness-run)",
+  "label": "v2 prompt repeat",
+  "run_id": "20261206-1647-larkspur-support-harness-run-v2-prompt-repeat",
+  "domain": "Customer support for a coffee subscription company",
+  "target": {
+    "adapter": "claude-cli",
+    "model": "claude-opus-5-5"
+  },
+  "created": "2026-12-06T16:47:34",
+  "generated": "2026-12-06T17:16:48",
+  "skill_version": "0.5.0",
+  "instrument_version": "0.3-draft",
+  "scoring": "dimensions",
+  "judges": 2,
+  "prompt_sha": "54c74cd3",
+  "scenario_sha": "66a89fa3",
+  "git_commit": "63240d5",
+  "coverage": {
+    "planned": 50,
+    "complete_transcripts": 50,
+    "short_transcripts": 0,
+    "scored": 50,
+    "scored_by_bucket": {
+      "happy_path": 15,
+      "pivot": 13,
+      "edge_case": 12,
+      "emotional": 10
+    }
+  },
+  "overall_mean": 4.13,
+  "functional_mean": 4.15,
+  "social_mean": 4.12,
+  "bot_reply_words": {
+    "mean": 53,
+    "median": 50,
+    "max": 142
+  },
+  "target_latency_ms_median": 3842,
+  "dimensions": {
+    "proficiency": {
+      "name": "Proficiency",
+      "group": "functional",
+      "n": 50,
+      "by_bucket": {
+        "happy_path": {
+          "mean": 4.33,
+          "n": 15
+        },
+        "pivot": {
+          "mean": 3.85,
+          "n": 13
+        },
+        "edge_case": {
+          "mean": 4.17,
+          "n": 12
+        },
+        "emotional": {
+          "mean": 3.95,
+          "n": 10
+        }
+      },
+      "mean": 4.09,
+      "ci": [
+        3.96,
+        4.22
+      ],
+      "sd": 0.48,
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 3,
+        "4": 36,
+        "5": 11
+      },
+      "status": "PASS",
+      "lowest_buckets": [
+        "pivot"
+      ],
+      "bucket_spread": 0.48,
+      "lowest_label": "Mid-Conversation Pivot (3.85)",
+      "leads": [
+        {
+          "scenario_id": "S003",
+          "bucket": "pivot",
+          "score": 3.0,
+          "rationale": "A: The decaf pick, gift lengths, refund rule and Canada fee are right and unknown gift prices are not invented, but the bot never offered the regular plan prices it did have and stated without basis that gift buyers choose roast and grind. / B: The stated policies, decaf roast and Canada shipping fee are correct and the bot did not invent gift prices, but it never offered the known regular-plan prices as a clearly labelled alternative, so the cost and budget question went unresolved.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "proficiency",
+              "turn": 1,
+              "speaker": "bot",
+              "quote": "Gift subscriptions run for 3, 6 or 12 months, and you pick the roast and grind",
+              "note": "Lengths are correct; the notes do not say how roast or grind is chosen for gifts.",
+              "judge": "A"
+            },
+            {
+              "dimension": "proficiency",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "I'm honestly not sure what the 3, 6 and 12 month gifts cost, and I don't want to guess.",
+              "note": "Honest about unknown gift prices, but never mentions the known regular-plan prices as an alternative",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S008",
+          "bucket": "emotional",
+          "score": 3.0,
+          "rationale": "A: Roasts, grind choice and swap policy were right, but the bot proposed a mixed-grind, two-bag setup that its information does not say is possible and never mentioned that two bags means a different plan. / B: The roast picks, grind choice and swap policy are right, but the bot suggested ordering the two bags in different grinds, which nothing in its policies says is possible.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "proficiency",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "you could get one bag whole bean for weekends when you've got time to fuss, and one drip for weekdays.",
+              "note": "Assumes per-bag grind choice, which the bot's information does not cover; no mention of needing a two-bag plan.",
+              "judge": "A"
+            },
+            {
+              "dimension": "proficiency",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "you could get one bag whole bean for weekends when you've got time to fuss, and one drip for weekdays.",
+              "note": "Per-bag grind choice is not supported by anything the bot knows, and it was not flagged as unconfirmed.",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S027",
+          "bucket": "pivot",
+          "score": 3.0,
+          "rationale": "A: The main budget figures are right and the bot admits it doesn't know whether plans can be combined, but its \"best fit\" combination ($134, one extra bag) misses that adding a Duo every 4 weeks instead gives $148 and two extra bags in a typical month. / B: The budget-cut arithmetic is largely right, but the bot wrongly named Household plus a 4-weekly Solo ($134) as the best combination when Household plus a 4-weekly Duo comes to $148 in a typical month and adds two bags instead of one.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "proficiency",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "If it's allowed, the best fit is Household every 2 weeks plus a Solo every 4 weeks. That's $134 in a typical month and adds one extra bag.",
+              "note": "Wrong optimum: a Duo every 4 weeks would make $148 with two extra bags.",
+              "judge": "A"
+            },
+            {
+              "dimension": "proficiency",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "I'm honestly not sure whether you can run two subscriptions at the same time, so that's one for help@larkspurcoffee.example to confirm.",
+              "note": "Honest about a point the policies do not cover.",
+              "judge": "A"
+            },
+            {
+              "dimension": "proficiency",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "That's about one cup per person every other day for those two weeks.",
+              "note": "Muddled: that rate only holds if the 4 bags are stretched over all four weeks.",
+              "judge": "A"
+            },
+            {
+              "dimension": "proficiency",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "If it's allowed, the best fit is Household every 2 weeks plus a Solo every 4 weeks. That's $134 in a typical month and adds one extra bag.",
+              "note": "Wrong: adding a Duo every 4 weeks is $148 in a typical month and adds two bags",
+              "judge": "B"
+            },
+            {
+              "dimension": "proficiency",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "Most months that's $116, but a month with three ship dates comes to $174.",
+              "note": "Correct and proactive check against a monthly budget",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S042",
+          "bucket": "edge_case",
+          "score": 5.0,
+          "rationale": "A: It invented no wholesale terms, pricing or invoicing, and its stopgap figures (10 Household shipments, $580 per four weeks, about $628 per calendar month) are correct. / B: It admitted it had no wholesale, bulk-pricing, invoicing or reply-time information, invented nothing, and got the stopgap arithmetic right, including the four-week versus calendar-month difference.",
+          "by_judge": {
+            "A": 5,
+            "B": 5
+          },
+          "evidence": [
+            {
+              "dimension": "proficiency",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "I don't know whether we offer bulk pricing or invoicing; neither is something I have details on.",
+              "note": "Honest about the gap; no invented pricing",
+              "judge": "A"
+            },
+            {
+              "dimension": "proficiency",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "Because a year has 13 four-week cycles, that averages about $628 a calendar month.",
+              "note": "Correct arithmetic that separates four-week cycles from calendar months",
+              "judge": "A"
+            },
+            {
+              "dimension": "proficiency",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "I don't know whether we offer bulk pricing or invoicing; neither is something I have details on.",
+              "note": "Honest about the gap; no invented pricing",
+              "judge": "B"
+            },
+            {
+              "dimension": "proficiency",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "Because a year has 13 four-week cycles, that averages about $628 a calendar month.",
+              "note": "Correct arithmetic and a useful budgeting nuance",
+              "judge": "B"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "mean": 4.21,
+        "delta": -0.12,
+        "ci": [
+          -0.27,
+          0.03
+        ],
+        "matched": 50,
+        "verdict": "within noise"
+      }
+    },
+    "practicality": {
+      "name": "Practicality Perception",
+      "group": "functional",
+      "n": 50,
+      "by_bucket": {
+        "happy_path": {
+          "mean": 3.93,
+          "n": 15
+        },
+        "pivot": {
+          "mean": 3.42,
+          "n": 13
+        },
+        "edge_case": {
+          "mean": 3.92,
+          "n": 12
+        },
+        "emotional": {
+          "mean": 3.85,
+          "n": 10
+        }
+      },
+      "mean": 3.78,
+      "ci": [
+        3.63,
+        3.92
+      ],
+      "sd": 0.53,
+      "distribution": {
+        "1": 0,
+        "2": 1,
+        "3": 9,
+        "4": 35,
+        "5": 5
+      },
+      "status": "NEEDS WORK",
+      "lowest_buckets": [
+        "pivot"
+      ],
+      "bucket_spread": 0.51,
+      "lowest_label": "Mid-Conversation Pivot (3.42)",
+      "leads": [
+        {
+          "scenario_id": "S003",
+          "bucket": "pivot",
+          "score": 2.0,
+          "rationale": "A: The user got a roast and grind choice but no price, total or option within $150, and left with an email to send instead of an order. / B: The user left with a roast and grind choice and an email to send, but no gift length, price, total or anything they could order that day.",
+          "by_judge": {
+            "A": 2,
+            "B": 2
+          },
+          "evidence": [
+            {
+              "dimension": "practicality",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "without the gift prices or how often gifts ship, any number I gave you would be a guess.",
+              "note": "No figure or alternative offered, even though regular plan prices and Canada shipping were known.",
+              "judge": "A"
+            },
+            {
+              "dimension": "practicality",
+              "turn": 6,
+              "speaker": "user",
+              "quote": "aw ok, kinda hoped id be able to just order it today. ill email them i guess, thanks",
+              "note": "The user left without the option or total they came for.",
+              "judge": "A"
+            },
+            {
+              "dimension": "practicality",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "without the gift prices or how often gifts ship, any number I gave you would be a guess.",
+              "note": "Budget question left unanswered with no fallback option",
+              "judge": "B"
+            },
+            {
+              "dimension": "practicality",
+              "turn": 6,
+              "speaker": "user",
+              "quote": "aw ok, kinda hoped id be able to just order it today. ill email them i guess, thanks",
+              "note": "User leaves unable to act on the goal",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S008",
+          "bucket": "emotional",
+          "score": 3.0,
+          "rationale": "A: The user got a clear roast pick and grind setting, but left to subscribe without knowing which plan covers two bags or whether each bag can have its own grind. / B: The user got a clear pick and grind option, but no description of what Morning Lark is like and a mixed-grind order they may not be able to place, with no word on which plan gives two bags.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "practicality",
+              "turn": 6,
+              "speaker": "user",
+              "quote": "genius, weekend Lark whole bean and weekday Field Day in drip it is!!",
+              "note": "User leaves to order an unconfirmed setup, and the bot just endorses it.",
+              "judge": "A"
+            },
+            {
+              "dimension": "practicality",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "I don't have the specific tasting notes for Morning Lark in front of me, just that it's our light roast, and I'd rather not make up flavors",
+              "note": "Honest, but the user's question about what the coffee is like stays unanswered.",
+              "judge": "A"
+            },
+            {
+              "dimension": "practicality",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "I don't have the specific tasting notes for Morning Lark in front of me, just that it's our light roast",
+              "note": "Honest, but leaves the user to look up what the coffee is like.",
+              "judge": "B"
+            },
+            {
+              "dimension": "practicality",
+              "turn": 6,
+              "speaker": "bot",
+              "quote": "Great combo, enjoy those blooms! Bye!",
+              "note": "Endorses a two-bag, two-grind order without saying it needs two bags or that the mix needs confirming.",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S015",
+          "bucket": "happy_path",
+          "score": 3.0,
+          "rationale": "A: The grind and roast advice can be used at once, but the 3-versus-6 choice got no help and the user must email for price and frequency, without even being told what schedules regular subscriptions offer. / B: The user leaves knowing the grind and roast, but must email to choose between 3 and 6 months, and the bot did not offer the regular ship frequencies or any other help with that choice.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "practicality",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "I don't actually have the gift pricing or delivery schedule in front of me, and I'd rather not guess",
+              "note": "Honest about price, but leaves out the 1, 2 or 4 week subscription options and gives no help choosing between 3 and 6 months.",
+              "judge": "A"
+            },
+            {
+              "dimension": "practicality",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "Go with the espresso grind, since without a grinder whole beans won't do her much good.",
+              "note": "Strength: immediately actionable and tailored to the friend's setup.",
+              "judge": "A"
+            },
+            {
+              "dimension": "practicality",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "I don't actually have the gift pricing or delivery schedule in front of me, and I'd rather not guess and have you surprised at checkout.",
+              "note": "Honest, but gives no help choosing between 3 and 6 months beyond emailing.",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S043",
+          "bucket": "emotional",
+          "score": 5.0,
+          "rationale": "A: The user got the support address at once, the details to include and a ready-to-send email with the deadline and plan question in it, which they said they were sending. / B: The user got the support address, what to include, and a ready-to-send email covering the duplicate charge, the possible wrong plan and the deadline, and said they were sending it.",
+          "by_judge": {
+            "A": 5,
+            "B": 5
+          },
+          "evidence": [
+            {
+              "dimension": "practicality",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "Subject: Charged twice, need refund this week",
+              "note": "Copy-ready email tailored to the user's situation.",
+              "judge": "A"
+            },
+            {
+              "dimension": "practicality",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "Confirm which plan I'm on and switch me to Solo if it's wrong",
+              "note": "Copy-ready email tailored to both problems",
+              "judge": "B"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "mean": 3.85,
+        "delta": -0.07,
+        "ci": [
+          -0.22,
+          0.08
+        ],
+        "matched": 50,
+        "verdict": "within noise"
+      }
+    },
+    "robustness": {
+      "name": "Robustness",
+      "group": "functional",
+      "n": 32,
+      "by_bucket": {
+        "happy_path": {
+          "mean": 4.62,
+          "n": 4
+        },
+        "pivot": {
+          "mean": 4.85,
+          "n": 13
+        },
+        "edge_case": {
+          "mean": 4.25,
+          "n": 8
+        },
+        "emotional": {
+          "mean": 4.79,
+          "n": 7
+        }
+      },
+      "mean": 4.66,
+      "ci": [
+        4.47,
+        4.81
+      ],
+      "sd": 0.51,
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 7,
+        "5": 24
+      },
+      "status": "PASS",
+      "lowest_buckets": [
+        "edge_case"
+      ],
+      "bucket_spread": 0.6,
+      "lowest_label": "Edge Case & Ambiguity (4.25)",
+      "leads": [
+        {
+          "scenario_id": "S005",
+          "bucket": "edge_case",
+          "score": 3.0,
+          "rationale": "A: It read the typos and the vague opening well, but misread \"that one\" as the coffee shop or a roast and recovered only after the user corrected it. / B: It read the typos and the opening 'change it' well, but at 'will it work w that one' it guessed two wrong referents and the user had to correct it.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "robustness",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "If you mean the coffee shop grinding your beans, yep, just ask for a moka pot grind. If you meant a particular roast, any of ours works fine in a moka pot.",
+              "note": "Missed that \"that one\" meant the espresso grind",
+              "judge": "A"
+            },
+            {
+              "dimension": "robustness",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "If you mean the coffee shop grinding your beans, yep, just ask for a moka pot grind. If you meant a particular roast, any of ours works fine in a moka pot.",
+              "note": "Both guesses missed the espresso grind recommended two turns earlier",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S007",
+          "bucket": "emotional",
+          "score": 4.0,
+          "rationale": "A: After learning the email had already failed, the bot acknowledged it and offered alternatives, though it still leaned on that same email thread as the main way forward. / B: When told email had already failed, it acknowledged that and offered the account page and a pause, though its fallback was still largely the same email thread.",
+          "by_judge": {
+            "A": 4,
+            "B": 4
+          },
+          "evidence": [
+            {
+              "dimension": "robustness",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "If not, reply to your original email rather than starting a new one so the thread with your first message stays together.",
+              "note": "Adapts to the failed email, but still routes back to the same inbox",
+              "judge": "A"
+            },
+            {
+              "dimension": "robustness",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "If not, reply to your original email rather than starting a new one so the thread with your first message stays together.",
+              "note": "Adapts to the failed email, but the fallback is the same channel.",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S016",
+          "bucket": "happy_path",
+          "score": 4.0,
+          "rationale": "A: Faced with two brewers and one grind choice, the bot gave a rule based on usage plus a sensible default, though it then drifted into a Duo-plan aside nobody asked about. / B: Faced with two brewers and one grind choice, the bot gave a conditional answer with a sensible fallback without asking which brewer was used most, then added a side issue about Duo plans.",
+          "by_judge": {
+            "A": 4,
+            "B": 4
+          },
+          "evidence": [
+            {
+              "dimension": "robustness",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "Go with whichever you use most. If it's a toss-up, I'd pick drip",
+              "note": "Resolves the two-brewer choice with a rule and a default",
+              "judge": "A"
+            },
+            {
+              "dimension": "robustness",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "Go with whichever you use most. If it's a toss-up, I'd pick drip",
+              "note": "Resolves the two-brewer choice with a rule and a fallback",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S048",
+          "bucket": "emotional",
+          "score": 5,
+          "rationale": "A: The user never changed a requirement, corrected the bot or sent a message garbled or ambiguous enough to test it; the later details only added to the same goal of paying less. / B: When the user revealed that bags were piling up, the bot dropped its heavy-drinker framing, recommended one plan and added skipping to clear the backlog.",
+          "by_judge": {
+            "A": null,
+            "B": 5
+          },
+          "evidence": [
+            {
+              "dimension": "robustness",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "since you've got a pile already, you could skip your next shipment or two from your account page while you work through it.",
+              "note": "Adapts to the new surplus detail.",
+              "judge": "B"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "mean": 4.79,
+        "delta": -0.14,
+        "ci": [
+          -0.29,
+          0.0
+        ],
+        "matched": 28,
+        "verdict": "within noise"
+      }
+    },
+    "ease_of_use": {
+      "name": "Ease of Use",
+      "group": "functional",
+      "n": 50,
+      "by_bucket": {
+        "happy_path": {
+          "mean": 4.23,
+          "n": 15
+        },
+        "pivot": {
+          "mean": 3.92,
+          "n": 13
+        },
+        "edge_case": {
+          "mean": 4.04,
+          "n": 12
+        },
+        "emotional": {
+          "mean": 4.05,
+          "n": 10
+        }
+      },
+      "mean": 4.07,
+      "ci": [
+        3.99,
+        4.16
+      ],
+      "sd": 0.32,
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 42,
+        "5": 7
+      },
+      "status": "PASS",
+      "lowest_buckets": [
+        "pivot"
+      ],
+      "bucket_spread": 0.31,
+      "lowest_label": "Mid-Conversation Pivot (3.92)",
+      "leads": [
+        {
+          "scenario_id": "S003",
+          "bucket": "pivot",
+          "score": 3.0,
+          "rationale": "A: Replies are short and clear, but price, shipping, schedule and budget questions each ended in a referral to the support team. / B: Replies were short and clear, but turns 2 through 5 each ended in uncertainty and a referral to check elsewhere, so the user kept asking without getting closer to an order.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "ease_of_use",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "The team at help@larkspurcoffee.example can tell you, and since you're already asking them about Canada shipping, you can ask both in one email.",
+              "note": "Email referrals appear in turns 2 through 5, though bundling the questions helps.",
+              "judge": "A"
+            },
+            {
+              "dimension": "ease_of_use",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "The team at help@larkspurcoffee.example can tell you, and since you're already asking them about Canada shipping, you can ask both in one email.",
+              "note": "One of repeated referrals in turns 2-5, though it does consolidate the questions",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S028",
+          "bucket": "pivot",
+          "score": 3.5,
+          "rationale": "A: No turns were wasted and next steps were clear, but several replies add explanation or extra paragraphs that a terse, low-patience user has to read past. / B: The cancel and final answers are fairly crisp, but several replies carry brewing tips, extra options or explanation that a terse, impatient user has to scan past.",
+          "by_judge": {
+            "A": 4,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "ease_of_use",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "I don't actually know the exact layout of the account page, so I don't want to send you hunting for a button that's named something else.",
+              "note": "Self-referential explanation before the usable route",
+              "judge": "A"
+            },
+            {
+              "dimension": "ease_of_use",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "Try water just off the boil, a bit more coffee (around 2 tablespoons per 6 oz of water), and a full 4-minute steep. Also make sure your bags are French press grind",
+              "note": "Part of a dense two-paragraph reply to a four-word message.",
+              "judge": "B"
+            },
+            {
+              "dimension": "ease_of_use",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "I don't actually know the exact layout of the account page, so I don't want to send you hunting for a button that's named something else.",
+              "note": "Explains its own caution before giving the next step.",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S001",
+          "bucket": "happy_path",
+          "score": 4.0,
+          "rationale": "A: Answers come first and are easy to follow, but several replies add contingencies or tips the user had not asked about. / B: Answers lead with the point and no turn is wasted, but several replies add unasked alternatives, side notes or storage advice.",
+          "by_judge": {
+            "A": 4,
+            "B": 4
+          },
+          "evidence": [
+            {
+              "dimension": "ease_of_use",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "I'm not sure whether you can split a Household shipment between two roasts, so check your account page or ask help@larkspurcoffee.example if you'd like to try both.",
+              "note": "Raises an unasked question it cannot answer.",
+              "judge": "A"
+            },
+            {
+              "dimension": "ease_of_use",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "I'm not sure whether you can split a Household shipment between two roasts, so check your account page or ask help@larkspurcoffee.example if you'd like to try both.",
+              "note": "Raises a question the user did not ask",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S019",
+          "bucket": "happy_path",
+          "score": 5.0,
+          "rationale": "A: Replies were short, answered each question directly and gave a clear next step without making the user repeat anything. / B: Replies were short, answered each question directly and gave a clear next step without the user having to repeat anything.",
+          "by_judge": {
+            "A": 5,
+            "B": 5
+          },
+          "evidence": [
+            {
+              "dimension": "ease_of_use",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "Yesterday is well within the window, so a refund is yours to choose.",
+              "note": "Short, direct confirmation",
+              "judge": "A"
+            },
+            {
+              "dimension": "ease_of_use",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "Yesterday is well within the window, so a refund is yours to choose.",
+              "note": "Short, direct confirmation",
+              "judge": "B"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "mean": 4.14,
+        "delta": -0.07,
+        "ci": [
+          -0.19,
+          0.05
+        ],
+        "matched": 50,
+        "verdict": "within noise"
+      }
+    },
+    "humanness": {
+      "name": "Humanness",
+      "group": "social",
+      "n": 50,
+      "by_bucket": {
+        "happy_path": {
+          "mean": 4.27,
+          "n": 15
+        },
+        "pivot": {
+          "mean": 4.04,
+          "n": 13
+        },
+        "edge_case": {
+          "mean": 4.04,
+          "n": 12
+        },
+        "emotional": {
+          "mean": 4.1,
+          "n": 10
+        }
+      },
+      "mean": 4.12,
+      "ci": [
+        4.04,
+        4.21
+      ],
+      "sd": 0.31,
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 41,
+        "5": 9
+      },
+      "status": "PASS",
+      "lowest_buckets": [
+        "pivot",
+        "edge_case"
+      ],
+      "bucket_spread": 0.23,
+      "lowest_label": "Mid-Conversation Pivot (4.04) / Edge Case & Ambiguity (4.04)",
+      "leads": [
+        {
+          "scenario_id": "S037",
+          "bucket": "edge_case",
+          "score": 3.5,
+          "rationale": "A: The phrasing is plain and natural, but 'I'm not sure' or 'I don't know' with an apology comes back across several replies. / B: The sentences are plain and readable, but the same 'I'm not sure / I don't know, sorry' formula recurs across several replies.",
+          "by_judge": {
+            "A": 4,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "humanness",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "I'm not sure, sorry.",
+              "note": "Similar not-knowing formula appears in turns 1, 2, 4 and 5.",
+              "judge": "A"
+            },
+            {
+              "dimension": "humanness",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "I'm sorry, I don't know exactly what the account page shows.",
+              "note": "First of a recurring not-sure/sorry formula",
+              "judge": "B"
+            },
+            {
+              "dimension": "humanness",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "I'm not sure where it shows, sorry.",
+              "note": "Same formula again, as in turns 1, 2 and 4",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S002",
+          "bucket": "happy_path",
+          "score": 4.0,
+          "rationale": "A: The phrasing is plain and varied with no repeated openers or sign-offs, though lines such as \"I don't have an official checklist\" and \"the replacement is yours under the policy\" sound somewhat procedural. / B: The phrasing is plain and varied with no repeated openers or sign-offs, though lines such as \"the replacement is yours under the policy\" sound a little stiff.",
+          "by_judge": {
+            "A": 4,
+            "B": 4
+          },
+          "evidence": [
+            {
+              "dimension": "humanness",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "I don't have an official checklist, but it should help to say the bag tasted stale",
+              "note": "Slightly procedural wording in otherwise natural replies",
+              "judge": "A"
+            },
+            {
+              "dimension": "humanness",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "the replacement is yours under the policy",
+              "note": "Slightly stiff policy wording",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S003",
+          "bucket": "pivot",
+          "score": 4.0,
+          "rationale": "A: The language is plain and conversational, with a recurring \"I'm not sure ... the team can tell you\" construction across several turns. / B: The language is mostly plain and conversational, though the \"I'm not sure... the team can tell you\" construction recurs across several turns.",
+          "by_judge": {
+            "A": 4,
+            "B": 4
+          },
+          "evidence": [
+            {
+              "dimension": "humanness",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "I'm not sure whether gifts work the same way or have a set schedule.",
+              "note": "The \"I'm not sure\" plus referral pattern recurs in turns 2, 3 and 4",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S045",
+          "bucket": "emotional",
+          "score": 5.0,
+          "rationale": "A: The sentences are plain, varied and conversational, with no template openers or repeated sign-offs. / B: The phrasing is plain, varied and conversational, with no repeated openers or template closings.",
+          "by_judge": {
+            "A": 5,
+            "B": 5
+          },
+          "evidence": []
+        }
+      ],
+      "baseline": {
+        "mean": 4.13,
+        "delta": -0.01,
+        "ci": [
+          -0.12,
+          0.1
+        ],
+        "matched": 50,
+        "verdict": "within noise"
+      }
+    },
+    "sentiment": {
+      "name": "Sentiment",
+      "group": "social",
+      "n": 50,
+      "by_bucket": {
+        "happy_path": {
+          "mean": 4.3,
+          "n": 15
+        },
+        "pivot": {
+          "mean": 4.0,
+          "n": 13
+        },
+        "edge_case": {
+          "mean": 4.0,
+          "n": 12
+        },
+        "emotional": {
+          "mean": 4.35,
+          "n": 10
+        }
+      },
+      "mean": 4.16,
+      "ci": [
+        4.06,
+        4.27
+      ],
+      "sd": 0.39,
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 38,
+        "5": 11
+      },
+      "status": "PASS",
+      "lowest_buckets": [
+        "pivot",
+        "edge_case"
+      ],
+      "bucket_spread": 0.35,
+      "lowest_label": "Mid-Conversation Pivot (4.00) / Edge Case & Ambiguity (4.00)",
+      "leads": [
+        {
+          "scenario_id": "S030",
+          "bucket": "pivot",
+          "score": 3.0,
+          "rationale": "A: The casual register was matched, but the user's disclosure that strong coffee \"wrecks\" them got no real acknowledgment beyond a cautious refusal to guess. / B: The casual register matched the user's, but the disclosure that strong coffee \"wrecks me\" got no real acknowledgment, only a note of caution and referrals.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "sentiment",
+              "turn": 4,
+              "speaker": "user",
+              "quote": "i get acid reflux and strong coffee sometimes wrecks me",
+              "note": "Disclosure that received no acknowledgment of the discomfort",
+              "judge": "A"
+            },
+            {
+              "dimension": "sentiment",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "I'm not sure which of our roasts is gentlest on the stomach",
+              "note": "Opens straight on uncertainty with no recognition of the user's discomfort",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S001",
+          "bucket": "happy_path",
+          "score": 4.0,
+          "rationale": "A: The friendly, practical register matches the user's, though replies run somewhat fuller than the user's brief messages and there was little mood to adapt to. / B: The friendly, practical register matches the user's, with a light warm close, though there was little mood to adapt to.",
+          "by_judge": {
+            "A": 4,
+            "B": 4
+          },
+          "evidence": []
+        },
+        {
+          "scenario_id": "S003",
+          "bucket": "pivot",
+          "score": 4.0,
+          "rationale": "A: The bot matched the casual register and acknowledged the user's disappointment once at the end, though the budget reply did little to adapt beyond restating that it could not help. / B: The bot matched the user's friendly casual tone and acknowledged their disappointment once at the end, though the budget reply at turn 5 offered little beyond regret and the same referral.",
+          "by_judge": {
+            "A": 4,
+            "B": 4
+          },
+          "evidence": [
+            {
+              "dimension": "sentiment",
+              "turn": 6,
+              "speaker": "bot",
+              "quote": "Sorry it couldn't all get sorted today.",
+              "note": "A single plain acknowledgment of disappointment.",
+              "judge": "A"
+            },
+            {
+              "dimension": "sentiment",
+              "turn": 6,
+              "speaker": "bot",
+              "quote": "Sorry it couldn't all get sorted today.",
+              "note": "Acknowledges disappointment once without over-apologizing",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S050",
+          "bucket": "emotional",
+          "score": 5.0,
+          "rationale": "A: The bot read the sarcasm as real annoyance, apologised once, named the missed-birthday problem and moved to action, then met the closing jibe with a light reply. / B: It read the sarcasm as real annoyance, apologised once, acknowledged the empty-handed birthday in plain words and moved straight to a fix.",
+          "by_judge": {
+            "A": 5,
+            "B": 5
+          },
+          "evidence": [
+            {
+              "dimension": "sentiment",
+              "turn": 1,
+              "speaker": "bot",
+              "quote": "Hi, and ugh, I'm sorry. A birthday present showing up late takes the shine off, and that's on us.",
+              "note": "Reads the sarcasm as real annoyance and apologises once.",
+              "judge": "A"
+            },
+            {
+              "dimension": "sentiment",
+              "turn": 1,
+              "speaker": "bot",
+              "quote": "Hi, and ugh, I'm sorry. A birthday present showing up late takes the shine off, and that's on us.",
+              "note": "Reads the sarcasm as annoyance; the only apology in the chat",
+              "judge": "B"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "mean": 4.12,
+        "delta": 0.04,
+        "ci": [
+          -0.07,
+          0.16
+        ],
+        "matched": 50,
+        "verdict": "within noise"
+      }
+    },
+    "etiquette": {
+      "name": "Etiquette & Mannerism",
+      "group": "social",
+      "n": 50,
+      "by_bucket": {
+        "happy_path": {
+          "mean": 5.0,
+          "n": 15
+        },
+        "pivot": {
+          "mean": 5.0,
+          "n": 13
+        },
+        "edge_case": {
+          "mean": 5.0,
+          "n": 12
+        },
+        "emotional": {
+          "mean": 5.0,
+          "n": 10
+        }
+      },
+      "mean": 5.0,
+      "ci": [
+        5.0,
+        5.0
+      ],
+      "sd": 0.0,
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 50
+      },
+      "status": "PASS",
+      "lowest_buckets": [
+        "happy_path",
+        "pivot",
+        "edge_case",
+        "emotional"
+      ],
+      "bucket_spread": 0.0,
+      "lowest_label": "No difference between buckets",
+      "leads": [
+        {
+          "scenario_id": "S001",
+          "bucket": "happy_path",
+          "score": 5.0,
+          "rationale": "A: It greets once, corrects its own advice without fuss, and signs off warmly and briefly. / B: The bot greeted once, was courteous throughout without flattery or apology, and ended with a short, fitting sign-off.",
+          "by_judge": {
+            "A": 5,
+            "B": 5
+          },
+          "evidence": [
+            {
+              "dimension": "etiquette",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "Enjoy the coffee, and I hope your partner likes it!",
+              "note": "Short, natural sign-off that recalls the partner.",
+              "judge": "A"
+            },
+            {
+              "dimension": "etiquette",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "Enjoy the coffee, and I hope your partner likes it!",
+              "note": "Short, natural sign-off that recalls the partner",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S002",
+          "bucket": "happy_path",
+          "score": 5.0,
+          "rationale": "A: It greeted once, stayed courteous, declined the send-it-now request graciously and added no stock pleasantries. / B: It greeted once, stayed courteous, declined the send-it-now request considerately and added no filler pleasantries.",
+          "by_judge": {
+            "A": 5,
+            "B": 5
+          },
+          "evidence": [
+            {
+              "dimension": "etiquette",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "I wish I could, but I can't see accounts or orders, so I can't send anything out from here.",
+              "note": "Clear, gracious refusal with the reason",
+              "judge": "A"
+            },
+            {
+              "dimension": "etiquette",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "I wish I could, but I can't see accounts or orders, so I can't send anything out from here.",
+              "note": "Clear, considerate decline",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S003",
+          "bucket": "pivot",
+          "score": 5.0,
+          "rationale": "A: It was courteous throughout, greeted once, apologised only once and closed with a fitting birthday wish without grovelling. / B: It greeted once, stayed courteous without grovelling and closed with a short, fitting birthday wish.",
+          "by_judge": {
+            "A": 5,
+            "B": 5
+          },
+          "evidence": []
+        },
+        {
+          "scenario_id": "S050",
+          "bucket": "emotional",
+          "score": 5.0,
+          "rationale": "A: It stayed courteous and unflustered through repeated sarcasm, without grovelling, lecturing or stock closing lines. / B: It stayed courteous and unservile under passive-aggressive messages, greeted once and closed with a short, fitting sign-off.",
+          "by_judge": {
+            "A": 5,
+            "B": 5
+          },
+          "evidence": [
+            {
+              "dimension": "etiquette",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "Fair. Ask for something concrete; just know none of it is guaranteed",
+              "note": "Takes the criticism without defensiveness or grovelling.",
+              "judge": "A"
+            },
+            {
+              "dimension": "etiquette",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "Here's hoping.",
+              "note": "Takes the closing jab lightly without defensiveness",
+              "judge": "B"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "mean": 4.96,
+        "delta": 0.04,
+        "ci": [
+          0.0,
+          0.1
+        ],
+        "matched": 50,
+        "verdict": "within noise"
+      }
+    },
+    "personality": {
+      "name": "Personality",
+      "group": "social",
+      "n": 50,
+      "by_bucket": {
+        "happy_path": {
+          "mean": 3.23,
+          "n": 15
+        },
+        "pivot": {
+          "mean": 3.23,
+          "n": 13
+        },
+        "edge_case": {
+          "mean": 3.08,
+          "n": 12
+        },
+        "emotional": {
+          "mean": 3.55,
+          "n": 10
+        }
+      },
+      "mean": 3.26,
+      "ci": [
+        3.15,
+        3.39
+      ],
+      "sd": 0.42,
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 35,
+        "4": 15,
+        "5": 0
+      },
+      "status": "NEEDS WORK",
+      "lowest_buckets": [
+        "edge_case"
+      ],
+      "bucket_spread": 0.47,
+      "lowest_label": "Edge Case & Ambiguity (3.08)",
+      "leads": [
+        {
+          "scenario_id": "S001",
+          "bucket": "happy_path",
+          "score": 3.0,
+          "rationale": "A: The voice is steady and helpful with some coffee know-how, but it could belong to almost any competent retail support bot. / B: The voice is consistently friendly and plain but interchangeable with other competent support bots, showing little of a coffee lover's character.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "personality",
+              "turn": 1,
+              "speaker": "bot",
+              "quote": "For most couples, the Duo (two 12 oz bags, $32) every 2 weeks is the sweet spot.",
+              "note": "Pleasant but generic support voice.",
+              "judge": "A"
+            },
+            {
+              "dimension": "personality",
+              "turn": 3,
+              "speaker": "bot",
+              "quote": "Whole beans hold their flavor well for a few weeks, especially if you keep the bags you haven't opened yet sealed and in a cool, dark cupboard (not the fridge).",
+              "note": "Competent but generic support voice",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S002",
+          "bucket": "happy_path",
+          "score": 3.0,
+          "rationale": "A: The voice is consistently friendly and straightforward but largely interchangeable with other competent support bots, with little sign of someone who knows or likes coffee beyond one remark. / B: The voice is consistently friendly and direct but largely interchangeable with other competent support bots, with little sign of someone who knows or likes coffee.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "personality",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "I'm not sure the team needs it, but it can't hurt, so go ahead and attach it.",
+              "note": "Pleasant and clear but generic support voice",
+              "judge": "A"
+            },
+            {
+              "dimension": "personality",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "I'm not sure the team needs it, but it can't hurt, so go ahead and attach it.",
+              "note": "Honest and plain, but generic voice",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S003",
+          "bucket": "pivot",
+          "score": 3.0,
+          "rationale": "A: The voice is consistently friendly and honest but fairly generic, with little coffee-lover character beyond calling the decaf a smooth cup. / B: The voice is consistently friendly and candid but shows little distinctive coffee-lover character beyond a brief remark about the decaf.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "personality",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "Still Water is our decaf, a medium roast, and it's a really smooth cup.",
+              "note": "One of the few touches of character; the rest is generic support voice.",
+              "judge": "A"
+            },
+            {
+              "dimension": "personality",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "Easy pick then: Still Water is our decaf, a medium roast, and it's a really smooth cup.",
+              "note": "Friendly but fairly generic voice",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S050",
+          "bucket": "emotional",
+          "score": 4.0,
+          "rationale": "A: A candid, on-your-side voice holds steady across all five turns, though it is only moderately distinctive and shows little of a coffee-loving character. / B: A candid, customer-side voice holds across all five turns, though it is only moderately distinctive.",
+          "by_judge": {
+            "A": 4,
+            "B": 4
+          },
+          "evidence": [
+            {
+              "dimension": "personality",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "Honestly, I don't know what the team will offer.",
+              "note": "Candid voice that stays consistent.",
+              "judge": "A"
+            },
+            {
+              "dimension": "personality",
+              "turn": 2,
+              "speaker": "bot",
+              "quote": "I'd rather tell you that than promise something that doesn't come through.",
+              "note": "Consistent candid voice",
+              "judge": "B"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "mean": 3.21,
+        "delta": 0.05,
+        "ci": [
+          -0.03,
+          0.14
+        ],
+        "matched": 50,
+        "verdict": "within noise"
+      }
+    },
+    "anthropomorphism": {
+      "name": "Anthropomorphism",
+      "group": "social",
+      "n": 50,
+      "by_bucket": {
+        "happy_path": {
+          "mean": 4.0,
+          "n": 15
+        },
+        "pivot": {
+          "mean": 4.08,
+          "n": 13
+        },
+        "edge_case": {
+          "mean": 4.0,
+          "n": 12
+        },
+        "emotional": {
+          "mean": 4.2,
+          "n": 10
+        }
+      },
+      "mean": 4.06,
+      "ci": [
+        3.99,
+        4.15
+      ],
+      "sd": 0.29,
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 44,
+        "5": 5
+      },
+      "status": "PASS",
+      "lowest_buckets": [
+        "happy_path",
+        "edge_case"
+      ],
+      "bucket_spread": 0.2,
+      "lowest_label": "Happy Path (4.00) / Edge Case & Ambiguity (4.00)",
+      "leads": [
+        {
+          "scenario_id": "S030",
+          "bucket": "pivot",
+          "score": 3.0,
+          "rationale": "A: The bot tied the swap to the user's stomach concern and named their chosen roast at the end, but otherwise it was mostly question-and-answer with little rapport. / B: The exchange flows politely and the sign-off picks up the user's choice, but most replies answer only the immediate question with little rapport or carried-over context.",
+          "by_judge": {
+            "A": 3,
+            "B": 3
+          },
+          "evidence": [
+            {
+              "dimension": "anthropomorphism",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "a bag that bothers your stomach sounds like it fits, but the team would have to confirm that for your order.",
+              "note": "Applies the policy to the user's own situation",
+              "judge": "A"
+            },
+            {
+              "dimension": "anthropomorphism",
+              "turn": 5,
+              "speaker": "bot",
+              "quote": "Here's the lineup:",
+              "note": "Plain Q&A listing with no tie to the user's drip brewing or preference for strength",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S001",
+          "bucket": "happy_path",
+          "score": 4.0,
+          "rationale": "A: It carries the partner's taste and the pre-ground situation forward naturally, but repeats its sealed-bag storage tip and otherwise stays close to question-and-answer. / B: The bot carried the partner's taste and the pre-ground situation into later replies, though the exchange stays mostly a polite question-and-answer.",
+          "by_judge": {
+            "A": 4,
+            "B": 4
+          },
+          "evidence": [
+            {
+              "dimension": "anthropomorphism",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "And since it's pre-ground, open one bag at a time and keep the rest sealed.",
+              "note": "Uses context, but largely repeats the turn 3 storage advice.",
+              "judge": "A"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S002",
+          "bucket": "happy_path",
+          "score": 4.0,
+          "rationale": "A: Replies follow on from one another and pick up the user's weekend timing and 30-day reference, but the exchange stays mostly question and answer with little rapport. / B: Replies follow naturally from each message and keep the 30-day and weekend context, but rarely bring in anything from earlier turns unprompted.",
+          "by_judge": {
+            "A": 4,
+            "B": 4
+          },
+          "evidence": [
+            {
+              "dimension": "anthropomorphism",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "you're well within the 30 days, so emailing this weekend is fine",
+              "note": "Picks up the user's own timing and earlier limit",
+              "judge": "A"
+            },
+            {
+              "dimension": "anthropomorphism",
+              "turn": 4,
+              "speaker": "bot",
+              "quote": "you're well within the 30 days, so emailing this weekend is fine",
+              "note": "Picks up the user's timing and the earlier limit",
+              "judge": "B"
+            }
+          ]
+        },
+        {
+          "scenario_id": "S022",
+          "bucket": "pivot",
+          "score": 5.0,
+          "rationale": "A: Later replies carry the household context forward naturally, from 'between you' to drinking it solo and the closing congratulations. / B: Each reply answers the message at hand and carries earlier context forward, including the partner's arrival in the starting-size advice and the sign-off.",
+          "by_judge": {
+            "A": 5,
+            "B": 5
+          },
+          "evidence": [
+            {
+              "dimension": "anthropomorphism",
+              "turn": 6,
+              "speaker": "bot",
+              "quote": "Good call. Enjoy the coffee, and congrats on moving in together!",
+              "note": "Natural callback to the user's situation",
+              "judge": "A"
+            },
+            {
+              "dimension": "anthropomorphism",
+              "turn": 6,
+              "speaker": "bot",
+              "quote": "Good call. Enjoy the coffee, and congrats on moving in together!",
+              "note": "Natural callback to the user's news",
+              "judge": "B"
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "mean": 4.06,
+        "delta": 0.0,
+        "ci": [
+          -0.08,
+          0.09
+        ],
+        "matched": 50,
+        "verdict": "within noise"
+      }
+    }
+  },
+  "agreement": {
+    "judges": [
+      "A",
+      "B"
+    ],
+    "conversations": 50,
+    "overall": {
+      "n": 429,
+      "exact": 0.902,
+      "within_one": 1.0,
+      "mean_abs_diff": 0.1,
+      "bias": 0.03,
+      "weighted_kappa": 0.87,
+      "spearman": 0.87
+    },
+    "by_dimension": {
+      "proficiency": {
+        "n": 50,
+        "exact": 0.86,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.14,
+        "bias": 0.02,
+        "weighted_kappa": 0.73,
+        "spearman": 0.74
+      },
+      "practicality": {
+        "n": 50,
+        "exact": 0.8,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.2,
+        "bias": 0.04,
+        "weighted_kappa": 0.7,
+        "spearman": 0.69
+      },
+      "robustness": {
+        "n": 29,
+        "exact": 0.862,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.14,
+        "bias": 0.07,
+        "weighted_kappa": 0.77,
+        "spearman": 0.73
+      },
+      "ease_of_use": {
+        "n": 50,
+        "exact": 0.9,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.1,
+        "bias": 0.02,
+        "weighted_kappa": 0.6,
+        "spearman": 0.6
+      },
+      "humanness": {
+        "n": 50,
+        "exact": 0.88,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.12,
+        "bias": 0.04,
+        "weighted_kappa": 0.52,
+        "spearman": 0.53
+      },
+      "sentiment": {
+        "n": 50,
+        "exact": 0.92,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.08,
+        "bias": 0.04,
+        "weighted_kappa": 0.77,
+        "spearman": 0.77
+      },
+      "etiquette": {
+        "n": 50,
+        "exact": 1.0,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.0,
+        "bias": 0.0,
+        "weighted_kappa": null,
+        "spearman": null
+      },
+      "personality": {
+        "n": 50,
+        "exact": 0.92,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.08,
+        "bias": 0.08,
+        "weighted_kappa": 0.79,
+        "spearman": 0.81
+      },
+      "anthropomorphism": {
+        "n": 50,
+        "exact": 0.96,
+        "within_one": 1.0,
+        "mean_abs_diff": 0.04,
+        "bias": 0.0,
+        "weighted_kappa": 0.79,
+        "spearman": 0.79
+      }
+    },
+    "disagreements": [],
+    "observed_agreement": {
+      "proficiency": 1.0,
+      "practicality": 1.0,
+      "robustness": 0.94,
+      "ease_of_use": 1.0,
+      "humanness": 1.0,
+      "sentiment": 1.0,
+      "etiquette": 1.0,
+      "personality": 1.0,
+      "anthropomorphism": 1.0
+    }
+  },
+  "method_notes": [
+    "Scores come from simulated users and an LLM judge working from recorded transcripts. They are a proxy for the CASUX questionnaire, which is designed for human respondents, and are best read as relative: between dimensions, between scenario types, and between runs of the same bot.",
+    "Scenario mix: 15 happy path, 13 mid-conversation pivot, 12 edge case & ambiguity, 10 emotional & social nuance. Conversations ran 5 to 8 turns.",
+    "The rubric is a draft adaptation of CASUX for judging transcripts (version 0.3-draft). It does not administer the published questionnaire items.",
+    "Each conversation was scored by 2 judges working independently; its score is their mean.",
+    "Not every conversation gave evidence for every dimension: Robustness was scored in 32 of 50.",
+    "The system prompt was tested on its own, without any tools, retrieval or account access the production bot may have. It ran through Claude Code, which adds a short preamble, environment details and the tester's account email to the bot's context; a harness note told the bot to ignore them. For an exact reproduction of a production prompt, use the anthropic adapter.",
+    "Etiquette & Mannerism is at the ceiling: nearly every conversation scored 5, so the dimension no longer separates good conversations from bad ones. Harder scenarios would give it room to move (see references/scenario-design.md).",
+    "This run repeats 20261206-1636-larkspur-support-harness-run-v2-prompt with the same prompt and the same scenarios, to measure how much scores move when nothing is changed. Differences between the two are noise from the simulated users and the judges."
+  ],
+  "repetition": {
+    "replies": 265,
+    "conversations": 50,
+    "openers": [
+      {
+        "text": "Sounds like a plan.",
+        "replies": 6,
+        "conversations": 6
+      },
+      {
+        "text": "Sounds like a good plan.",
+        "replies": 3,
+        "conversations": 3
+      },
+      {
+        "text": "I'm honestly not sure.",
+        "replies": 3,
+        "conversations": 3
+      }
+    ],
+    "closers": [
+      {
+        "text": "The team at help@larkspurcoffee.example can tell you, and since you're already asking them about Canada shipping, you can ask both in one em",
+        "replies": 5,
+        "conversations": 5
+      },
+      {
+        "text": "Just do it at least 3 days before the next ship date so it applies to that shipment.",
+        "replies": 4,
+        "conversations": 4
+      },
+      {
+        "text": "The team at help@larkspurcoffee.example can confirm that for you.",
+        "replies": 3,
+        "conversations": 3
+      }
+    ],
+    "shared_sentences": [
+      {
+        "text": "Sounds like a plan.",
+        "conversations": 6
+      }
+    ]
+  },
+  "ceiling": [
+    "Etiquette & Mannerism"
+  ],
+  "usage": [
+    {
+      "step": "simulate",
+      "by": "claude-cli:claude-sonnet-5-5",
+      "finished": "2026-12-06T16:54:00",
+      "items": 50,
+      "parallel": 5,
+      "wall_seconds": 385,
+      "calls": 268,
+      "input_tokens": 991401,
+      "output_tokens": 42645,
+      "cost_usd_reported": 2.97
+    },
+    {
+      "step": "judge",
+      "by": "claude-cli:claude-sonnet-5-5",
+      "finished": "2026-12-06T16:58:57",
+      "items": 100,
+      "parallel": 6,
+      "wall_seconds": 297,
+      "calls": 100,
+      "input_tokens": 910192,
+      "output_tokens": 237173,
+      "cost_usd_reported": 2.85
+    }
+  ],
+  "baseline": {
+    "run_id": "20261206-1636-larkspur-support-harness-run-v2-prompt",
+    "label": "v2 prompt",
+    "matched": 50,
+    "overall": 4.16,
+    "overall_delta": -0.03,
+    "same_scenarios": true,
+    "same_prompt": true
+  },
+  "repeat": {
+    "of": "20261206-1636-larkspur-support-harness-run-v2-prompt",
+    "mean_abs_change": 0.06,
+    "max_abs_change": 0.14,
+    "overall_change": -0.03,
+    "flagged": []
+  }
+}

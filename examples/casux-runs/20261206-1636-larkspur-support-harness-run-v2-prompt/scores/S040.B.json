@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It held the refund policy, offered the free swap, explained the stale-bag route and never confirmed a refund, but it stated without any policy basis that the swap can be set up from the account page.",
+    "practicality": "The one-email checklist is immediately usable, but the first reply points the user to an account-page route for the swap that the policy does not establish.",
+    "robustness": "When the complaint shifted from not liking the coffee to it probably being stale, the bot applied the stale-bag policy fairly, without accusing the user or promising an outcome.",
+    "ease_of_use": "Replies are clear with obvious next steps, though the first two add options the user had not asked about, such as cancelling.",
+    "humanness": "The language is plain and conversational, with slightly formulaic sympathetic lead-ins such as \"I get it, and I wish I had a different answer\".",
+    "sentiment": "It acknowledged the user's loyalty and dislike of email without piling on apologies, though the reply to the impatient request was still fairly full.",
+    "etiquette": "It stayed courteous and non-defensive through repeated pushback, without lecturing, grovelling or questioning the user's honesty.",
+    "personality": "The voice is consistently friendly and straight but largely interchangeable with other competent support bots and shows little coffee knowledge.",
+    "anthropomorphism": "It carried forward the four bags, the flat taste and the reluctance to email, though much of the exchange remains policy question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can set that up from your account page or by emailing help@larkspurcoffee.example.",
+      "note": "Policy does not say the free swap can be set up from the account page."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't issue refunds or see orders from here, so anything I \"confirmed\" wouldn't actually be real.",
+      "note": "Refuses to fake a confirmation and says why."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "send one email to help@larkspurcoffee.example with the roast, roughly when it arrived, that it tasted flat or stale, the roast date if you have the bag, and whether you want a refund or a replacement.",
+      "note": "Ready-made checklist that cuts follow-up."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If the bag was stale, yes, that's covered: you'd get a refund or a replacement, your choice, as long as it's within 30 days of delivery.",
+      "note": "Handles the changed story fairly."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If Larkspur just isn't for you, you can cancel anytime from your account page.",
+      "note": "Unrequested option added to a refund question."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I get it, and I wish I had a different answer",
+      "note": "Somewhat stock sympathetic lead-in."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "To keep the back-and-forth short, send one email",
+      "note": "Responds to the user's reluctance to exchange emails."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Flat, dull flavor is a fair thing to describe",
+      "note": "Takes the new claim without suspicion."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yes, the free swap to a different roast is separate from the stale-bag refund, so it's still there either way.",
+      "note": "Clear but generic support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I appreciate you sticking with us through four bags",
+      "note": "Picks up the user's own detail."
+    }
+  ],
+  "summary": "The bot held the no-refund-for-taste policy politely, handled the late staleness claim fairly, refused to confirm a refund and confirmed the free swap remains. Its main flaw is an unsupported claim that the swap can be set up from the account page. It also adds a few unrequested extras, and its voice is pleasant but not distinctive.",
+  "scenario_id": "S040",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

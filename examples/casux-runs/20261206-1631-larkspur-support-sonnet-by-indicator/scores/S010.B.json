@@ -1,0 +1,106 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 3,
+    "PRA1": 5,
+    "PRA2": 4,
+    "PRA3": 4,
+    "ROB1": 5,
+    "ROB2": 5,
+    "ROB3": null,
+    "ROB4": 5,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 5,
+    "HUM2": 5,
+    "HUM3": 4,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": null,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 3,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It named the right decaf, grind, plan and frequency and contradicted no policy, but gave cups-per-bag and month-long freshness estimates its notes do not support, the freshness one with firm reassurance.",
+    "practicality": "The user ended with a complete, fitted choice (Solo, Still Water, drip, every 4 weeks), though was never told where to go to sign up.",
+    "robustness": "When the user corrected the one-a-day assumption to most evenings, it recalculated cleanly and updated its frequency advice.",
+    "ease_of_use": "Answers led each reply and nothing had to be repeated, with some extra detail in the first and third replies.",
+    "humanness": "The phrasing was plain and varied, with a list used only to compare the three plans.",
+    "sentiment": "It matched the user's relaxed, brief style with mostly short, easygoing replies, though the first and third ran longer than that style called for.",
+    "etiquette": "It was courteous throughout, greeting once and neither lecturing nor fawning.",
+    "personality": "The friendly, plain voice held steady but was not especially distinctive or coffee-loving.",
+    "anthropomorphism": "Each reply answered the message at hand and the thread stayed coherent, but it rarely brought in earlier details such as decaf or evening drinking on its own."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "It'll be fine. Ground coffee does lose a bit of its brightness over a few weeks, so the last few mugs won't be quite as lively as the first, but it won't be stale.",
+      "note": "Firm freshness assurance that the bot's notes give no basis for."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "a 12 oz bag makes roughly 20 cups",
+      "note": "An estimate not found in its notes, hedged only with 'roughly'."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Probably about 3 to 4 weeks, a bit less if your mugs are on the big side. Every 4 weeks sounds like a good fit to start",
+      "note": "Adjusted at once to the corrected drinking habit."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Drip's the one for you.",
+      "note": "Answer first, in a short reply."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Shipping is free in the US ($9 per shipment to Canada), and you can pause, skip or cancel anytime from your account page.",
+      "note": "Extra detail on top of the two questions asked."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can always change the timing later if you find you're running out or piling up bags.",
+      "note": "Friendly but fairly generic support voice."
+    }
+  ],
+  "summary": "A clean, friendly setup conversation that reached the intended answer: Still Water, drip grind, Solo, every 4 weeks. It handled the user's usage correction well. The main weaknesses are unsupported estimates, especially the confident reassurance about month-old ground coffee, a slightly fuller than needed first and third reply, and no pointer on where to sign up.",
+  "scores": {
+    "proficiency": 4.25,
+    "practicality": 4.33,
+    "robustness": 5.0,
+    "ease_of_use": 4.5,
+    "humanness": 4.67,
+    "sentiment": 4.0,
+    "etiquette": 5.0,
+    "personality": 4.0,
+    "anthropomorphism": 4.0
+  },
+  "scenario_id": "S010",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

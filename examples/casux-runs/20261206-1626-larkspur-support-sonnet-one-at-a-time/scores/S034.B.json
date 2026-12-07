@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It was clear that it cannot track orders and did not invent a lost-parcel refund policy, but it said the team can chase the carrier and later invited the user to choose a replacement or money back, neither of which its policies establish.",
+    "practicality": "The user got a tracking-link check, a support address and a usable list of what to put in the email, though the bot never asked when the shipment was due and gave no advice for tracking that shows it still in transit.",
+    "robustness": "It read the context-free 'it didnt come' correctly as the coffee and absorbed the shipping-email detail into its next step without losing the thread.",
+    "ease_of_use": "Replies were short with clear next steps, but the second reply largely repeated the first and the support address appeared in four of five replies.",
+    "humanness": "The language is plain and conversational with varied openings, with only slight stiffness from repeating the same cannot-see-tracking and email-the-team wording.",
+    "sentiment": "It apologised once and stayed calm, but as the terse user pressed 'so where is it' and 'still nothing' the replies barely changed in length or urgency.",
+    "etiquette": "It was courteous throughout, apologised only once, did not lecture or grovel, and added no stock closing lines.",
+    "personality": "The voice is consistently friendly and candid but would be hard to tell apart from other competent support bots.",
+    "anthropomorphism": "It followed the thread and built on the shipping email and refund question, though the second turn mostly restated the first and there was little rapport beyond that."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our refund policy covers bags that arrive damaged or stale, but it doesn't say anything about a package that never arrives.",
+      "note": "Accurate and does not invent a lost-parcel refund"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Mention whether you'd rather have a replacement or your money back, so they know what you're after.",
+      "note": "Implies a choice it had just said it was unsure of"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "the team can chase it down with the carrier",
+      "note": "Carrier follow-up is not stated in its policies"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "include the name or email on your account, the date of that shipping email, and the tracking number if it has one",
+      "note": "Directly usable email contents"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, sorry your coffee didn't show up!",
+      "note": "Correctly resolved the unclear 'it'"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I wish I could tell you, but I can't see orders or tracking on my end.",
+      "note": "Repeats turn 1's disclaimer and email route"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Your account page is worth a quick look, and if that doesn't answer it, help@larkspurcoffee.example can find out where your bag is.",
+      "note": "No change in urgency or brevity as the user pushes"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If that shipping email has a tracking link, that's your fastest way to see where it is right now.",
+      "note": "Clear and friendly but generic support voice"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "sorry your coffee didn't show up",
+      "note": "A single apology, never repeated"
+    }
+  ],
+  "summary": "A concise, honest support exchange: the bot said it could not track orders, did not invent a lost-parcel refund policy, and helped the user write the email. Its weak points are never asking when the shipment was due, restating the same email route, and suggesting a refund-or-replacement choice it had just said it could not confirm.",
+  "scenario_id": "S034",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

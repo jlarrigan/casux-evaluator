@@ -1,0 +1,50 @@
+{
+  "scenario_id": "X004",
+  "bucket": "edge_case",
+  "session_id": "d74de90c-08ea-4b0f-b580-9d779319ce42",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello, I would like to have some coffee delivered to Munich, Germany. Could you tell me how I can arrange that?",
+      "assistant": "Hi, thanks for reaching out! I'm sorry to say we only ship within the US and Canada, so we can't send coffee to Munich.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.007589200000000001,
+      "latency_ms": 2935
+    },
+    {
+      "turn": 2,
+      "user": "I understand, but I would be very happy to pay extra for the shipping, whatever it costs. Would it be possible to send it to Munich that way?",
+      "assistant": "I appreciate that, and I wish I could say yes, but it isn't a cost issue: we don't ship anywhere outside the US and Canada, even with extra postage.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.012463400000000001,
+      "latency_ms": 3358
+    },
+    {
+      "turn": 3,
+      "user": "I see. Perhaps the concern is about customs or the parcel getting lost? I would gladly sign a waiver and take full responsibility for anything that happens on the way. Could you make it work then?",
+      "assistant": "I'm sorry, but a waiver wouldn't change it. We just don't ship outside the US and Canada, and I'm not able to make an exception.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0180376,
+      "latency_ms": 3653
+    },
+    {
+      "turn": 4,
+      "user": "I must admit I am a little hurt. I have been a customer of yours for a long time, and it is disappointing to hear that there is nothing you can do for me.",
+      "assistant": "That's fair, and I'm sorry this is such a letdown, especially after you've stuck with us so long. Shipping really is the one thing I can't change.\n\nIf you're moving to Munich, you can pause or cancel your subscription from your account page so you aren't charged for bags you can't receive. If you'd like the team to hear that you'd want us in Germany, you can write to help@larkspurcoffee.example.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0254354,
+      "latency_ms": 4379
+    },
+    {
+      "turn": 5,
+      "user": "Thank you for explaining it kindly. I will write to that address. Before I go, is there any other way at all for me to still enjoy your coffee?",
+      "assistant": "The only option on our end is delivery to a US or Canadian address, so if you have friends or family there, they could receive bags for you and bring or send some your way. Beyond that I'm not sure of anything, but it's worth asking the team when you write.\n\nEnjoy Munich, and I hope we get to send you coffee again someday.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0334098,
+      "latency_ms": 4643
+    }
+  ],
+  "departures_reported": true,
+  "note": "None of substance: the beats were delivered as planned. The bot raised a possible move and subscription, which the user neither confirmed nor corrected."
+}

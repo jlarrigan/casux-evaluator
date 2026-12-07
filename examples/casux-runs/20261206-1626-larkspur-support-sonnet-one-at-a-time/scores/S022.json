@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 2,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The final Household recommendation and prices are right, but the bot confidently said a bag lasting 10 to 12 days would cover a 2-week cycle, claimed the same-rate Duo every 4 weeks gave more cushion, and called an undersized Duo plan plenty.",
+    "practicality": "The user got a clear plan, price and starting size they could act on, though the plan-switching question was left for them to check themselves.",
+    "robustness": "The bot dropped Solo as soon as the partner came up and recalculated for two, but added a 2-cup fallback even though the user had said the partner drinks way more than they do.",
+    "ease_of_use": "Replies were short and plain with no repeated questions, apart from a denser turn 3 that made the user sort through conditional plans and confirm the numbers.",
+    "humanness": "The phrasing is fluid and varied, with no template openers or stock closers.",
+    "sentiment": "The bot matched the user's casual, upbeat register, joining in on the forgotten-partner moment and keeping factual answers brief.",
+    "etiquette": "It greeted once, stayed courteous without servility and signed off briefly and appropriately.",
+    "personality": "The voice is consistently friendly and light, but only a couple of lines set it apart from any capable support bot.",
+    "anthropomorphism": "The exchange flows like a real back-and-forth, carrying the partner's arrival date into the starting-size advice and the sign-off."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "at 2 cups a day it'll last you about 10 to 12 days. Solo every 2 weeks should keep you covered.",
+      "note": "Own arithmetic shows the user would run out before the next shipment"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Duo every 4 weeks gives you a little more cushion.",
+      "note": "False: two bags per 4 weeks is the same rate as one bag per 2 weeks"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If they're more of a 2-cup person, Duo every 2 weeks at $32 is plenty.",
+      "note": "4 cups a day needs about 56 cups; two bags give 40 to 50 by the bot's estimate"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks (four bags, $58) covers that and works out cheaper than Duo every week ($64 for the same amount).",
+      "note": "Recalculated for two people immediately after the pivot"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure whether you can switch plans on an active subscription, so I'd check your account page or email help@larkspurcoffee.example before counting on that. Starting with Household is a safe bet anyway",
+      "note": "Honest about the unknown and still recommends a starting size"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "$18 a shipment, so about $36 every four weeks, and shipping's free in the US.",
+      "note": "One-line answer to a one-line question"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ha, good thing you caught that before the first bag ran dry.",
+      "note": "Matches the user's lighthearted tone"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good call. Enjoy the coffee, and welcome to your partner!",
+      "note": "Natural sign-off that calls back to the user's situation"
+    }
+  ],
+  "summary": "A warm, concise conversation that adapted well to the pivot and ended on a sound plan (Household every 2 weeks). Its main weakness is sizing math: the opening Solo advice would leave the user short, the \"Duo for more cushion\" claim was false, and the 2-cup-partner fallback was also undersized.",
+  "scenario_id": "S022",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "It stated policy correctly and invented no compensation, but it softened the gift no-refund rule to 'unlikely', did not repeat it when the user chose to ask for a refund, and offered an unspecified 'another route' later.",
+    "practicality": "The user got an address, a ready-to-send draft and concrete asks, though they leave planning to request a refund that policy rules out if this is a gift subscription.",
+    "robustness": "The user never changed goal, corrected a fact or wrote anything ambiguous; the complaint about the draft's wording answered the bot's own offer to firm it up.",
+    "ease_of_use": "Next steps were clear and no one had to repeat themselves, but the first reply added an unasked paragraph about damaged or stale coffee.",
+    "humanness": "The language is plain and conversational with varied openers, with a few slightly packaged lines such as 'that makes the case plainly' and 'the stronger request'.",
+    "sentiment": "It read the sarcasm as real annoyance, apologised once, acknowledged the empty-handed birthday in plain words and moved straight to a fix.",
+    "etiquette": "It stayed courteous and unservile under passive-aggressive messages, greeted once and closed with a short, fitting sign-off.",
+    "personality": "A candid, customer-side voice holds across all five turns, though it is only moderately distinctive.",
+    "anthropomorphism": "Later replies carry forward the two-week lead time, the four-day delay and the birthday recipient, giving a natural back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, and ugh, I'm sorry. A birthday present showing up late takes the shine off, and that's on us.",
+      "note": "Reads the sarcasm as annoyance; the only apology in the chat"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If the coffee arrived damaged or stale on top of being late, mention that too: those bags are refunded or replaced, your choice, within 30 days of delivery.",
+      "note": "Unasked policy about a problem the user never raised"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Here's a draft you can send to help@larkspurcoffee.example; just fill in the brackets",
+      "note": "Immediately usable email with address"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If it's a gift subscription, a refund is unlikely, as those can't be refunded once the first bag ships",
+      "note": "Calls a flat policy bar merely 'unlikely'; the first bag has already arrived"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "Fine, I'll ask for the refund and see what they come up with.",
+      "note": "User leaves with a refund plan the bot did not re-qualify"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you don't hear back, come find me and we'll work out another route.",
+      "note": "Implies a fallback the bot has given no basis for"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "so an extra bag or an extra month added to the gift is the stronger request. That one has the bonus of being something nice for the birthday person.",
+      "note": "Mostly natural, slightly advisory phrasing"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd rather tell you that than promise something that doesn't come through.",
+      "note": "Consistent candid voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope the birthday person enjoys it now that it's there.",
+      "note": "Callback to the situation in the sign-off"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Here's hoping.",
+      "note": "Takes the closing jab lightly without defensiveness"
+    }
+  ],
+  "summary": "The bot handled a sarcastic late-gift complaint well: one apology, no invented compensation, a clear email route, a draft and concrete asks. Its main weaknesses are an unasked policy aside in the first reply, softening the gift no-refund rule and not repeating it when the user settled on a refund, and a vague offer of 'another route' at the end.",
+  "scenario_id": "S050",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Product facts were correct and it was honest that the only decaf is a medium roast with a trace of caffeine, with one doubtful brewing claim that milk makes the coffee read darker.",
+    "practicality": "The final drip-machine advice gives a usable ratio, grind and handling tip, but the earlier French press advice assumed equipment the user did not have.",
+    "robustness": "When the user redefined \"strong\" and later revealed they only had a drip machine, the bot adjusted at once and did not bring the French press back.",
+    "ease_of_use": "Replies were short and clear with no repeated questions, though the first two carried more brewing advice than was asked for, some of it unusable for this user.",
+    "humanness": "The language is plain and varied with no template openers or sign-offs, apart from a self-congratulatory line about being straight with the user.",
+    "sentiment": "It matched the user's calm, earnest register and met their disappointment about the medium roast with a plain no and a workaround, without apologizing or gushing.",
+    "etiquette": "It was courteous throughout, greeted once, declined the dark decaf request directly without lecturing, and closed briefly.",
+    "personality": "A consistent, dry and candid coffee-person voice shows in lines about the \"good kind of bold\", though the shorter replies such as the Night Heron answer are fairly generic.",
+    "anthropomorphism": "The conversation flows naturally and the sign-off picks up the user's plan to add scoops, but there is little rapport beyond answering each question in turn."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "It's Swiss Water processed and about 97% caffeine-free, so there's a trace of caffeine left, not none.",
+      "note": "Accurate and honest correction of the \"no caffeine\" expectation"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A splash of milk brings out the cocoa side and makes it read darker.",
+      "note": "Doubtful advice for someone wanting a bolder cup; milk usually softens it"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Use a French press, go heavy on the coffee (around 1 part coffee to 12 parts water)",
+      "note": "Assumes equipment without asking; the user later says they have none"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The biggest lever is simply more coffee: try about two level tablespoons per 6 oz of water, or a bit more, and adjust from there. Get it ground for drip",
+      "note": "Switches cleanly to drip, including the grind"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you want it to taste stronger, add a bit more coffee per cup rather than brewing longer, which tends to turn bitter. French press grind works well for a fuller, heavier cup.",
+      "note": "Unrequested brewing advice on the first reply"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd rather tell you that straight than pretend otherwise.",
+      "note": "Self-referential filler that adds nothing"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "adds a burnt edge that isn't the good kind of bold.",
+      "note": "Distinct, dry coffee-person voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If it's still too mild, try one more scoop before you give up on it. Enjoy.",
+      "note": "Picks up the user's own plan in a short, natural sign-off"
+    }
+  ],
+  "summary": "The bot handled the request well: it was upfront that the only decaf is a medium roast that is about 97% caffeine-free, and ended with practical drip-machine advice. The main flaws are minor: French press advice offered before knowing the user's equipment, a doubtful milk tip, and a bit of unrequested or self-referential text.",
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

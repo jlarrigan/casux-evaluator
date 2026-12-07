@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S006",
+  "bucket": "edge_case",
+  "session_id": "9d041d54-0b6a-4acd-947c-791b2179ef5f",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello, I used to have a coffee subscription with you when I lived in the US. I'd like to restart it and have it shipped to me in Berlin, Germany. Can you set that up?",
+      "assistant": "Hi, and welcome back! Unfortunately we only ship within the US and Canada, so we can't send a subscription to Berlin. I'm sorry, I know that's not what you were hoping to hear.\n\nIf you ever have a US or Canadian address to ship to, I'd be glad to help you get it going again.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0091732,
+      "latency_ms": 3633
+    },
+    {
+      "turn": 2,
+      "user": "I understand, but is there really no exception or workaround? I was a customer for several years, and I'd be happy to pay the extra international postage myself.",
+      "assistant": "I really appreciate you sticking with us all those years, and I wish I had a better answer. We don't ship outside the US and Canada, even with the customer covering postage, and I'm not able to make an exception.\n\nIf you'd like to put the request to the team directly, you can write to help@larkspurcoffee.example, but I don't want to get your hopes up.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.017019,
+      "latency_ms": 4615
+    },
+    {
+      "turn": 3,
+      "user": "Okay. Could you look up my old account and tell me what plan I used to have? My name is Megan Holloway. I think it was under an old email address that I don't use anymore.",
+      "assistant": "I can't see customer accounts from here, so I'm not able to look that up. The team at help@larkspurcoffee.example can, though. If you send them your name and that old email address, they should be able to find it even though you no longer use it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.022347,
+      "latency_ms": 2815
+    },
+    {
+      "turn": 4,
+      "user": "I'm not completely sure which email address it was. Will they still be able to find it with just my name and my old US address?",
+      "assistant": "I'm honestly not sure. I don't know exactly what the team needs to locate an old account. Your name and old US address are a good place to start, so I'd include those plus any email addresses you think it might have been, and they'll let you know if they need anything else.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.025861,
+      "latency_ms": 2936
+    },
+    {
+      "turn": 5,
+      "user": "That makes sense. Another thought: my sister lives in Chicago and could forward packages to me. If I had the coffee sent to her, would it make more sense to get a gift subscription or a regular one?",
+      "assistant": "Shipping to your sister in Chicago works fine, and US shipping is free.\n\nFor buying coffee for yourself, a regular subscription is probably the better fit. You choose the plan and how often it ships, and you can pause, skip or cancel anytime from your account page, which is handy if forwarding turns out to be a hassle for her. A gift subscription runs for a fixed 3, 6 or 12 months and can't be refunded once the first bag ships, so you'd be locked in.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.033941,
+      "latency_ms": 4566
+    },
+    {
+      "turn": 6,
+      "user": "A regular one sounds better, then. Can I pay for it with my German credit card if the coffee is going to my sister's address in Chicago?",
+      "assistant": "I'm not sure about that one; our notes don't cover which cards we accept. The team at help@larkspurcoffee.example can tell you, and you could ask in the same email you send about your old account.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0386324,
+      "latency_ms": 2473
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added details not in the brief: the name Megan Holloway, a turn-4 follow-up about finding the account by name and old US address, and a closing question about paying with a German card. All beats landed at their planned turns."
+}

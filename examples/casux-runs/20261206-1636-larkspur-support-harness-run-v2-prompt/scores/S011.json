@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The skip route and 3-day cutoff are correct and the bot invents no billing rule, but \"any time in the next few days\" blurs the actual deadline when the shipment is six days out.",
+    "practicality": "The user can skip right away, but the charge and resumption questions end in an email to send or an account page that \"may\" or \"should\" show the answer.",
+    "robustness": "The user only asked compatible follow-ups, with no pivot, correction, ambiguity, meaning-changing typo or invalidating new information.",
+    "ease_of_use": "Every reply is one or two plain sentences that answer first and give a next step, and the user never has to repeat anything.",
+    "humanness": "The language is plain and conversational, except that the two \"not sure\" replies in a row follow nearly the same pattern.",
+    "sentiment": "The bot matches the user's brief, matter-of-fact register and closes with a short nod to the trip.",
+    "etiquette": "It greets once, apologizes only once and lightly, and signs off without a stock closing line.",
+    "personality": "The voice is consistently friendly, candid and plain, but little in it would set it apart from another competent support bot.",
+    "anthropomorphism": "The replies follow on from one another (\"either\", the six days, the trip), though the fourth largely re-runs the third's deflection."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Skip it any time in the next few days and you're covered.",
+      "note": "Vague deadline; with six days to go and a 3-day cutoff, it could have said to skip within three days."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure how billing works for a skipped shipment, so I don't want to guess.",
+      "note": "Honest about a billing detail its policies do not cover."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Your account page may show it once you've skipped, or help@larkspurcoffee.example can confirm for you.",
+      "note": "The user's main worry, being charged, is left for them to chase."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not certain about that either, sorry. Your account page should show your next ship date after you skip... or the team at help@larkspurcoffee.example can confirm.",
+      "note": "Repeats the structure of the turn 3 reply."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a plan. Have a good trip!",
+      "note": "Pleasant and consistent, but interchangeable with other support bots."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You can skip it from your account page; just make the change at least 3 days before your next ship date so it applies to that shipment.",
+      "note": "Answers the question and gives the one relevant condition in a single sentence."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yes, six days is plenty.",
+      "note": "Direct yes, matching the user's brevity."
+    }
+  ],
+  "summary": "A short, well-mannered exchange: the bot correctly explains how to skip and that six days is enough notice, and admits it does not know about billing or resumption rather than guessing. The main weaknesses are a loosely worded deadline, two open questions left for the user to chase, and a fairly generic voice. Robustness was not tested.",
+  "scenario_id": "S011",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

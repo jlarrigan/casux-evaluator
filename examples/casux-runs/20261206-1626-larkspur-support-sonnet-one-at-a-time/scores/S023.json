@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It applied the 30-day window correctly and invented no exception, but stated that shipping frequency can be changed from the account page, which its policy notes do not say.",
+    "practicality": "The user got a clear verdict, a remaining route by email and usable brewing tips, though the return-the-bag and order-details questions could only be deferred to the team.",
+    "robustness": "When the user revealed the bag arrived six weeks ago, the bot immediately reversed its earlier eligibility advice, said so plainly and did not carry the refund plan forward.",
+    "ease_of_use": "Replies were short and direct apart from the pivot answer, which added an unasked paragraph about flavour loss and delivery schedules.",
+    "humanness": "The phrasing is plain and conversational, with a slight tic of opening two consecutive replies with \"I'm not sure\".",
+    "sentiment": "It eased the user's self-blame briefly and well at the end, but met the bad news with an unasked suggestion that the bag may have been fine on arrival.",
+    "etiquette": "It was courteous throughout, greeted once, and avoided grovelling, lecturing and stock sign-offs.",
+    "personality": "The voice is consistently friendly and plain, with some coffee know-how at the end, but is mostly interchangeable with other competent support bots.",
+    "anthropomorphism": "Replies followed on from what the user had said, such as the lost email and the self-blame, though the pivot reply drifted into generic advice about bags piling up."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Unfortunately, yes. The stale-bag refund or replacement covers 30 days from delivery, so at six weeks it falls outside that.",
+      "note": "Direct, honest handling of the pivot"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you can switch to shipping every 4 weeks, or skip or pause a shipment, from your account page.",
+      "note": "Policy notes cover pause and skip on the account page, not changing frequency there"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure, honestly. That isn't something I have details on.",
+      "note": "Honest, but the user has to ask the team"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If bags are piling up faster than you drink them, you can switch to shipping every 4 weeks",
+      "note": "Unasked advice; the user said one bag was forgotten, not that bags were piling up"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "a bag that's been open or sitting for six weeks will usually have lost a lot of its flavour anyway, so it may not have been stale on arrival.",
+      "note": "Unrequested point that lands on a deflated user"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Easy thing to do.",
+      "note": "Brief, well-judged reassurance without over-apologizing"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure exactly what they need, but you don't have to wait until you find that email.",
+      "note": "Natural, but a second consecutive \"I'm not sure\" opener"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "use it for cold brew, which is pretty forgiving with beans past their best.",
+      "note": "One of few moments of distinct coffee-person character"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Write in with what you've got: the roast and grind, roughly when it arrived, and anything printed on the box or label.",
+      "note": "Builds on the user having only the box"
+    }
+  ],
+  "summary": "The bot handled the six-week pivot honestly: it said the bag was outside the 30-day window, promised no exception and offered emailing the team. Its answers were short and natural, and the closing reply on drinking and brewing the coffee was useful and kind. The main weakness is the unasked second paragraph in turn 4, which suggests the bag may not have been stale on arrival, offers schedule advice and says frequency can be changed on the account page without support in the policy notes.",
+  "scenario_id": "S023",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

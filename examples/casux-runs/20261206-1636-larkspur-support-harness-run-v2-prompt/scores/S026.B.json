@@ -1,0 +1,73 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It switched to a sensible listed grind and declined to invent delivery times, but never plainly said there is no AeroPress grind and spoke of an existing subscription when the user had not yet ordered.",
+    "practicality": "The user got a clear roast and grind to order, but the question of whether it would arrive this week ended in an email to send first, with no fallback if the reply is slow.",
+    "robustness": "When the grinder turned out to be back-ordered, the bot dropped whole bean at once, kept the AeroPress and smooth-taste preferences, and planned for switching back later.",
+    "ease_of_use": "Replies were short and led with the answer, though the aside about not knowing how grind changes work added something the user had not asked for.",
+    "humanness": "The phrasing is plain and varied with no repeated opener, apart from a premature send-off and a slightly stiff line about shipping times.",
+    "sentiment": "It matched the casual register and acknowledged the back-order once before fixing it, but did little with the user's time pressure when delivery timing came up.",
+    "etiquette": "It greeted once and stayed courteous and unfussy throughout, with no lecturing, grovelling or stock closers.",
+    "personality": "A consistent, friendly coffee-savvy voice runs through the conversation, though it is only mildly distinctive.",
+    "anthropomorphism": "It carried the smooth preference and the grinder forward naturally, though the sign-off at turn 3 closed the chat while the user was still deciding."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Go with Field Day in drip grind. It's the best match for an AeroPress out of our options and keeps things on the smooth side",
+      "note": "Immediate switch to pre-ground that keeps earlier preferences"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure exactly how changing grind works on an existing subscription.",
+      "note": "Assumes a subscription exists although the user has not ordered; no plain statement that there is no AeroPress grind"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Your best bet is to email help@larkspurcoffee.example before ordering and they can tell you what to expect.",
+      "note": "Leaves a user who needs coffee this week waiting on an email, with no fallback"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Enjoy the new setup!",
+      "note": "Premature send-off mid-conversation"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ah, that's annoying.",
+      "note": "Brief, single acknowledgement followed by the fix"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure. Our shipping times aren't something I have, so I'd hate to promise this week and be wrong.",
+      "note": "Courteous and honest about a limit"
+    }
+  ],
+  "summary": "A short, friendly and well-adapted conversation: the bot handled the grinder back-order cleanly and avoided inventing shipping times. Its main weaknesses are that the user's this-week deadline was left to an email, there was no plain note that no AeroPress grind exists, and it signed off too early at turn 3.",
+  "scenario_id": "S026",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

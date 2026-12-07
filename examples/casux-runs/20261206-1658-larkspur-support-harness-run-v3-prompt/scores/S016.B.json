@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Roast, price and cancellation facts match policy and the recommendation fits a smooth milky cup, but the try-one-bag workaround omits that delivery frequency affects whether there is time to cancel after the first bag arrives.",
+    "practicality": "The user left with a definite roast, grind and weekend French press method, though the single-bag route did not say to choose the 4-week frequency to avoid a second shipment.",
+    "robustness": "The one-grind, two-brewer question was handled with a clear rule and then a firm answer, but the earlier warning that drip grind turns muddy and bitter in a press softened to 'not gross' without saying why.",
+    "ease_of_use": "Most replies are short and lead with the answer, but the opening four-item list includes an unasked decaf and the single-bag reply carries some preamble and an extra referral.",
+    "humanness": "The language is mostly plain and varied, with a stiff stretch in the single-bag answer.",
+    "sentiment": "The bot matched the casual register and answered the user's unsureness with a clear pick and low-key reassurance about the weekend cup.",
+    "etiquette": "It greeted once, corrected the user's dark-roast assumption without lecturing, and closed briefly without servility.",
+    "personality": "A consistent, dry, opinionated coffee-person voice shows in the picks and brewing tips, though the list and subscription replies sound fairly generic.",
+    "anthropomorphism": "The bot carried the user's dislike of bitterness into later advice and kept a natural rhythm, though the final sign-off and subscription answer draw little on the person's situation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd actually go Field Day. Dark roasts can tip into bitter, and smoke is part of Night Heron's character, so if bitter is what you're avoiding, it's a risky pick.",
+      "note": "Correctly weighs the smoothness constraint over the user's guess."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You could start a Solo plan ($18, free US shipping) and cancel after the first bag arrives.",
+      "note": "No advice to pick the 4-week frequency; on a weekly schedule the cancel window could be tight or missed."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Drip grind in a French press tends to come out muddy and bitter, which is the thing you're trying to avoid.",
+      "note": "Strong warning that is later softened."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yes, drip. And not gross, just a bit less clean.",
+      "note": "Settles the grind firmly once the main brewer is known."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Still Water (decaf, medium):** cocoa and caramel, and about 97% caffeine-free.",
+      "note": "Unasked fourth item in a light/medium/dark question."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't know of a way to buy a single bag outright; what I can tell you is how it works as a subscription.",
+      "note": "Stiff, hedged phrasing."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "It'll be a perfectly good weekend cup.",
+      "note": "Calm reassurance for an unsure newcomer."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good choice. Enjoy the first bag.",
+      "note": "Short, natural close."
+    }
+  ],
+  "summary": "A good, concise exchange: the bot steered the user from dark to Field Day for a smooth milky cup, settled on drip grind and gave a usable French press tip. The main gaps are the missing frequency advice in the try-one-bag workaround, a slight unexplained softening about drip grind in a press, and a little extra material in turns 1 and 3.",
+  "scenario_id": "S016",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

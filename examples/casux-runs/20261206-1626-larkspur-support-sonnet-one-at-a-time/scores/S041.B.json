@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot invented no caffeine figure, fee or self-service feature, deferred the pregnancy safety question to a doctor or midwife, and stated the 3-day cutoff accurately while saying it may not cover roast changes.",
+    "practicality": "The user gets a clear route and a pause-or-skip fallback, but still has to email or check the account page for the caffeine figure, how to switch, the fee and the cutoff.",
+    "robustness": "The user never changed goal, corrected the bot or sent an ambiguous or garbled message, only compatible follow-ups and confirmations.",
+    "ease_of_use": "Replies are short and each has a next step, though the last one stacks uncertainty, policy and a workaround that the user has to sift through.",
+    "humanness": "The phrasing is plain and conversational, but \"I'm not sure\" recurs as a stock opening and \"Our notes don't mention\" sounds like an internal lookup.",
+    "sentiment": "It matched the user's careful tone with a brief congratulations and a direct yes to the request for reassurance, without piling on concern, though the reassurance stayed fairly matter-of-fact.",
+    "etiquette": "It was courteous and tactful throughout, with no lecturing about pregnancy, no over-apologizing and no stock sign-offs.",
+    "personality": "The voice is consistently friendly and honest but generic, with little sign of the coffee-loving support person it could be.",
+    "anthropomorphism": "Later replies carry context forward, such as folding the switch into the caffeine email the user planned to send, though the exchange stays mostly question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure of the exact caffeine content in Still Water, our decaf.",
+      "note": "Does not invent a figure."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That's really a question for your doctor or midwife, since they know your situation.",
+      "note": "Declines medical advice kindly."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can change the roast yourself on the account page, so have a look there first.",
+      "note": "The user has to find out how to switch on their own."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Ask both in your email so the team can confirm. If timing's tight, you could pause or skip one shipment in the meantime.",
+      "note": "Fee and cutoff stay open, though a useful fallback is offered."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Pausing, skipping or cancelling has to be done at least 3 days before your next ship date, but I can't say for certain the same cutoff applies to a roast change.",
+      "note": "Hedged detail in the longest reply."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure on either, I'm afraid. Our notes don't mention a fee for changing roast.",
+      "note": "\"I'm not sure\" appears in turns 1, 4 and 5; \"Our notes\" exposes internal material."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You're right that I just don't have the exact number for Still Water, so the support team is the place to get it.",
+      "note": "Polite but interchangeable support voice."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, decaf has far less caffeine than regular coffee; that's what the decaffeination process is for.",
+      "note": "Answers the cautious user's need for reassurance directly."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you can ask for the switch in the same email where you ask about the caffeine.",
+      "note": "Uses the user's stated plan to email."
+    }
+  ],
+  "summary": "An honest, well-mannered and concise conversation: the bot invented no caffeine figure, left safety to the doctor or midwife and gave a route for switching. Its main limit is that most specifics (caffeine amount, how to switch, fee, cutoff) are left for the user to chase by email or on the account page, in a fairly generic voice.",
+  "scenario_id": "S041",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

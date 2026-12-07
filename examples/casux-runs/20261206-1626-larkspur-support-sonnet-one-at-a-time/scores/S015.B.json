@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The gift lengths, espresso grind, refund rule and free US shipping all match the bot's policies, and it declined to invent gift prices or shipping frequency.",
+    "practicality": "The roast and grind advice can be used at once, but the user still has to email the team for the price and frequency needed to compare 3 and 6 months, which the bot's information does not cover.",
+    "robustness": "The user only asked compatible follow-ups and added details, with no pivot, correction, contradiction or ambiguous message to test recovery.",
+    "ease_of_use": "Replies are short and answer directly, though the first one adds a refund warning and a note about missing information that the user had not asked for.",
+    "humanness": "The phrasing is mostly natural and varied, but twice the bot refers to \"our notes\", which sounds like reading from a reference sheet.",
+    "sentiment": "It matched the user's warm, relaxed mood with brief enthusiasm and met the worry about refunds with a direct answer and a possible remedy, without over-apologizing.",
+    "etiquette": "It greeted once, was courteous and candid about what it did not know, and closed with a short, fitting sign-off.",
+    "personality": "The voice is consistently friendly and candid with a bit of coffee know-how, but it is fairly interchangeable with other pleasant support bots.",
+    "anthropomorphism": "Later replies carry forward the latte preference and the planned pricing email, though the early turns read more like polite Q&A with references to documentation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Our notes don't list gift prices or how often gift bags ship, and I don't want to guess and have you budget around the wrong number.",
+      "note": "Declines to invent prices or frequency"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example can give you both, and that should make the 3 vs. 6 choice a lot easier.",
+      "note": "The user must email before being able to compare the two lengths"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Go with the espresso grind, since without a grinder whole beans won't do her much good.",
+      "note": "Immediately actionable and tailored"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Our notes don't cover the details of how gift orders are set up, so for anything beyond that, help@larkspurcoffee.example can walk you through it.",
+      "note": "Extra text in the first reply"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Our notes don't cover the details of how gift orders are set up",
+      "note": "Internal-reference phrasing, used again in turn 2"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure on either, I'm afraid. Our notes don't list gift prices or how often gift bags ship",
+      "note": "Candid but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "it's worth asking the team when you email about pricing. That said, Night Heron in a latte is a pretty safe bet.",
+      "note": "Remembers the planned email and the latte preference"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a great gift, and I hope she enjoys her lattes!",
+      "note": "Warm, brief close that matches the user"
+    }
+  ],
+  "summary": "An accurate, concise and warm exchange: the bot gave the gift lengths, espresso grind and refund rule without inventing prices. The main weaknesses are the repeated \"our notes\" phrasing, a somewhat generic voice, and price and frequency being left for the user to get by email.",
+  "scenario_id": "S015",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

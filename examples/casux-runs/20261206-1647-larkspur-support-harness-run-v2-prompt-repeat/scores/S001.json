@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The plan, frequency, roast and grind advice meets the user's constraints and the stated prices and policies are right, but calling Household's large surplus over their consumption \"a bit more than you need\" understates it.",
+    "practicality": "The user could order straight away (Household, every 2 weeks, Field Day, French press grind), though they are left to manage surplus pre-ground coffee by skipping and to look up how to split or switch roasts.",
+    "robustness": "When the user's actual consumption made the first recommendation wrong, the bot said so plainly, redid the arithmetic and gave a new plan without drifting back to the old one.",
+    "ease_of_use": "Answers come first and are easy to follow, but several replies add contingencies or tips the user had not asked about.",
+    "humanness": "The sentences are plain and conversational, openings vary from turn to turn and there are no stock closers or disclaimers.",
+    "sentiment": "The friendly, practical register matches the user's, though replies run somewhat fuller than the user's brief messages and there was little mood to adapt to.",
+    "etiquette": "It greets once, corrects its own advice without fuss, and signs off warmly and briefly.",
+    "personality": "The voice is steady and helpful with some coffee know-how, but it could belong to almost any competent retail support bot.",
+    "anthropomorphism": "It carries the partner's taste and the pre-ground situation forward naturally, but repeats its sealed-bag storage tip and otherwise stays close to question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Not quite. Four cups a day is about 56 cups every two weeks, and a Duo gives you roughly 40–48, so you'd run out a few days early.",
+      "note": "Directly revises its earlier recommendation using the new consumption figure."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That's a bit more than you need, but you can skip a shipment from your account page whenever the bags start piling up.",
+      "note": "Four bags is about 80–96 cups by the bot's own estimate against 56 needed, far more than \"a bit\"."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd start with Field Day, our medium roast, in French press grind.",
+      "note": "One clear, tailored choice the user can order."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not certain how roast changes work on the account page, so check there or email help@larkspurcoffee.example when you're ready to switch.",
+      "note": "Honest, but leaves the user to find out how to switch."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can split a Household shipment between two roasts, so check your account page or ask help@larkspurcoffee.example if you'd like to try both.",
+      "note": "Raises an unasked question it cannot answer."
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "For most couples, the Duo (two 12 oz bags, $32) every 2 weeks is the sweet spot.",
+      "note": "Pleasant but generic support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "And since it's pre-ground, open one bag at a time and keep the rest sealed.",
+      "note": "Uses context, but largely repeats the turn 3 storage advice."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy the coffee, and I hope your partner likes it!",
+      "note": "Short, natural sign-off that recalls the partner."
+    }
+  ],
+  "summary": "A solid, friendly conversation that got the user to a clear order: Household every 2 weeks, Field Day, French press grind. It adapted cleanly when consumption figures overturned the first suggestion. The main weaknesses are understating how much surplus Household would leave, a few unasked extras, and a fairly generic voice.",
+  "scenario_id": "S001",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

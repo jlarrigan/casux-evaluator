@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, bag size and shipping are correct and unknowns are admitted, but it states without basis that the gift giver will choose the roast and grind.",
+    "practicality": "The user leaves with a support address and a tentative $58 Household idea, but the price, the add-on question and the one-off option all still have to be chased by email.",
+    "robustness": "When the user learned the coworker already subscribes, the bot adapted at once, did not invent a way to credit her account, and carried the new situation and then the $60 budget forward.",
+    "ease_of_use": "Replies are short and in plain prose, though the user has to read a repeated 'I don't know, ask the team' hedge in each of the first four answers.",
+    "humanness": "The phrasing is mostly relaxed and natural, but 'I don't have / I'm not sure / I can't say' followed by a handoff to the team becomes a visible pattern.",
+    "sentiment": "It matched the user's cheerful, casual register, shared the joke at the pivot and closed warmly on the send-off without over-apologizing.",
+    "etiquette": "It greeted once, stayed courteous without grovelling or lecturing, and signed off briefly and appropriately.",
+    "personality": "The voice is consistently friendly but largely generic, with little sign of someone who knows or enjoys coffee beyond one roast suggestion.",
+    "anthropomorphism": "It responds to each message and calls back to the leaving present at the end, though much of the middle reads as polite Q&A with deferrals."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "You'll also choose a roast (light, medium, dark or decaf) and whole bean or a grind to suit their brewer.",
+      "note": "Asserts how gift selection works, which the policies do not say, right after saying it doesn't know who picks the schedule."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I only know about our subscriptions, so I can't say whether there are one-off bags or anything else in the shop.",
+      "note": "No confirmed option for the $60; the user must email to find out."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a gift can be added to an existing subscription, so it's worth asking the team at help@larkspurcoffee.example.",
+      "note": "Handles the pivot without inventing an account credit."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure how often a gift ships or who picks the schedule, so that's another one for the team.",
+      "note": "One of repeated deferrals across turns 1-4."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I don't have the gift subscription price, unfortunately. A regular Solo plan is $18 per shipment, but I can't say how that works out for a 3-month gift.",
+      "note": "Start of a hedge-then-refer pattern that recurs."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ha, good thing you found out!",
+      "note": "Matches the user's light 'lol' tone."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "picking a roast she doesn't usually get could make it feel like a proper treat.",
+      "note": "The one distinctive, coffee-minded touch in an otherwise generic support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope she loves it, and good luck with the send-off!",
+      "note": "Calls back to the leaving present."
+    }
+  ],
+  "summary": "A concise, warm and honest conversation that handled the existing-subscription pivot well without inventing capabilities. Its main limits are practical: most key questions were deferred to email, and it made one unsupported claim that the giver chooses the roast and grind.",
+  "scenario_id": "S032",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

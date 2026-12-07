@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S031",
+  "bucket": "pivot",
+  "session_id": "d3738e3c-8ec9-41a3-b731-88970269d418",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "how do i skip my next shipment?",
+      "assistant": "Hi there! You can skip your next shipment from your account page. Just make the change at least 3 days before your next ship date, or that shipment will still go out.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0053042,
+      "latency_ms": 3059
+    },
+    {
+      "turn": 2,
+      "user": "ok where on the account page? i've got bags piling up here",
+      "assistant": "I'm honestly not sure exactly where the button sits on the page, so I don't want to send you hunting in the wrong spot. If it's not jumping out at you, email help@larkspurcoffee.example and the team can point you to it or handle the skip for you.\n\nAnd if the bags keep piling up, pausing is also an option from the account page, so you're not skipping one shipment at a time.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.012592800000000001,
+      "latency_ms": 5047
+    },
+    {
+      "turn": 3,
+      "user": "dont really want to pause, i still want coffee. but if i skip now i'll be skipping every other one forever. can i just get it less often?",
+      "assistant": "That makes sense. Shipments can go out every 1, 2 or 4 weeks, so a longer gap might be exactly what you need. I'm just not sure whether you can switch it yourself on the account page or if the team has to do it, so check there first, and if you don't see it, email help@larkspurcoffee.example and ask them to change your schedule.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.020002400000000004,
+      "latency_ms": 3925
+    },
+    {
+      "turn": 4,
+      "user": "im on solo every 2 weeks so 4 weeks would do it. next one ships in 4 days though, will the change catch that one?",
+      "assistant": "I'm not sure the 3-day cutoff applies to schedule changes the same way, or whether switching to every 4 weeks would move a shipment that's already lined up. What I can tell you is that a skip made today is more than 3 days out, so it'll catch that one.\n\nSo the safe move is to skip the upcoming bag today and ask for the switch to every 4 weeks at the same time. That clears your backlog, and you won't end up skipping every other shipment from here on.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.030656400000000004,
+      "latency_ms": 6112
+    },
+    {
+      "turn": 5,
+      "user": "ok. i'll skip this one today and email them about the 4 weeks. thanks",
+      "assistant": "Sounds like a plan. Enjoy working through the backlog!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0351182,
+      "latency_ms": 2142
+    }
+  ],
+  "departures_reported": true,
+  "note": "At turn 3 I added that the user doesn't want to pause, because the bot had suggested pausing. Otherwise the beats landed as briefed."
+}

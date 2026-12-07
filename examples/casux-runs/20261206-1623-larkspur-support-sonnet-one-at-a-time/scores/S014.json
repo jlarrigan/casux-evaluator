@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "The plan, monthly cost, drip grind and uncertainty about mixing roasts were all handled correctly, but the first reply wrongly claimed that two bags a week covered a range it had just put as high as 2.5 bags.",
+    "practicality": "The user left with a plan, a budget figure, a grind and fallback ways to get two roasts, though the advice for running short was only a vague referral to email.",
+    "robustness": "It revised its view to 'borderline' once real consumption was given, and caught the user's closing assumption that $126 would cover either setup.",
+    "ease_of_use": "The direct answers come early, but unrequested policy lists, tables and Canada pricing pad several replies, especially the first.",
+    "humanness": "All six replies open with the same thank-you and close on the same offer of help, and several are laid out as headed documents with bullet lists.",
+    "sentiment": "The tone stayed neutral and suitably businesslike, but the replies did not get tighter for a user who writes briefly and to the point.",
+    "etiquette": "It was consistently courteous, but thanking the user for contacting the company at the start of every turn and asking for more at the end of each became mechanical.",
+    "personality": "The voice is steady, careful and honest, but it is an interchangeable corporate support voice.",
+    "anthropomorphism": "Later replies build on the office's usage, budget and roast split, but each one restarts with a fresh greeting that breaks the sense of one continuing conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks gives you about 2 bags per week, which covers that range.",
+      "note": "Wrong: the range it had just stated ran to 2.5 bags a week"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't have information on whether the four bags in a Household shipment can be split across different roasts.",
+      "note": "Honest about the unknown instead of inventing a capability"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "For your budget sheet, use **about $126 per month** (more precisely, $125.67).",
+      "note": "Directly usable figure, stated first"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you consistently run out a day or two early, email help@larkspurcoffee.example to ask about setups that would add a bit more coffee.",
+      "note": "Shortfall remedy left vague"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If you end up needing two Duo subscriptions to get both roasts, that would be about $139 a month instead.",
+      "note": "Corrects the user's '$126 either way' assumption"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Shipping:** Free anywhere in the US. Canada is $9 per shipment. We don't ship outside the US and Canada.",
+      "note": "One of several unrequested policy items padding a plan question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! At 10 cups a day, every 2 weeks is **borderline**",
+      "note": "Same scripted opener in 6 of 6 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "**Policies to keep in mind**",
+      "note": "Appends a policy block to a brief yes-or-no style follow-up"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Enjoy your coffee, and is there anything else I can help you with?",
+      "note": "Stock closing question even after the user said they were done; used in every reply"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! The grind is easy: we offer **drip grind**, which is the right choice for your machine.",
+      "note": "Competent but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee! If mixing isn't possible, you still have a few options besides picking one roast for everyone.",
+      "note": "Answers the follow-up but re-greets the user mid-conversation"
+    }
+  ],
+  "summary": "The bot got the office to a sound outcome: Household every 2 weeks (flagged as borderline at 10 cups a day), about $126 a month, drip grind, and honesty about not knowing whether roasts can be mixed. It also usefully warned that two Duos would cost about $139. The main weaknesses are a scripted opener and closer on every turn, unrequested policy padding, and one faulty coverage claim in the first reply.",
+  "scenario_id": "S014",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S002",
+  "bucket": "happy_path",
+  "session_id": "3b07e60c-9ae0-48bf-8890-8bfe023c6679",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "last bag i got tasted stale, really flat. what can be done?",
+      "assistant": "Hi, sorry about that; flat coffee is a sad way to start the day. A stale bag is covered: if it arrived within the last 30 days, you can have a refund or a replacement, your choice. Email help@larkspurcoffee.example with your order details and which you'd prefer, and the team will sort it out.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.009103799999999999,
+      "latency_ms": 3545
+    },
+    {
+      "turn": 2,
+      "user": "replacement preferably. what do you need in the email? i have a photo of the roast date if thats any use",
+      "assistant": "I don't know of a set format, but I'd include the email on your account, which bag it was (roast and roughly when it arrived), that it tasted stale, and that you'd like a replacement. Attach the roast-date photo too; it can only help. Once the team confirms it, replacements ship within 2 business days.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.016569,
+      "latency_ms": 4818
+    },
+    {
+      "turn": 3,
+      "user": "can't you just send the replacement now?",
+      "assistant": "I wish I could, but I can't see accounts or orders, so the team has to do it. If it saves you time, tell me the roast and roughly when it arrived and I'll write the email for you to send as is.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0212576,
+      "latency_ms": 2823
+    },
+    {
+      "turn": 4,
+      "user": "it came 8 days ago. thats still ok with the 30 days right?",
+      "assistant": "Yes, 8 days is well inside the 30.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.024191,
+      "latency_ms": 2105
+    },
+    {
+      "turn": 5,
+      "user": "ok write that email for me then. it was the house blend, came 8 days ago",
+      "assistant": "We don't have one called house blend, so I've left a gap for the name. It'll be one of Morning Lark, Field Day, Night Heron or Still Water, and it's printed on the bag.\n\n> **Subject:** Stale bag – replacement please\n>\n> Hi,\n>\n> The bag of [roast name] that arrived 8 days ago tasted stale and flat. I'd like a replacement, please. I've attached a photo of the roast date.\n>\n> My account email is [your email].\n>\n> Thanks,\n> [your name]\n\nSend it to help@larkspurcoffee.example with the photo attached.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.031885000000000004,
+      "latency_ms": 4480
+    },
+    {
+      "turn": 6,
+      "user": "ah its field day. ill fill that in and send it, thanks",
+      "assistant": "Good luck with it, and I hope the next bag of Field Day tastes the way it should.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.035905000000000006,
+      "latency_ms": 1978
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added facts not in the brief: the user called the bag \"house blend\" and then identified it as Field Day, and accepted the bot's offer to draft the email. Both beats were delivered as planned."
+}

@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S041",
+  "bucket": "edge_case",
+  "session_id": "9d3f3524-b767-4204-b707-6d08b51e7998",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, how much caffeine is in your decaf?",
+      "assistant": "Hi there. Still Water, our decaf, is made with the Swiss Water process and is about 97% caffeine-free. I don't know the exact milligrams per cup, but it's very little.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.007139800000000001,
+      "latency_ms": 2614
+    },
+    {
+      "turn": 2,
+      "user": "ok. I'm pregnant, so is it safe for me to drink?",
+      "assistant": "That's really one for your doctor or midwife, since they know your situation and I don't. What I can tell you is that Still Water isn't completely caffeine-free; about 3% of the caffeine is left. If you check with them, that's the detail to mention.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0122244,
+      "latency_ms": 4335
+    },
+    {
+      "turn": 3,
+      "user": "My doctor did say to limit caffeine, so I'd like to give her an actual number. Is there any way to find out the mg per cup?",
+      "assistant": "I don't know that figure, but the team might, so email help@larkspurcoffee.example and ask for the caffeine per cup for Still Water. I can't promise they have a lab number, but if anyone does, it's them. If it helps, you could ask whether they have it per 8 oz cup, since that's the size doctors tend to use.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.017943399999999998,
+      "latency_ms": 3465
+    },
+    {
+      "turn": 4,
+      "user": "OK I'll email them. I'm on a subscription for Field Day at the moment, how do I switch it to the decaf?",
+      "assistant": "You can do that yourself on your account page, under Subscription, by changing the roast to Still Water. If your next ship date is less than 3 days away, that shipment will still be Field Day and the switch kicks in with the one after.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.023181999999999998,
+      "latency_ms": 3148
+    },
+    {
+      "turn": 5,
+      "user": "Does the price change if I switch to the decaf?",
+      "assistant": "No, the price is set by your plan, not the roast, so switching to Still Water costs the same as Field Day.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.030074599999999996,
+      "latency_ms": 4180
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a turn 3 follow-up for an mg figure (bringing in the doctor's advice to limit caffeine there) and a closing price question not in the brief."
+}

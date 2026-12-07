@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S010",
+  "bucket": "happy_path",
+  "session_id": "91150048-472d-41cc-9e12-f2b4dff4aa33",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hey do you have a decaf? and how does the subscription thing work",
+      "assistant": "Hi there! Yes, we do: Still Water is our decaf, a medium roast, and you can get it whole bean or ground for drip, espresso or French press.\n\nFor the subscription, you pick a plan and how often you want it, every 1, 2 or 4 weeks:\n\n- **Solo:** one 12 oz bag, $18 per shipment\n- **Duo:** two bags, $32\n- **Household:** four bags, $58\n\nShipping's free in the US, and you can pause, skip or cancel anytime from your account page.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.009377199999999999,
+      "latency_ms": 3838
+    },
+    {
+      "turn": 2,
+      "user": "nice. i just have a regular drip machine so id get it ground for that right? one bag is probably plenty, its just me",
+      "assistant": "Yep, drip grind is the one for a regular machine, and Solo makes sense for just you. Then you just pick how often you want a bag to show up.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.015251599999999999,
+      "latency_ms": 3637
+    },
+    {
+      "turn": 3,
+      "user": "can i change how often later if i guess wrong",
+      "assistant": "I'm honestly not sure whether you can switch the frequency itself. Your account page should show it, or help@larkspurcoffee.example can tell you for sure. Either way, you can skip or pause a shipment anytime if the bags start piling up, so guessing wrong won't leave you buried in coffee.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.020795599999999997,
+      "latency_ms": 3456
+    },
+    {
+      "turn": 4,
+      "user": "ok. how long would one bag last me tho? i do one mug most evenings",
+      "assistant": "Depends on your mug and how strong you like it, but a 12 oz bag makes roughly 15 to 20 mugs, so at most evenings it'd last you around three weeks. Every 4 weeks is probably your closest fit. You might run out a few days early, but that beats stale beans stacking up.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0297686,
+      "latency_ms": 5340
+    },
+    {
+      "turn": 5,
+      "user": "cool, ill do solo still water, drip, every 4 weeks. thanks",
+      "assistant": "Sounds like a great setup. Enjoy your evening mugs!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0337194,
+      "latency_ms": 2099
+    }
+  ],
+  "departures_reported": true,
+  "note": "Turn 2 raised the drip machine and also volunteered that one bag was probably enough since it's just them. Turn 3 added a question not in the brief, about changing the frequency later."
+}

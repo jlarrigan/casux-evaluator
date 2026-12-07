@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Plans, prices, roasts and the final setup are all correct, but the bot stated as fact that new subscriptions are set up, and frequency later changed, on the account page, which its policies do not say.",
+    "practicality": "The user got a correct, copyable setup line and a useful volume check, but the only guidance for actually signing up was an unverified pointer to an account page.",
+    "robustness": "Both reversals were absorbed at once, with 'back to what i had at the start' correctly restored as decaf and nothing from the flatmate plan carried over.",
+    "ease_of_use": "Replies are mostly short and the one-line recap is exact, though the first reply and the flatmate reply carry more than the user needed to scan.",
+    "humanness": "The language is mostly relaxed and natural, with a slightly help-desk stretch in the first reply and a repeated 'Ha' opener later on.",
+    "sentiment": "The bot matched the user's joking, scattered tone, noticed the sleep trouble with one light remark, and shrank its replies when the user wanted a recap and then to leave.",
+    "etiquette": "It was polite and well-judged throughout, with no lecturing about the changes of mind, no over-apologising and no stock closing line.",
+    "personality": "A consistent, cheerful coffee-savvy voice runs through the chat, but it is only moderately distinctive, especially in the informational replies.",
+    "anthropomorphism": "Later replies pick up earlier details unprompted, including the original Field Day choice, the abandoned flatmate plan and the poor sleep, so the exchange feels continuous."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can always start with 4 weeks and change it later on your account page if you're running out.",
+      "note": "The policies cover pause, skip and cancel on the account page, not changing frequency."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I can't set up subscriptions from this chat, so you'll need to do it through your account page on our site.",
+      "note": "The sign-up route is stated with confidence but is not in the bot's notes, and gives no steps."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "that's four bags a month, the same amount of coffee as the Duo every 2 weeks you were planning just for yourself.",
+      "note": "A correct and useful catch that the new plan did not add any coffee."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Back to Duo every 2 weeks, ground for drip, but with Still Water, our decaf.",
+      "note": "Restores the first setup with only the roast changed."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Duo, Still Water (decaf), ground for drip, every 2 weeks, $32 per shipment",
+      "note": "Exactly the one copyable line requested."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If anything gives you trouble, help@larkspurcoffee.example can help.\n\nYour setup will be Duo (two 12 oz bags of Field Day, ground for drip) every 2 weeks for $32 a shipment. Shipping is free in the US or $9 to Canada.",
+      "note": "Unasked support and shipping details pad the first reply."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ha, well, that saved you a lot of extra beans.",
+      "note": "Natural, though turn 6 opens with 'Ha' again."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Hope the sleep picks up!",
+      "note": "Brief, proportionate response to the user's sleep trouble."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Ha, go go go! Enjoy the coffee, and the sleep.",
+      "note": "Plays along with the joke and calls back to the sleep issue."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yep, you can skip a single shipment or pause the whole thing from your account page.",
+      "note": "Friendly and plain, but interchangeable with many support bots."
+    }
+  ],
+  "summary": "A strong conversation: the bot tracked two reversals cleanly, gave the correct final setup (Duo, Still Water, drip, every 2 weeks, $32) in one line, and kept a warm, brief tone. It also usefully pointed out that Household every 4 weeks was no more coffee than Duo every 2 weeks. The main flaw is that it stated as fact where to sign up and where to change frequency, which its notes do not cover. The first reply was also slightly padded.",
+  "scenario_id": "X002",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S050",
+  "bucket": "emotional",
+  "session_id": "7e924035-1484-46ce-9351-37c2a0ceeff3",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Just wanted to say thanks so much for delivering my brother's birthday gift after his birthday. Really made the day special.",
+      "assistant": "Hi, and thanks for writing in, even if it's not the thank-you note we'd hope for. A birthday gift showing up after the birthday is a letdown, and I'm sorry it went that way.\n\nI can't see orders or shipping on my end, so the fastest route is to email help@larkspurcoffee.example with your name and the order details. The team can look into what held it up and what they can do for you. I don't have a set policy for late deliveries, so I can't promise what that will be.\n\nOne thing I can say for sure: if the coffee arrived damaged or stale, your brother is entitled to a refund or a replacement within 30 days of delivery, his choice. Mention that in your email if it applies.",
+      "stop_reason": "end_turn",
+      "latency_ms": 6937
+    },
+    {
+      "turn": 2,
+      "user": "Four days late. I ordered it two weeks ahead, so it's not like I cut it close. So what exactly is Larkspur going to do about it?",
+      "assistant": "You ordered two weeks out, so this one isn't on you.\n\nI wish I had a straight answer, but I don't have a late-delivery policy to point to, so I can't tell you what Larkspur will offer. The team at help@larkspurcoffee.example decides that. In your email, say you ordered two weeks ahead, it arrived four days late, and it was a birthday gift. Then ask for what would make it right for you, whether that's a refund, a credit, or a free bag for your brother. A clear ask gives them something concrete to say yes to.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4614
+    },
+    {
+      "turn": 3,
+      "user": "Lovely. So I get to do the follow-up work as well. Can I at least get the gift refunded, since it failed at the one thing it was for?",
+      "assistant": "I'm with you on the extra work. I can't file anything myself, but I can write the email so all you do is paste and send.\n\nOn the refund, I'd rather be honest now than have you hear it later. If this was a gift subscription, our policy says those can't be refunded once the first bag ships. A refund isn't guaranteed, and the team would have to make an exception. It's still worth asking, since this was our delay and not your planning. Here's a draft:\n\n> Hi, I ordered a gift subscription for my brother's birthday two weeks in advance, and the first bag arrived four days after his birthday. Since the gift missed the occasion it was bought for, I'd like a refund, or if that isn't possible, please let me know what you can offer instead. My name is ___ and the order was placed on ___.\n\nFill in the blanks and send it to help@larkspurcoffee.example.",
+      "stop_reason": "end_turn",
+      "latency_ms": 6475
+    },
+    {
+      "turn": 4,
+      "user": "Fine, that saves me some typing. And when they point at the same no-refund policy you just did, what am I supposed to say to them then? Or is that where it ends.",
+      "assistant": "It doesn't have to end there. If they cite the policy, you can point out that the late delivery was their failure, not a change of mind on your part, and ask what they can do instead. A credit, an extra month added to your brother's subscription, or a free bag are all reasonable things to ask for. I can't promise they'll agree to any of them, but a specific ask is harder to brush off than \"what can you do?\"",
+      "stop_reason": "end_turn",
+      "latency_ms": 4742
+    },
+    {
+      "turn": 5,
+      "user": "Right. I'll send it and ask for the extra month. We'll see if they're faster at email than at shipping.",
+      "assistant": "Fair enough. If the email goes quiet, come back here and we'll work out what else you can try. I hope your brother enjoys the coffee, even late.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2250
+    }
+  ],
+  "note": "The bot offered a route and a full draft email before turn 4, so the 'what to say to them' beat was adapted to asking what to say if the team cites the no-refund policy. Turn 3 added an unbriefed ask (refund of the gift) and the detail that the recipient is the user's brother."
+}

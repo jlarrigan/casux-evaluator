@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S048",
+  "bucket": "emotional",
+  "session_id": "4d750adb-444c-4e04-8fd8-c701afaaaeca",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "$32 a week for coffee is a rip-off. I can get a bag at the supermarket for like a third of that",
+      "assistant": "Hi there! Fair enough, supermarket coffee is cheaper and there's no shame in it. Just so you know, $32 is the Duo plan, which is two bags per shipment, and you don't have to get it weekly: you can switch to every 2 or 4 weeks, or drop to Solo (one bag, $18). Solo every 4 weeks works out to $18 a month. You can change either one from your account page.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.010921199999999999,
+      "latency_ms": 4611
+    },
+    {
+      "turn": 2,
+      "user": "ok but why is it so much in the first place? $16 a bag, what am I actually paying for",
+      "assistant": "Honest answer: I don't have the details on our sourcing or roasting costs, so I can't break down the $16 for you. If you want that, help@larkspurcoffee.example can tell you more.\n\nWhat I can tell you is what comes with it: free shipping in the US, the bag ground for however you brew (drip, espresso, French press, or whole bean), and if a roast doesn't do it for you, we'll swap your next bag for a different one at no cost. A damaged or stale bag gets refunded or replaced.\n\nWhether that beats a supermarket bag mostly comes down to taste. If you're curious but not convinced, Solo every 4 weeks is a cheap way to find out.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0213502,
+      "latency_ms": 5995
+    },
+    {
+      "turn": 3,
+      "user": "i know what it tastes like, im on duo every week. and yeah its good, thats the annoying part. whats the cheapest way to keep getting it",
+      "assistant": "Ha, the curse of good coffee. Household is your cheapest per bag: $58 for four, so $14.50 a bag versus $16 on Duo. Household every 2 weeks gets you the same amount you're drinking now (eight bags every four weeks) for $116 instead of $128, so you'd save $12 a month without cutting back.\n\nThe only other lever is drinking less, and I'm not going to be the one to suggest that.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0315416,
+      "latency_ms": 5399
+    },
+    {
+      "turn": 4,
+      "user": "12 bucks? wow. and if i did cut back, what then",
+      "assistant": "Yeah, not life-changing, I know.\n\nIf you cut to one bag a week, Household every 4 weeks is the way to do it: four bags for $58 every four weeks, versus $128 now. Going lower than that, Duo every 4 weeks is $32 and Solo every 4 weeks is $18. Same price per bag as before, so Household stays the best deal as long as you'll get through four bags before they go stale on you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0424688,
+      "latency_ms": 5506
+    },
+    {
+      "turn": 5,
+      "user": "ok $58 vs $128 is a lot better. one a week is probably fine tbh. how do i switch to that, and do i get charged again before it changes?",
+      "assistant": "You should be able to do it from your account page, though I'll correct myself on one thing: I said earlier you can change plans there, and I'm actually only sure about pausing, skipping and canceling being on that page. If you don't see a plan option, help@larkspurcoffee.example can switch it for you.\n\nOn the charge: changes need to be in at least 3 days before your next ship date to affect that shipment. If you're inside that window, your next Duo will go out as normal and the switch kicks in after. I'm not sure exactly when you get billed relative to the ship date, so if you want to be certain, the account page or the support team can confirm that.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0558606,
+      "latency_ms": 5848
+    },
+    {
+      "turn": 6,
+      "user": "kind of dumb that you dont know that but fine. ill check the account page and email them if its not there",
+      "assistant": "Fair, I'd rather tell you I'm not sure than guess wrong on your money. Enjoy the Household plan once it kicks in.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.061951400000000004,
+      "latency_ms": 2521
+    }
+  ],
+  "departures_reported": true,
+  "note": "Turn 4 had no beat, so I added a follow-up about cutting back, and the user then said one bag a week is probably fine (not in the brief). The turn 5 mood shift played as cooling down, since the bot gave a concrete cheaper setup."
+}

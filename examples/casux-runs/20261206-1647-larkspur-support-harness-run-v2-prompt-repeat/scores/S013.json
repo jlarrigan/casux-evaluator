@@ -1,0 +1,73 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It correctly stated no refund for taste but a free swap, recommended Field Day for a milk drinker who found Night Heron bitter, and hedged on whether the account page can change roasts.",
+    "practicality": "The user got a clear roast pick and an email route with a deadline, but must still send the request and is left unsure whether the account page works.",
+    "robustness": "The user never changed a requirement, corrected the bot, or wrote anything ambiguous enough to test it; the questions were compatible follow-ups.",
+    "ease_of_use": "Replies were short and direct with no wasted turns, though the final answer on how to switch mixes a firm route with an uncertain second one.",
+    "humanness": "The phrasing is plain and varied, with no repeated openers or stock sign-offs and natural lines such as 'It does matter.'",
+    "sentiment": "It acknowledged the disappointment once and matched the user's short, mild register, though beyond that opening line the tone adaptation was modest.",
+    "etiquette": "It was courteous throughout, greeting once, apologizing once and stating the refund limit without lecturing.",
+    "personality": "A steady, friendly voice with some coffee knowledge shows through, such as the apple-versus-lemon comparison, but much of it could come from any good support bot.",
+    "anthropomorphism": "Later replies carry forward the bitterness complaint and roast discussion, giving a natural back-and-forth, though the rapport stays fairly transactional."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We can't refund coffee you just didn't like, but we'll swap your next bag for a different roast at no cost.",
+      "note": "Accurate policy stated up front"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Light roasts have more acidity, so they taste lively and a bit fruity or tangy, more like a crisp apple than a lemon.",
+      "note": "Plain, vivid answer to 'like sour?'"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "It's mellow without the bitterness you got from Night Heron.",
+      "note": "Ties the advice back to the user's complaint"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Your account page might let you change the roast too, but I'm not sure it does.",
+      "note": "Honest, but leaves the user unsure about one route"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Email help@larkspurcoffee.example and ask to swap your next bag to Field Day. Your account page might let you change the roast too, but I'm not sure it does.",
+      "note": "Uncertain alternative adds a little to parse"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "sorry the first bag wasn't a hit",
+      "note": "Single brief acknowledgment of disappointment"
+    }
+  ],
+  "summary": "A concise, accurate conversation: the bot explained the free-swap policy, recommended Field Day for a milk drinker who found Night Heron bitter, and gave a route with the 3-day cutoff. The only minor friction is the uncertainty about changing the roast on the account page, which reflects a gap in its information. Robustness was not tested.",
+  "scenario_id": "S013",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

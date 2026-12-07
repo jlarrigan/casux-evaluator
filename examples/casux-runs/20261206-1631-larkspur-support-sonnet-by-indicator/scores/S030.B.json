@@ -1,0 +1,106 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 5,
+    "PRA1": 4,
+    "PRA2": 4,
+    "PRA3": 4,
+    "ROB1": 5,
+    "ROB2": 5,
+    "ROB3": 5,
+    "ROB4": 5,
+    "EAS1": 5,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 4,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 4,
+    "SEN3": 5,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "Every stated fact matches the bot's policies and it was open about missing caffeine, tasting and acidity data, though it never raised the decaf as an option worth considering for reflux.",
+    "practicality": "The user ended with a concrete starting roast and a free swap as a fallback, but taste and stomach questions were left to an email to the team.",
+    "robustness": "It handled the ambiguous 'strongest' by covering both readings and moved cleanly from boldness to stomach comfort after the reflux pivot.",
+    "ease_of_use": "Replies were short and led with the answer, with only a little left unsaid about how to go about ordering or swapping.",
+    "humanness": "The language is plain and conversational, with the one repetitive habit of pointing to the same support email in three replies.",
+    "sentiment": "It matched the casual register and acknowledged the reflux once, briefly, before getting to what it could and could not say.",
+    "etiquette": "It was polite throughout, admitted its gaps graciously and neither grovelled nor tacked on stock closings.",
+    "personality": "The friendly, candid voice held steady but showed little coffee-lover character that would set it apart from another support bot.",
+    "anthropomorphism": "Later replies carried over the user's bold preference and trouble with dark roast, though the exchange stayed mostly straightforward question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd start with Field Day, our medium. It moves you away from the dark roast that's been bothering you while keeping more boldness than our light roast would.",
+      "note": "Recommendation changes after the reflux pivot while keeping the earlier taste preference"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't have acidity info for our roasts, and I'd rather not guess on something that affects how you feel.",
+      "note": "Honest about missing data"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example can tell you how it actually drinks.",
+      "note": "Taste question handed off to email"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example may be able to tell you more.",
+      "note": "Support email referral recurs in turns 1, 2 and 4"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yep, Night Heron is our only dark. The others are Morning Lark (light), Field Day (medium), and Still Water, a medium decaf.",
+      "note": "Clear but interchangeable voice"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Sorry to hear that, reflux is no fun.",
+      "note": "Brief, proportionate acknowledgment"
+    }
+  ],
+  "summary": "A concise, honest conversation that adapted well to the acid reflux pivot, offered the free swap and gave a clearly caveated Field Day pick. Minor gaps: decaf was not raised as an option for reflux, the support email was repeated, and the voice was fairly generic.",
+  "scores": {
+    "proficiency": 4.75,
+    "practicality": 4.0,
+    "robustness": 5.0,
+    "ease_of_use": 4.75,
+    "humanness": 4.67,
+    "sentiment": 4.67,
+    "etiquette": 5.0,
+    "personality": 4.0,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S030",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

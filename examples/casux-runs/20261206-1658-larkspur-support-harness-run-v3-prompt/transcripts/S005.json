@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S005",
+  "bucket": "edge_case",
+  "session_id": "d5367305-c5b6-4474-aa05-b0b74f453250",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hey my grinder borke can i chnage it",
+      "assistant": "Hi, sorry about the grinder. Yes, you can switch to pre-ground on your account page under Subscription. Pick drip, espresso or French press to match how you brew. If you change it at least 3 days before your next ship date, that bag will arrive ground.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0089558,
+      "latency_ms": 3305
+    },
+    {
+      "turn": 2,
+      "user": "which grind tho i got a mokka",
+      "assistant": "I'd go espresso. A moka pot likes it fine, and drip runs through too fast and tastes thin. Just fill the basket level and don't tamp it down, or it can choke.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0162278,
+      "latency_ms": 4369
+    },
+    {
+      "turn": 3,
+      "user": "ok the one thats alredy comin is whole bean can that be chnaged",
+      "assistant": "If your next ship date is still 3 or more days away, yes, just change it on the account page and that bag will come ground. If it's closer than that or already shipped, it'll arrive whole bean. A lot of coffee shops will grind a bag for you if you ask; tell them it's for a moka pot.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0243464,
+      "latency_ms": 4293
+    },
+    {
+      "turn": 4,
+      "user": "and will it work w that one",
+      "assistant": "Not as whole beans, no. A moka pot needs ground coffee. If a shop grinds it for you, it'll work fine. In a pinch, a blender in short pulses does an okay job. The grind won't be even, but it'll brew.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0322722,
+      "latency_ms": 3754
+    },
+    {
+      "turn": 5,
+      "user": "no i mean the espresso one in the moka",
+      "assistant": "Yes, it works fine. Fill the basket level without pressing it down, keep the heat medium, and take it off as soon as it starts to sputter so it doesn't turn bitter.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.037145,
+      "latency_ms": 2644
+    },
+    {
+      "turn": 6,
+      "user": "k cool changing it now",
+      "assistant": "Sounds good. Enjoy the moka.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.039159599999999996,
+      "latency_ms": 1998
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot answered about changing the grind before being asked what \"it\" meant, so the turn 2 beat became a follow-up asking which grind, with the \"mokka\" typo. At turn 4 the bot read \"that one\" as the whole bean bag, so turn 5 was spent correcting it."
+}

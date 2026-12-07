@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot gave sound storage advice and was honest about what it didn't know on grind changes, but stated that the schedule can be changed from the account page, which its policies do not say.",
+    "practicality": "The storage and freezer advice can be used at once, but the user still has to look for the grind setting and possibly email the team to learn whether the next bag will be whole bean.",
+    "robustness": "The user never changed goal, corrected the bot, or wrote anything ambiguous or garbled; the questions only added compatible requests.",
+    "ease_of_use": "Replies are short and clear with next steps, though the 8-day answer makes the user read past an explanation of an unrelated cutoff before reaching what to do.",
+    "humanness": "The sentences are plain and conversational with varied openings and no stock closing line.",
+    "sentiment": "The bot shared the excitement about the grinder and closed cheerfully, but the middle replies turn mostly informational and pass over the user's laughing 'oops'.",
+    "etiquette": "It was courteous throughout, corrected the fridge habit without lecturing, and signed off briefly without servility.",
+    "personality": "A consistent, friendly coffee-person voice shows in lines about grinding fresh, though the account and policy answers are fairly generic.",
+    "anthropomorphism": "The bot carried context forward, tying freezer advice to the cupboard and piling bags and signing off on the first whole-bean brew, in a mostly question-and-answer rhythm."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you can also skip a shipment or switch to a longer schedule from your account page.",
+      "note": "The policies cover pause, skip and cancel on the account page, not changing the schedule."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure. Our 3-day cutoff covers pausing, skipping and cancelling, but I don't have anything on how long a grind change takes to kick in.",
+      "note": "Honest, but the user must email to be certain about the next bag."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Our 3-day cutoff covers pausing, skipping and cancelling",
+      "note": "Detour through a cutoff that does not apply to the question."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "An airtight, opaque container in a cool, dark cupboard is the way to go, and grind right before you brew.",
+      "note": "Short, sound storage advice."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That's the best part of having a grinder anyway.",
+      "note": "Natural, person-like phrasing."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hey, congrats on the grinder! 🎉",
+      "note": "Matches the user's pleased, casual tone."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy that first whole-bean brew! ☕",
+      "note": "Brief sign-off that calls back to the user's situation."
+    }
+  ],
+  "summary": "A short, friendly and mostly accurate exchange with good storage advice and honest uncertainty about grind changes. The main weaknesses are an unsupported claim that the schedule can be changed on the account page, and the user being left to confirm the grind switch and timing themselves. Robustness was not tested.",
+  "scenario_id": "S020",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

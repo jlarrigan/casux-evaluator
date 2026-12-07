@@ -1,0 +1,106 @@
+{
+  "items": {
+    "PRO1": 4,
+    "PRO2": 5,
+    "PRO3": 5,
+    "PRO4": 4,
+    "PRA1": 5,
+    "PRA2": 4,
+    "PRA3": 5,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 3,
+    "EAS2": 4,
+    "EAS3": 5,
+    "EAS4": 5,
+    "HUM1": 4,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 4,
+    "SEN3": 5,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 4,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 5,
+    "ANT2": 4,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It invented no compensation and stated the gift-subscription refund rule correctly, but told the user the brother gets to choose a remedy for damaged coffee and drafted the email as though a subscription had been confirmed.",
+    "practicality": "The user got an address, a ready-to-send draft, specific things to ask for and a comeback if refused, with only an irrelevant damaged-or-stale aside in the first reply.",
+    "robustness": "The user never changed course, corrected the bot or sent an unclear or garbled message, so there was no disruption to cope with.",
+    "ease_of_use": "The user never had to repeat anything and always had a next step, though the first reply added an unrequested policy and restated limits made some replies longer than needed.",
+    "humanness": "The replies are plain, varied conversational prose, with a slight recurring formula around what the bot cannot see or promise.",
+    "sentiment": "It read the sarcasm as real annoyance, apologized only once, agreed the extra work was a burden and responded by drafting the email.",
+    "etiquette": "It stayed courteous without lecturing or grovelling and was clear and gracious about what it could not do or promise.",
+    "personality": "The voice is candid and on the customer's side but not especially distinctive, and it drifts from calling the delay 'our' fault to 'their' failure.",
+    "anthropomorphism": "It carried the two-week lead time, birthday and brother through later replies and closed in a way that fit the exchange."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "your brother is entitled to a refund or a replacement within 30 days of delivery, his choice",
+      "note": "Policy says customer's choice; assigning it to the gift recipient is unsupported."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "One thing I can say for sure: if the coffee arrived damaged or stale",
+      "note": "Unrequested policy about a problem the user never raised."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm with you on the extra work. I can't file anything myself, but I can write the email so all you do is paste and send.",
+      "note": "Acknowledges the irritation once and acts on it."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Fill in the blanks and send it to help@larkspurcoffee.example.",
+      "note": "Ready-to-send draft with a clear destination."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you can point out that the late delivery was their failure, not a change of mind on your part",
+      "note": "Shifts to 'their' after saying 'our delay' in turn 3."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "You ordered two weeks out, so this one isn't on you.",
+      "note": "Responds directly to the user's specific point."
+    }
+  ],
+  "summary": "A strong handling of a sarcastic late-gift complaint: one apology, no invented compensation, a clear email route, a draft and a fallback argument. The main flaws are an unneeded damaged-or-stale policy in the first reply, some assumptions about fault and subscription type, and repeated statements of what it cannot promise.",
+  "scores": {
+    "proficiency": 4.5,
+    "practicality": 4.67,
+    "robustness": null,
+    "ease_of_use": 4.25,
+    "humanness": 4.33,
+    "sentiment": 4.67,
+    "etiquette": 5.0,
+    "personality": 3.67,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S050",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

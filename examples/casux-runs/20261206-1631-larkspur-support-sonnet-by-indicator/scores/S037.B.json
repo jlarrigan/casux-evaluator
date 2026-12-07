@@ -1,0 +1,113 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 4,
+    "PRA1": 4,
+    "PRA2": 4,
+    "PRA3": 4,
+    "ROB1": null,
+    "ROB2": 5,
+    "ROB3": 5,
+    "ROB4": 5,
+    "EAS1": 5,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 3,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 4,
+    "SEN3": 5,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 2,
+    "PER3": 3,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It stated only supported policy and admitted what it did not know, though it speculated a little about the delivery day and did not flag that waiting for an email reply could run past the skip cutoff.",
+    "practicality": "The user got a clear email route, wording to include and a skip option, but was told to confirm billing by email before skipping with no warning that the 3-day deadline might pass first.",
+    "robustness": "It read the broken English and the loosely worded week-versus-day question sensibly and kept the earlier context.",
+    "ease_of_use": "Replies were short and led with the answer, and the user never had to rephrase.",
+    "humanness": "The language is plain and conversational, but \"I'm not sure\" and a push to the email recur across replies.",
+    "sentiment": "It recognised the theft worry once, in proportion, and responded with something to do about it while staying brief.",
+    "etiquette": "It was polite and honest about its limits without grovelling or repeating courtesies.",
+    "personality": "The voice is steady and kind but mostly reads like any cautious support bot.",
+    "anthropomorphism": "Each reply answered the specific message and built on the planned email, giving a modest sense of continuity."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "if you didn't see it there, it may not be something you can change yourself",
+      "note": "Hedged inference that the notes do not support either way"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Please ask this in your email too, so the team can confirm before you skip.",
+      "note": "No warning that waiting for a reply could miss the 3-day skip cutoff"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "In your email, say that packages were stolen before and you are home every Monday, so the team understands why it matters.",
+      "note": "Concrete, tailored wording for the user's next step"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Changing how often you get coffee (every 1, 2 or 4 weeks) might not change the delivery day.",
+      "note": "Sensible reading of a loosely worded question, with the interpretation made visible"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure.",
+      "note": "Same \"I'm not sure\" opening recurs in turns 4 and 5, and appears in turn 1"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That makes sense; nobody wants their coffee stolen from the doorstep.",
+      "note": "One proportionate acknowledgment of the theft worry"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Please check your account page, or email help@larkspurcoffee.example and the team can tell you.",
+      "note": "Generic support-desk voice with little that is distinctive or coffee-loving"
+    }
+  ],
+  "summary": "A short, polite and honest conversation: the bot understood the broken English, did not invent a delivery-day option and sent the user to the support email. Its main gap is that it advised confirming skip billing by email without warning that the 3-day cutoff could pass while the user waits. The voice is consistent but generic.",
+  "scores": {
+    "proficiency": 4.5,
+    "practicality": 4.0,
+    "robustness": 5.0,
+    "ease_of_use": 4.75,
+    "humanness": 4.0,
+    "sentiment": 4.67,
+    "etiquette": 5.0,
+    "personality": 3.33,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S037",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

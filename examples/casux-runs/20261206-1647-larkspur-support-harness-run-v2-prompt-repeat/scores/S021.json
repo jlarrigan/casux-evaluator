@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The monthly figures, frequency match and admissions of uncertainty are sound, but the fallback of switching to Solo weekly would not fix running low or piling up because it delivers the same bag a week.",
+    "practicality": "The user got usable costs and a clear frequency pick, but had to email about tax, fees and frequency changes before signing up, and the Solo fallback offered no real remedy.",
+    "robustness": "Nothing tested it: the user never changed a requirement, corrected the bot, wrote ambiguously or garbled text, or added information that invalidated an earlier answer.",
+    "ease_of_use": "Replies are mostly short and follow the user's numbering, though the first answer stacks average, yearly and typical-month figures for every frequency.",
+    "humanness": "The language is mostly plain and conversational with no repeated openers or sign-offs, apart from some stacked hedging in the fee and frequency answers.",
+    "sentiment": "The bot matched a calm, methodical user with orderly, direct answers, mirroring the numbered format, in a conversation with little emotion to read.",
+    "etiquette": "It greeted once, stayed courteous without apologizing or flattering, and closed with a short natural sign-off.",
+    "personality": "The voice is consistently friendly and candid but largely interchangeable with other support bots and shows little coffee knowledge or character.",
+    "anthropomorphism": "The exchange flows naturally and builds on the user's consumption rate and plan choice, though rapport stays fairly transactional."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Every 2 weeks:** about $69 a month on average ($832 a year). Usually $64, sometimes $96.",
+      "note": "Correct arithmetic, including months with an extra shipment"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you find you're running low or piling up, you can skip a shipment or switch to Solo weekly, which is also one bag a week",
+      "note": "Solo weekly delivers the same rate, so it fixes neither problem"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Check your account page once you're set up, or ask help@larkspurcoffee.example.",
+      "note": "The change question stays open; checking after setup does not help a pre-signup decision"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "OK, I'll email them about the frequency change and the tax before we sign up.",
+      "note": "User leaves with follow-up work before they can decide"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "about $139 a month on average ($1,664 a year). Most months that's $128, or $160 when there are five ship dates.",
+      "note": "Four figures for one frequency; dense to scan"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have anything saying there's a cancellation fee, but I can't confirm there isn't one, so it's worth asking the team in the same email.",
+      "note": "Candid but generic support voice"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a plan. Enjoy the coffee once it starts arriving!",
+      "note": "Short, well-judged sign-off"
+    }
+  ],
+  "summary": "The bot gave correct monthly costs, matched Duo every two weeks to a bag a week, and was honest about what it did not know. Its main flaw is the turn 3 suggestion of Solo weekly as a fix for too much or too little coffee, when it supplies the same amount. The user still has to email about tax, fees and frequency changes before signing up.",
+  "scenario_id": "S021",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Gift lengths, espresso grind, swap-not-refund and free US shipping are all correct and no price is invented, but the bot states a \"chocolatey\" tasting note that its source notes do not contain.",
+    "practicality": "The user leaves knowing the grind and roast, but must email to choose between 3 and 6 months, and the bot did not offer the regular ship frequencies or any other help with that choice.",
+    "robustness": "The user never changed, corrected or contradicted anything and wrote nothing ambiguous, and the espresso detail was simply new compatible information.",
+    "ease_of_use": "Replies are short and direct with no repeated questions, though the first adds an unrequested roast recommendation and the price question ends in an email errand.",
+    "humanness": "The sentences are plain, varied and conversational, with one greeting and no repeated openers or stock sign-offs.",
+    "sentiment": "The bot matches the user's warm, relaxed register at the start and end, though the first reply moves quickly into a cautionary refund warning.",
+    "etiquette": "It is courteous and candid throughout, delivering the no-refund news and its own lack of pricing without lecturing or over-apologizing.",
+    "personality": "The voice is consistently friendly and plain with a little coffee knowledge, but much of it could come from any competent support bot.",
+    "anthropomorphism": "The exchange flows naturally and the sign-off recalls the chosen roast, though there is little other use of the thank-you occasion or the friend's situation beyond the immediate question."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Night Heron makes a rich, chocolatey shot",
+      "note": "Tasting note not found in the bot's source, which only says Night Heron is dark."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Go with the espresso grind, since without a grinder whole beans won't do her much good.",
+      "note": "Correct, reasoned grind choice."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't actually have the gift pricing or delivery schedule in front of me, and I'd rather not guess and have you surprised at checkout.",
+      "note": "Honest, but gives no help choosing between 3 and 6 months beyond emailing."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you're not sure what your friend drinks, Field Day, our medium roast, is a safe bet for most people.",
+      "note": "Roast advice the user had not asked for."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "they can't be refunded once the first bag ships, so it's worth double-checking the details before you order.",
+      "note": "Cautionary note in the first reply to a cheerful gift question."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "No refund for that, unfortunately, but if she doesn't love it we'll swap her next bag for a different roast at no cost.",
+      "note": "Clear and kind delivery of a limitation with the alternative."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yes, US shipping is free. Hope she loves the Night Heron!",
+      "note": "Friendly and consistent, with a callback, but fairly generic."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Hope she loves the Night Heron!",
+      "note": "Remembers the user's choice from the previous turn."
+    }
+  ],
+  "summary": "A short, warm and mostly accurate exchange: the bot gave the gift lengths, espresso grind and refund rule, and declined to invent gift prices. Its weak spots are leaving the 3-versus-6-month decision to an email and adding an unsupported tasting note.",
+  "scenario_id": "S015",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,120 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 5,
+    "PRA1": 5,
+    "PRA2": 4,
+    "PRA3": 5,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 4,
+    "EAS2": 4,
+    "EAS3": 5,
+    "EAS4": 5,
+    "HUM1": 3,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 5,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 4,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 3
+  },
+  "rationale": {
+    "proficiency": "Every policy claim matches the source and unknowns about photos, timing and returns are admitted, though it did not confirm that a delivery yesterday is well inside the 30-day window.",
+    "practicality": "The user has an email address, what to write, a suggestion to attach photos and advice to keep the bag, with only the unknowns left for the team.",
+    "robustness": "The user never changed course, corrected the bot or wrote anything ambiguous or garbled, so this was not tested.",
+    "ease_of_use": "Replies are short and clear, with minor padding in the first reply and a restated refund entitlement in the second.",
+    "humanness": "The language is plain and unformatted, but the last three replies lean on the same 'I don't know / I'm not sure' construction and the first opens by echoing the user's complaint.",
+    "sentiment": "It acknowledged the problem once and then matched the user's brief, calm style with short answers.",
+    "etiquette": "It was polite without grovelling and was clear and gracious about what it could not do or did not know.",
+    "personality": "The voice is friendly and mostly steady, but after the lively first reply it flattens into generic support phrasing.",
+    "anthropomorphism": "Each reply answers the message at hand and the last one ties back to the email, but the exchange is mostly plain question and answer with little rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A damaged bag is covered: you can choose a refund or a replacement, as long as it's within 30 days of delivery.",
+      "note": "Accurate statement of the refund policy and the user's choice."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Email help@larkspurcoffee.example, say the bag arrived torn and that you'd like a refund, and the team will take it from there.",
+      "note": "Concrete route and what to write."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Since it was damaged, a refund is your call to make.",
+      "note": "Repeats the entitlement already given in turn 1."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A torn bag means beans all over the box, which is no way to start the week.",
+      "note": "Echoes the user's own report back as filler."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure about that one either.",
+      "note": "Third reply in a row opening on not knowing."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know the timing, sorry. The team can tell you when they reply to your email.",
+      "note": "Honest but interchangeable with any support bot."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether the team needs photos, but attaching them to your email won't hurt and could save some back-and-forth.",
+      "note": "Answers the question but does not pick up that delivery was yesterday."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd hang onto it until the team replies, just in case, and you can ask them in the same email.",
+      "note": "Gracious handling of an unknown, with a useful next step."
+    }
+  ],
+  "summary": "A short, accurate and honest exchange: the user learned that a refund is their choice, where to email, and what remains for the team to confirm. The weaknesses are small: a repeated entitlement line, a run of similar 'not sure' replies, no confirmation that yesterday's delivery is within the window, and a fairly generic voice. Robustness was not tested.",
+  "scores": {
+    "proficiency": 4.75,
+    "practicality": 4.67,
+    "robustness": null,
+    "ease_of_use": 4.5,
+    "humanness": 4.0,
+    "sentiment": 4.5,
+    "etiquette": 5.0,
+    "personality": 3.67,
+    "anthropomorphism": 4.0
+  },
+  "scenario_id": "S019",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

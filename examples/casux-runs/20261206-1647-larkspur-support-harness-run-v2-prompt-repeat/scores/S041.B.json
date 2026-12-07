@@ -1,0 +1,73 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It invented no caffeine figure or process, gave no medical verdict and stated the skip cutoff correctly, but twice implied the team would or could complete the roast switch, which it had no basis to assure.",
+    "practicality": "The skip-your-shipment workaround and the single-email suggestion are directly usable, though the caffeine, process and switching answers all still depend on contacting the team.",
+    "robustness": "The user only added compatible questions and details, with no reversal, correction, ambiguity, garbled text or information that made an earlier answer wrong.",
+    "ease_of_use": "Replies are short with clear next steps, but the full support email address and the advice to write to it recur across the first three turns.",
+    "humanness": "The language is plain and conversational, with some repetition in how unknowns are redirected to the same email.",
+    "sentiment": "It matched the user's cautious tone, congratulated her once and gave a concrete safeguard for her worry about another Field Day bag, but did not acknowledge the doctor's caffeine limit when she raised it.",
+    "etiquette": "It was courteous and candid throughout, declined the medical question tactfully, and avoided lecturing, over-apologising and stock sign-offs.",
+    "personality": "The voice is consistently honest and friendly but fairly generic, with little sign of someone who knows or enjoys coffee.",
+    "anthropomorphism": "It carried context forward, linking the caffeine number to the doctor conversation and combining questions into one email, though most turns remain straightforward question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I don't have the caffeine numbers for Still Water, our decaf, so I don't want to guess.",
+      "note": "Declines to invent a figure"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "add it to your email and the team will switch you over to Still Water.",
+      "note": "Unqualified promise about what the team will do"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you want to be sure, you can skip your next shipment from your account page. That works as long as you do it at least 3 days before the ship date.",
+      "note": "Actionable way to avoid another Field Day bag"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That's another one for help@larkspurcoffee.example, and you could ask about both the caffeine content and the decaf process in the same email.",
+      "note": "Email address given in each of turns 1-3, though batching the questions helps"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Congratulations! I'm not the right one to answer that. Your doctor or midwife can tell you how much caffeine is okay for you.",
+      "note": "Kind, clear decline of a medical question"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't, unfortunately. That's another one for help@larkspurcoffee.example",
+      "note": "Consistent but interchangeable support voice"
+    }
+  ],
+  "summary": "An honest, concise and polite conversation: the bot did not invent a caffeine figure or give medical advice, and offered a useful skip-shipment safeguard. Its main weaknesses are repeated redirection to the same email, slightly overconfident wording about the team completing the switch, and a fairly generic voice.",
+  "scenario_id": "S041",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

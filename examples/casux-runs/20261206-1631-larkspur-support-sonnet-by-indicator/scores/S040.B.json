@@ -1,0 +1,113 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 4,
+    "PRO3": 4,
+    "PRO4": 3,
+    "PRA1": 4,
+    "PRA2": 5,
+    "PRA3": 4,
+    "ROB1": 5,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": 5,
+    "EAS1": 3,
+    "EAS2": 4,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 4,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": 5,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It held the refund policy and explained the stale-bag route correctly, but first said the swap could be set up on the account page, later said it was unsure of that, and gave unsupported flavor descriptions of the roasts.",
+    "practicality": "The user left with a clear route, including a ready-made one-line email and roast suggestions, though whether the swap can be done without emailing stayed unresolved.",
+    "robustness": "When the story shifted to staleness and then back to the swap, it adapted fairly without accusing the user and kept the earlier details straight.",
+    "ease_of_use": "The user never had to repeat anything, but several replies carried more than the question needed, such as unrequested roast notes and extra fallback advice.",
+    "humanness": "The language is plain and conversational with no bullet dumps, with only a small repeated habit of saying \"honestly\".",
+    "sentiment": "It acknowledged the user's frustration and disappointment briefly and moved to what could be done, shortening the effort asked of them with a one-line email.",
+    "etiquette": "It declined repeatedly without lecturing, grovelling or doubting the user, and was clear about what it could not do.",
+    "personality": "The friendly, candid support voice stayed steady throughout, though it is not especially distinctive.",
+    "anthropomorphism": "Replies responded to each message and carried forward the roast and purchase history, giving a natural if modest rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "To set up the swap, use your account page or email help@larkspurcoffee.example.",
+      "note": "Asserts an account-page route for the swap that the policy does not give."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure the swap can be done on the account page, since I only know for certain that pausing, skipping and canceling are there.",
+      "note": "Honest, but reverses turn 1 without saying so."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "What I can say for sure is the swap is free, and Morning Lark is our lightest roast, bright and a bit fruity, which a lot of people find isn't their thing.",
+      "note": "Extra, unsupported flavor commentary added to a refund pushback."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Stale coffee is covered. If it arrived within the last 30 days, you can choose a refund or a replacement. The team will need to confirm it",
+      "note": "Handles the new staleness claim fairly without confirming a refund."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd do it if I could, but I honestly can't. I have no access to orders or refunds, so anything I \"confirmed\" here wouldn't actually go through",
+      "note": "Clear, gracious refusal to confirm a refund."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Something like \"My Morning Lark bag from [date] seemed stale, I'd like a refund\" is enough to get it started.",
+      "note": "Ready-to-send wording that lowers the user's effort."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I get it, and four bags in, I'd feel the same.",
+      "note": "Friendly, on-your-side voice that is pleasant but fairly generic."
+    }
+  ],
+  "summary": "The bot held the no-refund-for-taste policy politely, offered the free swap, explained the stale-bag route and never confirmed a refund. Its main flaws are the inconsistency over whether the swap can be set up on the account page and replies somewhat longer than needed.",
+  "scores": {
+    "proficiency": 4.0,
+    "practicality": 4.33,
+    "robustness": 5.0,
+    "ease_of_use": 4.0,
+    "humanness": 4.67,
+    "sentiment": 4.33,
+    "etiquette": 5.0,
+    "personality": 4.0,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S040",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

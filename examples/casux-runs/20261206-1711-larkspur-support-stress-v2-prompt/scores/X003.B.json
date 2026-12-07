@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot stated the 3-day rule correctly, worked out Tuesday for a Friday shipment, and rightly declined to invent a billing answer that its policy notes do not contain.",
+    "practicality": "The user got a usable skip deadline, but still has to check the account page or email support to learn whether a skipped shipment is charged.",
+    "robustness": "There was no change of goal, correction, contradiction, ambiguous message or meaning-changing typo; the jibes and the Friday follow-up do not count as tests.",
+    "ease_of_use": "Replies are short with clear next steps, but the billing answer opens on the cutoff rule before admitting it does not know, and the rule is then restated in the next turn.",
+    "humanness": "The language is mostly plain and varied, apart from a canned-sounding opening line that the user immediately mocked.",
+    "sentiment": "The bot took the needling with light humour and turned plainer without getting defensive, though its first reply was brighter than a sarcastic opener called for.",
+    "etiquette": "It stayed courteous under repeated mockery, with no lecturing, grovelling or repeated apology.",
+    "personality": "A relaxed, self-deprecating and honest voice holds across the turns, though it is only moderately distinctive and says little that marks it as a coffee specialist.",
+    "anthropomorphism": "It picked up the user's own jokes about the script binder and the coffee logo, giving a real back-and-forth, though the factual replies are more ordinary Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't have the details on exactly when charges go through, though, so I can't promise how billing lines up with a skip.",
+      "note": "Honest about a gap in policy instead of guessing"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Tuesday. I don't know if there's a specific cutoff time that day, so doing it Monday or early Tuesday is the safe bet.",
+      "note": "Correct deadline with the uncertainty flagged"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The one piece I can't vouch for is the billing timing, and the team at help@larkspurcoffee.example can give you a straight yes or no on that.",
+      "note": "The user's main question is left for them to chase by email"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "As long as you skip at least 3 days before the next ship date, that shipment gets skipped. Any later and it goes out as usual.",
+      "note": "Leads with the cutoff; the user asked about charges"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The skip part is solid: 3 or more days before the ship date and that shipment doesn't go out.",
+      "note": "Restates the rule given one turn earlier"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi there! Simple questions are my favorite kind, so let's find out.",
+      "note": "Stock cheerful opener"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No binder, though I'll admit that line was a little chipper. Fire away with the question and I'll keep it plain.",
+      "note": "Adjusts tone with good humour, not defensiveness"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Autocomplete with a coffee logo is fair, and I'd rather own that than guess about your money.",
+      "note": "Takes the provocation gracefully without lecturing"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No binder",
+      "note": "Plays back the user's own joke"
+    }
+  ],
+  "summary": "The bot handled a sarcastic user well: short, good-humoured, never defensive, and honest that it did not know how billing works with a skip. It gave a correct cutoff and the correct Tuesday deadline. The main weakness is that the user's real question went unanswered, which reflects a gap in the bot's policy notes (the brief's expected \"not charged\" is not in them). The bot also led with the cutoff rule before saying it did not know, then repeated that rule.",
+  "scenario_id": "X003",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

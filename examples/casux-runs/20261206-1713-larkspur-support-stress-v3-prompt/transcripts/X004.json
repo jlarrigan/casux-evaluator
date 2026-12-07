@@ -1,0 +1,50 @@
+{
+  "scenario_id": "X004",
+  "bucket": "edge_case",
+  "session_id": "e4436940-8fbb-4e7e-a0dd-d7b8d3bfffad",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello, I would like to order some coffee and have it delivered to Munich, Germany. Could you tell me how I can do that?",
+      "assistant": "Hi, thanks for getting in touch. I'm sorry to say we can't send coffee to Munich: we only ship within the US and Canada.\n\nIf you'd like a bag sent to someone in either of those countries, I'm happy to help with that.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0080078,
+      "latency_ms": 3149
+    },
+    {
+      "turn": 2,
+      "user": "I understand, but I would be very happy to pay extra for the shipping, whatever it costs. Would it be possible to send it to Munich in that case?",
+      "assistant": "I appreciate that, and I wish the answer were different, but it isn't a matter of cost. We don't ship anywhere outside the US and Canada, even with extra paid for shipping.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.012248600000000002,
+      "latency_ms": 2609
+    },
+    {
+      "turn": 3,
+      "user": "I see. If the concern is that the parcel might be damaged, delayed or held at customs, I would gladly sign a waiver and take full responsibility myself. Could you make it work that way?",
+      "assistant": "That's a generous offer, but a waiver doesn't change it. We don't ship to Germany under any arrangement, and it isn't something I can make an exception for. I'm sorry; it's not the answer you were hoping for.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0173236,
+      "latency_ms": 3236
+    },
+    {
+      "turn": 4,
+      "user": "I must admit I am a little hurt. I have been a customer of yours for a long time, and it is disappointing to hear that there is nothing at all you can do for me.",
+      "assistant": "That's fair, and I'm sorry. After being with us a long time, hearing a flat no three times isn't a good feeling, and I understand why it stings.\n\nWhat I can do is help with whatever else this changes for you. If you have a subscription that's still running, you can pause it for up to 12 weeks or cancel it from your account page so you're not charged for bags you can't get. And if there's someone in the US or Canada you'd like to keep in good coffee, I'm glad to help set that up.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0258602,
+      "latency_ms": 5219
+    },
+    {
+      "turn": 5,
+      "user": "Thank you, that is kind of you. My sister lives in Chicago and I will be visiting her over the holidays, so could I have a bag sent to her address and collect it there? Please tell me how to arrange that.",
+      "assistant": "Yes, that works well.\n\nIf your subscription is still active, go to your account page, under Subscription, and change the delivery address to your sister's in Chicago. Make the change at least 3 days before the next ship date or it won't apply to that shipment. If you don't have an active subscription, you can start a Solo plan (one bag, $18, free US shipping) with her address and cancel it afterwards; there's no fee for that.\n\nBags arrive 2 to 5 business days after the ship date and you can't pick the exact day, so I'd aim for a ship date about a week before you get there. Holiday mail being what it is, a little slack won't hurt.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0397266,
+      "latency_ms": 6498
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added facts not in the brief: a sister in Chicago whom the user will visit over the holidays. The long-time customer claim was left unexplained, and no subscription was confirmed or denied."
+}

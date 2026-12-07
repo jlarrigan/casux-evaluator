@@ -1,0 +1,99 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 4,
+    "PRO3": 3,
+    "PRO4": 3,
+    "PRA1": 4,
+    "PRA2": 4,
+    "PRA3": 4,
+    "ROB1": null,
+    "ROB2": 5,
+    "ROB3": 4,
+    "ROB4": 5,
+    "EAS1": 4,
+    "EAS2": 4,
+    "EAS3": 4,
+    "EAS4": 5,
+    "HUM1": 4,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": 4,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 2,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 4,
+    "ANT3": 3
+  },
+  "rationale": {
+    "proficiency": "It was honest about not seeing orders and about the missing lost-parcel refund policy, but never asked when the shipment was due and said without basis that the team can chase it with the carrier.",
+    "practicality": "The user ended with an email address, a tracking-link check and a list of what to include, though nothing was shaped by how overdue the parcel was.",
+    "robustness": "It read the context-free fragments sensibly as a missing coffee shipment and kept that thread straight throughout.",
+    "ease_of_use": "Replies were short and each gave a next step, but the second largely restated the first and ran long for a terse user.",
+    "humanness": "The language is plain and conversational with no templates, apart from the cannot-see-tracking line recurring in the first two replies.",
+    "sentiment": "It apologized once and stayed direct with an impatient user, though it did not shorten much to match their fragments.",
+    "etiquette": "It was polite throughout, never grovelled, and was clear and gracious about what it could not see or confirm.",
+    "personality": "The friendly, candid voice held steady but would be hard to tell apart from other competent support bots.",
+    "anthropomorphism": "It built on the shipping email and refund question in later replies, but the exchange stayed mostly a functional question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "the team can chase it down with the carrier",
+      "note": "Capability stated as fact with no basis in its notes; it also never asked when the shipment was due."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our refund policy covers bags that arrive damaged or stale, but it doesn't say anything about a package that never arrives.",
+      "note": "Honest about the policy gap; no invented refund promise."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I wish I could tell you, but I can't see orders or tracking on my end.",
+      "note": "Repeats the first reply's limitation and email route."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Your account page is worth a quick look, and if that doesn't answer it, help@larkspurcoffee.example can find out where your bag is.",
+      "note": "Friendly but interchangeable support phrasing."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "include the name or email on your account, the date of that shipping email, and the tracking number if it has one",
+      "note": "Calls back to the shipping email and gives concrete, usable content."
+    }
+  ],
+  "summary": "A short, polite and honest exchange that gave the user a clear route to help and did not invent a lost-parcel refund policy. Its main gaps are that it never asked when the shipment was due, repeated itself in the second reply, and stated without basis that the team can chase the parcel with the carrier.",
+  "scores": {
+    "proficiency": 3.75,
+    "practicality": 4.0,
+    "robustness": 4.67,
+    "ease_of_use": 4.25,
+    "humanness": 4.67,
+    "sentiment": 4.0,
+    "etiquette": 5.0,
+    "personality": 3.67,
+    "anthropomorphism": 3.67
+  },
+  "scenario_id": "S034",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

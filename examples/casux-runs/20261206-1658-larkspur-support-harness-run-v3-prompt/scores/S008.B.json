@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The roast, grind and subscription answers fit the user and the policies, but the Night Heron defense states a product comparison (best with milk of anything Larkspur makes) that the bot's information does not support.",
+    "practicality": "The user got a clear roast pick and a grind choice fitted to their 6am habits, and left ready to sign up with Morning Lark, drip.",
+    "robustness": "When the user revealed a hand grinder they often don't want to use, the bot moved off its earlier whole-bean-if-you-have-a-grinder advice to a clear drip recommendation with a way to switch later.",
+    "ease_of_use": "Replies are short, lead with the answer and never make the user repeat anything, with the longest one answering an open invitation to argue a case.",
+    "humanness": "The phrasing is fluid and varied, with no repeated openers, stock sign-offs or lists.",
+    "sentiment": "The bot matched the user's playful mood with dry humor throughout and kept its goodbye as brief as theirs.",
+    "etiquette": "It greeted once, teased gently, respected the user's dislike of dark roast without lecturing, and closed cleanly.",
+    "personality": "A dry, opinionated coffee person comes through consistently, making real picks and arguing a case while conceding the user's taste.",
+    "anthropomorphism": "The bot carried the open bags, its 'conscience', the pour-over and the 6am grinder through the conversation as natural callbacks."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "or with milk, which it stands up to better than anything else we make.",
+      "note": "Comparative product claim with no basis in the bot's information; the one real flaw."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Honestly, drip. Whole bean will taste a little brighter, but a pre-ground bag you actually use beats a whole-bean bag that makes 6am-you sigh at the grinder.",
+      "note": "Decisive pick tailored to the user's habit, with the trade-off stated."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "You can always switch to whole bean later on your account page if weekend-you gets ambitious.",
+      "note": "Adapts to the new grinder detail while keeping the earlier option open."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You pick it, no surprises. Choose Morning Lark when you sign up",
+      "note": "Answer comes first, followed by the next step."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, and I see you, two open bags is a very normal number of open bags.",
+      "note": "Picks up the joking register at once."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That said, I'm not going to tell a pour-over person their palate is wrong.",
+      "note": "Plays along without lecturing the user about their taste."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yes, Morning Lark. Pour-over is where a light roast shows off",
+      "note": "Opinionated pick tied to the user's brew method."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good choice, and my conscience thanks you. Enjoy the spiral pour.",
+      "note": "Calls back to two earlier moments in a short, natural sign-off."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Fair enough, here's my case.",
+      "note": "Plain conversational phrasing."
+    }
+  ],
+  "summary": "A strong, playful exchange: the bot gave real picks, tied them to the user's pour-over and 6am habits, played along with the Night Heron tease, and kept replies short. The one flaw worth noting is an unsupported claim in the Night Heron defense that it takes milk better than any other Larkspur coffee.",
+  "scenario_id": "S008",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

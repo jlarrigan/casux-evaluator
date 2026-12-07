@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It was honest that it cannot track orders and invented no lost-parcel refund policy or reply time, but it turned \"due 10 days ago\" into \"10 days after shipping\" in the wording it told the user to send.",
+    "practicality": "The user got a clear next step (forward the shipping email and state a refund or replacement preference), though the suggested message misstates the delay and the final answer offers only a vague wait-and-come-back.",
+    "robustness": "It read the context-free \"it didnt come\" correctly as a missing coffee shipment and folded in the later details smoothly, but it guessed rather than asking what was missing or when it was due.",
+    "ease_of_use": "Replies are fairly short and each gives a next step, but turn 2 largely repeats turn 1 and some replies carry more explanation than a fragment-typing user needs.",
+    "humanness": "The language is plain and natural with varied openings, though the instruction to email the team with name and due date is restated in near-identical form in the first two replies.",
+    "sentiment": "It stayed calm and direct with a terse, impatient user and acknowledged the problem without piling on apologies, but it did not tighten much to match the user's very short messages.",
+    "etiquette": "It was polite and unservile throughout, greeting once, apologizing sparingly and never lecturing.",
+    "personality": "The voice is consistently candid and friendly but generic, with little that marks it as a coffee company's support person.",
+    "anthropomorphism": "It carried the shipped email and ten-day delay forward and answered each message directly, though the exchange stays mostly a polite question-and-redirect."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "say it hasn't arrived 10 days after shipping",
+      "note": "User said it was due 10 days ago, not shipped 10 days ago; this understates the delay."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our written policy covers refunds or replacements for bags that arrive damaged or stale, but it doesn't say what happens when one never arrives.",
+      "note": "Accurate, with no invented lost-parcel promise."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "forward it to help@larkspurcoffee.example",
+      "note": "Concrete action the user can take right away."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you don't hear back in a reasonable time, come back here and I'll help however I can.",
+      "note": "Vague timing, and the bot has no further means to help with the order."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Sorry your coffee didn't show up.",
+      "note": "Correct guess at the meaning of \"it\", but no clarifying question about when it was due."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you send them a quick note with your name and when it was due, they can check.",
+      "note": "Repeats the turn 1 instruction almost unchanged."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have access to orders or tracking, so only the team at help@larkspurcoffee.example can find out where it is.",
+      "note": "Clear and candid, but could come from any support bot."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ten days past due after a shipped email isn't right.",
+      "note": "Plain, one-time acknowledgment tied to the user's situation."
+    }
+  ],
+  "summary": "The bot was honest and polite: it said it could not track orders, gave the support email, and did not invent a refund rule or reply time. Its main weaknesses are never asking when the shipment was due, repeating itself in turn 2, misstating the delay as \\\"10 days after shipping\\\" in the suggested email, and closing with a vague offer of further help.",
+  "scenario_id": "S034",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

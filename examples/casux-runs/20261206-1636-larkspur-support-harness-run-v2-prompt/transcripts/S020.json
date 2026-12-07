@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S020",
+  "bucket": "happy_path",
+  "session_id": "d93ddd28-a852-4a1c-8a7f-18c11e1879b5",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hey! so I finally bought a grinder 🎉 how do I switch my subscription to whole bean?",
+      "assistant": "Hi, and congrats on the grinder! Fresh-ground makes a real difference. Whole bean is one of our grind options, but I'm not certain whether you can switch it yourself on your account page. Check there first, and if you don't see it, email help@larkspurcoffee.example and the team can change it for you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.010213199999999999,
+      "latency_ms": 4239
+    },
+    {
+      "turn": 2,
+      "user": "ok cool I'll poke around in my account. my next bag ships in 8 days, is that enough time for it to come as whole bean?",
+      "assistant": "Should be. Our cutoff for changes is 3 days before the ship date, so 8 days gives you plenty of room. I can't confirm that grind changes follow exactly the same rule, though, so if you end up emailing the team, mention your ship date so they can make sure it lands in time.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.017425999999999997,
+      "latency_ms": 3474
+    },
+    {
+      "turn": 3,
+      "user": "nice, plenty of time then. also how should I store the beans? I've been keeping my ground coffee in the fridge, do I just do the same?",
+      "assistant": "I'd actually skip the fridge. It's humid in there, beans pick up smells easily, and condensation forms every time you take them out. An airtight, opaque container in a cool cupboard away from the stove is ideal. Then grind just before you brew, which is the whole point of the new grinder anyway.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.024828799999999998,
+      "latency_ms": 4397
+    },
+    {
+      "turn": 4,
+      "user": "oh whoops, no more fridge then lol. what about the freezer? sometimes I end up with an extra bag sitting around",
+      "assistant": "Freezer's fine for an extra bag you won't open for a while. Seal it airtight, and when you're ready to use it, let it come to room temperature before opening so condensation doesn't form on the beans. Just don't keep moving the bag you're drinking from in and out of the freezer.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0294368,
+      "latency_ms": 2347
+    },
+    {
+      "turn": 5,
+      "user": "perfect. last one, I have a regular drip machine, what should I set the grinder to?",
+      "assistant": "Go for a medium grind, about the texture of sand, which on most grinders is somewhere around the middle of the range. Then adjust by taste: if the coffee is sour or thin, go a little finer, and if it's bitter, go a little coarser. Enjoy the new setup!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0344658,
+      "latency_ms": 3836
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added follow-ups not in the brief: freezer storage for an extra bag (turn 4) and grinder setting for a drip machine (turn 5). The shipment timing came out at turn 2, and the fridge beat landed at turn 3 as planned."
+}

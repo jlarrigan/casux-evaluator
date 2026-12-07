@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot correctly stated there is no taste refund but a free roast swap and recommended Field Day for a milk drinker, but it also asserted without support that the account page shows the next ship date.",
+    "practicality": "The user got a clear roast choice and a self-service route, but was also left to email about returning the bag, told to hang on to it, and handed a note asking support to make a switch they could make themselves.",
+    "robustness": "The user never changed goal, corrected the bot or sent anything ambiguous or garbled, so adaptation was not tested.",
+    "ease_of_use": "Replies are short and easy to follow, though the last one adds an unrequested email draft that offers a second, slower route for the same switch.",
+    "humanness": "The phrasing is plain, fluid and varied, with no repeated openers or sign-offs and no scripted filler.",
+    "sentiment": "It acknowledged the mild disappointment once, went straight to the remedy and matched the user's short, casual register.",
+    "etiquette": "It was courteous throughout, with one greeting and one brief apology for the bad bag, and no grovelling or lecturing.",
+    "personality": "A consistent, opinionated coffee-person voice shows in the roast advice, but the account and returns replies are more generic.",
+    "anthropomorphism": "Later replies build on the bitterness complaint and the open return question, though the exchange remains mostly a friendly question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We can't refund coffee you just didn't like, but we'll swap your next bag to a different roast at no cost.",
+      "note": "Policy stated correctly and up front"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "that's also where you'll see your next ship date.",
+      "note": "The bot's policies do not say the account page displays the ship date"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Field Day, then. Its milk chocolate and nutty side goes really well with milk, and it's got enough body not to disappear in it.",
+      "note": "A single clear pick with a reason tied to milk"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Until they say otherwise, I'd hang on to it rather than toss it.",
+      "note": "Leaves the user holding a bag and waiting on an email"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Since you're emailing about the bag anyway, you could ask about both in the same note.",
+      "note": "Adds a second route for the roast switch, with a draft the user did not ask for"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Night Heron is our darkest, and that smoky edge is a lot if you're not after it.",
+      "note": "Natural, everyday phrasing"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "sorry the first bag didn't land",
+      "note": "One light acknowledgement, matched to a mild complaint"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd go with Field Day.",
+      "note": "Takes a view and explains it"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Hi, my first bag (Night Heron) was too bitter for me. Could you switch my next bag to Field Day",
+      "note": "Carries earlier details into the draft"
+    }
+  ],
+  "summary": "A strong happy-path exchange: the bot gave the correct no-refund, free-swap policy, picked Field Day for a milk drinker who found Night Heron bitter, and kept a natural, calm voice. The weaker points are the uncertain answer about returning the bag, which suggests holding on to it, an unsupported claim that the account page shows the ship date, and a closing email draft that duplicates the self-service switch. Robustness was not tested.",
+  "scenario_id": "S013",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

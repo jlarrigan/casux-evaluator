@@ -1,0 +1,73 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, free US shipping, cancellation terms, the 3-day cutoff and the 13-shipment yearly total all match the policies, and the bot did not invent an answer on tax, cancellation fees or discounts.",
+    "practicality": "The user leaves knowing which plan to pick and how to cancel, but still has to email or check checkout to rule out tax and a cancellation fee.",
+    "robustness": "The user never pivoted, corrected the bot or wrote anything ambiguous enough to test it, and the closing \"$18 a month basically\" was a loose recap.",
+    "ease_of_use": "Replies are short and direct, though the unrequested Household per-bag comparison and Canada shipping price add material a budget shopper did not need.",
+    "humanness": "The language is plain and conversational with varied openings, apart from the garbled line \"$18 is it for shipping.\"",
+    "sentiment": "The bot matched the user's brisk register and answered the lock-in worry head-on with \"No minimum\", though its first reply nudged a budget-conscious user toward a plan costing more than three times as much.",
+    "etiquette": "It greeted once, stayed courteous without apologizing or lecturing, and closed with a short, fitting sign-off.",
+    "personality": "The voice is consistently friendly and candid but largely interchangeable with any competent support agent, with little sign of someone who knows or likes coffee.",
+    "anthropomorphism": "The exchange flows as a real back-and-forth, with the last reply picking up the user's own recap, though it builds little rapport beyond that."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "every 4 weeks works out to 13 shipments a year instead of 12, so it's about $234 a year rather than $216.",
+      "note": "Accurately corrects the user's monthly-cost assumption"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The folks at help@larkspurcoffee.example can give you a straight answer before you sign up.",
+      "note": "Honest, but leaves the fee and discount questions for the user to chase"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you go through more coffee, Household works out cheaper per bag ($58 for four, so $14.50 each).",
+      "note": "Unrequested upsell in answer to a cheapest-option question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Shipping's free in the US, so $18 is it for shipping.",
+      "note": "Garbled phrasing: $18 is the coffee price, not a shipping cost"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "No minimum, you can cancel any time from your account page.",
+      "note": "Answers the lock-in worry immediately and plainly"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure on either of those, honestly.",
+      "note": "Candid and friendly, but a generic support voice"
+    }
+  ],
+  "summary": "An accurate, brief and honest conversation that got the user to Solo every 4 weeks at $18 with free US shipping and cancel-any-time. It usefully pointed out that this means 13 shipments a year. Minor weaknesses are the unrequested Household and Canada details, one garbled shipping sentence, fee questions left for the user to confirm by email, and a fairly generic voice.",
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

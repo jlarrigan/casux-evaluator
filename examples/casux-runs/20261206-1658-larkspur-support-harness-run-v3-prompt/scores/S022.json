@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Cup counts, prices, policies and the recalculation for two drinkers are right, but the suggested fallback of three dark and one medium would leave the user's single bag running out before the two-week shipment.",
+    "practicality": "The user got a clear plan, frequency and roast split to act on, though the roast fallback was flawed and the closing turn gave no next step for actually signing up.",
+    "robustness": "When the partner appeared, the bot dropped the Solo plan, recalculated for five cups a day, and later revised its own start-on-Solo suggestion cleanly when asked.",
+    "ease_of_use": "No turns were wasted and most replies are short, but the first and third answers make the user work through bulleted options and arithmetic before or around the recommendation.",
+    "humanness": "The phrasing is mostly plain and varied, with some compressed, list-style constructions and a slightly odd sign-off.",
+    "sentiment": "The bot matched the user's casual register and acknowledged the partner's arrival, but met the upbeat, joking tone with only a little warmth of its own.",
+    "etiquette": "It greeted once, stayed courteous without servility or stock closers, and ended with a short, fitting sign-off.",
+    "personality": "A consistent, dry, opinionated voice shows in lines about running out on a Tuesday, though several turns are fairly interchangeable with any competent support bot.",
+    "anthropomorphism": "Later replies carried forward the partner, the move-in timing and each person's roast taste without being asked, giving a continuous back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If they start running out, switch to three dark and one medium.",
+      "note": "One 20–24 cup bag lasts the user only 10–12 days at 2 cups a day, short of the 14-day cycle; the bot did not say so."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good choice. Enjoy the first box, and welcome to your partner.",
+      "note": "No pointer to how or where to complete sign-up or set the per-bag roasts at the end."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Sure. Together you're at about 5 cups a day, so roughly a bag and a half a week.",
+      "note": "Immediate recalculation after the pivot."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Solo is the right size, but at 2 cups a day the schedule is the tricky part: a bag makes about 20 to 24 cups, so it lasts you 10 to 12 days.",
+      "note": "A simple question is followed by arithmetic and a two-option bulleted comparison."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The two that fit:",
+      "note": "Clipped, structured phrasing leading into a bullet comparison."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Sure. Together you're at about 5 cups a day",
+      "note": "The cheerful 'totally forgot lol' news gets a flat, businesslike opener."
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Running out of coffee on a Tuesday morning is worse than managing a skip.",
+      "note": "Dry, opinionated voice worth keeping."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "two Night Heron (dark chocolate and smoke, their side) and two Field Day (milk chocolate and toasted nuts, yours) works.",
+      "note": "Ties roasts to each person's stated taste."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Not really. It's on your account page under Subscription, and you just need to do it at least 3 days before that shipment's ship date.",
+      "note": "Polite, direct answer without filler."
+    }
+  ],
+  "summary": "The bot handled the pivot well: it recalculated for five cups a day, recommended Household every two weeks, and gave a clear answer to go straight there. Its voice was friendly and consistent, with good callbacks to the partner and roast preferences. The main flaws are a fallback roast split (three dark, one medium) that would leave the user short, a somewhat number-heavy first and third reply, and a sign-off with no sign-up next step.",
+  "scenario_id": "S022",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

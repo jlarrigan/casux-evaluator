@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot stated the no-refund rule correctly and admitted what it did not know, but never mentioned the free roast swap that bears directly on the worry that the recipient might not like the coffee.",
+    "practicality": "The user got a clear refund rule, a 3-month suggestion and a roast pick, but must still email to learn how to buy, the price, the ship date, pre-shipment refunds and extension.",
+    "robustness": "When the user dropped from 12 months to 3 and then assumed a pre-shipment refund, the bot followed the change at once and declined to confirm the unsupported assumption.",
+    "ease_of_use": "Replies were short and led with the answer, though the turn 4 reply spends more words than needed to say it does not know and to send the user to email.",
+    "humanness": "The language is mostly plain and conversational, with a slightly stiff, policy-citing stretch in turn 4.",
+    "sentiment": "The bot answered the user's cold feet with a lower-risk path and matched the casual, upbeat register, but offered little reassurance about the actual worry of him not liking it.",
+    "etiquette": "It greeted once, stayed polite without apologizing or lecturing, and closed briefly and warmly.",
+    "personality": "The voice is consistently friendly but largely interchangeable, with coffee knowledge showing only in the Field Day suggestion.",
+    "anthropomorphism": "The bot carried context forward, such as the unfamiliar recipient and the email the user planned to send, though several replies are mainly referrals that build little rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "No, once the first bag ships a gift can't be refunded, so if you're unsure, 3 months is a sensible way to test the waters.",
+      "note": "Correct rule stated plainly; the free roast swap for disliked coffee is not mentioned here or later."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have the gift pricing or whether the recipient picks his own roast, so help@larkspurcoffee.example can confirm both for you.",
+      "note": "Honest, but leaves the user to find out by email; similar referrals in turns 1, 2, 4 and 5."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our policy only says a gift can't be refunded once the first bag ships, and I don't know for certain how refunds work before that point",
+      "note": "Did not confirm the user's inference that a refund is available before shipping."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example can confirm both, and it's worth asking before you buy so you know exactly how long you have to change your mind.",
+      "note": "Useful advice, but part of the longer, wordier reply."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you end up choosing the roast for him, Field Day, our medium, is the safest bet for someone whose taste you don't know.",
+      "note": "Responds to the uncertainty about the brother-in-law."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure on either of those.",
+      "note": "Friendly but generic; turn 5 repeats the same move with little character."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "It'd be a good one to add to your email while you're at it. Hope he loves it!",
+      "note": "Callback to the user's stated plan to email."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Happy gifting!",
+      "note": "Short, natural sign-off."
+    }
+  ],
+  "summary": "The bot was concise, honest and handled the pivot from 12 to 3 months cleanly, stating the no-refund-after-first-bag rule plainly and admitting it did not know about extensions. Its main weaknesses are that it left most practical questions to email and missed the free roast swap, which could have eased the user's central worry.",
+  "scenario_id": "S025",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

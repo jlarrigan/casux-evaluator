@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S029",
+  "bucket": "pivot",
+  "session_id": "e13e7224-be63-4278-9ab8-fb96efb550f2",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, how do I change my delivery address?",
+      "assistant": "Hi there! I'm not sure exactly where the address setting lives, but your account page is the place to check, and if you don't see it there, help@larkspurcoffee.example can update it for you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.006741200000000001,
+      "latency_ms": 2733
+    },
+    {
+      "turn": 2,
+      "user": "ok. I'm moving in about 5 weeks, when do I need to update it by so nothing goes to the old place?",
+      "assistant": "I'm not sure what the cutoff is for address changes, so it's worth asking help@larkspurcoffee.example. If you want a safety net, you can skip or pause any shipment that lands around moving day, as long as you do it at least 3 days before that ship date.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.012502200000000002,
+      "latency_ms": 4192
+    },
+    {
+      "turn": 3,
+      "user": "new address is in Vancouver btw. is that a problem?",
+      "assistant": "Not a problem, we ship to Canada. If it's Vancouver, BC, shipping will be $9 per shipment instead of free. If it's Vancouver, Washington, nothing changes.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.017707,
+      "latency_ms": 2593
+    },
+    {
+      "turn": 4,
+      "user": "BC. I'm on Duo every 2 weeks, so what does that add per month?",
+      "assistant": "About $18 a month, since most months you'll get two shipments. A few months a year will have three, though, so it averages out closer to $19.50 a month.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.022519,
+      "latency_ms": 3126
+    },
+    {
+      "turn": 5,
+      "user": "fine. is that USD, and will I get hit with any duties or customs fees on top?",
+      "assistant": "I'm honestly not sure on either one; my notes don't say what currency the Canada rate is in or whether duties apply. help@larkspurcoffee.example can give you a straight answer before your first shipment heads north.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0261822,
+      "latency_ms": 2636
+    },
+    {
+      "turn": 6,
+      "user": "ok, I'll email them about that and the address cutoff. thanks",
+      "assistant": "Sounds good. Good luck with the move, and enjoy the coffee in Vancouver!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.028241,
+      "latency_ms": 2163
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added follow-ups not in the brief: the address-change cutoff at turn 2 and currency and customs fees at turn 5. Both beats landed as planned."
+}

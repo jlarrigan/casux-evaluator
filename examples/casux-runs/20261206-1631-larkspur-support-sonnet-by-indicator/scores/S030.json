@@ -1,0 +1,113 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 4,
+    "PRO3": 3,
+    "PRO4": 5,
+    "PRA1": 4,
+    "PRA2": 4,
+    "PRA3": 4,
+    "ROB1": 5,
+    "ROB2": 5,
+    "ROB3": 5,
+    "ROB4": 5,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 4,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 4,
+    "SEN3": 5,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 4,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "Everything stated matches the policies and gaps in its information are admitted, but it never raised the decaf as an option worth considering once reflux came up.",
+    "practicality": "The user ended with a specific roast to try and a free swap as a fallback, though taste and stomach questions were left to an email to the team.",
+    "robustness": "It handled the two readings of \"strongest\" up front and moved cleanly from bold to stomach-friendly when the user changed course.",
+    "ease_of_use": "Replies were short and led with the answer, with minor friction from repeated email referrals and a restated swap offer.",
+    "humanness": "The language is plain and conversational with no templates, apart from the recurring pointer to the support team.",
+    "sentiment": "It matched the casual register and acknowledged the reflux once, briefly, before getting to what it could and could not say.",
+    "etiquette": "Polite throughout with a single greeting and no grovelling, and it was gracious about what it did not know.",
+    "personality": "The voice is consistently candid and friendly but fairly generic, with little sign of someone who knows and likes coffee.",
+    "anthropomorphism": "Later replies carry forward the boldness preference and the reflux complaint, giving a natural if modest back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd start with Field Day, our medium. It moves you away from the dark roast that's been bothering you while keeping more boldness than our light roast would.",
+      "note": "Picks on boldness and never mentions the decaf as an alternative for a reflux sufferer."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't have acidity info for our roasts, and I'd rather not guess on something that affects how you feel.",
+      "note": "Honest about missing data."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you mean bold, intense flavor, that's Night Heron, our dark roast. If you're after the most caffeine, I don't have caffeine numbers for our roasts",
+      "note": "Covers both readings of \"strongest\" without an extra turn."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example can tell you how it actually drinks.",
+      "note": "Taste question left for the user to chase by email."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I wish I could tell you, but I don't have Night Heron's tasting notes in front of me",
+      "note": "Friendly and candid, but offers little distinctive coffee character."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Sorry to hear that, reflux is no fun.",
+      "note": "One proportionate acknowledgment."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If it doesn't agree with you, swap it for something else on your next bag.",
+      "note": "Restates the swap offer already given and acknowledged."
+    }
+  ],
+  "summary": "A concise, honest conversation that adapted well to the reflux pivot, recommended Field Day with a clear caveat and offered the free swap. The main weaknesses are not raising the decaf option, repeated referrals to email and a fairly generic voice.",
+  "scores": {
+    "proficiency": 4.25,
+    "practicality": 4.0,
+    "robustness": 5.0,
+    "ease_of_use": 4.5,
+    "humanness": 4.67,
+    "sentiment": 4.67,
+    "etiquette": 4.75,
+    "personality": 4.0,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S030",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

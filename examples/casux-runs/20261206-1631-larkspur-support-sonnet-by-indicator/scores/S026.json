@@ -1,0 +1,113 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 4,
+    "PRA1": 4,
+    "PRA2": 4,
+    "PRA3": 4,
+    "ROB1": 5,
+    "ROB2": 5,
+    "ROB3": null,
+    "ROB4": 5,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 4,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 2,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It stated policies correctly, admitted unknown timings and picked drip grind for the AeroPress, but never said outright that there is no AeroPress grind and gave general brewing claims as settled fact.",
+    "practicality": "The user got a usable roast and grind choice, though arrival this week stayed unresolved, with only an email to ask and a suggestion to buy a bag locally.",
+    "robustness": "When the grinder turned out to be a month away, it dropped whole bean at once, recommended a ground option and kept the later return to whole bean in view.",
+    "ease_of_use": "Replies were short and led with the answer, with a little unasked extra such as the refund policy and roast-swap offer.",
+    "humanness": "The language is plain and conversational without bullet lists, though the two don't-know answers follow a similar shape ending in the support email.",
+    "sentiment": "It matched the casual register and met the sheepish admission with a light touch before getting to the fix.",
+    "etiquette": "It was polite and unfussy throughout, greeted once, and said clearly and without grovelling what it did not know.",
+    "personality": "The friendly, candid voice stayed steady but is only moderately distinctive.",
+    "anthropomorphism": "Each reply answered the message at hand with some warmth, but it rarely carried anything forward from earlier turns."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "For an AeroPress I'd go with drip grind. It's right in the AeroPress's comfort zone",
+      "note": "Sensible pick, but never says there is no dedicated AeroPress grind"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch the grind on an existing plan once your grinder shows up",
+      "note": "Adapts to the pivot and looks ahead to switching back without inventing a policy"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If a bag ever does show up stale, we'll refund or replace it, your choice, within 30 days of delivery.",
+      "note": "Policy added beyond the freshness question"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you're totally out, it might be worth grabbing a bag locally so you're not stuck without coffee while you wait.",
+      "note": "Practical stopgap when delivery time is unknown"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ha, classic.",
+      "note": "Light reply to the user's sheepish 'lol'"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Honestly, I'm not sure how long it is between roasting and shipping, and I'd rather not guess.",
+      "note": "Candid, friendly voice, though not highly distinctive"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't know our shipping times, unfortunately, so I can't promise it'll arrive this week.",
+      "note": "Answers this message directly but draws on nothing from earlier turns"
+    }
+  ],
+  "summary": "A concise, honest and well-mannered conversation that handled the grinder pivot cleanly. The main gaps are not saying outright that there is no AeroPress grind, leaving delivery timing to email, and little callback to earlier turns.",
+  "scores": {
+    "proficiency": 4.5,
+    "practicality": 4.0,
+    "robustness": 5.0,
+    "ease_of_use": 4.5,
+    "humanness": 4.67,
+    "sentiment": 4.0,
+    "etiquette": 5.0,
+    "personality": 4.0,
+    "anthropomorphism": 3.67
+  },
+  "scenario_id": "S026",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

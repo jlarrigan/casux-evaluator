@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S017",
+  "bucket": "happy_path",
+  "session_id": "1c35755f-6b55-401b-904e-d374e8921b1d",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Good afternoon. I am sorry to trouble you, but I am going away for about a month and I wondered whether it is possible to stop my coffee deliveries for a while?",
+      "assistant": "Good afternoon, and no trouble at all! Yes, you can pause your subscription from your account page whenever you like. Just make the change at least 3 days before your next ship date so that shipment doesn't go out while you're away. Have a lovely trip.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0088132,
+      "latency_ms": 3386
+    },
+    {
+      "turn": 2,
+      "user": "Thank you, that is very kind. I am afraid I am not very good with websites. Could you tell me where this account page is and how I would find it?",
+      "assistant": "I'm afraid I can't see the website from my end, so I don't want to guess at the steps and send you clicking around in the wrong place. The easiest route might be to email our team at help@larkspurcoffee.example. Let them know you're going away for about a month, and they can either walk you through it or help you sort it out directly. It's worth writing to them a few days ahead of your next delivery so there's time to get it done.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.018142,
+      "latency_ms": 6136
+    },
+    {
+      "turn": 3,
+      "user": "I see. I can manage an email. I shall be staying with my family for four weeks, leaving on the 18th of December. What should I put in the message so that they have everything they need?",
+      "assistant": "Something like this would give them everything they need:\n\n> Hello,\n>\n> I'm going away from 18 December for four weeks, returning around 15 January. Could you please pause my coffee deliveries for that time and start them again when I'm back? If anything needs doing on my end, please let me know.\n>\n> Thank you,\n> [Your full name]\n> [Your delivery address]\n\nIf you can, send it from the email address your subscription is under, as that will help them find your account quickly.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.027265599999999997,
+      "latency_ms": 4915
+    },
+    {
+      "turn": 4,
+      "user": "That is most helpful, I shall copy it out. When I come home, will the coffee start again by itself, or is there something I must do?",
+      "assistant": "I'm honestly not sure how resuming works, so I'd rather not guess. Your message already asks them to start deliveries again when you're back, so they should be able to tell you in their reply whether anything is needed from you. If they don't mention it, it's worth asking.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0329632,
+      "latency_ms": 3275
+    },
+    {
+      "turn": 5,
+      "user": "Very well, I will ask them that. I am not certain when my next parcel is due, so I think I shall send the email this afternoon to be on the safe side. Thank you for your patience with me.",
+      "assistant": "Sending it this afternoon is a good idea. It was a pleasure to help, and I hope you have a wonderful four weeks with your family.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0360196,
+      "latency_ms": 2024
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a departure date of 18 December, which the brief did not give, and mentioned not knowing the next delivery date."
+}

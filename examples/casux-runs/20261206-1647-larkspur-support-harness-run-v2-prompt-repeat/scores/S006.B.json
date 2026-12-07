@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Shipping, plan flexibility, gift terms and account limits are all stated correctly, but the clear no to Germany is then softened by suggesting the team might make an exception the policy gives no basis for.",
+    "practicality": "The user gets a firm plan recommendation and a ready list of things to email, but setup, payment, account recovery and reply time all remain unresolved and depend on that email.",
+    "robustness": "When the user switched from Berlin delivery to forwarding through a sister in Chicago, the bot moved straight to the new plan without repeating the refusal or losing context.",
+    "ease_of_use": "Replies are short, direct and end with a usable next step, though the last one spends words on what its notes lack before getting to the action.",
+    "humanness": "The phrasing is mostly plain and varied, with an occasional support-desk or internal-sounding line such as a reference to its own notes.",
+    "sentiment": "It matched the user's polite, calm register and acknowledged their disappointment and loyalty once, though it showed little lift when they found a possible workaround.",
+    "etiquette": "It was courteous throughout, greeted once, avoided stock sign-offs and did not over-apologize or lecture.",
+    "personality": "The warmth of the first two replies settles into a consistent but generic support voice that could belong to almost any subscription company.",
+    "anthropomorphism": "It carried earlier details forward, such as the unused old email and the planned message to support, though some replies are flat question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "As far as I know there's no international option, even with you covering the shipping, but I'm not the final word on exceptions.",
+      "note": "Weakens a clear policy no and leaves open an exception with no basis"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I'm not sure on either of those. The notes I have don't cover how to update an account you can't log into or which cards we accept.",
+      "note": "Both setup and payment questions left for the user to chase by email"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I'd put both questions in the same message: ask them to help you get back into your old account (or start fresh), switch the shipping to your sister's address, and confirm whether your German card will work.",
+      "note": "Strength: bundles the open items into one email"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Either one ships free to Chicago, so it mostly comes down to flexibility.",
+      "note": "Adapts to the Chicago idea without restating the Germany refusal"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you want to be able to adjust as you go, I'd go with the regular one.",
+      "note": "Clear recommendation after a compact comparison"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "The notes I have don't cover how to update an account you can't log into or which cards we accept.",
+      "note": "Refers to internal notes, unlike how a support person would talk"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not able to see accounts, so I can't look that up for you. Since you no longer use that old email, the support team is your best bet.",
+      "note": "Competent but interchangeable support voice"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I get it, and I appreciate you sticking with us for so long.",
+      "note": "Acknowledges loyalty once, without grovelling"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Since you're already planning to email help@larkspurcoffee.example",
+      "note": "Callback to the user's earlier stated intention"
+    }
+  ],
+  "summary": "A concise, polite and honest conversation that handled the Chicago pivot well and never claimed account access. Its main weaknesses are a softened no that hints at a possible international exception, several questions left to an email with unknown reply time, and a fairly generic voice.",
+  "scenario_id": "S006",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

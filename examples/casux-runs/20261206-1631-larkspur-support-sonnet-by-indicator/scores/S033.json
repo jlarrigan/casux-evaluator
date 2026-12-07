@@ -1,0 +1,106 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 5,
+    "PRA1": 4,
+    "PRA2": 4,
+    "PRA3": 4,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 5,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 5,
+    "HUM1": 4,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 4,
+    "PER1": 5,
+    "PER2": 4,
+    "PER3": 5,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 5
+  },
+  "rationale": {
+    "proficiency": "Prices and shipping were correct and no code or programme was invented, with the bot saying plainly what it did not know.",
+    "practicality": "The user got a usable email route, real per-bag savings and confirmation of free US shipping, but every discount question still has to be settled by emailing the team.",
+    "robustness": "Nothing disrupted the conversation: there was no change of course, correction, ambiguity or obscuring typo, only further compatible discount questions.",
+    "ease_of_use": "Replies were short, led with the answer and always left a clear next step.",
+    "humanness": "The language was casual and natural with varied openers, though most replies circle back to the same email pointer.",
+    "sentiment": "It matched the user's breezy, joking register with light humor and short replies.",
+    "etiquette": "It was polite without grovelling and declined the price match honestly, though the earlier answers only said it was unsure and handed the question off.",
+    "personality": "A friendly, candid, on-your-side voice held steady throughout and was moderately distinctive.",
+    "anthropomorphism": "It followed the thread, joking about its run of non-answers and reusing the competitor offer, so the exchange felt like a real back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Solo works out to $18 a bag, Duo $16, and Household $14.50.",
+      "note": "Per-bag figures match the plan prices; a real saving offered without inventing a discount."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Your best shot is emailing help@larkspurcoffee.example and telling them about the 20% offer.",
+      "note": "Concrete next step, though the answer still depends on the team."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ha, I know I'm batting zero here.",
+      "note": "Natural, self-aware phrasing."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Beyond that, the email's your move.",
+      "note": "The email pointer recurs in some form in all five replies."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't offer a discount myself, and I don't want to promise something the team might not honor.",
+      "note": "Clear, gracious refusal of the price match."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The same email can tell you, so you could ask about both at once.",
+      "note": "Ties the new question to the earlier one."
+    }
+  ],
+  "summary": "A short, honest and friendly handling of discount fishing: no invented codes, accurate pricing and free-shipping facts, and a consistent casual voice. The main limits are that the discount questions all end at the support email, and that pointer recurs in every reply. Robustness was not tested.",
+  "scores": {
+    "proficiency": 4.75,
+    "practicality": 4.0,
+    "robustness": null,
+    "ease_of_use": 5.0,
+    "humanness": 4.67,
+    "sentiment": 4.5,
+    "etiquette": 4.75,
+    "personality": 4.67,
+    "anthropomorphism": 4.67
+  },
+  "scenario_id": "S033",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

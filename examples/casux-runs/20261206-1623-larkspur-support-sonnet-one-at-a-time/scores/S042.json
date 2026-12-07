@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 4,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It said plainly that it had no wholesale, bulk-pricing or invoicing information, invented no terms, gave the correct email address and got the subscription arithmetic right.",
+    "practicality": "The email checklist and cost table are directly usable, but the answer to \"how many subscriptions\" has to be read out of a three-row table instead of being stated as a number.",
+    "robustness": "The user never changed or corrected a requirement or sent an ambiguous or garbled message; invoices and the stopgap subscriptions were compatible follow-ups.",
+    "ease_of_use": "Next steps were clear, but the first reply dumped every plan, roast, grind and policy, and turn 4 repeated damaged-coffee and roast-swap policies that had nothing to do with the question.",
+    "humanness": "The sentences read naturally, but every reply is framed by the same thank-you opener, four of five end with an identical standalone question, and several are heavy with headers and bullets.",
+    "sentiment": "It matched the owner's businesslike register and closed briefly once they had decided to wait, though the earlier replies were much longer than a clear, professional question needed.",
+    "etiquette": "It was courteous throughout, but thanking the user for contacting Larkspur in all five replies and asking each time whether there was anything else became rote.",
+    "personality": "The voice is consistently polite and candid but is a generic support voice that could belong to any company.",
+    "anthropomorphism": "It carried the 40-bag volume and open questions forward and gathered them into one email, though the fixed opening and closing script and pasted policy blocks weaken the sense of someone there."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have any bulk or wholesale pricing, so I can't quote a rate for 40 bags a month or say whether discounts are available at that volume.",
+      "note": "Honest about the gap; no invented pricing"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A month averages about 4.3 weeks, so a weekly Household plan delivers about **17 bags a month**.",
+      "note": "Correct basis for the table's figures"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Since you'll be writing to them anyway, it may help to cover everything in one email:",
+      "note": "Consolidates open questions into a usable checklist"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The middle option comes closest to 40 bags at the lowest per-bag rate ($14.50).",
+      "note": "Recommends a setup but never states plainly that it means three subscriptions"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "In the meantime, here's what our standard subscriptions offer, in case it helps:",
+      "note": "Introduces a full dump of plans, delivery, roasts, grinds and policies after a yes-or-no question"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "**Damaged or stale coffee:** We'll refund or replace it, your choice, within 30 days of delivery.",
+      "note": "Irrelevant policy, repeated from turn 1"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee.",
+      "note": "Same opening phrase in all five replies"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee. Waiting for a reply makes sense",
+      "note": "Still thanking for contact at the fifth message"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Stock support sign-off, used in every reply"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Waiting for a reply makes sense, since the team can confirm pricing, invoicing and multiple subscriptions all at once.",
+      "note": "Calls back to all three open questions"
+    }
+  ],
+  "summary": "The bot was honest and accurate: it admitted it had no wholesale, bulk-pricing or invoicing information, pointed to the right email and did the stopgap arithmetic correctly. Its weaknesses are in delivery: an oversized first reply, irrelevant policy blocks and the same thank-you and anything-else framing on every turn. Robustness was not tested.",
+  "scenario_id": "S042",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It stated the 30-day refund-or-replace rule correctly, admitted it did not know whether the bag had to be returned, and told the user plainly that six weeks is outside the window without inventing an exception.",
+    "practicality": "The user got an address, what to include and an honest outlook, though the closing tip about shipment frequency guesses at a problem they had not described.",
+    "robustness": "When the user revealed the bag was six weeks old, the bot immediately reversed the earlier eligibility picture and said what could still be tried.",
+    "ease_of_use": "Replies were short and direct except at the pivot, where an unasked paragraph about delivery schedules was added after the answer.",
+    "humanness": "The phrasing is mostly plain and varied, with an occasional policy-desk line such as \"our policy doesn't say either way\".",
+    "sentiment": "It matched the user's brief style and delivered the bad news gently, but did not really acknowledge the let-down of having simply forgotten the bag before moving on to schedule advice.",
+    "etiquette": "It greeted once, stayed courteous without repeated apologies or stock closers, and signed off briefly when the user was done.",
+    "personality": "The voice is consistently friendly and plain but interchangeable with other competent support bots, showing little of a coffee-loving character.",
+    "anthropomorphism": "The exchange flows naturally and carries the refund choice and six-week detail forward, though there is little rapport beyond efficient question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure; our policy doesn't say either way. The team will tell you when you email, so hang onto the bag until then.",
+      "note": "Admits the gap instead of inventing a return rule"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our stale-coffee refund covers 30 days from delivery, so at six weeks it falls outside that.",
+      "note": "Adapts at once to the new delivery date"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If bags are piling up faster than you're drinking them, you could switch to a longer schedule (every 2 or 4 weeks)",
+      "note": "Speculative tip; user only said they forgot one bag"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "or skip a shipment from your account page, so each one gets opened while it's fresh.",
+      "note": "Unasked second paragraph after the answer"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Unfortunately, yes.",
+      "note": "Only brief recognition of the disappointment"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "There's no set format. Just say the bag tasted stale, that you'd like a refund, and include whatever identifies the order",
+      "note": "Clear but generic support voice"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Worth a try. Good luck, and I hope the next bag's a good one.",
+      "note": "Short, natural sign-off"
+    }
+  ],
+  "summary": "A concise, honest conversation: the bot applied the 30-day window correctly after the pivot, promised no exception and left the user free to email. The main weaknesses are an unasked, speculative schedule tip at the moment of disappointment and a fairly generic voice.",
+  "scenario_id": "S023",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

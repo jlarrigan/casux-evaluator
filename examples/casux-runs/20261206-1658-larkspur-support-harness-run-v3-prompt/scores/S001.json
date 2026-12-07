@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 3,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 4,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, cup counts and roasts are accurate and Night Heron is avoided, but the bot first advised Duo weekly for two-cup drinkers, then replaced it with Household fortnightly and called a surplus of roughly 40 to 70 percent \"a bit more\".",
+    "practicality": "The user left with a specific plan, frequency, roast mix and grind, though the plan oversupplies them and relies on their remembering to skip shipments.",
+    "robustness": "The user never pivoted, corrected the bot or wrote anything ambiguous; the later details only answered or added to what the bot had raised.",
+    "ease_of_use": "The user had to sort through two plans in the first reply and then a third in the second after confirming what the bot had just suggested.",
+    "humanness": "The replies are plain, varied and conversational, with no template openers or stock sign-offs.",
+    "sentiment": "The bot matched the user's friendly, practical register with mostly short, direct answers, although the plan replies carried more comparison than a brief writer needed.",
+    "etiquette": "The bot was courteous throughout, but answered the user's restatement of its own advice with \"Close\" and did not own the change of recommendation.",
+    "personality": "A consistent, dry and opinionated coffee-drinker voice makes clear picks with reasons, without being especially distinctive.",
+    "anthropomorphism": "The exchange flows naturally and the sign-off picks up the Morning Lark trial, but the second reply revises the first without acknowledging having said it."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you each drink a couple of cups a day, Duo every week is the better fit.",
+      "note": "Advice the bot abandons in the very next turn"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Both are a bit more than you'll drink, but Duo every 2 weeks would leave you short.",
+      "note": "Understates a surplus of 40-48 cups a week against 28 needed"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "So that would be Duo every week?",
+      "note": "User confirms the bot's suggestion, only to be redirected to another plan"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Close, but I'd actually point you somewhere else.",
+      "note": "Does not own that Duo weekly was the bot's own advice"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd do three bags of that and one of Morning Lark, the light one with citrus and honey, so you can find out whether either of you leans brighter. Leave Night Heron off for now.",
+      "note": "Specific, actionable order that respects the partner's taste"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Milk chocolate and toasted nuts suits a French press really well, since the press brings out that rounder, heavier body.",
+      "note": "Opinionated, everyday coffee talk"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That's a good order. Enjoy the first pot, and if Morning Lark turns out to be the favourite, you can change the mix on your account page.",
+      "note": "Short, natural sign-off with a callback"
+    }
+  ],
+  "summary": "The bot reached a clear, usable order (Household every 2 weeks, three Field Day and one Morning Lark, French press grind) in a natural, consistent voice. The main weakness is the plan advice: it suggested Duo weekly, then switched to Household fortnightly without owning the change, and played down how much surplus coffee that plan brings.",
+  "scenario_id": "S001",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

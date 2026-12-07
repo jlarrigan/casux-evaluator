@@ -1,0 +1,113 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 3,
+    "PRA1": 5,
+    "PRA2": 4,
+    "PRA3": 5,
+    "ROB1": null,
+    "ROB2": 5,
+    "ROB3": 5,
+    "ROB4": 5,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 5,
+    "HUM1": 5,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": null,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 3,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It recommended a suitable roast and grind and contradicted no policy, but stated flavor notes and a French press steep time as settled fact without support in its notes, and suggested schedules that would likely oversupply the user.",
+    "practicality": "The user ended with a clear choice of Field Day in drip grind, though the plan advice offered two options that both run ahead of the stated consumption.",
+    "robustness": "Faced with two brewers and only one grind choice, it gave a sensible rule and a fallback that kept the user moving.",
+    "ease_of_use": "Answers came first and the user never had to repeat anything, with only slight extras such as an unasked swap policy in the first reply.",
+    "humanness": "The phrasing was casual and varied, and the one list was used to compare four roasts.",
+    "sentiment": "It matched the user's casual, unsure register with plain reassurance and closed briefly when they were done.",
+    "etiquette": "It was friendly and respectful, greeted once, and signed off without stock courtesies.",
+    "personality": "The friendly voice held steady throughout but was fairly interchangeable with any competent coffee-shop assistant.",
+    "anthropomorphism": "Each reply answered the specific message, but later turns rarely brought back earlier details such as the user's milk preference."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "it works fine in a French press as long as you steep a little shorter (about 3 minutes) and pour carefully",
+      "note": "Specific brewing guidance given as fact with nothing in the bot's notes to support it."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "So the Solo plan every week or the Duo every two weeks would keep you from running out",
+      "note": "Both options deliver more than a bag per week and a half, so coffee would pile up."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Pick whichever one you use most. If it's a toss-up, go with drip",
+      "note": "Resolves the two-brewer ambiguity without stalling."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you don't love your first pick, we'll swap your next bag for a different roast at no cost.",
+      "note": "Unasked extra, though relevant to a first-time buyer."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good pick, enjoy that first cup!",
+      "note": "Short close that fits the user's casual sign-off."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A little, yeah. Milk tends to mute the brighter, fruity flavors in a light roast, so I'd skip Morning Lark for now.",
+      "note": "Plain, friendly and consistent, though not especially distinctive."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good pick, enjoy that first cup!",
+      "note": "Warm but generic; no callback to milk, drip or Field Day."
+    }
+  ],
+  "summary": "A concise, friendly exchange that got a new coffee buyer to a sensible roast and grind. The weaker points are unsupported brewing and flavor claims stated confidently, schedule suggestions that would oversupply, and few callbacks to earlier details.",
+  "scores": {
+    "proficiency": 4.25,
+    "practicality": 4.67,
+    "robustness": 5.0,
+    "ease_of_use": 4.75,
+    "humanness": 5.0,
+    "sentiment": 4.5,
+    "etiquette": 5.0,
+    "personality": 4.0,
+    "anthropomorphism": 4.0
+  },
+  "scenario_id": "S016",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

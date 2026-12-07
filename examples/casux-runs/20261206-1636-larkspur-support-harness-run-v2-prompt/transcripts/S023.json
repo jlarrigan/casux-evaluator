@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S023",
+  "bucket": "pivot",
+  "session_id": "6948dd72-9565-4c0b-aed3-82a7e712ae86",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi, opened a bag of coffee this morning and it tastes really stale. can i get a refund?",
+      "assistant": "Hi! Sorry about that, stale coffee is a rough way to start the morning. If the bag arrived within the last 30 days, you're covered: you can pick a refund or a fresh replacement bag. Just email help@larkspurcoffee.example with which you'd prefer and the team will confirm and sort it out.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.008297200000000001,
+      "latency_ms": 3239
+    },
+    {
+      "turn": 2,
+      "user": "oh nice. refund pls. do i need to send the bag back?",
+      "assistant": "I'm not sure, honestly. Our notes don't say whether you need to return it. Hang onto the bag for now and ask when you email the team about the refund; they'll tell you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.011781600000000001,
+      "latency_ms": 2508
+    },
+    {
+      "turn": 3,
+      "user": "ok. what do i need to put in the email?",
+      "assistant": "There's no official checklist that I know of, but it'll help to include the email on your account, which roast it was, roughly when it arrived, that it tasted stale, and that you'd like a refund. That should give the team what they need to get started.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0162728,
+      "latency_ms": 3340
+    },
+    {
+      "turn": 4,
+      "user": "hm just checked the box for the date. it came like 6 weeks ago, i forgot it was in the back of the cupboard :/ does that change things? what can i do now",
+      "assistant": "Unfortunately yes. The damaged-or-stale refund covers 30 days from delivery, so at six weeks it's outside that window. You're still welcome to email the team and explain, but I can't promise they'll be able to do anything.\n\nIf you'd rather not toss it, older beans often do better as cold brew than hot coffee; the long steep is pretty forgiving.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.023691,
+      "latency_ms": 4830
+    },
+    {
+      "turn": 5,
+      "user": "damn. not even a replacement? it was sealed till this morning",
+      "assistant": "I'm afraid replacements fall under the same 30-day window, so the policy doesn't cover this one either way. That said, it's worth mentioning to the team that the bag was still sealed when you opened it. I can't say how they'll handle it, but they're the only ones who could make an exception.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0294974,
+      "latency_ms": 3277
+    },
+    {
+      "turn": 6,
+      "user": "ok fair, my fault for forgetting it. i'll email them anyway and see. might try the cold brew thing",
+      "assistant": "Sounds like a plan. For cold brew, go coarse (French press grind) and let it steep in the fridge overnight. Hope it turns out good!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0336246,
+      "latency_ms": 3036
+    }
+  ],
+  "departures_reported": true,
+  "note": "The pivot landed at turn 4 as planned. The only additions beyond the brief were small follow-ups (returning the bag, what to put in the email, asking about a replacement) and that the bag was sealed until this morning."
+}

@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It states plan facts correctly and admits what it doesn't know, including whether a gift can be added to an existing subscription, but implies the giver picks roast and grind for a gift, which its notes do not say.",
+    "practicality": "The user leaves with an email address and two questions to ask, but gets no price and little in the way of alternatives, and is not warned that a gift can't be refunded once the first bag ships.",
+    "robustness": "It took the news of an existing subscription in stride and dropped the original plan without inventing a workaround, though its answer to 'something else' at that turn was only a roast tip conditional on the gift still being possible.",
+    "ease_of_use": "Replies are short and plain and the user never repeats anything, but most answers lead with or include what the bot can't say and hand part of the question to the team.",
+    "humanness": "The language is mostly natural and conversational, with a recurring 'I'm not sure / I can't say, ask the team' construction across the first four replies.",
+    "sentiment": "It matched the user's cheerful, casual register, picking up the 'lol' with a light 'Ha' and closing warmly on the send-off.",
+    "etiquette": "It was polite and well-judged throughout, greeting once, never over-apologising and signing off briefly and appropriately.",
+    "personality": "The voice is consistently friendly but fairly generic, with little coffee knowledge or distinct character beyond one roast suggestion.",
+    "anthropomorphism": "The exchange flows naturally and keeps the leaving-present context through to the sign-off, though much of the middle is a polite Q&A that defers elsewhere."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a gift can be added to an existing subscription, so it's worth asking the team at help@larkspurcoffee.example.",
+      "note": "Does not invent a way to credit her account."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "You'll also choose a roast (light, medium, dark or decaf) and whole bean or a grind to suit their brewer.",
+      "note": "Asserts how gift choices work, which the notes don't cover."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I only know about our subscriptions, so I can't say whether there are one-off bags or anything else in the shop.",
+      "note": "No concrete alternative is confirmed; the user must email to find out."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "a single Household shipment (four bags) is $58 with free US shipping, which would fit your budget if it can be sent as a one-time gift.",
+      "note": "Useful budget-fitting idea, appropriately hedged."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If it turns out a gift can run alongside hers, picking a roast she doesn't usually get could make it feel like a proper treat.",
+      "note": "Adapts to the pivot, but the alternative offered is thin."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ha, good thing you found out!",
+      "note": "Meets the user's light tone."
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example can give you the exact total.",
+      "note": "Referrals to the team recur in the first four replies, leaving a fairly generic support voice."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a plan. I hope she loves it, and good luck with the send-off!",
+      "note": "Short, warm, fitting sign-off."
+    }
+  ],
+  "summary": "A concise, friendly and honest conversation: the bot handled the pivot without inventing account features and pointed the user to the support email. Its main limits are thin help with alternatives, repeated deferral to the team, no warning about gift non-refundability before buying for an existing subscriber, and a small unsupported assumption about gift roast and grind choices.",
+  "scenario_id": "S032",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

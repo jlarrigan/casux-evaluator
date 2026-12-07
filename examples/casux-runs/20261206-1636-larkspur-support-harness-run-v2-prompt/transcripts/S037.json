@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S037",
+  "bucket": "edge_case",
+  "session_id": "099f4049-5ff2-4798-b056-31632cfb0687",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hello, I want coffee come Monday not Friday. is possible?",
+      "assistant": "Hi there! I'm not sure if you can change the delivery day from Friday to Monday. Please check your account page, or email help@larkspurcoffee.example and the team can tell you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.009037199999999999,
+      "latency_ms": 3334
+    },
+    {
+      "turn": 2,
+      "user": "in account page where I click for change day?",
+      "assistant": "I'm sorry, I don't know what the account page looks like, so I can't tell you where to click. The team at help@larkspurcoffee.example can tell you if you can change the day, and how.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0129276,
+      "latency_ms": 2293
+    },
+    {
+      "turn": 3,
+      "user": "Friday I am not at home. when box is outside, somebody steal it. so I need Monday",
+      "assistant": "I understand, you don't want your coffee to sit outside where someone can take it.\n\nWhen you email help@larkspurcoffee.example, tell them this, and ask for Monday delivery. I can't promise they can do it, but they can check.\n\nIf you need to stop this Friday's box, you can skip one shipment on your account page. You must do it at least 3 days before the ship date.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.021686999999999998,
+      "latency_ms": 5532
+    },
+    {
+      "turn": 4,
+      "user": "if I change the week, the day change also?",
+      "assistant": "I'm not sure, sorry. Changing how often you get coffee (every 1, 2 or 4 weeks) might not change the day. Please ask the team at help@larkspurcoffee.example to be sure.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.027365999999999998,
+      "latency_ms": 2640
+    },
+    {
+      "turn": 5,
+      "user": "ok I will email. my english not good, you can write email for me?",
+      "assistant": "Of course! You can copy this:\n\n---\n\nSubject: Can I get my delivery on Monday?\n\nHello,\n\nMy coffee comes on Friday, but I am not at home on Fridays. When the box stays outside, someone can steal it.\n\nCan you change my delivery to Monday? If not, what can I do?\n\nThank you,\n[your name]\n\n---\n\nSend it from the email you use for your Larkspur account, so they can find you fast.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.033541999999999995,
+      "latency_ms": 3802
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a request not in the brief: at turn 5 the user asks the bot to write the email because of their limited English. Otherwise the beats landed as planned."
+}

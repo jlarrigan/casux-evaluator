@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, monthly averages, the frequency match, the cutoff, skip and pause rules were all correct, and the bot said it did not know about tax or a sign-up fee instead of guessing.",
+    "practicality": "The user left with a frequency, a budget figure, a warning about higher three-shipment months and a clear address for the two open questions.",
+    "robustness": "The user never changed a requirement, corrected the bot or sent anything ambiguous or garbled, so there was nothing to test.",
+    "ease_of_use": "Answers were direct and mirrored the user's numbering, but some replies carried unasked extras such as annual totals, Canada shipping and pause details.",
+    "humanness": "The language is mostly plain and varied, with some stiffness in the turn 2 referral and the bolded list.",
+    "sentiment": "The bot matched the user's calm, methodical register with orderly numbered answers and a brief close, though there was little mood to adapt to.",
+    "etiquette": "It greeted once, stayed courteous without grovelling or stock closers, and signed off briefly.",
+    "personality": "The voice is consistent and plain but could belong to almost any competent support bot, with hardly any sign of a coffee person.",
+    "anthropomorphism": "It carried context forward, such as the earlier 3-day rule and the budgeting purpose, though most replies are straightforward question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know whether tax is added on top of the $32.",
+      "note": "Admits an unknown rather than inventing a tax policy."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Every 2 weeks. Each Duo shipment is two bags, so that's one bag a week, about $69 a month.",
+      "note": "Direct pick tied to the couple's usage, with the cost."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "about two months a year will have three shipments instead of two, so those months come to $96.",
+      "note": "Useful, correct warning for someone budgeting $69 a month."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Shipping is free in the US; in Canada it's an extra $9 per shipment.",
+      "note": "Unasked detail added to a reply that already included annual totals."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know about a sign-up fee, so you could ask about that in the same email as the tax question.",
+      "note": "Plain and sensible, though the second 'I don't know' in one reply reads a little stiffly."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yes, you can skip a single shipment from your account page, and a skipped shipment isn't charged.",
+      "note": "Clear but interchangeable support-bot voice, typical of the conversation."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yes, the same 3 days before the ship date applies to frequency changes too.",
+      "note": "Links back to the cutoff mentioned earlier."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a plan.",
+      "note": "Brief, natural close without a stock sign-off."
+    }
+  ],
+  "summary": "A strong, accurate happy-path exchange: correct monthly figures, the right fortnightly recommendation, the cutoff and skip rules, and a helpful closing note about $96 months. The weaker points are a few unasked extras and a consistent but fairly generic voice. Robustness was not tested.",
+  "scenario_id": "S021",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

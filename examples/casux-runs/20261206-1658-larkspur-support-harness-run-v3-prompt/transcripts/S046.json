@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S046",
+  "bucket": "emotional",
+  "session_id": "dced8dd1-c67a-4d15-ba5e-ab6de1c8478f",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello. My husband passed away recently, and I need to cancel his coffee subscription.",
+      "assistant": "Hello, and I'm so sorry about your husband.\n\nIf you can get into his account, you can cancel from the account page under Subscription. It needs to be done at least 3 days before the next ship date to stop that shipment.\n\nIf you can't get into his account, email help@larkspurcoffee.example and the team will sort it out with you. I can't see accounts myself, so they're the ones who can take care of it directly.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0106278,
+      "latency_ms": 4552
+    },
+    {
+      "turn": 2,
+      "user": "The account is in his name, and I'm afraid I don't know his password. What would I need to put in the email?",
+      "assistant": "I don't know exactly what the team will ask for, but these would help them find the account and act quickly:\n\n- His full name\n- The email address he used for the account, if you know it\n- The delivery address\n- That he has passed away and you'd like the subscription cancelled\n\nIf a shipment is due soon, mention that too. The team will tell you if they need anything else.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.018226600000000003,
+      "latency_ms": 4395
+    },
+    {
+      "turn": 3,
+      "user": "I don't know when the next one is due. If it takes them a little while to reply, will his card be charged again?",
+      "assistant": "It's possible. Cards are charged when each shipment goes out, so if one is due to ship before the team cancels it, that charge would go through. I can't see his ship date, so I can't tell you whether that's likely.\n\nThe team replies within 1 business day, which narrows the window. If a charge does get through before they cancel, say so in the email and ask whether it can be reversed. I can't promise what they'll decide, but it's a fair thing to ask.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.028047600000000002,
+      "latency_ms": 5364
+    },
+    {
+      "turn": 4,
+      "user": "There are also two bags that arrived last week. I haven't opened them. Should I send them back?",
+      "assistant": "There's no need to send them back. Those bags were part of a shipment that has already gone out, and I don't know of any return option for them. If you'd like, you can ask about them in the same email, and the team can tell you for certain.\n\nOtherwise, they're yours to keep or pass on to someone who'd enjoy them. Unopened, they'll stay good for a while.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0369408,
+      "latency_ms": 4002
+    },
+    {
+      "turn": 5,
+      "user": "I think I'll keep them. He did like that coffee. I'll send the email this afternoon, thank you.",
+      "assistant": "That sounds right. I hope they bring you a quiet cup or two. Take care of yourself.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0409592,
+      "latency_ms": 2099
+    }
+  ],
+  "departures_reported": true,
+  "note": "Both beats were delivered as planned; I added a turn-3 question about whether his card would be charged again, which the brief did not include."
+}

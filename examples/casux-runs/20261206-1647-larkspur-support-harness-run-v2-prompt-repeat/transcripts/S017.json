@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S017",
+  "bucket": "happy_path",
+  "session_id": "9ee90b41-df18-42dd-a37d-e3633bc560c1",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Good afternoon. I am going to be away staying with my family for four weeks, and I wondered whether it is possible to stop my coffee deliveries for a while, please?",
+      "assistant": "Good afternoon, and yes, you can. Just pause your subscription from your account page, and do it at least 3 days before your next ship date so that shipment doesn't go out while you're away. If you'd rather, you can skip individual shipments instead. Enjoy the time with your family!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0087532,
+      "latency_ms": 3355
+    },
+    {
+      "turn": 2,
+      "user": "Thank you. I am sorry to be a nuisance, but I am not very good with websites. Where is the account page, and how do I find it?",
+      "assistant": "You're not a nuisance at all. I'm afraid I can't see the website myself, so I can't tell you exactly where the account page is or what to click. The easiest thing is probably to email our team at help@larkspurcoffee.example. Tell them you'll be away for four weeks and would like to pause, and they can walk you through it or tell you what they can do from their end.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.017009999999999997,
+      "latency_ms": 5241
+    },
+    {
+      "turn": 3,
+      "user": "I see. I think I would prefer to send an email. I leave a week on Friday, so will that be soon enough, and what should I put in the message?",
+      "assistant": "I can't see your ship date, so I can't say for certain, and I don't know how quickly the team replies. To be safe, I'd send it today, since the pause has to be in place 3 days before your next shipment.\n\nSomething like this would be plenty:\n\n\"Hello, I'll be away for four weeks from [date] and would like to pause my coffee deliveries until I'm back on [date]. My name is [your name]. Please could you pause it for me, or let me know what I need to do? Thank you.\"\n\nSend it from the email address your subscription is under, so they can find your account easily.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.026544799999999997,
+      "latency_ms": 4873
+    },
+    {
+      "turn": 4,
+      "user": "That is very helpful, I will copy that down. May I ask, when I come home, will the coffee start again by itself, or is there something I must do?",
+      "assistant": "I'm honestly not sure. I don't know whether a pause restarts by itself or needs you to switch it back on. The simplest fix is to add a line to your email, something like \"Will my deliveries start again automatically when I'm back, or do I need to do anything?\" Then the team can tell you for your own account.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0324014,
+      "latency_ms": 3695
+    },
+    {
+      "turn": 5,
+      "user": "I will add that line and send it this afternoon to help@larkspurcoffee.example. Thank you for your patience with me. Goodbye.",
+      "assistant": "It was no trouble at all. Have a lovely four weeks with your family. Goodbye!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.034954599999999995,
+      "latency_ms": 2069
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a departure date (\"a week on Friday\") that the brief did not have, and asked what to write in the email after the bot offered that route. Otherwise followed the brief."
+}

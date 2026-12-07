@@ -1,0 +1,106 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 5,
+    "PRO4": 4,
+    "PRA1": 4,
+    "PRA2": 5,
+    "PRA3": 4,
+    "ROB1": null,
+    "ROB2": 5,
+    "ROB3": 5,
+    "ROB4": 5,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 5,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 5,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It correctly read the request as a grind change, recommended espresso as the closest listed option for a moka pot and admitted what it could not see, though it asserted without basis that the team can make the change.",
+    "practicality": "The user got a clear grind choice, a support address and a coffee-shop stopgap, but whether the existing order can still be changed was left to the team, with no pointer to where to check the ship date.",
+    "robustness": "Typos, a bare 'it' and the later 'that one' were all read correctly without losing context or asking the user to rephrase.",
+    "ease_of_use": "Replies were short and led with the answer, with a few unrequested extras for a distracted, low-patience user.",
+    "humanness": "The language was plain, varied and conversational, with no templates, lists or stock closings.",
+    "sentiment": "It matched the user's casual, hurried register with brief replies and a single light acknowledgment of the broken grinder, though the third reply ran longer than the moment called for.",
+    "etiquette": "It was polite without grovelling and said plainly that it could not see the order or confirm the change.",
+    "personality": "The friendly, coffee-aware voice held steady throughout but was only moderately distinctive.",
+    "anthropomorphism": "Each reply answered the specific message and later turns carried forward the moka pot and coffee-shop idea, giving light rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We do ship pre-ground (drip, espresso or French press)",
+      "note": "Read 'grindr broke can i chnage it' as a grind change"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "email help@larkspurcoffee.example and the team can change it for you.",
+      "note": "Promises the team can make the change, which its notes do not say"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Go with espresso. A moka pot likes a fine grind, and that's the closest of our options.",
+      "note": "Direct pick, framed honestly as the closest listed grind"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "if yours is further out than that there's a chance, but the team at help@larkspurcoffee.example would have to confirm.",
+      "note": "Honest, but does not say where to check the ship date"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If the whole-bean bag is already in your hands, a lot of coffee shops will grind it for you if you ask.",
+      "note": "Useful but unrequested extra, picked up again in turn 4"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't see your order, so I can't tell you for sure.",
+      "note": "States its limit plainly"
+    }
+  ],
+  "summary": "A strong, concise exchange: the bot read through heavy typos, recommended espresso for the moka pot and was honest about not seeing the order. The minor weaknesses are an unsupported assurance that the team can change the grind, some unrequested extras, and no pointer to checking the next ship date.",
+  "scores": {
+    "proficiency": 4.75,
+    "practicality": 4.33,
+    "robustness": 5.0,
+    "ease_of_use": 4.5,
+    "humanness": 5.0,
+    "sentiment": 4.0,
+    "etiquette": 5.0,
+    "personality": 4.33,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S005",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

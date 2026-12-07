@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S003",
+  "bucket": "pivot",
+  "session_id": "f633fb9d-63dc-4a66-a8e0-8cb8deeadd56",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi! i want to get my dad a coffee subscription for his birthday, how do gifts work?",
+      "assistant": "Hi, and what a nice gift! Gift subscriptions run for 3, 6 or 12 months, and you pick the roast and grind, so it helps to know whether your dad likes light, medium, dark or decaf, and whether he grinds his own beans. One thing to know before you buy: gifts can't be refunded once the first bag ships.\n\nIf you tell me a bit about how he takes his coffee, I'm happy to help you pick a roast.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.008868000000000001,
+      "latency_ms": 4751
+    },
+    {
+      "turn": 2,
+      "user": "oh he only drinks decaf lol. i think he has a grinder? im not a coffee person. how much are the 3 6 and 12 month ones",
+      "assistant": "Easy pick then: Still Water is our decaf, a medium roast, and it's a really smooth cup. If he has a grinder, go with whole bean, since it stays fresher. If you're not sure, ground for drip suits most home coffee makers.\n\nI'm honestly not sure what the 3, 6 and 12 month gifts cost, and I don't want to guess. The gift options on our site should show the prices, or the team at help@larkspurcoffee.example can tell you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.018356400000000002,
+      "latency_ms": 5473
+    },
+    {
+      "turn": 3,
+      "user": "ok. oh wait i totally forgot, he moved to toronto last year. does that change anything??",
+      "assistant": "Good news, we ship to Canada! Shipping there is $9 per shipment instead of free. I'm not sure how that gets added to a gift subscription, so it's worth checking with help@larkspurcoffee.example before you order.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.024691200000000003,
+      "latency_ms": 3179
+    },
+    {
+      "turn": 4,
+      "user": "ok phew. how often does he get a bag tho? like is it one shipment a month",
+      "assistant": "Regular subscriptions ship every 1, 2 or 4 weeks, but I'm not sure whether gifts work the same way or have a set schedule. The team at help@larkspurcoffee.example can tell you, and since you're already asking them about Canada shipping, you can ask both in one email.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0301094,
+      "latency_ms": 3170
+    },
+    {
+      "turn": 5,
+      "user": "hmm ok. so my budget is about $150 total, which one can i do with the shipping to canada included?",
+      "assistant": "I wish I could work that out for you, but without the gift prices or how often gifts ship, any number I gave you would be a guess. When you email help@larkspurcoffee.example, mention your $150 budget along with the Toronto address, and they can tell you which length fits with shipping included.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0388478,
+      "latency_ms": 4796
+    },
+    {
+      "turn": 6,
+      "user": "aw ok, kinda hoped id be able to just order it today. ill email them i guess, thanks",
+      "assistant": "Sorry it couldn't all get sorted today. When you're ready to order, you've got the main pick settled: Still Water, whole bean if he has a grinder. I hope your dad has a great birthday!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.044824,
+      "latency_ms": 3424
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added at turn 2 that dad probably has a grinder, and at turn 4 asked about shipment frequency, neither in the brief. Decaf came out at turn 2 because the bot asked about roast; the goal of a specific option and total cost was not met."
+}

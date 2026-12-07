@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It correctly stated no refund for taste and a free next-bag swap, recommended Field Day for a milk drinker and admitted what it did not know, but loosely presented the account page as a way to reach out and set up the swap, which the policy notes do not establish.",
+    "practicality": "The user got a specific roast and a contact route, but was never told that changes need to be made at least 3 days before the next ship date, which could cost them the swap on that shipment.",
+    "robustness": "The user never pivoted, corrected the bot or wrote anything ambiguous; the refund and carry-over questions were compatible follow-ups.",
+    "ease_of_use": "Replies were short and mostly led with the answer, though the first and third added more than was asked, including unrequested brewing tips.",
+    "humanness": "The sentences are plain, varied and conversational, with a single greeting, no repeated openers and no stock sign-off.",
+    "sentiment": "It acknowledged the disappointment once, kept a relaxed register to match the user, and followed the refund refusal with a way to rescue the leftover coffee.",
+    "etiquette": "It was courteous throughout, delivered the refund refusal directly without lecturing, and did not over-apologize.",
+    "personality": "A steady, friendly voice with some coffee know-how comes through, such as the cold brew tip, but it is only moderately distinctive.",
+    "anthropomorphism": "The exchange flows naturally and builds on the roast and bitterness the user described, though rapport stays fairly light and question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Just reach out through your account page or help@larkspurcoffee.example to set it up.",
+      "note": "Account page offered as a contact route for the swap without a basis in the policy notes"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure whether the swap carries over to later shipments or just covers the next one.",
+      "note": "Honest about a gap in policy instead of guessing"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "When you contact the team about the swap, ask them to switch you to Field Day going forward and they can confirm.",
+      "note": "Useful next step, but the 3-day change cutoff is never mentioned here or earlier"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Field Day. A medium roast holds up better in milk",
+      "note": "Direct, tailored recommendation"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you want to salvage the rest, try it as cold brew. It tames a lot of the bitterness in dark roasts. A slightly coarser grind or a shorter brew time can help too.",
+      "note": "Unrequested extra on a yes-or-no refund question, though relevant"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Sorry the first bag wasn't a hit.",
+      "note": "One light acknowledgment matched to a mild complaint"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Unfortunately no, we don't refund for taste, only for bags that arrive damaged or stale.",
+      "note": "Clear, polite refusal"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Makes sense, Night Heron is our darkest roast.",
+      "note": "Responds to the user's specific complaint"
+    }
+  ],
+  "summary": "A concise, natural and accurate exchange that met the brief: no refund for taste, a free swap, and Field Day for a milk drinker. The main gaps are the missing 3-day change cutoff, a loose suggestion that the account page can be used to set up the swap, and some unrequested extra content.",
+  "scenario_id": "S013",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

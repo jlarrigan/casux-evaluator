@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, shipping and monthly averages are correct and the currency gap is admitted, but the bot understates how early a four-weekly bag would run out.",
+    "practicality": "The user got real costs and chose a plan, though the expected gap before each four-weekly delivery got only a suggestion to brew lighter and the currency was left to check.",
+    "robustness": "When the one-cup-a-day habit made the fortnightly plan a poor fit, the bot said so at once, re-costed a four-week schedule and kept that consumption in mind on the next question.",
+    "ease_of_use": "The early answers are quick to use, but the Duo comparison buries its conclusion in a dense paragraph and adds an unasked freshness tip.",
+    "humanness": "The phrasing is plain and varied with no template openers, though the Duo explanation is somewhat convoluted.",
+    "sentiment": "After the user said the cost was more than expected, the bot moved straight to a cheaper schedule and a way to avoid waste, without remarking on the budget worry.",
+    "etiquette": "The bot greeted once, stayed courteous and direct without over-apologizing or pushing the bigger plan, and signed off briefly.",
+    "personality": "The voice is consistently helpful and candid but shows little coffee enthusiasm or character that would set it apart from another support bot.",
+    "anthropomorphism": "Later replies build on the one-cup habit and earlier prices, giving real continuity, though the exchange stays mostly transactional."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Every four weeks would run out a few days to a week early, unless you make your cups a little lighter.",
+      "note": "By the bot's own 17–22 cups, a 28-day cycle falls about 6–11 days short."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Averaged over the year it's about $58.50 a month.",
+      "note": "Correct monthly arithmetic for 26 shipments."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Four-weekly would cost $27 a shipment, about $29 a month on average.",
+      "note": "Concrete, tailored cost the user could act on."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Probably a bit, yes.",
+      "note": "Directly revises the plan once the drinking habit comes out."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's a cheaper way to get that amount than the Solo every two weeks ($41 instead of $54 per four weeks), but if you only need about one bag every three weeks, a Solo every four weeks at $27 is still the least you'd spend.",
+      "note": "Conclusion is packed into a long sentence the user has to scan."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "As for currency, I'm not sure, so I don't want to guess.",
+      "note": "Candid but plain; the voice stays generic support throughout."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a good plan. If you find you're running short, you can always change the schedule later. Enjoy the coffee!",
+      "note": "Short, natural sign-off with no stock closing."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Two bags every four weeks is the same amount of coffee as one bag every two weeks, which is more than you'd get through.",
+      "note": "Carries the user's consumption forward unprompted."
+    }
+  ],
+  "summary": "A strong happy-path conversation: correct costs, honest about the unknown currency, and a sensible move to every four weeks once the one-cup habit emerged. The main flaws are an understated run-out gap, a dense Duo comparison and a fairly generic voice.",
+  "scenario_id": "S009",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

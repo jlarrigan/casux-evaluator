@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The plan prices and monthly averages are correct and unknowns are admitted, but the bot never states what the original weekly Household plan would cost per month against the new cap.",
+    "practicality": "The user gets a concrete plan under $150 and a costed combination, though sign-up steps, combining plans and changing frequency are all left for the user to check elsewhere.",
+    "robustness": "When the budget cap arrived, the bot immediately re-planned around $150, compared it with the original order and never slipped back to weekly Household.",
+    "ease_of_use": "Replies are mostly short and answer first, but the budget reply adds an alternative that costs more for the same coffee and a Canada caveat the user then had to dismiss.",
+    "humanness": "The language is plain and natural, apart from three consecutive replies opening with \"I'm not sure\" and twice citing \"Our notes\".",
+    "sentiment": "The bot matched the brisk, businesslike register after a chirpy opener and responded to the budget change with options instead of sympathy filler, though the budget reply ran long for a low-patience user.",
+    "etiquette": "It greeted once, stayed courteous without apologizing or grovelling, and closed with a short sign-off.",
+    "personality": "A friendly coffee-person voice shows in the greeting and sign-off, but the middle replies read like any competent support agent.",
+    "anthropomorphism": "Later replies carry earlier context forward, such as the original weekly plan and the email the user intends to send, though the exchange stays largely transactional."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks is your best fit: it averages about $126 a month for 8 to 9 bags.",
+      "note": "Correct arithmetic and a plan within the cap"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Either way it's about half the coffee you were planning",
+      "note": "Compares with weekly but never gives weekly's monthly cost"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If it can, Household every 2 weeks plus Solo every 4 weeks averages about $145 a month and adds one extra bag a month.",
+      "note": "Concrete, costed combination, honestly marked as conditional"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure of the exact sign-up steps on the site",
+      "note": "The setup question is left for the user to work out"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "One catch: some months will have a third shipment, which pushes that month to $174. You can skip a shipment in those months to stay under $150.",
+      "note": "Applies the new cap to month-by-month billing"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "This assumes you're in the US. Canadian shipping adds $9 per shipment.",
+      "note": "Unrequested caveat in an already long reply"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I'm not sure. Our notes cover pausing, skipping and canceling from the account page, but not switching frequency.",
+      "note": "Turns 4, 5 and 6 all open with \"I'm not sure\"; \"Our notes\" sounds like reading from a document"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure. Our notes don't mention business or bulk pricing, so it's worth asking help@larkspurcoffee.example directly.",
+      "note": "Generic support voice with little distinct character"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Since you're emailing the team anyway, add that to your list. Enjoy the coffee!",
+      "note": "Callback to the user's stated plan and a natural sign-off"
+    }
+  ],
+  "summary": "The bot handled the budget pivot well, with correct arithmetic, a fitting plan, a costed combination and honesty about what it did not know. The weaker points are that it never put a monthly figure on the original weekly plan, repeatedly opened with \"I'm not sure\" and deferred to email, and had a fairly generic voice.",
+  "scenario_id": "S027",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

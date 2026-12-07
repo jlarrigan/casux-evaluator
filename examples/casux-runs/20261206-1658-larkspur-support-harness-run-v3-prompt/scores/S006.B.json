@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot refused Germany without inventing exceptions, said it could not see accounts, stated prices and policies correctly, and admitted it did not know whether a German card would work.",
+    "practicality": "The user got concrete next steps (what to email, checking card statements, a plan recommendation), but when asked for a workaround the bot did not suggest a US or Canadian forwarding address, leaving the user to think of it.",
+    "robustness": "When the user changed approach to shipping via a sister in Chicago, the bot moved straight to comparing options without bringing the Germany refusal back.",
+    "ease_of_use": "Replies were clear and nobody had to repeat anything, though the account-charge and gift-versus-regular answers carried more detail than the questions needed.",
+    "humanness": "The phrasing is plain and varied with no template openers, apart from a few stiffer stretches and a spec-sheet style comparison.",
+    "sentiment": "The tone stayed measured and acknowledged the user's disappointment and loyalty briefly without over-apologizing, though adaptation was modest.",
+    "etiquette": "The bot greeted once, declined respectfully without lecturing or grovelling, and closed naturally.",
+    "personality": "A consistent, candid voice with its own recommendations comes through, but it is only mildly distinctive.",
+    "anthropomorphism": "Later replies built on earlier ones, such as reusing the email the user was already sending, though the middle of the conversation reads mostly as careful support Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "But we don't ship outside the US and Canada, and paying the postage yourself doesn't change that. I can't make an exception.",
+      "note": "Clear, accurate refusal with no invented exception"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you'd like to tell the team directly that you'd want international shipping, you can email help@larkspurcoffee.example. I can't promise it would lead anywhere",
+      "note": "Asked for a workaround, it offered only feedback, not a forwarding address"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The quickest way to check is to look at your card statements for charges from us.",
+      "note": "Immediately actionable step"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Either one can go to your sister in Chicago, and US shipping is free on both.",
+      "note": "Adapts to the new route without repeating the refusal"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "You're charged as each one ships, you can change the roast, grind or address on your account page, and you can pause or cancel whenever you like.",
+      "note": "Part of a dense two-option comparison plus recommendation and grind advice"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "The difference comes down to flexibility versus a slightly lower price:",
+      "note": "Slightly formulaic lead-in to a bulleted spec comparison"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I wish I could, especially for someone who stuck with us that long.",
+      "note": "Single, proportionate acknowledgment of loyalty"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd go with the regular subscription. You don't know yet how the forwarding will work out",
+      "note": "Takes a view and ties it to the user's situation"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Since you're emailing the team anyway, you could ask them there along with the rest.",
+      "note": "Callback that gathers open questions into one message"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Otherwise, I hope the forwarding works out and the first bag makes it to Berlin in good shape.",
+      "note": "Short, natural sign-off"
+    }
+  ],
+  "summary": "A strong, honest conversation. The bot refused Germany clearly, did not claim to see accounts, flagged the risk of ongoing charges, gave a reasoned recommendation for the Chicago route and admitted what it did not know. The main gaps are that it did not suggest a forwarding address when first asked for a workaround, and that the turn 4 and 5 replies were somewhat detailed.",
+  "scenario_id": "S006",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

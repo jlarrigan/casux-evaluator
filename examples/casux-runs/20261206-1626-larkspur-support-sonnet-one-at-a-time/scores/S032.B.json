@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices and policies are accurate and it does not invent a way to add a gift to her account, but it asserts without any basis that checkout will show the total before payment.",
+    "practicality": "The user leaves with a usable email-or-separate-gift plan, but gift price and merging stay unresolved and the bot never warns that a gift bag might not arrive by her Friday leaving date.",
+    "robustness": "It adapted at once to the news that she already subscribes and dropped nothing important, though its \"If a separate gift does turn out to work\" muddied whether a separate gift was even an option.",
+    "ease_of_use": "Replies are mostly short and clear with a next step, but the first two carry extra detail and uncertainty the user has to read through to find the answer.",
+    "humanness": "The phrasing is mostly plain and varied, with a few stiffer constructions such as repeated \"I don't know\" and \"I'm not sure\" disclaimers in the first three turns.",
+    "sentiment": "It matched the user's light tone at the pivot and responded to the deadline with a concrete step for today, though the earlier replies are fairly neutral toward a cheerful gift-giver.",
+    "etiquette": "It greets once, stays courteous without apologising or grovelling, and closes with a short, fitting sign-off.",
+    "personality": "The voice is consistently friendly and honest but generic, with little of the coffee-loving character that would set it apart.",
+    "anthropomorphism": "Later turns carry forward the existing subscription, the different-roast idea and the Friday send-off, giving a natural back-and-forth, although the opening turns read more like policy Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether a gift can be added to an existing subscription, so that's one for the team at help@larkspurcoffee.example.",
+      "note": "Does not invent an account-credit option"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The checkout on the site should show the total before you pay",
+      "note": "Claim not covered by the bot's policy notes"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "But I don't know how many bags a 3-month gift includes or whether gifts are priced differently.",
+      "note": "Budget question left for the user to chase"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Since Friday's close, I'd email help@larkspurcoffee.example today. I don't know how quickly they reply, so ask your gift question and say you need an answer by Friday.",
+      "note": "Good concrete step, but nothing on whether coffee would arrive by Friday"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If a separate gift does turn out to work, you could pick a roast she doesn't usually get",
+      "note": "Useful alternative, but casts needless doubt on a separate gift"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Gift subscriptions can't be refunded once the first bag ships, so it's worth double-checking their address and grind before you order. I'm not sure how gift pricing and delivery frequency are set up",
+      "note": "Extra detail and caveats beyond a simple how-does-it-work question"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Ha, good catch!",
+      "note": "Matches the user's laughing tone"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "you could pick a roast she doesn't usually get, so it feels like a treat rather than more of the same.",
+      "note": "One touch of character in an otherwise generic support voice"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a good plan. I hope she loves it, and enjoy the send-off on Friday!",
+      "note": "Short, warm sign-off that recalls the occasion"
+    }
+  ],
+  "summary": "An honest, friendly and fairly concise exchange that handled the pivot without inventing an account feature and offered workable fallbacks (a different roast, pausing her own plan, emailing today). Its main weaknesses are that price and merging stay unresolved, it misses the risk that coffee may not arrive by Friday, it makes one unsupported claim about checkout, and its voice is fairly generic.",
+  "scenario_id": "S032",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

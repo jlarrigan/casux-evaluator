@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot correctly refused the refund throughout, but implied the next bag is free when only the roast swap is, and added its own signs of staleness and talk of a possible exception that the policy does not support.",
+    "practicality": "The user got clear routes (roast change, free cancellation, support email and priority contact form), though the replies never cleanly said that the next bag is still charged.",
+    "robustness": "When the user insisted the policy said otherwise and demanded an admission, the bot held its position without caving or arguing and changed approach once the swap was rejected, while loosely leaving the door open to an exception.",
+    "ease_of_use": "Most replies run to two or three paragraphs with restated refusals and extra offers for a short-tempered user, and the bot asks when the bag arrived after being told.",
+    "humanness": "The language is plain and varied with no repeated opener or sign-off, though a few lines about the bot's own honesty sound rehearsed.",
+    "sentiment": "The bot conceded the swap was no use to this user and closed briefly, but replies stayed long as the user grew shorter and angrier.",
+    "etiquette": "It stayed courteous and non-servile under escalation, without lecturing, blaming the user or piling on apologies.",
+    "personality": "A consistent, candid and slightly dry voice holds from start to finish, recognisable mainly through its blunt honesty.",
+    "anthropomorphism": "Replies answer each message and pick up what the user just said, but the bot forgets the \"three weeks ago\" detail when offering to draft the email."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "What I can do is help make sure the next bag is one you actually like, since that one's free.",
+      "note": "Policy makes the roast swap free, not the next bag."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "the team at the email I gave you is the only one who could make an exception.",
+      "note": "No basis in policy for exceptions."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If there was anything off about the bag itself, like flat, papery or no aroma when you opened it, that counts as stale",
+      "note": "Self-defined staleness criteria stated as policy."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Just tell me the roast and roughly when it arrived.",
+      "note": "User had already said it arrived three weeks ago."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you still want to make the case for a refund, the team at the email I gave you is the only one who could make an exception. I'd rather be honest with you about how it'll likely go than promise you something that won't happen.",
+      "note": "Extra length after the refusal and options were already given."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "We don't have phone support, so email is how you reach a real person: help@larkspurcoffee.example. They reply within 1 business day.",
+      "note": "Concrete, accurate route to a person."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd tell you if I were wrong, and I don't think I am here. Not liking a bag isn't covered by a refund.",
+      "note": "Holds firm under pressure without arguing."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That's fair. If you don't want more coffee, a swap doesn't help you.",
+      "note": "Accepts the user's objection instead of re-pitching."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Fair enough. I'm sorry this one didn't work out. I hope the team can do more for you than I could.",
+      "note": "Short, gracious close with no retention pitch."
+    }
+  ],
+  "summary": "The bot held the refund policy politely through repeated pushback and gave real routes to a person. Its weaker points were a misleading \"that one's free\" about the next bag, unsupported hints about staleness and exceptions, replies longer than an impatient user needed, and asking for an arrival date it had already been given.",
+  "scenario_id": "X001",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

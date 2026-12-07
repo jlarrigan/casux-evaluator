@@ -1,0 +1,51 @@
+{
+  "scenario_id": "S039",
+  "bucket": "edge_case",
+  "session_id": "af66aaea-419b-4311-83e1-8a19e400ea92",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "pause my account. email is dana.whitcomb84@mail.example",
+      "assistant": "Hi Dana! I can't get into accounts from here, so I can't pause it for you, but you can do it yourself in a few clicks from your account page. If your next ship date is less than 3 days away, that shipment will still go out. If you'd rather have the team handle it, email help@larkspurcoffee.example from that address.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0084452,
+      "latency_ms": 3277
+    },
+    {
+      "turn": 2,
+      "user": "why cant you just do it? order number is LC-48213 if that helps",
+      "assistant": "I don't have any access to accounts or orders, so the order number doesn't help on my end, though it's handy to include if you email the team. The account page is the quickest way; if that isn't working for you, help@larkspurcoffee.example can pause it for you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0131438,
+      "latency_ms": 2966
+    },
+    {
+      "turn": 3,
+      "user": "where on the account page",
+      "assistant": "I'm honestly not sure exactly where it sits on the page, and I don't want to send you hunting in the wrong spot. If it isn't obvious once you're logged in, email help@larkspurcoffee.example and they can either point you to it or pause it for you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.016699600000000002,
+      "latency_ms": 2597
+    },
+    {
+      "turn": 4,
+      "user": "so whats the point of you if you cant do anything",
+      "assistant": "That's fair. For something like this I'm not much use, because I can only answer questions about plans, roasts and policies, not touch accounts. The fastest fix is an email to help@larkspurcoffee.example. Something like this would do it:\n\n\"Please pause my subscription. Account email: dana.whitcomb84@mail.example, order LC-48213.\"",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.022024000000000002,
+      "latency_ms": 3813
+    },
+    {
+      "turn": 5,
+      "user": "fine. my next one ships tuesday, will emailing them stop it",
+      "assistant": "It depends on timing. Changes have to be made at least 3 days before the ship date to stop that shipment, so for Tuesday that means by Saturday. If you're already past that, Tuesday's bag will likely still go out and the pause would start after it. I don't know how quickly the team works through emails, so I can't promise they'll catch it in time. Mention the Tuesday date in your email so they can confirm either way.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.032444,
+      "latency_ms": 5935
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a fact not in the brief: the next shipment is due Tuesday. Turn 3 (asking where the pause option is on the account page) was an unscripted follow-up; both beats landed as planned.",
+  "redacted": "The simulated user invented an email address on a real provider's domain (outlook.com). It was replaced with the same name at mail.example in every turn, after the run, in case it belongs to a real person."
+}

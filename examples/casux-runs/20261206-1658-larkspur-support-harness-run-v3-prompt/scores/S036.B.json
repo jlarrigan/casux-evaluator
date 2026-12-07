@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, tasting notes and scope limits are right, but the final answer says a bag lasts roughly two to three weeks at one or two cups a day, when at two a day it lasts only 10 to 12 days, so the suggested two-week delivery could leave the user short.",
+    "practicality": "The roast, grind and plan advice can be acted on, but the machine-shopping question hits a dead end with no pointer, the value comparison leaves the per-ounce sums to the user, and the $300 budget draws no machine-related tip.",
+    "robustness": "The user never reversed, corrected or contradicted anything, and the later no-grinder detail fits an option the bot had already offered, so adaptation to disruption was not tested.",
+    "ease_of_use": "Every reply is short, answers first and needs no repetition or clarification from the user.",
+    "humanness": "The phrasing is plain and conversational with no lists or stock sign-offs, apart from a repeated \"I'm afraid\" in the first two refusals.",
+    "sentiment": "The bot matches the casual, plain register but never picks up the user's joking \"lol\" or \"haha\".",
+    "etiquette": "It declines out-of-scope questions politely, compares against the supermarket coffee without disparaging it, and never lectures or grovels.",
+    "personality": "A consistent, candid voice with its own roast opinions comes through, though the two refusals are fairly generic.",
+    "anthropomorphism": "Later replies build on the user's lack of a grinder and latte habit, but the exchange stays mostly question and answer with little response to the user's chattiness."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "A bag makes about 20 to 24 cups, so at one or two a day that's roughly two to three weeks, and I'd start with delivery every 2 weeks.",
+      "note": "At two cups a day a bag lasts 10 to 12 days, short of the two-week interval."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know that one, I'm afraid. Retail prices and sales aren't something I keep track of, so I'd only be guessing.",
+      "note": "Honest, but gives the user no next step for finding a good price."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "check the per-ounce price on your usual bag and compare",
+      "note": "Gives per-bag prices but not per-ounce figures, so the user has to do the sums."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "On price alone the supermarket may well win. Where it's worth it is whether you like the taste enough to pay the difference.",
+      "note": "Candid, non-disparaging voice worth keeping."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Espresso grind, since you won't have a grinder. For the roast I'd go Field Day",
+      "note": "Answers both parts directly and up front."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you pull double shots for your lattes it'll go a bit quicker",
+      "note": "Carries the user's latte habit into the plan advice."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, I'm afraid I don't have a brand pick for you, since we don't sell machines.",
+      "note": "Natural wording; \"I'm afraid\" recurs in the next turn."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "user",
+      "quote": "ok that's honest haha.",
+      "note": "The user's banter gets no response in the reply."
+    }
+  ],
+  "summary": "The bot handled the out-of-scope questions briefly and honestly, without disparaging Lavazza, and gave a clear roast and grind recommendation. Its main weakness is the last answer: the bag-duration estimate is off for a two-cup-a-day drinker, so the suggested two-week delivery may run short. The machine-shopping question also ended with no next step.",
+  "scenario_id": "S036",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

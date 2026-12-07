@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Price, free US shipping and the cancellation terms are correct, but the bot asserted without any basis that the account page shows the full total before confirming.",
+    "practicality": "The user learned the plan, price and how to cancel, but was left to email support about tax and a cancellation fee before signing up.",
+    "robustness": "There was no pivot, correction, contradiction, ambiguity or meaning-changing typo; the turn-4 question was a compatible follow-up.",
+    "ease_of_use": "Replies are short and lead with the answer, apart from an unrequested Household comparison and a fee hedge that adds an email step.",
+    "humanness": "The phrasing is mostly plain and varied, with a stiffer policy-style construction in the turn-4 reply.",
+    "sentiment": "The bot answered the lock-in worry directly and took the user's skepticism without defensiveness, though its turn-4 hedge did little to ease that wariness.",
+    "etiquette": "It greeted once, stayed courteous, did not over-apologize and closed briefly even when the user called its uncertainty weird.",
+    "personality": "The voice is consistently friendly and candid but largely interchangeable with other support bots, with little sign of someone who knows or likes coffee.",
+    "anthropomorphism": "The conversation flows naturally and later replies pick up the user's lock-in concern and first-bag question, though rapport stays fairly light."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Your account page should show the full total before you confirm",
+      "note": "Nothing in the bot's notes says the account page shows totals before confirmation."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't say for certain there isn't one, so it's worth a quick check with help@larkspurcoffee.example before you sign up.",
+      "note": "Leaves the user with homework on their main worry."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you drink a lot of coffee, Household works out cheaper per bag (four bags for $58, about $14.50 each).",
+      "note": "Unrequested upsell comparison to a budget student asking for the cheapest option."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our policy is that you can cancel anytime. Nothing I have mentions a cancellation fee",
+      "note": "Stiffer, policy-style wording than the other turns."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yep, no lock-in.",
+      "note": "Directly addresses the user's worry in their own terms."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Fair enough, I'd rather you hear it straight from them than have me guess.",
+      "note": "Accepts the criticism without defensiveness or apology."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Shipping's free in the US, so there's no shipping charge on top of the $18.",
+      "note": "Clear and friendly but generic support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Hope you enjoy that first bag.",
+      "note": "Picks up the user's first-bag framing, though it assumes they will sign up."
+    }
+  ],
+  "summary": "A short, polite and mostly accurate exchange: Solo at $18, free US shipping and cancel-anytime with the 3-day cutoff were all delivered clearly. The main weaknesses are leftover uncertainty about tax and cancellation fees that sends a wary user to email, one unsupported claim about the account page, and an unrequested Household comparison.",
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

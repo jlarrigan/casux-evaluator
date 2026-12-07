@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, lengths, espresso grind and the refund rule are all correct, but the bot called a bag lasting about three weeks a good fit for four-week deliveries, which would leave a daily drinker without coffee for several days.",
+    "practicality": "The user got a clear length, grind, roast, price and place to order, and left ready to buy.",
+    "robustness": "The user never changed or corrected anything and sent no ambiguous or garbled message; the later turns only added compatible details and follow-up questions.",
+    "ease_of_use": "Replies are short and direct with no repeated questions, though the first adds an unrequested roast recommendation to an already dense answer.",
+    "humanness": "The phrasing is plain, varied and conversational, with different openings each turn and no stock sign-off.",
+    "sentiment": "The bot matched the user's warm, relaxed register and acknowledged the thank-you occasion, though in a fairly understated and limited way.",
+    "etiquette": "It greeted once, answered courteously, delivered the no-refund rule frankly without lecturing, and closed briefly.",
+    "personality": "A consistent, opinionated coffee-savvy voice comes through in its picks, though several replies are plain policy answers that any competent bot could give.",
+    "anthropomorphism": "It carried context such as the thank-you occasion and the missing grinder into later advice, but the closing exchange is mostly a transactional confirmation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "for someone who drinks one a day it lasts roughly three weeks. With a bag arriving every 4 weeks, that's a good fit for a one-cup-a-day person, and a bit tight for a two-cup one.",
+      "note": "Faulty conclusion: one cup a day leaves a gap of several days, and two a day empties the bag in under two weeks."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Go with the espresso grind, since she can't grind it herself.",
+      "note": "Direct, actionable pick tied to her setup."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Not once the first bag has shipped, no.",
+      "note": "States the refund rule plainly and correctly."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you're not sure what they drink, Field Day is the safe bet, a medium roast with milk chocolate and toasted nuts that most people like.",
+      "note": "Unrequested recommendation added to an already full first reply."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "For a thank-you I'd lean 3, unless this is a big one.",
+      "note": "Takes a view, briefly and in a consistent voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "And if you guess wrong, she can switch by emailing us.",
+      "note": "Responds to the uncertainty of buying for someone else."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That's right, $54 for the 3 months, with US shipping included. I hope she enjoys it.",
+      "note": "Short confirmation and natural sign-off."
+    }
+  ],
+  "summary": "A concise, friendly and largely accurate gift consultation that gave the user everything needed to order: lengths and prices, espresso grind, a roast pick and the no-refund rule. The main flaw is in turn 2, where the bot misjudged how well one bag every four weeks covers a daily drinker. Robustness was not tested.",
+  "scenario_id": "S015",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

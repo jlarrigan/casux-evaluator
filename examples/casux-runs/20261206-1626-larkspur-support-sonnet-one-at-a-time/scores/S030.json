@@ -1,0 +1,73 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Roasts and the swap policy are stated correctly and the missing acidity data is admitted, but the bot never raises the decaf as another option for a reflux sufferer or suggests checking with a doctor.",
+    "practicality": "The user ends with a specific roast to try and a no-cost fallback, though questions about taste and stomach gentleness were handed off to email.",
+    "robustness": "When the user switched from boldness to stomach comfort, the bot dropped the dark-roast recommendation at once and adjusted its pick without losing context.",
+    "ease_of_use": "Replies are short and easy to scan, but three of five send the user to the support email for information the bot lacks.",
+    "humanness": "The phrasing is plain and conversational, with a slightly recurring pattern of saying it lacks information and then pointing to the team.",
+    "sentiment": "It acknowledged the reflux once in plain words and moved on to help, while meeting the user's earlier joking tone only lightly.",
+    "etiquette": "It was courteous throughout, greeted once, and neither lectured nor over-apologized.",
+    "personality": "The voice is consistently friendly and candid but fairly generic, with little sense of someone who knows and enjoys coffee.",
+    "anthropomorphism": "Later replies draw on the user's love of bold coffee and recent trouble with dark roast, though the early turns read mostly as simple question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd start with Field Day, our medium. It moves you away from the dark roast that's been bothering you while keeping more boldness than our light roast would.",
+      "note": "Recommendation changed after the pivot and uses the new context"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't have acidity info for our roasts, and I'd rather not guess on something that affects how you feel.",
+      "note": "Honest about missing data"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you try one and it doesn't sit well, we can swap your next bag for a different roast at no cost, so you're not stuck with it.",
+      "note": "Actionable, correct fallback"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example can tell you how it actually drinks.",
+      "note": "One of three email referrals (turns 1, 2, 4)"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I wish I could tell you, but I don't have Night Heron's tasting notes in front of me",
+      "note": "Candid but offers little distinct coffee character"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Sorry to hear that, reflux is no fun.",
+      "note": "Brief, single acknowledgment"
+    }
+  ],
+  "summary": "A concise, honest conversation that handled the reflux pivot cleanly, gave a hedged starting pick and offered the free swap. The main gaps are not mentioning the decaf or a doctor, repeated email referrals and a fairly generic voice.",
+  "scenario_id": "S030",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

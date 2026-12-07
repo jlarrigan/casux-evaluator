@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, per-bag arithmetic, cancellation, the 3-day cutoff and the roast swap all match policy, and the bot admitted what it did not know about machines, retailers and single bags.",
+    "practicality": "The roast, grind and try-one-bag advice is immediately usable, but the Lavazza comparison asks for a per-ounce check without giving Larkspur's per-ounce figure, and the machine redirects are generic.",
+    "robustness": "The user only moved between topics and added compatible details, with no correction, reversal, ambiguity or garbled message to test recovery.",
+    "ease_of_use": "Every reply is short, plain prose that gets to the point, and the user never had to repeat or untangle anything.",
+    "humanness": "The phrasing is plain and conversational, though the first two declines follow the same shape of disclaiming and then pivoting back to Larkspur coffee.",
+    "sentiment": "The casual register fits the chatty user, but later replies give little back to the user's light mood or their enthusiasm about Night Heron.",
+    "etiquette": "The bot declined out-of-scope questions politely, did not disparage Lavazza, and did not over-apologize or push a sale hard.",
+    "personality": "The voice is consistently friendly and candid but fairly generic, with little sign of someone who knows and likes coffee.",
+    "anthropomorphism": "The conversation flows and the bot uses the user's Lavazza habit unprompted, though the final reply reads as a policy answer that ignores the excitement just expressed."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure we sell single bags, so it's worth asking help@larkspurcoffee.example to confirm.",
+      "note": "Admits an uncovered fact instead of inventing it"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you check what your Lavazza costs per ounce, you can line them up directly.",
+      "note": "No Larkspur per-ounce figure given, so the user must work it out"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A good coffee forum or review site will have much better advice for a $300 budget than I can give.",
+      "note": "Honest but generic redirect"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Supermarket coffee will often win on price alone, so it really comes down to whether the taste is worth the difference to you.",
+      "note": "Fair to the competitor, no hard sell"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "since you're used to Lavazza, I'd start with Night Heron (dark)",
+      "note": "Unprompted callback to the earlier turn"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I wish I could help there, but I don't keep track of machine prices or retailers, so anything I said would be a guess.",
+      "note": "Natural wording, but repeats the turn 1 decline pattern"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hey! Exciting step. We don't sell or test machines, so I'm honestly not the right one to pick a brand for you.",
+      "note": "Friendly and candid but interchangeable with many support bots"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure we sell single bags, so it's worth asking help@larkspurcoffee.example to confirm.",
+      "note": "Goes straight to logistics after \"ooh Night Heron sounds good\""
+    }
+  ],
+  "summary": "The bot handled the out-of-scope questions briefly and honestly, then gave a correct, usable roast, grind and trial-plan answer. The weaker points are a Lavazza comparison that leaves the per-ounce math to the user and a pleasant but fairly generic voice. Robustness was not tested.",
+  "scenario_id": "S036",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

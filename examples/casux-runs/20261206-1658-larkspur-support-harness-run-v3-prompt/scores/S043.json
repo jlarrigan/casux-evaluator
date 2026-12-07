@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Charges, reply times, refund timing and the fallback form are stated correctly and the bot admits what it cannot see, but it assumes the account page shows shipments by date, which its source does not say.",
+    "practicality": "The user got an immediate email route, a ready-to-send draft with their own facts in it, a screenshot tip and a fallback if nobody replies.",
+    "robustness": "The user never changed goal, corrected the bot or wrote anything ambiguous; the one-shipment and pending-charge details added to the same problem without clearly overturning an earlier answer.",
+    "ease_of_use": "Next steps were clear and no turn was wasted, but the second reply packed the email instruction, refund timing and escalation form into one message for an anxious, hurried user.",
+    "humanness": "The language is plain and varied with no repeated openers or sign-offs, though a few lines such as the opening apology read as standard support phrasing.",
+    "sentiment": "The bot acknowledged the money worry without repeated apology and carried it into the email, but passed over the user's dismay at the 5 to 7 day wait and did not get noticeably shorter at first.",
+    "etiquette": "It was courteous and candid throughout, with no lecturing, grovelling or stock closers.",
+    "personality": "The voice is consistently honest and on the customer's side, but apart from a few lines it could belong to many competent support bots.",
+    "anthropomorphism": "Earlier details (tight money, one shipment, pending charge) resurfaced naturally in later replies and the draft, though the closing reply is fairly general and does not pick up the user's Tuesday check-in specifically."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "the quickest thing to check is your account page: if it shows only one shipment for those dates, the second charge shouldn't be there.",
+      "note": "Assumes the account page shows shipment history, which the bot's source does not state."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't know whether that pending one will drop off by itself or needs the team to cancel it, so I'd rather not guess.",
+      "note": "Honest about the limit of what it knows."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I was charged $32 twice on [date] but my account shows only one shipment. One of the two charges is still showing as pending on my bank app.",
+      "note": "Draft is tailored and ready to send."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Once a refund is issued, it takes 5 to 7 business days to show up, so it may not land this week even if they act today. If you haven't heard back in 2 business days, use the \"Contact us\" form on your account page.",
+      "note": "Timing and escalation stacked on top of the email instruction in one reply."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No, I really can't, and I know that's frustrating when money's tight.",
+      "note": "Acknowledges the worry once, plainly."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "user",
+      "quote": "5 to 7 days?? ugh.",
+      "note": "The next bot reply does not respond to this dismay."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, sorry about that. A charge you didn't expect is not what you want to find.",
+      "note": "Readable, but a fairly standard support opening."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Your bank can tell you how pending charges work on their side. Larkspur's team is the one who can say what happened with ours.",
+      "note": "Clear and consistent but generic support voice."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That's the right plan. I hope it's sorted quickly. You shouldn't have to chase this.",
+      "note": "Short, well-mannered sign-off on the customer's side."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Money is tight for me this week, so I'd be grateful if this could be handled as soon as possible.",
+      "note": "Carries the user's earlier situation into the draft unprompted."
+    }
+  ],
+  "summary": "A strong, honest handling of an anxious billing query: the bot said it could not see charges, gave the email route at once, was candid that a refund might not arrive this week, and wrote a usable draft. The weaker points are an unsupported assumption about what the account page shows, a somewhat dense second reply, no response to the user's dismay at the refund timing, and a fairly generic voice. Robustness was not tested.",
+  "scenario_id": "S043",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

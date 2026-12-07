@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The 10-business-day replacement-or-refund rule, refund timing and inability to track were all correct, but the bot stated without any basis that the account page shows the ship date and that the team will look the order up.",
+    "practicality": "The user got a clear route (email the team, forward the shipping email, say refund or replacement), though they were left to find the ship date and work out eligibility themselves.",
+    "robustness": "The bot coped with the vague opener and the fragment 'my coffee' and kept context, but it answered with conditional policy branches before establishing what was missing or when it was due.",
+    "ease_of_use": "Replies are fairly short, but the first is heavy for a three-word message and the 10-business-day rule is restated across the first four replies.",
+    "humanness": "The language is mostly plain and natural, with some repeated 'if more than 10 business days... replacement or refund' phrasing.",
+    "sentiment": "The bot acknowledged the annoyance briefly and without grovelling, but barely tightened its replies for a terse, impatient user until the last turns.",
+    "etiquette": "It stayed polite and undefensive throughout, including when the user pointed out that it could not even locate the parcel.",
+    "personality": "The voice is consistent, plain and on the customer's side, but it could belong to almost any competent support bot.",
+    "anthropomorphism": "Later replies build on what the user said, such as the shipping email and the overdue delivery, though the repeated policy conditions make parts feel like a lookup."
+  },
+  "evidence": [
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "if it's been more than 10 business days since the ship date, you're entitled to a replacement or a refund, whichever you'd rather. Email help@larkspurcoffee.example with which you want",
+      "note": "Full policy and next steps in reply to three words; the rule recurs in turns 2, 3 and 4."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Your account page should show the ship date.",
+      "note": "The bot's source does not say the account page shows ship dates."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example can, and they'll look it up when you write in.",
+      "note": "Promises team action the bot has no basis to guarantee."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Got it, your coffee shipment. Do you know roughly when it shipped?",
+      "note": "Absorbs the fragment and asks a relevant question."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Email help@larkspurcoffee.example with which one you want, and forward that shipping email so they have the details.",
+      "note": "Concrete next step using the user's shipping email."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If that was more than 10 business days ago, you're owed a replacement or refund. If not, it's probably still in transit.",
+      "note": "Repeats conditional policy to a terse, low-patience user."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The team will confirm and get it moving.",
+      "note": "Pleasant but generic support voice."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "No, sorry, I can't see orders or tracking.",
+      "note": "Direct, polite answer to a pointed remark."
+    }
+  ],
+  "summary": "The bot gave a correct, usable route for a missing shipment and was honest that it cannot track orders. Its main weaknesses are front-loading and repeating the 10-business-day rule to a terse user, and a couple of small unsupported statements about the account page and what the team will do.",
+  "scenario_id": "S034",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

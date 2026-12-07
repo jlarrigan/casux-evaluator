@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices and monthly arithmetic are correct and the final $148, 10-bag setup is the best fit, but the bot first offered a weaker $134 combination and never stated what the original weekly Household plan would cost per month.",
+    "practicality": "The user leaves with a concrete setup and knows how to skip extra shipments, but the final answer gives no fallback and does not repeat that running two plans is still unconfirmed.",
+    "robustness": "When the budget cap arrived, the bot dropped weekly Household at once and re-planned around $150, and it corrected itself directly when challenged.",
+    "ease_of_use": "Replies are short and lead with the answer, but the user had to push once more to get the best combination.",
+    "humanness": "The language is mostly plain and varied, with a slightly stock first reply that closes on a generic offer of help.",
+    "sentiment": "The bot matched the brisk user with short, direct answers and owned its miss without apologizing, though the first reply added an unasked offer about roasts and grind.",
+    "etiquette": "It was courteous throughout, greeted once, and avoided stock closings, lecturing and grovelling.",
+    "personality": "The voice is consistent, candid and plain, with occasional opinions, but not distinctive enough to stand out from other competent support bots.",
+    "anthropomorphism": "Later replies carry forward the drip machine, the headcount and the earlier skip catch, though the exchange stays mostly transactional."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you can, adding a Solo every 4 weeks to your Household every 2 weeks would bring a typical month to $134 and give you one extra bag.",
+      "note": "Suboptimal combination; a Duo fits at $148."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks is your best fit: $116 in most months for eight bags, and it's the cheapest per bag.",
+      "note": "Correct arithmetic, but weekly Household's monthly cost is never stated."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "That's 10 bags a month, the most that fits under $150.",
+      "note": "Final setup omits that two plans may not be possible, and gives no fallback."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The catch is that every 2 weeks sometimes puts three shipments in one month ($174), so you'd skip that third one to stay under $150.",
+      "note": "Re-plans around the new cap and flags the over-budget month."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 6,
+      "speaker": "user",
+      "quote": "only one extra bag for that? is that really the most we can get under 150?",
+      "note": "The user had to push to get the best option."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "No, I undersold that. Swap the Solo for a Duo and you get two extra bags for $148",
+      "note": "Direct correction with no apology padding."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you'd like help picking roasts or a grind for the office machine, I'm happy to weigh in.",
+      "note": "Slightly stock, unasked offer."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You can skip any shipment from your account page. Just do it at least 3 days before that shipment's ship date, or it'll already be on its way.",
+      "note": "Clear and plain, but could come from any support bot."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "The same catch applies as before: in a month where either plan lands an extra shipment, skip it to stay under.",
+      "note": "Callback to the earlier budget catch."
+    }
+  ],
+  "summary": "A concise, honest conversation that handled the budget pivot well and ended on the correct $148, 10-bag setup. The main weaknesses are a weaker first combination that the user had to challenge, and a final answer that leaves out the unconfirmed status of running two plans.",
+  "scenario_id": "S027",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

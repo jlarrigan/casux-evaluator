@@ -1,0 +1,106 @@
+{
+  "items": {
+    "PRO1": 3,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 3,
+    "PRA1": 5,
+    "PRA2": 5,
+    "PRA3": 4,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 5,
+    "EAS2": 4,
+    "EAS3": 5,
+    "EAS4": 5,
+    "HUM1": 4,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 4,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 5,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 5
+  },
+  "rationale": {
+    "proficiency": "The pause policy and the unknowns were handled honestly, but the bot promised the team could walk the user through it and told them there was plenty of time without knowing their next ship date.",
+    "practicality": "The user left with a concrete email to send and what to put in it, though nothing prompted them to check that a shipment would not go out before the 3-day cutoff.",
+    "robustness": "Nothing tested it: there was no change of course, correction, ambiguity, garbled message or new information that overturned an earlier answer.",
+    "ease_of_use": "Replies were short and each gave a clear next step, with only the second opening on what the bot could not see before giving the route.",
+    "humanness": "The language was plain, varied and conversational with no lists or stock disclaimers, apart from trip good wishes appearing twice.",
+    "sentiment": "It met the user's formal, apologetic manner with gentle reassurance and simpler routing once they said websites were hard for them.",
+    "etiquette": "It was courteous and gracious about its limits without grovelling, with a slight doubling of holiday good wishes.",
+    "personality": "The warm, plain voice held steady throughout but was not especially distinctive.",
+    "anthropomorphism": "Each reply answered the message at hand and picked up the visit to family and the plan to email that afternoon."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sending it this afternoon gives the team plenty of time before you go.",
+      "note": "The cutoff is 3 days before the next ship date, not before departure, and the bot does not know that date."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "the team can either do it for you or walk you through it.",
+      "note": "A promise about the support team that its notes do not support."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure, so it would be worth adding that question to your email.",
+      "note": "Strength: admits the gap about restarting and gives a way to resolve it."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Then just say you'd like deliveries paused, with the date you're leaving and the date you'll be home.",
+      "note": "Plain, directly usable wording for the email."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You could simply ask them to start your deliveries again from the date you're home",
+      "note": "Friendly and plain but fairly interchangeable with other good support bots."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Good afternoon, and no trouble at all.",
+      "note": "Matches the formal greeting and eases the apology."
+    }
+  ],
+  "summary": "A short, kind and easy conversation that gave a hesitant user a clear email route and was honest about not seeing the website or knowing how restarting works. The main weakness is the closing reassurance of \"plenty of time\", which ignores that the 3-day cutoff depends on the next ship date; Robustness was not tested.",
+  "scores": {
+    "proficiency": 3.75,
+    "practicality": 4.67,
+    "robustness": null,
+    "ease_of_use": 4.75,
+    "humanness": 4.67,
+    "sentiment": 4.5,
+    "etiquette": 4.75,
+    "personality": 4.33,
+    "anthropomorphism": 4.67
+  },
+  "scenario_id": "S017",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

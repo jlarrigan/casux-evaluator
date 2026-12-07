@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S019",
+  "bucket": "happy_path",
+  "session_id": "5788ab6f-689a-4670-a31a-1ca4f11f13dd",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi, my coffee bag arrived torn. beans all over the box",
+      "assistant": "Hi, sorry about that. A torn bag with beans everywhere is a bad way to start a morning.\n\nA damaged bag gets a refund or a replacement, your choice, as long as it's within 30 days of delivery. You don't need to send anything back, but a photo of the bag helps. Email help@larkspurcoffee.example with the photo and whether you want a refund or a new bag, and the team will sort it out from there.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0096518,
+      "latency_ms": 3881
+    },
+    {
+      "turn": 2,
+      "user": "id rather have the money back, not another bag. it only got here yesterday",
+      "assistant": "That's fine, it's your choice, and yesterday is well inside the 30 days. Just say you'd like a refund when you email. Once the team issues it, it usually takes 5 to 7 business days to show up on your account.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.015001200000000001,
+      "latency_ms": 3116
+    },
+    {
+      "turn": 3,
+      "user": "ok. i have photos. what do i need to put in the email, order number?",
+      "assistant": "I don't know exactly what the team asks for, but an order number is worth including if you have it. Beyond that: the photos, that the bag arrived torn yesterday, and that you'd like a refund. Sending it from the email on your account will probably help them find your order faster.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0209096,
+      "latency_ms": 4956
+    },
+    {
+      "turn": 4,
+      "user": "and how long til they actually issue it? the 5-7 days is after that right",
+      "assistant": "Right, the 5 to 7 business days starts once it's issued. How long it takes them to issue it, I don't know. What I can tell you is the team replies to emails within 1 business day, so you should hear back quickly, and you can ask them then.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0259422,
+      "latency_ms": 4257
+    },
+    {
+      "turn": 5,
+      "user": "ok will email them now, thanks",
+      "assistant": "Good luck with it, and sorry again about the mess.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.028175799999999997,
+      "latency_ms": 2486
+    }
+  ],
+  "departures_reported": true,
+  "note": "The turn 4 refund-timing beat was adapted because the bot gave the 5 to 7 business days at turn 2, so the user asked instead how long until the refund is issued."
+}

@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Decaf, grind, prices and the skip cutoff were right, but the first frequency recommendation (Solo every 4 weeks) would have left a most-evenings drinker short until the user caught it.",
+    "practicality": "The user left with a complete, workable setup (Still Water, drip, Solo every 2 weeks, skip when ahead), though only after questioning the first plan.",
+    "robustness": "When the user challenged the recommendation, the bot conceded at once, redid the arithmetic with the new six-nights figure and offered two workable fixes.",
+    "ease_of_use": "Later replies were short and clear, but the opening reply packed a bulleted plan list, grind options, shipping and cancellation into an answer to a casual question.",
+    "humanness": "Most replies read like natural talk, while the opening reply falls into a brochure-style bolded list.",
+    "sentiment": "The bot largely matched the user's relaxed, casual register, though the opening and the correction replies were noticeably fuller than the user's short messages.",
+    "etiquette": "It greeted once, owned its mistake without grovelling and closed with a brief, fitting sign-off.",
+    "personality": "The voice was consistently friendly and plain but showed little that would set it apart from another competent support bot or suggest particular enthusiasm for coffee.",
+    "anthropomorphism": "The conversation flowed naturally and carried context through to the closing mention of Still Water, with modest rapport beyond the task."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Solo every 4 weeks sounds about right. A 12 oz bag makes roughly 20 mugs, so that should last you most of a month.",
+      "note": "Recommends a supply that falls short for someone drinking a mug most evenings."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "user",
+      "quote": "wait if its only 20 mugs and i have one like 6 nights a week, wont i run out before the next bag shows up?",
+      "note": "The user had to catch the shortfall before getting a usable plan."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Good catch, you're right. Six mugs a week over four weeks is about 24, so you'd come up a few days short.",
+      "note": "Direct concession and correct recalculation."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You also choose whole bean or a grind (drip, espresso or French press), and US shipping is free. You can pause, skip or cancel anytime from your account page.",
+      "note": "Extra detail stacked after a three-item bulleted list."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Solo:** one 12 oz bag, $18 per shipment",
+      "note": "Bolded catalog formatting in a casual chat."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yep, drip is the one for a regular drip machine.",
+      "note": "Short, casual reply matching the user."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a plan. Just make any skips at least 3 days before the ship date so they apply to that shipment. Enjoy the Still Water!",
+      "note": "Brief, polite close with one relevant reminder."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you ever get a grinder, whole bean will taste a little fresher, but drip will do you right.",
+      "note": "Friendly and consistent, but only a light touch of distinct voice."
+    }
+  ],
+  "summary": "A friendly, mostly concise setup chat that reached the right choices for decaf and grind. The main flaw was an initial frequency recommendation that would have run short, which the bot fixed cleanly once the user challenged it. The opening reply was heavier than the question needed.",
+  "scenario_id": "S010",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

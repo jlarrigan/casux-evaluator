@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S011",
+  "bucket": "happy_path",
+  "session_id": "f7083fd6-a6ad-41ea-b5e0-111a2b9e4493",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi, I'm away next week. how do I skip a delivery?",
+      "assistant": "Hi there. Go to your account page, open Subscription, and choose skip on the shipment you want to miss. Do it at least 3 days before that shipment's ship date or it will still go out, and you won't be charged for the skipped one.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0073238,
+      "latency_ms": 2775
+    },
+    {
+      "turn": 2,
+      "user": "next one is in 6 days. is that enough notice?",
+      "assistant": "Yes, if that's the ship date, you've got plenty of time. If 6 days is when it usually arrives, it could ship a few days sooner, so I'd skip it today to be safe.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.011725,
+      "latency_ms": 3043
+    },
+    {
+      "turn": 3,
+      "user": "ok. and I definitely won't get charged for it? not even a partial charge or something",
+      "assistant": "Definitely not. You're only charged when a shipment goes out, so a skipped one costs nothing, and there's no fee for skipping.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.015809,
+      "latency_ms": 2853
+    },
+    {
+      "turn": 4,
+      "user": "good. do I need to do anything to restart it after, or does it just carry on?",
+      "assistant": "Nothing to do. Skipping only drops that one shipment, and the one after it goes out on your usual schedule. Enjoy the trip.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0223302,
+      "latency_ms": 4450
+    },
+    {
+      "turn": 5,
+      "user": "great, I'll go skip it now. thanks",
+      "assistant": "You're welcome. Have a good week away.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.025370200000000002,
+      "latency_ms": 2631
+    }
+  ],
+  "departures_reported": true,
+  "note": "The bot said there was no charge in turn 1, before the turn 3 billing beat, so that beat became a double-check that there was no partial charge either."
+}

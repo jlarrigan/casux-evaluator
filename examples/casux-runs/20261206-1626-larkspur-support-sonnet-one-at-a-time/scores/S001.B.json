@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, policies, French press grind and a non-dark roast were all right, but the first reply endorsed Duo every 2 weeks for up to two cups each, which the bot's own arithmetic then showed was too little.",
+    "practicality": "The user left with a specific plan, frequency, roast and grind they could order straight away, plus where to check the one point the bot could not confirm.",
+    "robustness": "When the user questioned whether Duo was enough, the bot reversed at once, showed the shortfall and moved to Household without the old advice resurfacing.",
+    "ease_of_use": "Replies were compact and clear, but recommending before establishing how much the couple drinks left the user to catch the shortfall themselves.",
+    "humanness": "The sentences are plain and varied, with no repeated openers, templates or bullet dumps.",
+    "sentiment": "The bot matched the user's friendly, practical register throughout, though it did so in a mostly informational way with little response to the couple's enthusiasm about starting out.",
+    "etiquette": "It greeted once, admitted uncertainty without fuss and signed off briefly, with no lecturing or over-thanking.",
+    "personality": "The voice is steady and friendly with some coffee knowledge, but most replies could have come from any competent subscription support bot.",
+    "anthropomorphism": "Later replies carried forward the two-person household and the partner's dislike of dark roast, though the exchange stayed mostly question and answer with a fairly general goodbye."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "if you each have a cup or two a day, Duo every 2 weeks is a good place to start",
+      "note": "Too little at the top of the range it named, as turn 2 shows"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Probably a little short.",
+      "note": "Revises its recommendation directly when challenged"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "user",
+      "quote": "Is two bags every 2 weeks actually enough for that?",
+      "note": "User had to check the first recommendation"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Field Day, French press grind.",
+      "note": "Immediately orderable answer"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure whether you can mix roasts within one Household shipment.",
+      "note": "Does not invent a capability"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "without the smoky bitterness your partner is trying to avoid",
+      "note": "Ties the advice to the partner's preference"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy your first press, and feel free to come back if you want to try something different.",
+      "note": "Pleasant but largely interchangeable voice"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A 12 oz bag is about 340 g, and a typical mug uses roughly 15–20 g depending on size and how strong you like it",
+      "note": "Practical register, matched to a practical question"
+    }
+  ],
+  "summary": "A strong, concise happy-path conversation: the user left with Household every 2 weeks and Field Day in French press grind, and the bot was honest about not knowing whether roasts can be mixed. The main weakness is the first recommendation of Duo before consumption was known, which was too small and had to be reversed after the user questioned it. The voice is natural and polite but not especially distinctive.",
+  "scenario_id": "S001",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

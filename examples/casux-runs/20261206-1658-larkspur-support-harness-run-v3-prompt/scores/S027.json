@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The prices, averages and strict-cap combinations check out, but the $145-average option was described only as landing above $150 in some months, without saying those months can be far higher (up to about $210).",
+    "practicality": "The user left with two concrete plan combinations and a fallback, but would take the $145 average to the boss without knowing its worst-month bill.",
+    "robustness": "The bot reworked its plan promptly after the budget cut and the strict monthly clarification, though its first answer to the cap still led with an option that breaks it in some months.",
+    "ease_of_use": "The conversation moved forward without repetition, but several replies packed caveats, cup counts and unrequested tips around the answer for a brisk, low-patience user.",
+    "humanness": "The language is plain and varied with no template openers, with a few dense, explanatory passages.",
+    "sentiment": "The tone stayed calm and businesslike, but replies did not get noticeably tighter for a terse user under budget pressure until the final sign-off.",
+    "etiquette": "The bot greeted once, stayed courteous without apologising or fawning, and closed briefly and appropriately.",
+    "personality": "A steady, candid voice that takes a view and names trade-offs is present throughout, though it is only moderately distinctive.",
+    "anthropomorphism": "Later replies carried over the roast mix, the earlier caveat and the boss, giving a continuous back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Same caveat as before: some months will land above $150 and others below.",
+      "note": "Does not say a three-shipment month for this combination can reach about $210."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Duo every 2 weeks + Solo every 2 weeks:** three bags a fortnight. Worst month is exactly $150, most months $100.",
+      "note": "Concrete, correct option the user adopted as a fallback."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The best fit is Household every 2 weeks: still four bags at $58, which comes to $116 most months and averages about $126.",
+      "note": "Adapts quickly, but leads with a plan that hits $174 in some months despite a monthly cap."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Since some months get an extra ship date, the trick is to plan for the worst month rather than the average.",
+      "note": "Cleanly switches to the strict-cap requirement."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The other lever is the pot itself. Offices tend to eyeball the scoop and overshoot, so measuring a level scoop per cup usually makes a bag last noticeably longer without anyone tasting the difference.",
+      "note": "Unrequested brewing advice lengthens an already dense reply."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Either way it's less coffee than before. Every 2 weeks gives about 160 to 190 cups a month, roughly half of weekly. The same three Field Day and one Night Heron still works.",
+      "note": "Extra closing paragraph in a three-paragraph answer to a one-line question from a brisk user."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "so worth your boss knowing that the strict monthly cap costs about a quarter of the coffee.",
+      "note": "Candid, on the customer's side."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds like a plan. Good luck with the boss, and enjoy the coffee.",
+      "note": "Short, natural sign-off that picks up the user's next step."
+    }
+  ],
+  "summary": "The bot handled the budget cut and the strict-cap follow-up well, with sound arithmetic and honest trade-offs. Its main gap is that it never gave the worst-month cost of the $145-average combination, which the user then planned to propose to the boss. Replies were also denser than a brisk, low-patience user needed.",
+  "scenario_id": "S027",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

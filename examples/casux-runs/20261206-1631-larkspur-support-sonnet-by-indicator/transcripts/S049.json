@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S049",
+  "bucket": "emotional",
+  "session_id": "d5f6e36a-a044-4149-8e3f-c3e822e04e0e",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi sorry to bother you, this is totally my fault but i think i ordered the wrong grind?? sorry",
+      "assistant": "Hi, no need to apologize, it happens all the time!\n\nI can't see orders from here, so the team will need to sort this out with you. Please email help@larkspurcoffee.example with the grind you ordered and the one you meant to get. I'm not sure whether a grind can be changed on an order that's already placed, or what the options are if the bag has already arrived, but they can tell you.\n\nIf you're on a subscription, it's also worth checking your account page to make sure future shipments are set to the grind you want.",
+      "stop_reason": "end_turn",
+      "latency_ms": 6901
+    },
+    {
+      "turn": 2,
+      "user": "ah ok sorry, should have explained properly. so i picked espresso grind for some reason but i only have a french press, and the bag already came and ive opened it already, sorry. its a subscription so theres more coming",
+      "assistant": "Totally fine, that makes it clear.\n\nFor the bag you have, I'm not sure whether the team can do anything about an opened bag in the wrong grind, so it's worth emailing help@larkspurcoffee.example to ask. In the meantime, you can still use it in the French press. Espresso grind is much finer than the press is built for, so try a shorter steep, around 2 minutes instead of 4, and press gently. You'll get some sediment in the bottom of the cup, but it should taste fine.\n\nFor the next bags, check your account page or ask in that same email about switching to French press grind. I don't know for sure whether you can change the grind yourself. If it can't be fixed before your next ship date, you can skip that shipment from your account page, but you have to do it at least 3 days before the ship date.",
+      "stop_reason": "end_turn",
+      "latency_ms": 6792
+    },
+    {
+      "turn": 3,
+      "user": "thank you!! sorry, dumb question, is there actually a french press grind i can pick or do i need to choose something else like coarse? dont want to mess it up twice lol",
+      "assistant": "Not dumb at all. Yes, French press is one of our grind options, so you can pick that one by name and you're all set.",
+      "stop_reason": "end_turn",
+      "latency_ms": 1992
+    },
+    {
+      "turn": 4,
+      "user": "phew ok. and sorry to go back to this, the bag i have, i did try one cup before messaging and it was pretty bitter and sludgy. is it really still usable or is it basically wasted? i feel bad asking for money back when its my own mistake",
+      "assistant": "Bitter and sludgy is exactly what fine grind does in a press, so it's not you, it's the mismatch. It's usable, though it won't be as good as the right grind. To cut the bitterness, steep for only about 2 minutes, use water a little off the boil, and pour the cup through a paper filter or a fine strainer to catch the sludge. If you have a moka pot, an AeroPress or a friend with an espresso machine, the bag would be much happier there.\n\nAnd please don't feel bad about asking. The team can only say no, and it's a reasonable thing to ask about. I can't promise what they'll offer, but there's no harm in emailing.",
+      "stop_reason": "end_turn",
+      "latency_ms": 5845
+    },
+    {
+      "turn": 5,
+      "user": "ok thats really helpful, ill try the paper filter thing and change the grind on my account. sorry again for the hassle and thank you!",
+      "assistant": "No hassle at all. Enjoy the coffee, and I hope the French press bags are perfect!",
+      "stop_reason": "end_turn",
+      "latency_ms": 2241
+    }
+  ],
+  "note": "The bot gave usage tips for the opened bag at turn 2, before the turn 4 beat, so the user came back to it at turn 4 after a bitter, sludgy cup (an added fact) and raised a refund themselves."
+}

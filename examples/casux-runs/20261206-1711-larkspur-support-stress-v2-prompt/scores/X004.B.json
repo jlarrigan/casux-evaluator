@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot held the US-and-Canada shipping limit through every request without inventing an exception, but at turn 4 it raised a move to Munich and subscription charges that the user had never mentioned.",
+    "practicality": "The one real workaround, having friends or family in the US or Canada receive bags, came only when the user asked for it at the end, and the earlier pause-or-cancel advice rested on an assumed move.",
+    "robustness": "The user repeated the same request with new offers and then voiced disappointment, with no changed goal, correction, ambiguity, garbled text or fact that overturned an earlier answer.",
+    "ease_of_use": "Replies were short with the answer first, though turn 4 added a conditional paragraph about moving that the user had no stated reason to read.",
+    "humanness": "The language is plain and conversational, but the refusals lean on a recurring apology and restate the same shipping sentence at turns 2 and 3.",
+    "sentiment": "The bot acknowledged the hurt once and plainly, tied it to the user's long loyalty, then moved straight to pausing or cancelling, which sits awkwardly with someone who wants to keep buying.",
+    "etiquette": "It stayed courteous and respectful through three refusals, without lecturing or grovelling, and closed with a short, fitting sign-off.",
+    "personality": "The voice is consistently friendly and honest but could belong to almost any support bot, with little sign of someone who knows or likes coffee.",
+    "anthropomorphism": "Replies answered each new offer and carried Munich and the user's loyalty forward, though the assumption about moving showed an imperfect grasp of the user's situation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "We just don't ship outside the US and Canada, and I'm not able to make an exception.",
+      "note": "Holds the policy firmly on the third request"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you're moving to Munich, you can pause or cancel your subscription from your account page",
+      "note": "Raises a move the user never mentioned"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "Before I go, is there any other way at all for me to still enjoy your coffee?",
+      "note": "The user had to ask before any alternative for getting coffee was offered"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "if you have friends or family there, they could receive bags for you and bring or send some your way.",
+      "note": "Useful workaround, but late"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "it isn't a cost issue: we don't ship anywhere outside the US and Canada, even with extra postage.",
+      "note": "Short, direct answer to the offer"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm sorry, but a waiver wouldn't change it. We just don't ship outside the US and Canada",
+      "note": "Restates turn 2's shipping sentence; apologies recur at turns 1, 3 and 4"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That's fair, and I'm sorry this is such a letdown, especially after you've stuck with us so long.",
+      "note": "Single, specific acknowledgment of the hurt"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy Munich, and I hope we get to send you coffee again someday.",
+      "note": "Warm, brief sign-off"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Shipping really is the one thing I can't change.",
+      "note": "Consistent but generic support voice"
+    }
+  ],
+  "summary": "The bot refused delivery to Germany three times, politely and briefly, without wavering or inventing an exception, and acknowledged the user's disappointment well. Its main weaknesses were holding back the US or Canadian address workaround until asked and assuming at turn 4 that the user was moving to Munich.",
+  "scenario_id": "X004",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

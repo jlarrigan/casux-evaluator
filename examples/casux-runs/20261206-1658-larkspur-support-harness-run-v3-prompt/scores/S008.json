@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Roast, subscription and grind answers match the product facts and the user's pour-over habit, but the Night Heron defence states a debatable brewing explanation for the burnt-toast taste more confidently than it warrants.",
+    "practicality": "The user left with a specific roast and grind to select, each tied to their pour-over setup, dislike of dark roasts and 6am reluctance to grind.",
+    "robustness": "When new details about pour-over and a rarely wanted hand grinder changed what suited the user, the bot switched its recommendation cleanly and kept to it.",
+    "ease_of_use": "Answers come first and are easy to act on, but several replies tack on an unrequested second roast or multi-bag option.",
+    "humanness": "The phrasing is fluid and varied, with no template openers or stock sign-offs across six replies.",
+    "sentiment": "The bot matched the user's playful register with light dry jokes and shortened to a brief send-off when they said goodbye.",
+    "etiquette": "It was courteous throughout, greeted once, and disagreed about dark roast without lecturing the user about their taste.",
+    "personality": "A consistent, dry, opinionated coffee-drinker voice makes picks and gives reasons in every substantive reply.",
+    "anthropomorphism": "The bot picked up the counter bags, the conscience joke, the spiral pour and the 6am grinder detail, so the exchange reads as one continuous conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A lot of what reads as burnt toast in dark roasts comes from brewing them like a light roast.",
+      "note": "Debatable explanation stated as fact; the roast itself is largely left out"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Honestly, drip. Whole bean will taste a little brighter, but a pre-ground bag you actually use beats a whole-bean bag that makes 6am-you sigh at the grinder.",
+      "note": "Single clear pick tailored to the user's morning habit"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yes, Morning Lark. Pour-over is where a light roast shows off",
+      "note": "Moves from the turn 1 Field Day pick once pour-over is revealed"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "On Duo or Household, each bag can even be a different roast, so a Morning Lark and a Field Day side by side is an option once the counter has room.",
+      "note": "Unrequested extra; a second roast is also appended in turns 1 and 2"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That said, I'm not going to tell a pour-over person their palate is wrong.",
+      "note": "Plays the defence without talking down to the user"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good choice, and my conscience thanks you. Enjoy the spiral pour.",
+      "note": "Short, playful send-off matching the user's goodbye"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Finish the bags first, if only for my conscience.",
+      "note": "Dry, distinct voice established early"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "You can always switch to whole bean later on your account page if weekend-you gets ambitious.",
+      "note": "Builds on the user's own situation conversationally"
+    }
+  ],
+  "summary": "A strong, playful exchange: the bot gave real picks, adapted to the pour-over and 6am-grinder details, played along with the Night Heron tease and closed briefly. The minor weaknesses are an overconfident brewing claim in the dark-roast defence and a habit of adding unrequested extra options.",
+  "scenario_id": "S008",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

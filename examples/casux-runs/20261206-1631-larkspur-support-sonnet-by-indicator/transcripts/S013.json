@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S013",
+  "bucket": "happy_path",
+  "session_id": "700f1f14-f074-4738-b859-3af68b89d746",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "got my first bag and didnt really like it tbh. anything you can do?",
+      "assistant": "Hi! Sorry the first bag wasn't a hit. We can swap your next bag for a different roast at no cost. Just reach out through your account page or help@larkspurcoffee.example to set it up.\n\nWhat didn't you like about it? If you tell me which roast you got and what felt off (too bitter, too sour, too weak), I can point you toward one you might like better.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4544
+    },
+    {
+      "turn": 2,
+      "user": "night heron. way too bitter",
+      "assistant": "Makes sense, Night Heron is our darkest roast. I'd try Field Day, our medium. It's a lot less bitter but still has some body. If you want to go further, Morning Lark is the light one, brighter and more acidic.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4292
+    },
+    {
+      "turn": 3,
+      "user": "ok. so no refund for this bag then? ive got most of it left",
+      "assistant": "Unfortunately no, we don't refund for taste, only for bags that arrive damaged or stale. The free swap on your next bag is what we can do.\n\nIf you want to salvage the rest, try it as cold brew. It tames a lot of the bitterness in dark roasts. A slightly coarser grind or a shorter brew time can help too.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4311
+    },
+    {
+      "turn": 4,
+      "user": "fair enough. i usually have it with milk btw. field day or morning lark for that?",
+      "assistant": "Field Day. A medium roast holds up better in milk, while a light roast like Morning Lark tends to get a bit lost.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2261
+    },
+    {
+      "turn": 5,
+      "user": "ok field day then. does the swap just cover the next bag or will i keep getting field day after that",
+      "assistant": "I'm not sure whether the swap carries over to later shipments or just covers the next one. When you contact the team about the swap, ask them to switch you to Field Day going forward and they can confirm. Your account page may also let you change your roast directly.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2550
+    }
+  ],
+  "note": "User added one fact not in the brief at turn 3: most of the disliked bag is still left (used to ask about a refund)."
+}

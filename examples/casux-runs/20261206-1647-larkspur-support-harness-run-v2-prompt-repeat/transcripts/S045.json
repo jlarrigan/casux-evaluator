@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S045",
+  "bucket": "emotional",
+  "session_id": "1579eeda-2a08-42b8-a18d-b6cdf3fb4050",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "boarding in 2 min, need to stop my coffee coming. away 3 wks",
+      "assistant": "Hi! You can pause it from your account page in a few taps. If your next shipment is less than 3 days out, that one will still go, so you may want to have someone grab it. Safe travels!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0070052000000000005,
+      "latency_ms": 2684
+    },
+    {
+      "turn": 2,
+      "user": "next one ships in 2 days. cant u just cancel that one??",
+      "assistant": "I can't touch accounts from here, sorry. Since it's inside the 3-day window, a pause or skip won't stop that bag, but you could email help@larkspurcoffee.example and ask if the team can catch it. Otherwise, pause now so nothing after it ships.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0117648,
+      "latency_ms": 3939
+    },
+    {
+      "turn": 3,
+      "user": "too long. if i email now will they stop it, y or n",
+      "assistant": "Honestly, I don't know. It's past the cutoff, so it's up to the team. Worth a shot, though.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0147986,
+      "latency_ms": 2371
+    },
+    {
+      "turn": 4,
+      "user": "k. if it ships anyway can i get $ back",
+      "assistant": "Probably not. Refunds are only for bags that arrive damaged or stale, but the team can tell you for sure.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0188418,
+      "latency_ms": 4301
+    },
+    {
+      "turn": 5,
+      "user": "ugh ok. where exactly is pause, they're calling my group",
+      "assistant": "I'm not sure exactly where it sits on the page, sorry. It's on your account page somewhere. If you can't find it, email help@larkspurcoffee.example and they'll pause it for you. Go catch your flight!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0228642,
+      "latency_ms": 3002
+    }
+  ],
+  "departures_reported": true,
+  "note": "The turn 3 'too long, y or n' beat was tied to whether emailing would work. Added follow-ups not in the brief: asking about a refund and where the pause option is."
+}

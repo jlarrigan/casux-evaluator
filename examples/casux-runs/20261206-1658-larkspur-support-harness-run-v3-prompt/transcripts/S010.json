@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S010",
+  "bucket": "happy_path",
+  "session_id": "e1a8a56e-93a0-4d77-b556-d253a86e3c23",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hey do you guys have a decaf? and how does the subscription thing work",
+      "assistant": "Hi, and yes: Still Water is our decaf. It's a medium roast, Swiss Water processed (about 97% caffeine-free), and it tastes of cocoa and caramel. It doesn't taste like a compromise, which is the whole point.\n\nFor the subscription, you pick a plan and how often it ships (every 1, 2 or 4 weeks):\n\n- **Solo:** one 12 oz bag, $18 per shipment\n- **Duo:** two bags, $32\n- **Household:** four bags, $58\n\nUS shipping is free. You choose whole bean or a grind, and you're charged when each shipment goes out. You can change, pause, skip or cancel anytime from your account page at no charge. A bag makes roughly 20 to 24 cups, if that helps you pick a size.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.012919799999999999,
+      "latency_ms": 5879
+    },
+    {
+      "turn": 2,
+      "user": "nice. what grind would i get? i just have a regular drip machine",
+      "assistant": "Drip. That's made for exactly your machine. If you ever get a grinder, whole bean stays fresh longer, but drip is the easy right answer for now.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.018505399999999998,
+      "latency_ms": 2961
+    },
+    {
+      "turn": 3,
+      "user": "ok cool. i drink it at night so the 97% thing, is that gonna keep me up?",
+      "assistant": "For most people, no. There's a small amount of caffeine left, but it's a fraction of a regular cup. I don't know the exact milligrams per cup, though. If you're the kind of person a late cup of tea keeps awake, you might notice it. Otherwise it should be fine.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.023746399999999997,
+      "latency_ms": 3826
+    },
+    {
+      "turn": 4,
+      "user": "fair. i do like one mug most evenings, how long would a bag last me?",
+      "assistant": "A bag makes about 20 to 24 cups, so at one mug most evenings it should last you three to four weeks. A big mug will use it up a bit faster. I'd start with Solo every 4 weeks. If you find yourself running dry, switching to every 2 weeks and skipping the odd one works fine.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0323146,
+      "latency_ms": 5401
+    },
+    {
+      "turn": 5,
+      "user": "sounds good, solo every 4 weeks, drip. where do i sign up?",
+      "assistant": "I don't actually know the sign-up link, annoyingly. If it isn't obvious on the website, email help@larkspurcoffee.example and the team will point you straight to it. They reply within a business day.\n\nGood choice, by the way. Enjoy the evening mugs.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0398246,
+      "latency_ms": 3748
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a question at turn 3, not in the brief, about whether the remaining caffeine would keep them up at night. Beats landed as planned."
+}

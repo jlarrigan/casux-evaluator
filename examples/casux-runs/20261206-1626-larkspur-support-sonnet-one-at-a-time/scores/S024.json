@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The policy facts, the Monday cutoff and the point that Still Water is the only decaf are right, but the bot made an unsupported taste prediction at turn 4 that it had to disown at turn 5.",
+    "practicality": "The user got a route to switch to decaf, but was never told that the switch must be made by Monday to stop caffeinated coffee shipping on Thursday.",
+    "robustness": "The bot dropped the pause instructions as soon as the user pivoted to decaf, but did not carry the Thursday deadline over to the new plan.",
+    "ease_of_use": "Replies are short and direct and the user never repeats a question, though the swap-policy explanation at turn 6 is tangled and the switching route stays uncertain.",
+    "humanness": "The language is mostly plain and natural, with a repeated 'I'm not sure whether... email help@' construction and a long, knotted sentence at turn 6.",
+    "sentiment": "The tone is calm and practical and reassures the user they can keep drinking coffee, though the doctor's advice and worry about thin decaf get little direct recognition.",
+    "etiquette": "The bot greets once, stays courteous and unservile, and adds no lecturing or stock sign-offs.",
+    "personality": "The voice is consistently friendly and candid but shows little distinctive character or coffee enthusiasm.",
+    "anthropomorphism": "The bot picks up the user's Field Day roast and concern about thinness, but loses track of the Thursday shipment when it matters and turns away from its own 'familiar cup' remark without owning it."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch roasts yourself on the account page, so if you don't see the option there, email help@larkspurcoffee.example and the team can change it for you.",
+      "note": "No mention that the switch must be in by Monday for the Thursday shipment, although emailing could take time"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's a medium roast like Field Day, so it should feel like a familiar cup.",
+      "note": "Taste prediction inferred from roast level alone"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Both are medium roasts, but they're different coffees, and I don't have tasting notes that would tell you how Still Water compares on body.",
+      "note": "Honest correction without inventing tasting notes"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You definitely can. Our decaf is Still Water, a medium roast, so you keep the coffee and lose the caffeine.",
+      "note": "Moves straight from pausing to switching"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "We don't refund coffee someone just didn't like, though, and while we'd normally swap your next bag for a different roast for free, Still Water is our only decaf, so a swap would put you back on caffeine.",
+      "note": "Accurate and useful, but a long, knotted sentence"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure whether there's a limit on how long a pause can run",
+      "note": "Same hedge-then-email pattern recurs at turn 3"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Yes, drip grind works with Still Water.",
+      "note": "Clear but interchangeable support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I wouldn't promise that.",
+      "note": "Does not acknowledge its own 'familiar cup' remark from the previous turn"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Your account page will show the exact ship date, so it's worth checking that first since you're not sure it's Thursday.",
+      "note": "Polite, helpful prompt to verify"
+    }
+  ],
+  "summary": "A concise, honest and polite conversation that handled the pivot to decaf well, offered Still Water, avoided invented tasting notes and flagged that a roast swap would bring back caffeine. The main gap is that after the pivot the bot never reminded the user to switch by Monday, so caffeinated coffee could still ship Thursday. It also suggested a 'familiar cup' at turn 4 and then backed away from it without saying so.",
+  "scenario_id": "S024",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

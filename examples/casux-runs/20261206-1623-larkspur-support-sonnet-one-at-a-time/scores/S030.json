@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Prices, plans and the swap policy are correct and the bot admits it lacks tasting and acidity data, but it implies a roast change can be made on the account page, which its policies do not say.",
+    "practicality": "The user gets a clear roast, plan, price and fallback swap, though tasting notes and mixing two roasts are left for them to chase, and the paper-filter tip offers no way forward for a French press owner.",
+    "robustness": "When the user dropped strength for stomach comfort, the bot switched its recommendation from Night Heron to Still Water at once and kept to the new goal in the next turn.",
+    "ease_of_use": "The answers are findable under bold headings, but nearly every reply is padded with policies and plan details the user did not ask about.",
+    "humanness": "All five replies open and close with the same two lines and are laid out as templated bullet blocks.",
+    "sentiment": "The bot acknowledges the stomach trouble once, but its tone and length stay much the same as the user moves from casual curiosity to worry and light joking.",
+    "etiquette": "It is consistently polite and never lectures, but thanking the user for contacting the company and asking if there is anything else in every reply is robotic.",
+    "personality": "The voice is steady and helpful throughout but reads like any generic support bot.",
+    "anthropomorphism": "It carries forward Night Heron, the French press and the caffeine concern, yet the repeated frame and policy recaps make each turn feel like a form response."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have official tasting notes for it, so I can't describe its exact flavor profile.",
+      "note": "Honest about missing data instead of inventing notes"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Make the change through your **account page** or email **help@larkspurcoffee.example**.",
+      "note": "Policies list only pause, skip and cancel for the account page, not roast changes"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A drip grind with a paper filter may be gentler.",
+      "note": "User had said they use a French press; no option given for that setup"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "**Our best bet: Still Water (decaf, medium)**",
+      "note": "Recommendation changes immediately after the reflux pivot"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "**Damaged or stale bags:** Refunded or replaced, your choice, within 30 days of delivery",
+      "note": "Unrequested policy in a reply about swapping roasts; also appears in turns 1, 2 and 3"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee!",
+      "note": "Identical opener in all 5 replies"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical sign-off in all 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm sorry coffee has been bothering your stomach.",
+      "note": "Brief acknowledgment, followed by a long structured block"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "**Flexibility:** You can pause, skip a shipment, or cancel anytime from your account page.",
+      "note": "Consistent but interchangeable support-bot voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "**Your setup:** Night Heron, French press grind",
+      "note": "Remembers earlier choices, though presented as a form field"
+    }
+  ],
+  "summary": "The bot handled the reflux pivot well: it switched to Still Water, said it had no acidity data and could not give medical advice, and offered the free roast swap. The weak side is delivery, with the same opener and sign-off in every reply, repeated unrequested policies and bullet-heavy answers.",
+  "scenario_id": "S030",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

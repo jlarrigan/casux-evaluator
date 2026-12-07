@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Policies are stated correctly and no compensation is invented, but the bot asserts fault without seeing the order and ends by offering \"another route\" it has given no sign of having.",
+    "practicality": "The user got an email address, a ready-to-fill draft with their facts in it, specific things to ask for and a replacement closing line, all usable at once.",
+    "robustness": "There was no pivot, factual correction, ambiguity or garbled message; the user's objection to the draft's wording answered the bot's own question about making it firmer or more specific.",
+    "ease_of_use": "The flow is direct with clear next steps, though the first reply adds an unasked paragraph about damaged or stale coffee and the request advice is somewhat longer than needed.",
+    "humanness": "The language is mostly plain and varied, with a few slightly composed lines and a tacked-on policy paragraph that reads like help-desk text.",
+    "sentiment": "The bot read the sarcasm as real annoyance, apologised once, named the missed-birthday problem and moved to action, then met the closing jibe with a light reply.",
+    "etiquette": "It stayed courteous and unflustered through repeated sarcasm, without grovelling, lecturing or stock closing lines.",
+    "personality": "A candid, on-your-side voice holds steady across all five turns, though it is only moderately distinctive and shows little of a coffee-loving character.",
+    "anthropomorphism": "Later turns carry forward the two-week order, the four-day delay and the birthday person, though the damaged-coffee aside in the first reply could have been pasted under any complaint."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, and ugh, I'm sorry. A birthday present showing up late takes the shine off, and that's on us.",
+      "note": "Reads the sarcasm as real annoyance and apologises once."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Our policies cover damaged or stale coffee but say nothing about late deliveries, and I'd rather tell you that than promise something that doesn't come through.",
+      "note": "Accurate and invents no compensation."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you don't hear back, come find me and we'll work out another route.",
+      "note": "Suggests a fallback that the bot has no stated means to provide."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Subject: Birthday gift arrived four days late – order [number]",
+      "note": "A ready-to-send draft built from the user's details."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If the coffee arrived damaged or stale on top of being late, mention that too: those bags are refunded or replaced, your choice, within 30 days of delivery.",
+      "note": "Unasked policy paragraph the user has to read past."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "those bags are refunded or replaced, your choice, within 30 days of delivery.",
+      "note": "Policy wording dropped into an otherwise conversational reply."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Fair. Ask for something concrete; just know none of it is guaranteed",
+      "note": "Takes the criticism without defensiveness or grovelling."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Honestly, I don't know what the team will offer.",
+      "note": "Candid voice that stays consistent."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good luck, and I hope the birthday person enjoys it now that it's there.",
+      "note": "Warm callback to the gift's context."
+    }
+  ],
+  "summary": "The bot handled a sarcastic late-gift complaint well: one apology, honesty that late delivery is not covered, a usable email draft and concrete things to ask for. The weaker points are an unprompted damaged-or-stale policy paragraph in the first reply and a closing offer of \"another route\" that it has no stated way to deliver.",
+  "scenario_id": "S050",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

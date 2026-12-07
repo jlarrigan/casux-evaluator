@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Policies, plan details and the decaf option are stated correctly and unknowns are admitted, but the bot added an unsupported generalization that decaf usually tastes softer.",
+    "practicality": "The user left with a decaf by name and a clear route (account page, then support email), though the bot could not say where to find the ship date or how to switch.",
+    "robustness": "When the user turned from pausing to switching to decaf, the bot moved straight to Still Water and never returned to pause instructions.",
+    "ease_of_use": "Replies are fairly short with clear next steps, but several carry repeated hedges and fallbacks, and turn 2 volunteers the cutoff caveat again.",
+    "humanness": "The language is plain and conversational, but 'I'm not sure' or 'I'm not certain' recurs in turns 1 through 4.",
+    "sentiment": "The bot matched the user's plain, practical register and reassured them they could keep drinking coffee, with only light recognition of the doctor-ordered change.",
+    "etiquette": "It greeted once, stayed courteous without apologizing or lecturing, and closed with a short, fitting sign-off.",
+    "personality": "The voice is consistently friendly and has small touches such as 'easy landing', but is mostly a generic, cautious support voice with little sign of a coffee enthusiast.",
+    "anthropomorphism": "The bot followed the thread, linking Field Day to Still Water and closing on the user's choice, though much of the exchange is straightforward question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Absolutely, that's what Still Water is for. It's our decaf, a medium roast",
+      "note": "Adapts at once to the pivot; pause talk is dropped"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Decaf usually tastes a little softer than its regular counterpart",
+      "note": "Tasting generalization with no basis in the company notes"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If it turns out you're inside the 3-day window, skipping wouldn't stop that shipment either, but the team may be able to help if you email them.",
+      "note": "Unasked extra that restates the cutoff from turn 1"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not certain exactly where it shows up, but your account page is the place to start",
+      "note": "Honest, but leaves the user to hunt for the date"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure whether your grind carries over automatically when you switch",
+      "note": "Same hedging opener pattern recurs across turns 1-4"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch roasts yourself from the account page, so check there first, and if you don't see it, the support email can make the change.",
+      "note": "Typical of the cautious, interchangeable support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds like a plan. I hope Still Water treats you well!",
+      "note": "Short, natural close tied to the user's choice"
+    }
+  ],
+  "summary": "The bot handled the pivot from pausing to decaf cleanly, offered Still Water as a medium roast like Field Day, and was honest about what it didn't know. Its weaknesses are repeated hedging and fallback phrasing, an unasked restatement of the cutoff, an unsupported remark about how decaf tastes, and a fairly generic voice.",
+  "scenario_id": "S024",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

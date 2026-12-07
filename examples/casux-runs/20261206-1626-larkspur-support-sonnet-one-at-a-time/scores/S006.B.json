@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The Germany refusal, account limitation and gift-versus-normal facts are correct, but the bot stated without any basis that the user could restart from the account page and would find the old plan there.",
+    "practicality": "The user left with a contact, details to include and a Chicago plan, but was never told how to start the new subscription after saying they probably couldn't log in to the old account.",
+    "robustness": "When the user revealed they couldn't access the old account, the bot dropped the login route, admitted uncertainty and gave useful details to send the team.",
+    "ease_of_use": "Replies were short, led with the answer and gave a clear next step, with no turn the user had to repeat or decode.",
+    "humanness": "The phrasing is plain and conversational, with only slight formula such as the stock-sounding apology and the repeated \"unfortunately\".",
+    "sentiment": "The bot acknowledged the disappointment briefly and moved to options without over-apologizing, though its first-turn consolation is fairly standard.",
+    "etiquette": "It was courteous throughout, welcomed the user back once, declined without lecturing and closed with a short natural sign-off.",
+    "personality": "The voice is consistently friendly and informal but mostly interchangeable with other good support bots, with little sign of someone who knows or likes coffee.",
+    "anthropomorphism": "The bot repeatedly carried context forward, folding the account lookup into the Germany email and ending on the coffee's trip to Berlin."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you log in to your account page, your old plan should be there",
+      "note": "Nothing in the bot's notes says old plans remain visible."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "A normal subscription probably makes more sense. You can pause, skip or cancel it whenever you like",
+      "note": "Good recommendation, but no word on how to set it up without access to the old account."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure, honestly. That's something only the team can answer. When you write to them, it's worth including your name, the old email address",
+      "note": "Adapts to the lost login without guessing."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't see accounts from here, unfortunately.",
+      "note": "The answer comes first and briefly."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm sorry, I know that's not what you were hoping to hear.",
+      "note": "Slightly formulaic consolation."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I get it, and it's a shame to lose a years-long regular over geography.",
+      "note": "Acknowledges the loyalty and disappointment once, plainly."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "A gift subscription locks in 3, 6 or 12 months and can't be refunded once the first bag ships, so it's really meant for treating someone else.",
+      "note": "Clear and friendly but generic support voice; no coffee character."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "or the team at help@larkspurcoffee.example can look it up for you, maybe in the same email where you ask about Germany.",
+      "note": "Unprompted callback that saves the user effort."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds like a good plan. I hope the team can track down your old account, and that the coffee makes the trip to Berlin in good shape. Enjoy!",
+      "note": "Short, warm, situation-specific close."
+    }
+  ],
+  "summary": "A strong, concise conversation: a clear no on Germany, honesty about not seeing accounts, and helpful engagement with the Chicago forwarding idea. The main gaps are two unsupported statements about what the account page offers and no guidance on setting up a new subscription without the old login.",
+  "scenario_id": "S006",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

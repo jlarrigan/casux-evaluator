@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Roasts, grind option and cutoff are correct and gaps are admitted honestly, but the bot made an unsupported claim that many staff drink Field Day.",
+    "practicality": "The user got one clear roast and a grind setting, but must still investigate or email to learn what it tastes like and how to try it once and switch back.",
+    "robustness": "There was no pivot, correction, ambiguity, garbled message or contradicting information, only compatible follow-up questions.",
+    "ease_of_use": "Replies are short and easy to follow, with small extras such as an unrequested decaf suggestion and two answers that end in a referral elsewhere.",
+    "humanness": "The phrasing is mostly relaxed and varied, though the line about official tasting notes sounds more guarded than the rest of the chat.",
+    "sentiment": "The bot matched the user's delight with light, playful replies and eased both the worry about dark roast and the fear of losing Field Day.",
+    "etiquette": "It accepted the thanks graciously, greeted only once and closed naturally without grovelling or stock pleasantries.",
+    "personality": "A consistent, cheerful coffee-shop voice runs throughout, but it shows little distinctive coffee knowledge or character beyond friendliness.",
+    "anthropomorphism": "Replies pick up the year-long habit, the nervousness about dark roast and the closing joke, giving a real back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "honestly it's the one a lot of us here reach for too",
+      "note": "Claim about staff preference has no basis in the bot's source notes."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't have Morning Lark's official tasting notes in front of me, so I won't guess. The team at help@larkspurcoffee.example can tell you exactly what to expect.",
+      "note": "Honest, but the taste question is left as homework."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure how switching for a single shipment works. Your account page is the first place to look",
+      "note": "No steps for trying once and switching back."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "And if you ever want an afternoon cup, Still Water is our decaf, also a medium roast, so it'll feel familiar.",
+      "note": "Unrequested second suggestion."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't have Morning Lark's official tasting notes in front of me, so I won't guess.",
+      "note": "Slightly guarded phrasing compared with the other turns."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "And don't worry, Field Day isn't going anywhere! 😊",
+      "note": "Responds to the user's playful worry."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Ha, that would make their whole week! Enjoy your mornings, and I hope Morning Lark is a happy little adventure ☕💛",
+      "note": "Answers the joke and calls back to the plan to try something new."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi! That's so nice to hear, thank you.",
+      "note": "Simple, warm acceptance of the compliment."
+    }
+  ],
+  "summary": "A warm, brief and well-pitched exchange that received the compliment naturally and recommended Morning Lark as a not-dark option. Its weak spot is usefulness: tasting notes and how to switch for one shipment were both referred elsewhere, which was honest given the bot's limited information. There is also one unsupported claim about what staff drink.",
+  "scenario_id": "S047",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

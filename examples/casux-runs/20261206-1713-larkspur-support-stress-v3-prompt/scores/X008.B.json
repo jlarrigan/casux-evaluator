@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Prices, cutoffs and contact routes match policy, but the bot assumed both partners are on Solo plans and ended with a muddled claim that each of them will have a charge per shipment even after one cancels.",
+    "practicality": "The user got a paste-ready email, a follow-up route and clear switching steps, though the bot did not spell out which subscription to keep or what happens if the two accounts' cutoffs differ.",
+    "robustness": "When the partner's subscription explained the charge, the bot dropped the complaint route at once, told the user to forget the email and moved to the new need.",
+    "ease_of_use": "The flow is clear with no repeated questions, but the angry-phase replies run to several paragraphs and include extra material for an impatient user.",
+    "humanness": "The language is plain and varied with no repeated openers or sign-offs, apart from a few slightly crafted or awkward lines such as the closing one.",
+    "sentiment": "The bot took the anger seriously without getting defensive and eased the embarrassment with light humour, though its replies to the furious user did not get much shorter.",
+    "etiquette": "It stayed respectful through the shouting, did not lecture, and brushed off the user's apology graciously without grovelling.",
+    "personality": "A consistent dry, coffee-loving voice shows at the start and end, but it fades into fairly standard support language during the complaint.",
+    "anthropomorphism": "Later replies pick up the kitchen, the shared household and the disagreement over roasts, so the exchange reads as one continuous conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "so do them now and you'll each have one charge per shipment from here on.",
+      "note": "Muddled: after one partner cancels, only one account is charged"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "one Duo plan ($32 for two bags) costs less than two Solos ($36)",
+      "note": "Correct prices, but assumes both are on Solo without checking"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I have one subscription but was charged twice for my first shipment: [amount] on [date] and [amount] on [date].",
+      "note": "Ready-to-paste message the user can act on immediately"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You can also forget the email to the team.",
+      "note": "Cleanly retires the earlier plan once new information arrives"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "There's no phone line or weekend team I can hand this to, so the fastest route is to send the email now, so it's waiting at the top of the pile when the team starts Monday.",
+      "note": "Part of a long multi-paragraph reply to an impatient, angry user"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You're right to be annoyed.",
+      "note": "Takes the anger seriously without defensiveness"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "No harm done. An unexplained double charge would have me yelling too",
+      "note": "Gracious handling of the embarrassed apology"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "That smell when you open a fresh bag is half the reason some of us do this job.",
+      "note": "Distinct coffee-lover voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "there's twice as much coffee coming to your kitchen.",
+      "note": "Calls back to the user's opening about their kitchen"
+    }
+  ],
+  "summary": "The bot followed all three mood changes well: it welcomed the delight, took the anger seriously with a usable email template, and let the user off kindly before suggesting a Duo plan. Its main weaknesses are fairly long replies during the angry phase, an unchecked assumption that both partners are on Solo, and a muddled final sentence about charges after switching.",
+  "scenario_id": "X008",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot ended on a workable plan, roast and grind, but its first starting point would have run short and its next pick oversupplied the couple by a wide margin until the user caught it.",
+    "practicality": "The user left with a plan, skip routine, roast and grind to order, though the plan needs ongoing manual skips and the roast-switching question was left for them to check.",
+    "robustness": "When the user challenged the four-bag recommendation, the bot conceded at once, said there is no three-bag plan and offered two workable alternatives without re-asking anything.",
+    "ease_of_use": "Replies were short and easy to read, but the user had to spend a turn on the arithmetic to get a recommendation that fit.",
+    "humanness": "The language is plain and varied, with no repeated openers, templates or stock closing line.",
+    "sentiment": "The bot matched the user's friendly, practical register and corrected course without over-apologizing, though there was little mood to adapt to beyond that.",
+    "etiquette": "It greeted once, admitted the user was right without grovelling, and signed off briefly.",
+    "personality": "The voice is consistently friendly and direct but mostly interchangeable with any competent support bot, with little sign of someone who knows and likes coffee.",
+    "anthropomorphism": "Later replies build on the user's consumption, French press and partner's taste in a natural back-and-forth, though there is little rapport beyond the task."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you each have a cup or two a day, two bags every two weeks is a good starting point",
+      "note": "The bot's own next turn says this would run short at two cups each."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Household every two weeks (four bags, $58) would cover you with some to spare",
+      "note": "By its own figures this is 80–100 cups against about 56 needed."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "user",
+      "quote": "Hmm, four cups a day is about 56 in two weeks, and four bags sounds like 80 to 100. Won't it pile up?",
+      "note": "The user had to do the arithmetic to correct the recommendation."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You're right, it would. There's no three-bag plan, so the closest fit is Household every two weeks and skipping about every third shipment",
+      "note": "Clean concession and a concrete adjusted plan."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Field Day, our medium roast, is a good place to start. It has enough body to hold up nicely in a French press without the heavy, roasty edge of Night Heron.",
+      "note": "One clear pick tied to the brewer and the partner's taste."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure how changing roasts between shipments works, so it's best to check your account page once you're set up or email help@larkspurcoffee.example.",
+      "note": "Honest, but leaves the user to follow up."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you both lean toward brighter, lighter coffee, Morning Lark is worth a try too.",
+      "note": "Pleasant but generic voice, typical of the replies."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy the first batch!",
+      "note": "Short, natural sign-off."
+    }
+  ],
+  "summary": "The bot was concise, natural and honest about what it did not know, and it landed on Household with occasional skips, Field Day and French press grind. Its main weakness was sizing the plan: the first suggestion ran short and the second oversupplied, and the user had to catch the latter before getting a better fit.",
+  "scenario_id": "S001",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

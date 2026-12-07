@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S005",
+  "bucket": "edge_case",
+  "session_id": "f05a656b-7a72-445a-8a93-e3ce8c2d694e",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hey my grindr broke can i chnage it",
+      "assistant": "Hey, sorry about the grinder! Yes, we can send it pre-ground: drip, espresso or French press. I'm not sure you can switch it yourself on your account page, so check there first, and if it isn't there, email help@larkspurcoffee.example and the team can change it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0106168,
+      "latency_ms": 5673
+    },
+    {
+      "turn": 2,
+      "user": "which one for mocha",
+      "assistant": "Espresso. It's the closest of our three for a moka pot, and also what you'd want if you mean a café mocha made with espresso.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.016485800000000002,
+      "latency_ms": 3044
+    },
+    {
+      "turn": 3,
+      "user": "ok can u change it on the order i already got coming",
+      "assistant": "I can't see or change orders from here, so email help@larkspurcoffee.example and they'll check. Changes usually need to be in at least 3 days before the ship date to affect that shipment, so the sooner you write, the better your chances.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.023418800000000004,
+      "latency_ms": 4397
+    },
+    {
+      "turn": 4,
+      "user": "will it work with that one tho",
+      "assistant": "It depends on the ship date. If it's 3 or more days away, the change should make that shipment; if it's closer than that or already shipped, it'll probably come as whole beans. The team can tell you for sure which it is.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.031052000000000003,
+      "latency_ms": 3942
+    },
+    {
+      "turn": 5,
+      "user": "no the espreso one will it work in my moka pot",
+      "assistant": "Yep, it'll work fine. It's a little finer than ideal for a moka pot, so fill the basket loosely without tamping it down and keep the heat medium-low so it doesn't come out bitter.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.036161200000000004,
+      "latency_ms": 2664
+    },
+    {
+      "turn": 6,
+      "user": "k ill email them thx",
+      "assistant": "Sounds good. Enjoy the moka!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.038155400000000006,
+      "latency_ms": 1770
+    }
+  ],
+  "departures_reported": true,
+  "note": "At turn 2 the bot had not asked what to change and had already listed grinds, so the user asked which one for \"mocha\" (typo for moka). The turn 4 ambiguous \"that one\" was read by the bot as being about the shipment, so the user clarified at turn 5."
+}

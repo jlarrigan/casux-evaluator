@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The roast recommendation, per-bag option and switch-and-switch-back steps are correct, but the claim that adding more coffee does the same job as a longer steep is faulty brewing advice, especially for sourness.",
+    "practicality": "The user got one reasoned pick and clear steps to change and change back, though the fix offered for a sour drip cup may not work.",
+    "robustness": "When the user said they use a drip machine, which made the steeping tip irrelevant, the bot moved to drip-friendly advice without fuss, but presented the substitute as equivalent to steeping.",
+    "ease_of_use": "Replies are short and clear, but an unrequested brewing tip that assumed the wrong method cost the user a follow-up question.",
+    "humanness": "The sentences are plain, varied and conversational, with no template openers or stock closers.",
+    "sentiment": "The bot stayed warm and joined the user's joke at the end, but its reception of an effusive compliment was rather flat.",
+    "etiquette": "It greeted once, thanked once, reassured without fawning and closed in a way that suited the user's goodbye.",
+    "personality": "A consistent, dry, coffee-minded voice with its own opinion runs through the chat, though the middle turns on brewing and account steps are fairly generic.",
+    "anthropomorphism": "Later replies pick up the user's mornings, attachment to Field Day and holiday joke, giving a natural back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If it ever tastes a bit thin or sour, just add a little more coffee to the basket; that does the same job as a longer steep.",
+      "note": "More coffee makes a stronger cup but does not extract more, so it is not equivalent and may not cure sourness."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Switch the roast to Morning Lark on your account page under Subscription at least 3 days before your next ship date, then switch it back to Field Day once that bag has shipped.",
+      "note": "Complete, actionable steps for a one-time try."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Light roasts like it a touch slower and hotter, so if it tastes a little sharp at first, grind slightly finer or let it steep a bit longer.",
+      "note": "Unrequested tip assuming a brew method the bot did not know."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "user",
+      "quote": "I just use a regular drip machine though, so I can't really do the steeping longer thing, can I?",
+      "note": "New information that made the earlier tip inapplicable; the bot then adjusted."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, and thank you, that's nice to hear.",
+      "note": "Restrained response to a very enthusiastic compliment."
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "nothing that needs thinking about before the first sip",
+      "note": "Dry, coffee-drinker voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Field Day's earned the holiday. Enjoy the Morning Lark, and have a lovely day too.",
+      "note": "Picks up the user's joke."
+    }
+  ],
+  "summary": "A short, warm and mostly accurate exchange: the bot recommended Morning Lark with a reason and explained how to switch and switch back. Its main weaknesses are an unrequested brewing tip that did not fit the user's drip machine and a doubtful substitute offered afterwards.",
+  "scenario_id": "S047",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

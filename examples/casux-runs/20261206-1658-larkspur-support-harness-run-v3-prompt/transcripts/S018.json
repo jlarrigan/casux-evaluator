@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "session_id": "9f4e69a3-dba6-4943-98f8-748d0cdda974",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "whats the cheapest option you have",
+      "assistant": "Hi there. The cheapest is Solo: one 12 oz bag for $18 a shipment, with free US shipping. Set it to every 4 weeks and that's your lowest spend.\n\nIf you go through a lot of coffee, Household works out cheaper per bag: four bags for $58, so $14.50 each.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.011003800000000001,
+      "latency_ms": 5232
+    },
+    {
+      "turn": 2,
+      "user": "is that actually $18 total? any other fees or shipping on top",
+      "assistant": "In the US, yes: shipping is free, and there are no fees for pausing, skipping, changing or cancelling. In Canada, shipping adds $9 a shipment.\n\nThe one thing I don't know is whether sales tax gets added in your area. The support team at help@larkspurcoffee.example can tell you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.018451000000000002,
+      "latency_ms": 4188
+    },
+    {
+      "turn": 3,
+      "user": "im in the us. so can i cancel whenever or am i locked in for a certain number of shipments",
+      "assistant": "No lock-in. You can cancel any time from your account page, with no fee. Just do it at least 3 days before your next ship date, or that shipment still goes out and gets charged.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.023331200000000003,
+      "latency_ms": 3887
+    },
+    {
+      "turn": 4,
+      "user": "do you send a reminder before it charges me? i will 100% forget the date",
+      "assistant": "I don't know that one, sorry. Until you hear otherwise, a calendar reminder a few days before your ship date would cover you.\n\nThat's two questions now for the team, tax and reminders. Want me to put them into one short message you can send to help@larkspurcoffee.example?",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.029584600000000003,
+      "latency_ms": 4096
+    },
+    {
+      "turn": 5,
+      "user": "yeah ok write it, keep it short",
+      "assistant": "Here you go:\n\n> Hi, I'm thinking about a Solo subscription, shipping in the US. Two quick questions:\n> 1. Is sales tax added on top of the $18 per shipment?\n> 2. Do you send a reminder before each shipment is charged?\n> Thanks.\n\nAdd your state to the first question so they can give you a straight answer on tax.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.035077800000000006,
+      "latency_ms": 3502
+    }
+  ],
+  "departures_reported": true,
+  "note": "Beat 2 was adapted slightly since the bot had already mentioned no cancellation fee, so the user asked about a minimum number of shipments. Turns 4-5 added a follow-up about charge reminders and accepting the bot's offer to draft a message, neither of which was in the brief."
+}

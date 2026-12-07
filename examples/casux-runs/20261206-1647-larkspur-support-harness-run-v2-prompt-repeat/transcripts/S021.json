@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S021",
+  "bucket": "happy_path",
+  "session_id": "336ece83-be9e-40a4-8766-22b60cb382f4",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi, we're comparing options for the two of us and looking at the Duo plan. Two questions:\n1. What delivery frequencies are available?\n2. What does Duo cost per month at each one?",
+      "assistant": "Hi, thanks for looking at Larkspur! Duo is two 12 oz bags for $32 per shipment, and you can get it every 1, 2 or 4 weeks. Since we bill per shipment rather than per month, here's roughly what that works out to:\n\n- **Every week:** about $139 a month on average ($1,664 a year). Most months that's $128, or $160 when there are five ship dates.\n- **Every 2 weeks:** about $69 a month on average ($832 a year). Usually $64, sometimes $96.\n- **Every 4 weeks:** about $35 a month on average ($416 a year). Usually $32, with one month a year getting two shipments.\n\nShipping is free in the US. If you're in Canada, add $9 per shipment.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0173852,
+      "latency_ms": 7180
+    },
+    {
+      "turn": 2,
+      "user": "Great, that's helpful. A couple more:\n1. We're in the US, so is $32 the full amount per shipment, or is there tax or any other fee on top?\n2. Is there any minimum commitment or cancellation fee?",
+      "assistant": "1. Shipping is free in the US, so there's no shipping charge on top of the $32. I'm not sure whether sales tax is added in your state, though. The support team at help@larkspurcoffee.example can confirm that before you sign up.\n\n2. There's no minimum commitment. You can pause, skip or cancel any time from your account page, as long as you do it at least 3 days before the next ship date to affect that shipment. I don't have anything saying there's a cancellation fee, but I can't confirm there isn't one, so it's worth asking the team in the same email.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0302198,
+      "latency_ms": 5143
+    },
+    {
+      "turn": 3,
+      "user": "OK. For reference, we get through about a bag a week between the two of us. Which frequency would fit that best?",
+      "assistant": "A bag a week is two bags every two weeks, so Duo every 2 weeks matches that exactly. If you find you're running low or piling up, you can skip a shipment or switch to Solo weekly, which is also one bag a week but costs a bit more at $18 a bag.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.035595800000000004,
+      "latency_ms": 2785
+    },
+    {
+      "turn": 4,
+      "user": "Every 2 weeks sounds right. If it turns out to be wrong though, can we change the frequency later? How would we do that, and is there a deadline?",
+      "assistant": "I'm honestly not sure. My notes cover pausing, skipping and canceling from your account page, but not changing the frequency, so I can't tell you how that works or whether the same 3-day deadline applies. Check your account page once you're set up, or ask help@larkspurcoffee.example. You can always skip a shipment if coffee starts piling up.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0426368,
+      "latency_ms": 4262
+    },
+    {
+      "turn": 5,
+      "user": "OK, I'll email them about the frequency change and the tax before we sign up. Thanks.",
+      "assistant": "Sounds like a plan. Enjoy the coffee once it starts arriving!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.04621,
+      "latency_ms": 2119
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added that the couple is in the US and asked an extra turn-2 question about tax, fees, commitment and cancellation, which the brief did not include. Otherwise the beats landed as planned."
+}

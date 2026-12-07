@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The grind change, refund position and cutoff date are right, but the bot offered skipping as a fallback for a missed cutoff even though skipping has the same 3-day cutoff.",
+    "practicality": "The user got where to change the grind and brewing steps they could try with only a French press, though the fallback for a missed cutoff would not work and \"Make it then\" muddles when to act.",
+    "robustness": "When the user said they had only a French press, the bot dropped the other brewing gear and gave advice for that pot alone without losing context.",
+    "ease_of_use": "The flow was easy to follow, but two replies were bulleted blocks and the second largely repeated brewing advice already given, along with a reminder to change the grind.",
+    "humanness": "The sentences are plain and natural, but three of the five replies respond to the user's apology with a near-identical reassurance.",
+    "sentiment": "The bot read the user's embarrassment and relief and reassured them without fuss, though its longer bulleted answers did little to match their light, casual register.",
+    "etiquette": "It was courteous and unjudging throughout, never lecturing about the mistake and never over-apologising or grovelling.",
+    "personality": "The voice is consistently calm and helpful but largely interchangeable with any competent support bot, with little dry wit or first-hand coffee opinion.",
+    "anthropomorphism": "Replies follow the user's situation and carry context forward, including the next bag and tomorrow's cup, though little rapport develops, such as any response to the user's joking."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If it's too late for that one, you could skip it so you don't end up with a second espresso bag.",
+      "note": "Skipping is bound by the same 3-day cutoff, so this fallback would not work"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If the 9th is your ship date, the change needs to be in by the 6th. Make it then and the bag on the 9th comes as French press.",
+      "note": "Correct date, but \"Make it then\" reads as telling the user to wait until the 6th"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Not wasted. It won't be the best cup you've had from that bag, but it's perfectly drinkable with a few tweaks:",
+      "note": "Honest answer, followed by French-press-only steps after the user ruled out other gear"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Pour gently and leave the last half-inch in the pot. That's where most of the sludge ends up.",
+      "note": "Restates turn 2's pour-slowly, leave-the-last-bit advice, as are the 2-minute steep and gentle press"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "No need to say sorry.",
+      "note": "Same reassurance formula in turns 2, 3 and 5"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, no bother at all, it happens.",
+      "note": "Puts an embarrassed customer at ease briefly"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Wrong grind isn't something our refund policy covers, and I don't know whether the team can do anything about it, but it costs nothing to ask",
+      "note": "Honest and plain, but a generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy your coffee tomorrow, and the next bag should suit the French press much better.",
+      "note": "Calls back to the user's plan and brewing method"
+    }
+  ],
+  "summary": "The bot reassured an embarrassed customer, said where to change the grind, was honest that the refund policy does not cover the mistake, and gave usable French press tips. Its main flaw is suggesting a skip if the cutoff had passed, which the same 3-day rule would block. It also repeated brewing advice and the \"no need to apologise\" line.",
+  "scenario_id": "S049",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

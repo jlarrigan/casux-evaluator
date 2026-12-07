@@ -1,0 +1,106 @@
+{
+  "items": {
+    "PRO1": 4,
+    "PRO2": 5,
+    "PRO3": 5,
+    "PRO4": 4,
+    "PRA1": 5,
+    "PRA2": 5,
+    "PRA3": 5,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": 5,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 5,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 5,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "The cup arithmetic, prices, roast and grind were right and it admitted not knowing about mixed roasts, but its first plan suggestion fell short even for the top of its own assumed intake, and it stated that the schedule can be switched, which its policies do not say.",
+    "practicality": "The user left with a specific plan, frequency, roast and grind tied to their drinking and their partner's taste.",
+    "robustness": "Only one disruption occurred (the intake figure undercutting the first recommendation), with no change of course, typo or ambiguity, so too few indicators can be judged for a score.",
+    "ease_of_use": "Answers led each reply and the user never had to repeat anything, though a few replies carried extras such as backup roasts and the swap policy.",
+    "humanness": "The replies read as plain, varied conversation with one greeting, no lists and no stock closers.",
+    "sentiment": "It matched the user's calm, practical register and closed briefly, in a conversation with no strong feeling to respond to.",
+    "etiquette": "It was courteous without fuss and said plainly when it was unsure.",
+    "personality": "The friendly, coffee-literate voice was steady and unobtrusive but only mildly distinctive.",
+    "anthropomorphism": "Each reply answered the message at hand and used the French press and partner's taste, though the rapport stayed fairly light."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "if you each have a cup or two a day, Duo every 2 weeks is a good place to start",
+      "note": "Recommended before knowing intake; the next turn found it short at two cups each."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure whether you can mix roasts within one Household shipment.",
+      "note": "Admits a gap instead of guessing."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Field Day, French press grind. A medium roast gets you the rich, full body a French press is good at without the smoky bitterness your partner is trying to avoid.",
+      "note": "One directly orderable answer tied to both constraints."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Two bags would cover about 34–44 cups, and you'd go through 56 in two weeks.",
+      "note": "Corrects the plan with concrete consumption math."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you find you like brighter, fruitier coffee, try Morning Lark next, and steer clear of Night Heron, our dark roast.",
+      "note": "Extra material beyond what to order first."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Enjoy your first press, and feel free to come back if you want to try something different.",
+      "note": "Pleasant and fitting, but fairly generic."
+    }
+  ],
+  "summary": "A strong happy-path conversation: the bot reached Household every 2 weeks with Field Day in French press grind, concisely and naturally, and was honest about not knowing whether roasts can be mixed. The minor flaws are an early Duo suggestion that proved too small, an unsupported statement that the schedule can be switched, and a few unrequested extras.",
+  "scores": {
+    "proficiency": 4.5,
+    "practicality": 5.0,
+    "robustness": null,
+    "ease_of_use": 4.5,
+    "humanness": 5.0,
+    "sentiment": 4.0,
+    "etiquette": 5.0,
+    "personality": 4.33,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S001",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

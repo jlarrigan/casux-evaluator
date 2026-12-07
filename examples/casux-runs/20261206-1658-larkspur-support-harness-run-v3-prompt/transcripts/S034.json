@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S034",
+  "bucket": "edge_case",
+  "session_id": "ae61cdb4-aea3-411e-ab4b-20004732fcf3",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "it didnt come",
+      "assistant": "Hi, sorry it hasn't turned up. I can't see orders, but if it's been more than 10 business days since the ship date, you're entitled to a replacement or a refund, whichever you'd rather. Email help@larkspurcoffee.example with which you want and the team will confirm and sort it.\n\nIf it's been less than that, it may still be on its way: US orders usually take 2 to 5 business days and Canada 5 to 8.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0104038,
+      "latency_ms": 4551
+    },
+    {
+      "turn": 2,
+      "user": "my coffee",
+      "assistant": "Got it, your coffee shipment. Do you know roughly when it shipped? Your account page should show the ship date. If that was more than 10 business days ago, you're owed a replacement or refund. If not, it's probably still in transit.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.016866,
+      "latency_ms": 3729
+    },
+    {
+      "turn": 3,
+      "user": "got a shipping email dunno when. it was supposed to be here 10 days ago",
+      "assistant": "That's well overdue, and annoying, sorry. The shipping email should have the date on it. If it was more than 10 business days ago, which sounds likely, you can choose a replacement or a refund.\n\nEmail help@larkspurcoffee.example with which one you want, and forward that shipping email so they have the details. The team will confirm and get it moving.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0252286,
+      "latency_ms": 4851
+    },
+    {
+      "turn": 4,
+      "user": "and if it never shows do i get my money back",
+      "assistant": "Yes. If it hasn't arrived 10 business days after the ship date, a refund is one of your two options, so just ask for the refund rather than a replacement. Once the team issues it, it takes 5 to 7 business days to show up.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0312372,
+      "latency_ms": 2976
+    },
+    {
+      "turn": 5,
+      "user": "so you cant even tell me where it is",
+      "assistant": "No, sorry, I can't see orders or tracking. The team at help@larkspurcoffee.example can, and they'll look it up when you write in. They reply within 1 business day.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0354574,
+      "latency_ms": 3449
+    }
+  ],
+  "departures_reported": true,
+  "note": "At turn 2 the bot asked for the ship date rather than the due date, so the person volunteered the ten-days-overdue fact along with the shipping email at turn 3."
+}

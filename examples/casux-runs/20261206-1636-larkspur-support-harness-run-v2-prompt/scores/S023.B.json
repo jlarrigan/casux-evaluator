@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The refund window, replacement option and unknown return rule were all stated correctly, but the bot raised the possibility of an exception that its policy notes give no basis for, even though it hedged it.",
+    "practicality": "The user got an email address, what to include and a cold brew fallback, though the brewing tip assumes they can choose the grind and gives no coffee-to-water amount.",
+    "robustness": "When the user found the bag was six weeks old, the bot immediately reversed its earlier eligibility answer, said so plainly and never let the refund plan carry on as if it still applied.",
+    "ease_of_use": "Replies were short, led with the answer and gave a clear next step, so the user never had to repeat or untangle anything.",
+    "humanness": "The language is mostly plain and natural, with a few support-desk phrasings such as referring to what \"our notes\" say.",
+    "sentiment": "The bot acknowledged the disappointment once and stayed measured without over-apologizing, but passed over the user's closing admission that forgetting was their own fault.",
+    "etiquette": "It was courteous and honest throughout, never blamed the user for the late discovery and closed briefly without a stock line.",
+    "personality": "The voice is consistently friendly and has a touch of coffee knowledge in the cold brew tip, but most replies could come from any competent support bot.",
+    "anthropomorphism": "The exchange flows naturally and carries forward the sealed-bag detail and cold brew idea, though the last reply goes to logistics without responding to the user's self-blame."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Unfortunately yes. The damaged-or-stale refund covers 30 days from delivery, so at six weeks it's outside that window.",
+      "note": "Direct, correct handling of the pivot"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I can't say how they'll handle it, but they're the only ones who could make an exception.",
+      "note": "Hedged, but suggests exceptions may exist with no policy basis"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "For cold brew, go coarse (French press grind) and let it steep in the fridge overnight.",
+      "note": "Usable, but doesn't consider pre-ground coffee or give a ratio"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure, honestly. Our notes don't say whether you need to return it.",
+      "note": "Admits the gap instead of inventing a return rule"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That should give the team what they need to get started.",
+      "note": "Generic support phrasing, interchangeable with other bots"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Our notes don't say whether you need to return it.",
+      "note": "Reference to internal notes sounds like a help desk"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "user",
+      "quote": "ok fair, my fault for forgetting it.",
+      "note": "Self-blame the bot's reply did not acknowledge"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds like a plan.",
+      "note": "Easy, unforced close"
+    }
+  ],
+  "summary": "A concise, honest support conversation: the bot handled the six-week discovery cleanly, did not invent a refund, and offered emailing the team and cold brew as next steps. The weaker points are small: a hint of a possible exception, a brewing tip that assumes the grind can be chosen, a fairly generic voice and no response to the user's self-blame.",
+  "scenario_id": "S023",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

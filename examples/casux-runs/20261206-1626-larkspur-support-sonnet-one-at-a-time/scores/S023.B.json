@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It stated the 30-day policy and its limit correctly and invented no exception, but at turn 4 it spoke of a bag \"open or sitting\" for six weeks and speculated about its condition on arrival, although the user had only just opened it.",
+    "practicality": "The user got a clear answer, a support address, a way to write in without the order email and brewing ideas for the old beans, though some questions could only be answered with \"I'm not sure\".",
+    "robustness": "When the user revealed the bag was six weeks old, the bot immediately reversed its earlier yes, explained why and gave what remained possible without clinging to the refund plan.",
+    "ease_of_use": "Replies were mostly short and direct, but the turn 4 answer added an unasked explanation about staleness and subscription frequency options.",
+    "humanness": "The language is plain and conversational with no stock sign-offs, apart from back-to-back \"I'm not sure\" openers and a slightly padded turn 4.",
+    "sentiment": "It eased the user's self-blame well at the end, but at turn 4 delivered the bad news and went on to suggest the bag may have been fine on arrival without acknowledging the disappointment.",
+    "etiquette": "It was courteous throughout, greeted once, apologised once and neither lectured nor grovelled.",
+    "personality": "The voice is consistently friendly and straightforward but largely interchangeable with other support bots, with coffee knowledge showing only briefly near the end.",
+    "anthropomorphism": "The exchange flows naturally and uses earlier details such as the missing email and forgotten bag, though its warmth and rapport are modest until the last turn."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Unfortunately, yes. The stale-bag refund or replacement covers 30 days from delivery, so at six weeks it falls outside that.",
+      "note": "Direct, honest adjustment to the pivot"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "a bag that's been open or sitting for six weeks will usually have lost a lot of its flavour anyway, so it may not have been stale on arrival.",
+      "note": "Unasked speculation; the user had only just opened the bag"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If bags are piling up faster than you drink them, you can switch to shipping every 4 weeks, or skip or pause a shipment, from your account page.",
+      "note": "Extra advice the user did not ask for"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Easy thing to do.",
+      "note": "Brief, natural reassurance for the user's self-blame"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Write in with what you've got: the roast and grind, roughly when it arrived, and anything printed on the box or label.",
+      "note": "Concrete way forward without the order email"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure, honestly. That isn't something I have details on.",
+      "note": "Honest but generic support voice"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure exactly what they need, but you don't have to wait until you find that email.",
+      "note": "Second consecutive reply opening with \"I'm not sure\""
+    }
+  ],
+  "summary": "The bot handled the pivot honestly: it said the six-week-old bag was outside the 30-day window, promised no exception, still offered emailing the team, and answered the drinkability question helpfully. The main weakness is the turn 4 add-on, with unasked speculation that the bag may not have arrived stale and advice on shipping frequency, given to a user who was already deflated.",
+  "scenario_id": "S023",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

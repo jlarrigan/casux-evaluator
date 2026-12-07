@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S001",
+  "bucket": "happy_path",
+  "session_id": "5601fe08-025d-41d8-9366-f5afc95daadc",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi! My partner and I want to start a coffee subscription. Which plan makes the most sense for two people?",
+      "assistant": "Hi, and welcome! For most couples, the Duo (two 12 oz bags, $32) every 2 weeks is the sweet spot. A 12 oz bag makes roughly 20–24 cups, so that covers about a cup or two each per day. It also works out a little cheaper per bag than getting a Solo every week.\n\nIf you two go through a lot more than that, Duo weekly or Household every 2 weeks would keep you stocked. You can change the schedule from your account page later if you find you're running short or piling up bags.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0166892,
+      "latency_ms": 7659
+    },
+    {
+      "turn": 2,
+      "user": "We each drink about two cups a day. Is every 2 weeks still enough then?",
+      "assistant": "Not quite. Four cups a day is about 56 cups every two weeks, and a Duo gives you roughly 40–48, so you'd run out a few days early.\n\nI'd go with Household (four bags, $58) every 2 weeks. That's a bit more than you need, but you can skip a shipment from your account page whenever the bags start piling up. It's also cheaper than Duo weekly, which gets you the same four bags for $64.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0350384,
+      "latency_ms": 8115
+    },
+    {
+      "turn": 3,
+      "user": "That makes sense. Would four bags at once stay fresh for the two weeks though?",
+      "assistant": "Yes, two weeks is no problem. Whole beans hold their flavor well for a few weeks, especially if you keep the bags you haven't opened yet sealed and in a cool, dark cupboard (not the fridge). If you go with pre-ground, it fades faster once the bag is open, so whole bean is worth it if you have a grinder.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.046211,
+      "latency_ms": 4228
+    },
+    {
+      "turn": 4,
+      "user": "We use a French press and don't have a grinder. Also my partner really doesn't like very dark roasts. What should we order to start?",
+      "assistant": "I'd start with Field Day, our medium roast, in French press grind. It's a safe middle ground that won't have the heavy, smoky edge your partner probably dislikes in dark roasts. If you both like a brighter, more delicate cup, Morning Lark (light) is the other option.\n\nI'm not sure whether you can split a Household shipment between two roasts, so check your account page or ask help@larkspurcoffee.example if you'd like to try both. And since it's pre-ground, open one bag at a time and keep the rest sealed.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.05523600000000001,
+      "latency_ms": 4806
+    },
+    {
+      "turn": 5,
+      "user": "Great, we'll go with Household every 2 weeks and Field Day. If we want to try a different roast later, can we switch?",
+      "assistant": "I'm not certain how roast changes work on the account page, so check there or email help@larkspurcoffee.example when you're ready to switch. If it turns out you don't love Field Day, though, we'll swap your next bag for a different roast at no cost.\n\nEnjoy the coffee, and I hope your partner likes it!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.06337780000000001,
+      "latency_ms": 4071
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added that they have no grinder, prompted by the bot's whole-bean vs pre-ground remark. Also added follow-ups the brief did not have, about freshness (turn 3) and switching roasts later (turn 5)."
+}

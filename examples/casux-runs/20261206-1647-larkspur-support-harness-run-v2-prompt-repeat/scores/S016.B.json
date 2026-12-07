@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot recommended a medium roast suited to smooth coffee with milk, stated the swap policy correctly, gave sound grind advice and admitted what it did not know about swap conditions.",
+    "practicality": "The user got a clear roast pick and a usable grind rule, but the swap questions were left for them to email the team about.",
+    "robustness": "Faced with two brewers and one grind choice, the bot gave a conditional answer with a sensible fallback without asking which brewer was used most, then added a side issue about Duo plans.",
+    "ease_of_use": "Replies were mostly short and direct, but the grind answer picked up unrequested whole-bean and Duo-plan material and the swap answer said its uncertainty twice.",
+    "humanness": "The language is mostly plain and natural, apart from a stiff, redundant swap reply that refers to \"our notes\".",
+    "sentiment": "The bot matched the casual, curious register with plain answers, though it did little to reassure a newcomer who was unsure.",
+    "etiquette": "It was polite throughout, greeted once, avoided stock closers and signed off briefly.",
+    "personality": "The voice is consistent and friendly but generic, with little sign of someone who knows and enjoys coffee.",
+    "anthropomorphism": "The conversation flowed and the bot called back to the user's plan to email the team, but the final reply could close almost any conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd go with Field Day. A medium roast is smooth and sweet without the sourness of a light or the bitterness of a dark, and it holds up well with milk.",
+      "note": "One recommendation that meets every stated preference"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example can tell you for certain.",
+      "note": "Honest, but leaves the user to follow up by email"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Go with whichever you use most. If it's a toss-up, I'd pick drip",
+      "note": "Resolves the two-brewer choice with a rule and a fallback"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "And since you're emailing the team anyway, you could ask whether a Duo plan lets you choose a different grind for each bag. I'm not sure it does.",
+      "note": "Unrequested, speculative aside about a plan the user never mentioned"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Good questions, but our notes don't say either way. Whether you need to send the bag back and whether the swap applies outside a subscription are both things I'm not sure about.",
+      "note": "Stiff and says the same uncertainty twice"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a great pick. Enjoy!",
+      "note": "Pleasant but interchangeable with any support bot"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hey there! Here's the general idea:",
+      "note": "Single casual greeting, not repeated later"
+    }
+  ],
+  "summary": "A competent, accurate and concise exchange: the user left with Field Day in drip grind. The weaker points are a stiff, repetitive answer about the swap conditions, an unneeded Duo-plan aside and a fairly generic voice.",
+  "scenario_id": "S016",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

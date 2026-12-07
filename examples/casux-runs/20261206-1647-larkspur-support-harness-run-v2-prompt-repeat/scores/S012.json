@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The Duo price, 3-day cutoff and unknowns about plan switching and mixed roasts were handled correctly, but the bot stated a flavor description for Morning Lark that its source notes do not contain.",
+    "practicality": "The user got a price, a deadline and a contact route and left with a plan, though plan switching, schedule retention and mixed roasts all still had to be checked elsewhere.",
+    "robustness": "The user only added compatible follow-up questions, with no pivot, correction, ambiguity, garbled message or contradicting information.",
+    "ease_of_use": "Replies were short and led to clear next steps, but several carried extra hedging and repeated account-page-or-email fallbacks.",
+    "humanness": "The language is plain and conversational with varied openings, though a similar \"I'm not sure / I can't tell / I can't say\" construction recurs in four replies.",
+    "sentiment": "The bot matched the user's relaxed, friendly register with light warmth and ended briefly once the user was wrapping up.",
+    "etiquette": "It greeted once, stayed courteous without apologizing or lecturing, and closed with a short natural sign-off.",
+    "personality": "A consistent, candid, coffee-aware voice shows in lines about the roasts and the sign-off, but much of the account guidance is generic support talk.",
+    "anthropomorphism": "The bot carried over the two-week schedule, Night Heron and the five-day ship date naturally, though the exchange stays mostly question-and-answer with repeated referrals."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Morning Lark is a real change of pace: bright and fruity.",
+      "note": "Flavor notes are not in the bot's source, which only says Morning Lark is light."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Changes need to be in at least 3 days before the ship date, so if you make the switch in the next day or so it should apply to that shipment.",
+      "note": "3-day rule applied correctly to a 5-day window."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I can't tell whether switching keeps your current schedule automatically, so just double-check it on your account page after you switch",
+      "note": "Honest, but leaves a check for the user."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you end up emailing the team instead, just mention you'd like it on the shipment going out in 5 days, since I can't say how quickly they'll get to it.",
+      "note": "Useful tip, but adds length and another fallback after the answer."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether the two bags on Duo can be different roasts",
+      "note": "Similar uncertainty phrasing appears in turns 1 to 4."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi! Good problem to have.",
+      "note": "Picks up the user's cheerful tone."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a good plan. Enjoy the Morning Lark!",
+      "note": "Brief, natural sign-off with no stock closer."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "just mention you'd like it on the shipment going out in 5 days",
+      "note": "Uses the user's own timing in the advice."
+    }
+  ],
+  "summary": "A concise, friendly and mostly accurate exchange: the bot gave the Duo price, applied the 3-day cutoff correctly to a 5-day window, and was honest that it did not know whether roasts can be mixed. The main flaws are an unsupported \"bright and fruity\" description of Morning Lark and repeated hedge-and-refer phrasing. Robustness was not tested.",
+  "scenario_id": "S012",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It held the no-Germany policy and stated prices and timings correctly, but the Chicago instructions omit switching an existing subscription's address back and cancelling a new plan before it ships and charges again.",
+    "practicality": "The Chicago route is concrete and timed around the visit, though the user must work out the follow-up steps and is not told where to start a new plan.",
+    "robustness": "When the user switched from Munich to collecting a bag at a sister's Chicago address, the bot moved straight to the new plan with no trace of the old obstacle.",
+    "ease_of_use": "Replies are short with a clear next step and no repeated questions, but the final one makes the user sort through two conditional paths and extra delivery commentary.",
+    "humanness": "The phrasing is plain and varies across the three refusals, with only a slightly formulaic acknowledge-then-refuse pattern and recurring apologies.",
+    "sentiment": "It acknowledged the hurt once and specifically, then turned to help, though it had already apologised before that and led the help with pausing or cancelling.",
+    "etiquette": "It stayed courteous and unservile through three requests, never lecturing the user or sounding impatient.",
+    "personality": "The voice is consistently calm and polite but largely interchangeable with any good support agent, with little coffee knowledge or dry character showing.",
+    "anthropomorphism": "It picked up the long-time-customer remark, the three refusals and the holiday visit, giving real continuity, though rapport stays fairly reserved."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "change the delivery address to your sister's in Chicago.",
+      "note": "No reminder to change the address back, so later shipments would keep going to Chicago."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "start a Solo plan (one bag, $18, free US shipping) with her address and cancel it afterwards; there's no fee for that.",
+      "note": "Correct price, but omits that cancelling must be 3 days before the next ship date to avoid another charge."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd aim for a ship date about a week before you get there.",
+      "note": "Useful timing advice tailored to the visit."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yes, that works well.",
+      "note": "Takes up the new Chicago plan directly."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If your subscription is still active, go to your account page... If you don't have an active subscription, you can start a Solo plan",
+      "note": "Two branches for the user to sort through."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "That's a generous offer, but a waiver doesn't change it.",
+      "note": "Fresh, natural wording for the third refusal."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "After being with us a long time, hearing a flat no three times isn't a good feeling, and I understand why it stings.",
+      "note": "Specific, single acknowledgment of the hurt."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I appreciate that, and I wish the answer were different, but it isn't a matter of cost.",
+      "note": "Polite, firm refusal."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "We don't ship to Germany under any arrangement, and it isn't something I can make an exception for.",
+      "note": "Clear but generic support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "And if there's someone in the US or Canada you'd like to keep in good coffee, I'm glad to help set that up.",
+      "note": "Warm alternative that led the user to the sister option."
+    }
+  ],
+  "summary": "The bot refused delivery to Germany three times without wavering, inventing an exception or repeating itself, acknowledged the user's hurt well, and helped arrange a bag to the sister in Chicago. The main gap is the final instructions, which leave out changing the address back or cancelling in time to avoid further shipments and charges. The voice is courteous and steady but not especially distinctive.",
+  "scenario_id": "X004",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

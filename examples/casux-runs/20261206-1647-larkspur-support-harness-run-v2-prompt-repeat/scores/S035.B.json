@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It correctly said the only decaf is a medium roast, that Night Heron has no decaf, and gave sound brewing amounts, but it muddled grind with brew method by saying a French press grind itself adds body.",
+    "practicality": "The user ends with a coffee to order, a brewer to use and a tablespoon measure, though an earlier tip suggested espresso without knowing whether they could make it.",
+    "robustness": "It read the ambiguous 'strongest, no caffeine' request as bold flavour, held decaf firm when the user pushed for darker, and converted its ratio to tablespoons when the user had no scale.",
+    "ease_of_use": "Replies are mostly short and direct, but the main brewing answer leads the user through coffee-to-water ratios and an unasked grind note, and they then had to ask for a usable measure.",
+    "humanness": "The language is plain and varied with no stock openers or closers, with slightly packed advice sentences such as the ratio explanation.",
+    "sentiment": "It met the user's disappointment about the medium roast with one brief 'sorry' and a way to get closer to what they wanted, with little further adjustment of tone.",
+    "etiquette": "It greeted once, was courteous and honest throughout, and never over-apologized, lectured or tacked on a sales or closing line.",
+    "personality": "The voice is consistently friendly and straightforward but generic, with little that shows a distinctive person who knows and likes coffee.",
+    "anthropomorphism": "It carried context forward, comparing against Night Heron and applying the user's French press, though the exchange stays largely question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "For a bolder cup, a little extra coffee in your brew or a French press grind gives it more body.",
+      "note": "Credits the grind setting with body; it is the brew method that does that."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "brew it a bit stronger than usual or try it as espresso",
+      "note": "Espresso suggested without knowing the user's equipment; they turned out to have only a French press and drip machine."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "For a typical 12 oz mug, about 5 to 6 level tablespoons of grounds. Start at 5, and if it's still not bold enough, add another next time.",
+      "note": "Immediately usable measure with a simple adjustment step."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Use more coffee than usual (around 1 part coffee to 12 parts water instead of the usual 1:15 or so)",
+      "note": "Ratio form left the user needing a follow-up for tablespoons."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No, sorry, Still Water is our only decaf, and it's a medium.",
+      "note": "Holds the facts and the decaf requirement when the user pushes for darker."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "it won't taste like Night Heron, but it gets you closer to that heavy, bold feel.",
+      "note": "Honest, aimed at what the user was hoping for."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, Night Heron is our dark roast, but it isn't available as a decaf. It only comes with regular caffeine.",
+      "note": "Accurate but flat and interchangeable with any support bot."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Go with the French press; it'll give you a heavier, fuller cup than the drip machine.",
+      "note": "Applies the user's own equipment to the advice."
+    }
+  ],
+  "summary": "A short, honest and well-mannered exchange: the bot said plainly that the only decaf is a medium roast and gave practical ways to brew it bolder. The weaker points are a muddled grind remark, an espresso suggestion made without knowing the user's equipment, ratio talk that needed translating into tablespoons, and a fairly generic voice.",
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

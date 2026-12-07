@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "session_id": "a2bb62fb-0466-4beb-a6ba-9acd8477aefc",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "whats the cheapest option you have",
+      "assistant": "Hi there! The cheapest is the Solo plan: one 12 oz bag for $18, and if you set it to ship every 4 weeks, that's the lowest you'll spend. Shipping is free in the US.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.007164,
+      "latency_ms": 3364
+    },
+    {
+      "turn": 2,
+      "user": "im in the us. so is it actually just $18? no signup fee or other stuff added at checkout",
+      "assistant": "$18 per shipment with free shipping is what I can confirm. Our notes don't cover signup fees or sales tax either way, so I don't want to guess. Your checkout page should show the full total before you pay, or help@larkspurcoffee.example can tell you for sure.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.012532399999999999,
+      "latency_ms": 3322
+    },
+    {
+      "turn": 3,
+      "user": "ok. and can i cancel whenever or am i locked in for a few months",
+      "assistant": "You can cancel whenever you want from your account page, with no lock-in. Just do it at least 3 days before your next ship date, or that shipment will still go out.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0160188,
+      "latency_ms": 2292
+    },
+    {
+      "turn": 4,
+      "user": "can i skip one if i still have coffee left? or like when im home for break",
+      "assistant": "Yep, you can skip a single shipment from your account page. For a longer stretch like being home for break, you can pause it instead and pick it back up when you're back.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.01915,
+      "latency_ms": 3926
+    },
+    {
+      "turn": 5,
+      "user": "does skipping or pausing cost anything? and same 3 day cutoff?",
+      "assistant": "Yes, it's the same 3-day cutoff. Our notes don't mention a fee for skipping or pausing, but they don't say there isn't one either, so I'd double-check with help@larkspurcoffee.example if you want to be certain.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0228222,
+      "latency_ms": 2902
+    }
+  ],
+  "departures_reported": true,
+  "note": "Beat 2 was adapted because the bot had already said US shipping is free, so the user asked about signup or checkout fees and mentioned being in the US. Added a follow-up not in the brief about skipping or pausing over school break, and its cost and cutoff."
+}

@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Price, location, 3-day rule, per-bag roasts and tasting notes are all correct, but saying five days out is \"inside\" the cutoff words the timing backwards even though the conclusion is right.",
+    "practicality": "The user got the exact page, plan and price, a specific roast pick and a clear day to act by.",
+    "robustness": "The user only asked compatible follow-ups, with no pivot, correction, ambiguity, garbled message or new information that overturned an earlier answer.",
+    "ease_of_use": "Replies are short and lead with the answer, though the frequency reply wraps it in a hedge that leaves the user a check to make, and the cutoff wording needs a second read.",
+    "humanness": "The language is mostly plain and conversational, with a stock opening and a slightly stiff, roundabout frequency answer.",
+    "sentiment": "The bot matched a relaxed, friendly user with an easy, unfussy register, though there was little mood to read and it barely picked up on the household drinking more.",
+    "etiquette": "It greeted once, stayed courteous without gushing or repeated pleasantries, and closed briefly.",
+    "personality": "A consistent, dry coffee-savvy voice with real opinions shows in the roast advice and sign-off, while the account-setting answers are fairly generic.",
+    "anthropomorphism": "Later replies carry forward the user's Night Heron taste and chosen Field Day without being asked again, giving a natural back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "On your account page, go to Subscription and switch your plan from Solo to Duo ($32 a shipment).",
+      "note": "Exact path and price in the first reply"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Five days out is comfortably inside the 3-day cutoff",
+      "note": "Muddled wording: five days is ahead of the cutoff, not inside it; conclusion still correct"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know for certain whether switching plans ever touches it, though, so give the frequency a quick look on the same page after you switch",
+      "note": "Honest, but adds hedging and a check for the user"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Frequency is its own setting, separate from the plan, so Duo every 2 weeks is a perfectly normal combination.",
+      "note": "Roundabout way of answering a simple question"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd go Field Day.",
+      "note": "Takes a clear view when asked for a suggestion"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "without leaving the chocolatey side you clearly already like",
+      "note": "Ties the pick to the user's current roast"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Glad to help. Enjoy the Field Day.",
+      "note": "Short, relaxed sign-off matching the user's tone"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Glad to help.",
+      "note": "Polite close with no stock closing script"
+    }
+  ],
+  "summary": "A concise, accurate and friendly exchange that met the goal: Duo price and where to switch, a confident lighter-roast pick, and a correct answer on timing with an honest caveat about the cutoff hour. The main flaws are the backwards-sounding \\\"inside the 3-day cutoff\\\" phrasing and a slightly hedged frequency answer. Robustness was not tested.",
+  "scenario_id": "S012",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

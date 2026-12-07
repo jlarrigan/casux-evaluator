@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Prices, the skip cutoff and the five-cup recalculation are right and unknowns are flagged, but the advice to start on Household while drinking alone overlooks the surplus that would build up before the second shipment.",
+    "practicality": "The user left with a concrete plan and frequency, though they got no prompt to skip or delay the second shipment after a solo first week, and the switching question was referred elsewhere.",
+    "robustness": "When the partner was introduced, the bot dropped the Solo advice at once, recalculated for five cups a day and never let the old plan return.",
+    "ease_of_use": "Replies are short and easy to act on, with a useful two-option comparison, but the freshness answer adds unasked storage and grind tips.",
+    "humanness": "The language is mostly casual and natural, with a slightly formulaic hedge about not wanting to promise or tell the user something, used in two replies.",
+    "sentiment": "The bot matched the user's upbeat, casual register and closed on their news, but did not react to the partner moving in when it was first mentioned.",
+    "etiquette": "It greeted once, was courteous without apologising or over-thanking, and ended with a short, fitting sign-off.",
+    "personality": "A steady, friendly and candid coffee-savvy voice runs throughout, though it is not especially distinctive.",
+    "anthropomorphism": "Later replies carry the household context forward naturally, from 'between you' to drinking it solo and the closing congratulations."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Definitely! At five cups a day between you, you'll go through a bag in about four or five days.",
+      "note": "Immediate, correct recalculation after the pivot"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household every 2 weeks:** $58 every two weeks, so the same amount of coffee for $6 less",
+      "note": "Clear, accurate comparison the user could decide from"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "One week of drinking it solo won't make a dent in the freshness, and you'll already be set up when your partner arrives.",
+      "note": "Ignores that a solo first week leaves extra bags when the next shipment lands, with no skip suggested"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't have anything in front of me about a skip fee, so I don't want to promise there isn't one.",
+      "note": "Strength: does not invent a fee policy"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Whole bean will keep its flavor longer than pre-ground, if you've got a grinder. Store the bags somewhere cool and dark, and skip the fridge.",
+      "note": "Unrequested tips appended to a yes-or-no staleness question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure how switching plans works, so I don't want to tell you it's simple and have it turn out otherwise.",
+      "note": "Second use of a similar hedge construction (also turn 2)"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Good call. Enjoy the coffee, and congrats on moving in together!",
+      "note": "Natural callback to the user's situation"
+    }
+  ],
+  "summary": "The bot handled the pivot cleanly, recalculated for five cups a day and led the user to Household every 2 weeks in short, friendly replies, while being honest about what it did not know. Its main gap is that the advice to start on Household right away did not mention the surplus from a solo first week or suggest skipping a shipment.",
+  "scenario_id": "S022",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

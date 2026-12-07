@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Cancellation, the 3-day cutoff, free changes and the roast and grind fix were all correct, though the first reply's claim that the cause is nearly always ratio or grind rather than beans sits awkwardly with then pointing to the light roast.",
+    "practicality": "The user got a clear cancel route and a concrete roast, grind and steep-time fix, but the ship-date question ended in an email referral with no reply time despite the 3-day cutoff.",
+    "robustness": "The bot dropped troubleshooting at once when the user asked to cancel, then picked the fix back up cleanly when the user reopened it with new grind information.",
+    "ease_of_use": "Later replies are crisp, but the first two pack brewing tips, policies and a swap offer into replies far longer than the user's few words.",
+    "humanness": "The phrasing is plain, varied and conversational, with no repeated opener or stock sign-off.",
+    "sentiment": "It met the cancellation frustration with one brief acknowledgment and a short answer, but had not shortened its first two replies for an evidently terse, fed-up user.",
+    "etiquette": "It was courteous throughout, accepted the cancellation without pushback and did not grovel or lecture.",
+    "personality": "A steady, dry, opinionated coffee-person voice comes through in most turns, though the practical replies such as the ship-date one are fairly generic.",
+    "anthropomorphism": "It carried the three months, French press and earlier roast suggestion through the conversation, but some turns, especially the ship-date reply, read as plain support Q&A."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "That's nearly always the ratio or the grind rather than the beans.",
+      "note": "Next turn says the light roast and press combination 'explains a lot'"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you can't spot it, email help@larkspurcoffee.example and they can tell you your next ship date or confirm the cancellation for you.",
+      "note": "No reply time given though a 3-day cutoff applies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If it still tastes flat and papery with the dose right, the bag may be stale, and we'd refund or replace it. And if it's just too light for you, we can swap your next bag to something bolder like Night Heron at no cost.",
+      "note": "Policies front-loaded before knowing roast or brew method"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "You can cancel on your account page under Subscription. No fee.",
+      "note": "Switched straight to cancellation with no obstruction"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Fair enough, three months of watery coffee would wear anyone down.",
+      "note": "One plain acknowledgment, then the answer"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you want to give it one more go, I'd change both: Field Day, French press grind.",
+      "note": "Takes a clear view"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "That's a fair test.",
+      "note": "Natural, unscripted phrasing"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If it doesn't, cancelling's easy. Hope it's the one.",
+      "note": "Respects the user's choice and closes briefly"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know exactly where it shows on the account page, sorry.",
+      "note": "Honest but a flat Q&A moment"
+    }
+  ],
+  "summary": "A strong handling of a pivot: the bot gave the cancel route without obstruction, confirmed the fix was free when the user wavered, and recommended a specific roast and grind. The main weaknesses are two long early replies for a terse user and a ship-date answer that left the user to email without saying how quickly they would hear back.",
+  "scenario_id": "S028",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

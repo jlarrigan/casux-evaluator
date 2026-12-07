@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 3,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It recommended espresso grind and gave the correct account-page route and 3-day cutoff, but never said plainly that there is no moka-specific grind option.",
+    "practicality": "The user got a single grind pick, where to change it, the timing condition and a fallback for a whole-bean bag, and left to make the change.",
+    "robustness": "It read the typos and the first vague 'it' correctly, but guessed wrong on 'will it work w that one' and only recovered after the user corrected it.",
+    "ease_of_use": "Replies were fairly short, but the misread cost the user a turn, and the cutoff and basket advice were each said twice.",
+    "humanness": "The language is plain and conversational with varied openings, though the basket-filling tip comes back in nearly the same words.",
+    "sentiment": "It stayed brief and calm for a distracted user, though it padded some answers with tips and fallbacks that a low-patience phone user had not asked for.",
+    "etiquette": "It was polite throughout, with one short sympathy line, no grovelling or lecturing, and a natural sign-off.",
+    "personality": "A consistent, dry, opinionated coffee voice shows in the grind pick and brewing tips, though it is only mildly distinctive in the account-change replies.",
+    "anthropomorphism": "It carried the moka pot and whole-bean context through to the sign-off, but the turn 4 misread and repeated advice weakened the sense of following along."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd go espresso. A moka pot likes it fine, and drip runs through too fast and tastes thin.",
+      "note": "Clear, sensible pick, but no mention that there is no moka option on the list"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Yes, you can switch to pre-ground on your account page under Subscription.",
+      "note": "Inferred the vague 'it' and gave an actionable route at once"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Not as whole beans, no. A moka pot needs ground coffee.",
+      "note": "Read 'that one' as the whole-bean bag instead of the suggested grind, without checking"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "user",
+      "quote": "no i mean the espresso one in the moka",
+      "note": "User spent a turn correcting the misread"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If your next ship date is still 3 or more days away, yes, just change it on the account page",
+      "note": "Restates the 3-day cutoff already given in turn 1"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Fill the basket level without pressing it down",
+      "note": "Nearly repeats the turn 2 tip 'fill the basket level and don't tamp it down'"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "In a pinch, a blender in short pulses does an okay job. The grind won't be even, but it'll brew.",
+      "note": "Unrequested extra for a distracted, low-patience user"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds good. Enjoy the moka.",
+      "note": "Short, natural close with no stock line"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "keep the heat medium, and take it off as soon as it starts to sputter so it doesn't turn bitter.",
+      "note": "Practical coffee-drinker voice"
+    }
+  ],
+  "summary": "The bot read through heavy typos, recommended espresso grind for the moka pot and showed where to change it, all in short, friendly replies. Its main failure was misreading 'will it work w that one' at turn 4, which cost the user a correction. It also repeated the 3-day cutoff and the basket tip, and did not say outright that there is no moka-specific grind.",
+  "scenario_id": "S005",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

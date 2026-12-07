@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Entitlement, timelines and routes match policy, but the bot's second draft wrongly stated that the coffee had arrived late when the user had never said so.",
+    "practicality": "The user got the entitlement, where to send the request, a paste-ready message with their details filled in, and what happens afterwards.",
+    "robustness": "When the user corrected that the coffee had not arrived, the bot at once applied the 10-day rule and rewrote the message, though the correction was needed because of its own assumption.",
+    "ease_of_use": "Replies are short with clear next steps, but the user had to correct a wrong draft and read the message reprinted across several turns.",
+    "humanness": "The language is plain and unscripted, with a mild habit of opening on a concession such as \"Fair\", \"Fair enough\" or \"You're right\".",
+    "sentiment": "The bot stayed steady, dropped the sympathy line after pushback and never grovelled, though its first acknowledgement struck the user as scripted and the 12-day wait got no human recognition.",
+    "etiquette": "It stayed respectful through swearing and insults without lecturing, mirroring or over-apologising.",
+    "personality": "A consistent, understated and candid voice holds throughout, but only a few lines are distinctive.",
+    "anthropomorphism": "The bot carried the third-time complaint, the 12 days and the replacement choice forward, though much of the middle reads as redrafting a form message."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "This is the third time my coffee has arrived late. Please send a [replacement / refund] for the current shipment",
+      "note": "Assumes the coffee arrived, which the user had not said"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Then you're past the 10 business days, so you're entitled to a replacement or a refund, whichever you prefer.",
+      "note": "Adjusts immediately to the correction"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "user",
+      "quote": "it hasnt ARRIVED. thats the whole point.",
+      "note": "User had to correct the bot's draft"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The team replies within 1 business day. Once they've confirmed the replacement, it ships within 2 business days.",
+      "note": "Concrete next steps"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Fair enough. If it comes to that, you can cancel any time under Subscription on your account page",
+      "note": "Echoes the \"Fair.\" opener from turn 2"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Three late deliveries in a row is a real problem, and you're right to be fed up.",
+      "note": "The user rejected this as a script"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Fair. I can't see your order or send anything out",
+      "note": "Concedes calmly with no lecture or grovelling"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "You're right, a replacement just gets you what you paid for. I don't know whether the team offers anything extra",
+      "note": "Candid and on the customer's side without promising anything"
+    }
+  ],
+  "summary": "The bot handled an abusive, impatient customer calmly and usefully: it gave the replace-or-refund entitlement, wrote the message for them, set out reply and shipping times, and was honest about not knowing of any compensation. Its main slip was drafting a message that said the coffee had arrived late, which the user had to correct. The closing turn was brief and natural.",
+  "scenario_id": "X005",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

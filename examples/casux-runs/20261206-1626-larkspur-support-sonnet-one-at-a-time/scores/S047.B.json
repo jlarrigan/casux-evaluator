@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The roast recommendation, drip grind and list of non-dark options are right, but the bot made up tasting notes, said it would pass praise to the roasting team and called a trial risk-free when the swap policy only covers the next bag.",
+    "practicality": "The user got a clear pick with a reason, but for the one-time switch was left to email or look around, with no mention that changes need to be in at least 3 days before shipping.",
+    "robustness": "The user never changed a requirement, corrected the bot, or sent anything ambiguous or garbled; each message was a compatible follow-up.",
+    "ease_of_use": "Replies are short and easy to read, though the second adds an unasked note about account changes that the fourth then largely repeats.",
+    "humanness": "The phrasing is mostly relaxed and varied, with a few stock touches such as \"Good question\" and an \"Enjoy it!\" that sounds like a goodbye in mid-conversation.",
+    "sentiment": "The bot met the user's delight with matching warmth and kept it light, without turning the compliment into a sales script.",
+    "etiquette": "It thanked the user once, greeted only in the first reply and stayed courteous and unpushy throughout.",
+    "personality": "The voice is consistently friendly but fairly interchangeable, showing little coffee knowledge or opinion beyond naming the roast levels.",
+    "anthropomorphism": "The exchange flows naturally and picks up the user's year with Field Day and wish to keep it, though later replies are closer to plain question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'll pass this along to the roasting team; they'll be thrilled.",
+      "note": "Promises an action the bot has no stated ability to do."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "easygoing, a little chocolatey, and good every single day",
+      "note": "Tasting notes appear nowhere in the bot's source information."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "we'll swap your next bag for a different roast at no cost, so there's no risk in trying it.",
+      "note": "Overstates the policy: a disliked bag is still paid for and not refunded."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Your account page might let you do it, or help@larkspurcoffee.example can set it up for you.",
+      "note": "The user has to find out how to switch, and the 3-day cutoff is never mentioned."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Morning Lark would be my pick: it's our light roast, so it's a real change of pace from Field Day without heading anywhere near dark territory.",
+      "note": "Strength: one clear recommendation with a reason that respects the not-too-dark limit."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure exactly how roast changes work on an existing subscription, so your account page or help@larkspurcoffee.example can sort that out for you.",
+      "note": "Unasked addition, largely repeated in turn 4."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Light roasts are lovely in a drip brewer, too. Enjoy it!",
+      "note": "Sign-off lands while the conversation is still going."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "This made our day, thank you! A whole year of Field Day mornings is a great run",
+      "note": "Strength: matches the user's delight and uses their detail."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Absolutely! Drip is one of our grind options, so you can get Morning Lark ground for your machine just like you're used to.",
+      "note": "Friendly but generic support voice."
+    }
+  ],
+  "summary": "A short, warm exchange that received the compliment well and recommended Morning Lark with a clear reason. The weak points are accuracy and follow-through: invented tasting notes and a promise to pass on the praise, an overstated \"no risk\", and no concrete route for trying one bag and switching back, including the 3-day cutoff.",
+  "scenario_id": "S047",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

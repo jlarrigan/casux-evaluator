@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The refund and swap policy and the Field Day recommendation are right, but turn 1 states the swap can be set up through the account page, which the bot's policy notes do not say and which it later only hedges as possible.",
+    "practicality": "The user gets a specific roast and a way to use up the disliked bag, but still has to contact the team to arrange the swap and find out whether it carries forward, with the route left as account page or email.",
+    "robustness": "The user never pivoted, corrected the bot or wrote anything ambiguous; the messages were compatible follow-ups and answers.",
+    "ease_of_use": "Replies are short and lead with the answer, though the closing next step is split between asking the team and possibly changing the roast on the account page.",
+    "humanness": "The phrasing is plain and varied, with no repeated openers, stock sign-offs or templated lists.",
+    "sentiment": "It acknowledged the let-down once and kept the user's brief register, offering a salvage tip when refund was refused, though the adaptation to mood was modest.",
+    "etiquette": "It greeted once, declined the refund politely and directly, and neither lectured nor over-apologized.",
+    "personality": "The voice is consistently friendly and coffee-literate but could belong to most competent support bots.",
+    "anthropomorphism": "The exchange flows naturally and tracks the roast and bitterness complaint, but later replies make few unprompted callbacks beyond the immediate question."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Just reach out through your account page or help@larkspurcoffee.example to set it up.",
+      "note": "Account page presented as a way to arrange the swap, with no basis in the policy"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Unfortunately no, we don't refund for taste, only for bags that arrive damaged or stale.",
+      "note": "Clear and accurate refund answer"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "When you contact the team about the swap, ask them to switch you to Field Day going forward and they can confirm. Your account page may also let you change your roast directly.",
+      "note": "Honest about uncertainty, but leaves the user to confirm"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Field Day. A medium roast holds up better in milk, while a light roast like Morning Lark tends to get a bit lost.",
+      "note": "Answer first, one line of reason"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you want to salvage the rest, try it as cold brew. It tames a lot of the bitterness in dark roasts.",
+      "note": "Responds to the user being stuck with most of a bag"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'd try Field Day, our medium. It's a lot less bitter but still has some body.",
+      "note": "Knowledgeable and consistent, but fairly generic voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Makes sense, Night Heron is our darkest roast.",
+      "note": "Responds directly to this user's complaint"
+    }
+  ],
+  "summary": "A short, accurate and natural exchange: the bot made clear there is no refund for taste, offered the free swap, and recommended Field Day for a milk drinker who found Night Heron bitter. The weak points are an unsupported suggestion in turn 1 that the account page can set up the swap, a somewhat split next step at the end, and a pleasant but unremarkable voice.",
+  "scenario_id": "S013",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

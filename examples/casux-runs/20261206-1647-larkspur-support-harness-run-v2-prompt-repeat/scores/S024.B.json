@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Policies, the decaf option and drip grind are stated correctly and unknowns are flagged, but the bot guessed the decaf would feel familiar because it is also a medium roast, then said a turn later it could not promise that.",
+    "practicality": "The user learns that Still Water in drip grind fits their need, but where to see the ship date, how to switch, how it tastes and whether the cutoff applies all remain for them to check or email about.",
+    "robustness": "When the user turned from pausing to switching to decaf, the bot moved straight to the decaf option and did not carry the pause plan forward.",
+    "ease_of_use": "Replies are short and answer first, though the user is sent to the account page or support email in most turns.",
+    "humanness": "The language is plain and conversational, with a recurring \"I'm not sure\" and \"honestly\" hedge pattern as the main tell.",
+    "sentiment": "The tone suits a practical user and the worry about flat decaf gets a candid answer, but the doctor's advice gets only a brisk \"Definitely an option\" with a nod to keeping coffee.",
+    "etiquette": "The bot greets once, stays courteous and direct, and never lectures about caffeine, grovels or tacks on stock closings.",
+    "personality": "The voice is consistently friendly and candid but largely interchangeable with any careful support bot, showing little of a coffee-lover character.",
+    "anthropomorphism": "Later replies pick up Field Day and the possibly close ship date, giving continuity, though there is little rapport beyond that."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Definitely an option. Still Water is our decaf, a medium roast, so you'd keep your coffee without the caffeine.",
+      "note": "Follows the pivot at once and drops the pause explanation"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's also a medium roast like Field Day, so it should feel pretty familiar in the cup.",
+      "note": "Taste expectation inferred from roast level, unsupported by the bot's notes"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't have tasting notes on hand that compare the two, so I can't promise it won't taste flatter than Field Day.",
+      "note": "Honest, but undercuts the previous turn's reassurance"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure exactly where it shows, but your account page is the place to look.",
+      "note": "User still has to hunt for the ship date"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example would know Still Water better and can give you a straight answer before you switch.",
+      "note": "Taste question deferred to email despite a possibly close ship date"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Since it might be close, it's worth checking soon so you don't miss the 3-day window.",
+      "note": "Uses the user's remark that the shipment is coming soon"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can switch your roast yourself on the account page, so check there first",
+      "note": "Careful, generic support voice typical of the whole chat"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi there! You can pause anytime from your account page.",
+      "note": "Greets once and answers directly"
+    }
+  ],
+  "summary": "The bot handled the switch from pausing to decaf cleanly, offered Still Water in drip grind, and kept replies short and polite. Its main weaknesses are repeated deferrals to the account page or email, and a reassurance about taste at turn 4 that it had to qualify at turn 5.",
+  "scenario_id": "S024",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

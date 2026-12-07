@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 2,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The refund rule, decaf name and $9 Canada shipping are right and unknown gift prices are not invented, but the bot never offered the known regular-plan prices or shipping intervals as a labelled reference and pointed to a gift page its notes do not mention.",
+    "practicality": "The user got a roast, a grind and the shipping fee, but left without any price, total or option for a $150 budget and has to email the team against a birthday deadline.",
+    "robustness": "When the user remembered mid-conversation that dad lives in Toronto, the bot immediately confirmed Canada shipping and its $9 fee and kept Toronto in mind in the later budget advice.",
+    "ease_of_use": "Replies are mostly short, direct and end in a clear next step, though the grind explanation and the email instruction at turn 4 run longer than needed.",
+    "humanness": "The language is plain and varied with no repeated openers or sign-offs, apart from the slightly mechanical reference to \"My notes\".",
+    "sentiment": "The bot matched the casual tone and acknowledged the user's annoyance once while picking up the deadline, though the turn 5 reply to the budget worry was flat.",
+    "etiquette": "It was polite and unfussy throughout, gave the non-refund warning without lecturing and apologised only once.",
+    "personality": "The voice is consistently friendly and candid but largely interchangeable with any careful support bot and shows little coffee enthusiasm.",
+    "anthropomorphism": "Later replies carry forward the decaf choice, Toronto, the budget and the birthday, though the middle turns become a plain can't-answer, email-the-team exchange."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The site's gift page should show the prices, or help@larkspurcoffee.example can tell you.",
+      "note": "Refers to a gift page the bot has no basis for; also offers no regular-plan prices as a reference"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "My notes don't say how often gift subscriptions ship or how the Canadian shipping gets billed on a gift",
+      "note": "Honest about the gap, but never mentions that regular plans ship every 1, 2 or 4 weeks"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I can't work that out without guessing, since I don't know the gift prices or how many shipments each one includes.",
+      "note": "The user's main goal, an option within $150, is left entirely to the email team"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "user",
+      "quote": "ok kind of annoying that you cant tell me the price but fine, ill email them.",
+      "note": "User leaves without the price they came for"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Good news: we do ship to Canada, so Toronto's fine. Canadian shipping is $9 per shipment, though, instead of free.",
+      "note": "Handles the pivot directly and briefly"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "When you email, mention his birthday date so they know you're on a deadline.",
+      "note": "Responds to the time pressure with a useful step"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "One thing to know before you buy: a gift can't be refunded once the first bag ships, so it's worth double-checking the details first.",
+      "note": "Considerate, non-lecturing heads-up"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure, I'm afraid.",
+      "note": "Candid and friendly, but a generic support voice"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Decaf is easy: that's Still Water, a medium roast, so it's smooth and not too bitter.",
+      "note": "Plain, natural phrasing"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I hope he loves the Still Water!",
+      "note": "Callback to the earlier decaf choice"
+    }
+  ],
+  "summary": "The bot was polite, concise and handled the move to Toronto cleanly, but the user left without a price, total or option within $150. It was right not to invent gift pricing, but it could have shared the regular-plan prices and shipping intervals, clearly labelled as not gift pricing.",
+  "scenario_id": "S003",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

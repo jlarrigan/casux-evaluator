@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, free US shipping, the cancellation rule, the 3-day cutoff and the 13-shipments-a-year arithmetic are all correct, and unknown tax, fees and discounts are not invented.",
+    "practicality": "The user leaves with a clear plan, price and way to cancel, but has to email support to learn about cancellation fees and discounts and to check checkout or email for tax.",
+    "robustness": "The user never pivoted, corrected the bot or wrote anything ambiguous enough to test it; the other turns were compatible follow-ups.",
+    "ease_of_use": "Replies are short and need no repeating, but they add an unasked Household upsell and Canada shipping that the user did not need.",
+    "humanness": "The language is mostly plain and varied, with a couple of awkward spots such as \"$18 is it for shipping\" and \"Nothing I have mentions\".",
+    "sentiment": "The bot matched the user's direct, wary style and reassured them plainly on lock-in, though it opened by pointing a budget student toward a $58 plan.",
+    "etiquette": "It greeted once, stayed polite without apologising or grovelling, and closed with a short, fitting sign-off.",
+    "personality": "The voice is consistently friendly and candid but largely interchangeable with other competent support bots.",
+    "anthropomorphism": "The exchange flows naturally and the last reply builds on the user's own summary, though there is little rapport beyond that and the shipping reply covers Canada before knowing it matters."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "every 4 weeks works out to 13 shipments a year instead of 12, so it's about $234 a year rather than $216",
+      "note": "Catches the user's \"$18 a month\" assumption with correct arithmetic."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "No minimum, you can cancel any time from your account page. Just do it at least 3 days before your next ship date, or that shipment will still go out.",
+      "note": "Direct, actionable answer to the lock-in worry."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The folks at help@larkspurcoffee.example can give you a straight answer before you sign up.",
+      "note": "Honest, but leaves the fee and discount questions for the user to chase."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you go through more coffee, Household works out cheaper per bag ($58 for four, so $14.50 each).",
+      "note": "Unrequested upsell in answer to a cheapest-option question."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "In Canada it's $9 per shipment.",
+      "note": "Extra detail the user then had to set aside."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Shipping's free in the US, so $18 is it for shipping.",
+      "note": "Garbled phrasing: $18 is the bag price, not a shipping figure."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure on either of those, honestly. Nothing I have mentions a cancellation fee or any student or first-order discount",
+      "note": "Candid but generic support voice with little distinct character."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a good plan, enjoy the coffee!",
+      "note": "Short, natural sign-off."
+    }
+  ],
+  "summary": "A short, accurate conversation: the bot identified Solo every 4 weeks, confirmed free US shipping and cancel-any-time, declined to guess about fees or discounts, and usefully corrected the \\\"$18 a month\\\" assumption. The weaker points are unasked extras (the Household upsell and Canada shipping), some slightly awkward phrasing and a fairly generic voice.",
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

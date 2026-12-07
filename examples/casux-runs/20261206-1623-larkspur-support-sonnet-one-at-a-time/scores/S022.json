@@ -1,0 +1,115 @@
+{
+  "scores": {
+    "proficiency": 2,
+    "practicality": 3,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot landed on a sensible plan, but it badly understated how fast surplus coffee would pile up, miscalculated when a Solo start would run out, and offered an 8-plus-cup option that would run short and costs more than Household for the same coffee.",
+    "practicality": "The user got a clear plan, price and starting size, but following the advice to skip only every 2 to 3 months would leave them with a stack of spare bags.",
+    "robustness": "When the partner news arrived, the bot dropped Solo, recalculated and asked for the missing cup count, though it first put up a three-tier table that one question would have made unnecessary.",
+    "ease_of_use": "Later turns were reasonably direct, but the first answer buried a yes-or-no question under a table, bullets and a policy list, and the pivot reply added another table.",
+    "humanness": "The sentences are mostly plain and readable, but all six replies open with the same thank-you and end on the same offer of more help.",
+    "sentiment": "The bot congratulated the user on the move-in and shortened its later replies, but otherwise did little to match the user's casual, upbeat register.",
+    "etiquette": "The bot was consistently polite, but the thank-you and closing offer repeated in every turn became rote, even directly after it had asked its own question.",
+    "personality": "The voice is steady and helpful but interchangeable with any scripted support assistant.",
+    "anthropomorphism": "The bot carried the freshness preference, the cup counts and the move-in into later replies, though the scripted wrapper on each turn weakened the sense of a real back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Once you have a couple of spare bags, usually every 2 to 3 months, skip a shipment from your account page.",
+      "note": "Wrong: 100 cups delivered against 70 used per 2 weeks leaves over a bag spare each cycle, so two spares build up in about a month."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "At 5 cups a day, you'd run out a couple of days before the next shipment.",
+      "note": "By the bot's own numbers, 11 cups lasts about 2 of the 7 days, so they would be about 5 days short."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "| 8 or more | **Duo every week** | 1 week | $32/week ($64 per 2 weeks) |",
+      "note": "50 cups does not cover a week at 8 a day, and it is the same four bags as Household for $6 more."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "You'll build up a few extra days of coffee each cycle.",
+      "note": "Understates a surplus of about six days per cycle, so the user's skipping plan would be off."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'd **start with Household every 2 weeks right away.**",
+      "note": "Strength: a direct answer on starting size."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "At 5 cups a day, **Household every 2 weeks** is the best fit.",
+      "note": "Strength: the Solo advice is fully dropped and the plan recalculated for two people."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Good to know:**\n- Shipping is free in the US. Canada is $9 per shipment, and we can't ship elsewhere.",
+      "note": "Unrequested policy dump appended to a long answer to a simple fit question."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee! Solo every 2 weeks is a great choice.",
+      "note": "The same opener appears in all 6 replies."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Roughly how many cups a day does your partner drink? I can help narrow it down. Is there anything else I can help you with?",
+      "note": "The rote closer is stacked on a real question; it ends all 6 replies."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Solo every 2 weeks is a great choice. That's $18 per shipment, or about $36 a month, with free US shipping.",
+      "note": "Flat, transactional response to the user's joking, casual message."
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Thanks for contacting Larkspur Coffee! You're all set: Household, every 2 weeks, $58 per shipment with free US shipping.",
+      "note": "Consistent but generic support-script voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Enjoy the coffee, and good luck with the move-in!",
+      "note": "Strength: a natural callback to the user's situation."
+    }
+  ],
+  "summary": "The bot handled the pivot well and gave a clear recommendation to start on Household every 2 weeks. Its supporting arithmetic was wrong in places, most seriously how often the user would need to skip a shipment. Identical openers and closers in every reply and an overlong first answer made it feel scripted.",
+  "scenario_id": "S022",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

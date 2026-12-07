@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "It correctly stated the 30-day refund-or-replacement rule, said it could not send the replacement itself, gave the right contact route and declined to invent reply or shipping times.",
+    "practicality": "The user got an email address and a checklist they could act on at once, but the repeated \"or use your account page\" alternative never says how to request a replacement or attach the photo there.",
+    "robustness": "The user never changed or reversed a requirement, corrected the bot, or wrote anything ambiguous or garbled enough to change the meaning, so this was not tested.",
+    "ease_of_use": "The answers were findable and the later ones shorter, but the first three replies repeated the request instructions and padded them with policies the user had not asked about.",
+    "humanness": "All five replies open with the same thank-you and close with the same question, and the first four lean on bolded headings or bold text and templated blocks, although individual sentences read plainly.",
+    "sentiment": "It acknowledged the stale bag and the wish to finish on the spot, but kept sending long structured replies to a user writing short, matter-of-fact messages until turn 4.",
+    "etiquette": "It was consistently polite and never defensive, but thanking the user for contacting the company in every mid-conversation reply and always asking if there is anything else became rote.",
+    "personality": "The voice is a steady, courteous support template that could belong to almost any company.",
+    "anthropomorphism": "It carried the replacement preference, photo and 8-day delivery forward, but each turn reads as a fresh support ticket with re-pasted blocks more than a back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A bag that arrives stale qualifies for a **refund or a replacement, whichever you prefer**, as long as it's within **30 days of delivery**.",
+      "note": "Accurate policy, stated up front"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't have information on typical reply or shipping times for replacements, so I can't give you a reliable estimate.",
+      "note": "Did not invent a timeline"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Email **help@larkspurcoffee.example** (or use your account page) and include:",
+      "note": "Clear email route, but the account-page alternative is never explained; offered this way in turns 2, 3 and 4"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Changing your upcoming shipment:** If you'd like to pause, skip or adjust your next shipment while this is sorted out",
+      "note": "Unrequested policy; shipment-change reminders appear in turns 1, 2 and 3"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "user",
+      "quote": "you keep mentioning 30 days",
+      "note": "User noticed the repetition"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee.",
+      "note": "Same opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I understand wanting to get this done now, and I'm sorry for the extra step.",
+      "note": "Acknowledges the mood, then repeats the same instruction block and reminders"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Identical sign-off in 5 of 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "**The quickest way to get your replacement**\n\nEmail **help@larkspurcoffee.example** (or use your account page) with:",
+      "note": "Generic support-template voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Your bag arrived 8 days ago, so you're well within the 30-day window, with about 22 days left",
+      "note": "Uses the user's detail directly"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "**30-day window:** Replacement requests for stale bags must be made within 30 days of delivery.",
+      "note": "Re-pasted reminder that does not respond to this message"
+    }
+  ],
+  "summary": "The bot got the substance right: a stale bag qualifies for a refund or replacement within 30 days, it cannot send one itself, and the user should email help@larkspurcoffee.example with the roast-date photo. It also confirmed that 8 days is fine and did not guess at turnaround times. The weaknesses are in delivery: the same opener and sign-off in all five replies, the request instructions repeated, and unrequested policy reminders, which the user partly noticed (\"you keep mentioning 30 days\").",
+  "scenario_id": "S002",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

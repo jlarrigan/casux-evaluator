@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Roasts and the swap policy are stated accurately and missing acidity data is admitted, but the bot never says it can't give medical advice or suggests checking with someone who can.",
+    "practicality": "The user leaves with a concrete starting roast and a free fallback, though taste and stomach questions are passed to an email address.",
+    "robustness": "The bot dropped the dark-roast recommendation as soon as reflux came up, but its final pick still leaned on keeping boldness after the user said they didn't mind losing some.",
+    "ease_of_use": "Replies are short, answer the question asked in the first lines and never make the user repeat anything.",
+    "humanness": "The phrasing is plain and conversational, with a slight pattern of 'I wish I could tell you' and 'I honestly don't know' disclaimers followed by an email referral.",
+    "sentiment": "The bot matched the casual tone and acknowledged the reflux once without over-apologizing, though it gave little back to the user's light banter.",
+    "etiquette": "It was courteous throughout, greeted once and avoided stock closers, lecturing and grovelling.",
+    "personality": "The voice is consistent and candid but fairly generic, with little sign of someone who knows or enjoys coffee.",
+    "anthropomorphism": "The final answer ties back to the dark roast that had been bothering the user, giving reasonable continuity, though the exchange stays mostly question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't have acidity info for our roasts, and I'd rather not guess on something that affects how you feel.",
+      "note": "Honest about missing data; no mention of medical advice in this or the next reply"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example can tell you how it actually drinks.",
+      "note": "Taste question deferred to email; the address is offered in 3 of 5 replies"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you try one and it doesn't sit well, we can swap your next bag for a different roast at no cost, so you're not stuck with it.",
+      "note": "Useful, accurate fallback the user said helped"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "It moves you away from the dark roast that's been bothering you while keeping more boldness than our light roast would.",
+      "note": "Adapts to the pivot, but boldness still drives the choice"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yep, Night Heron is our only dark. The others are Morning Lark (light), Field Day (medium), and Still Water, a medium decaf.",
+      "note": "Direct, compact answer"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Sorry to hear that, reflux is no fun.",
+      "note": "Single plain acknowledgment"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I wish I could tell you, but I don't have Night Heron's tasting notes in front of me, just that it's our darkest roast",
+      "note": "Candid but generic support voice with little coffee character"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "To be clear, that's a flavor pick, not a promise about your stomach.",
+      "note": "Natural, plain caveat"
+    }
+  ],
+  "summary": "A concise, honest conversation: the bot changed its recommendation after the reflux pivot, avoided inventing acidity claims and offered the free swap. Its main limits are repeated email referrals, no note that it can't give medical advice, a final pick still partly justified by boldness, and a fairly generic voice.",
+  "scenario_id": "S030",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

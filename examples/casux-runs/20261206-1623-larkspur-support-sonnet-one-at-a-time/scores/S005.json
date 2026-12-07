@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "It correctly recommended espresso grind and gave the right change route and 3-day cutoff, but suggested a darker roast for a bitter cup and stated things its policies do not cover, such as that grind changes don't affect price and that no equipment is sold.",
+    "practicality": "The user got a clear grind choice, where to change it, the deadline and usable moka pot tips, with some unrequested material mixed in.",
+    "robustness": "It read through heavy typos, correctly took the unspecified \"it\" to mean the grind, and resolved \"that one\" to espresso in a moka pot without making the user repeat anything.",
+    "ease_of_use": "Later replies were fairly tight, but a five-word opening message drew a long multi-section reply with prices, shipping and pause options that a distracted user had to wade through.",
+    "humanness": "Every one of the five replies opens with the same thank-you line and closes with the same offer of help, which reads as a template despite plain wording in between.",
+    "sentiment": "Replies got shorter as the user stayed terse, but the first was far too long for a rushed phone user and the \"ugh\" drew only a standard greeting and a factual reassurance.",
+    "etiquette": "The bot was courteous and never lecturing, but thanking the user for contacting the company in every message, even mid-conversation, was repetitive and awkward.",
+    "personality": "The voice stayed consistently polite and helpful but could belong to any support bot.",
+    "anthropomorphism": "It carried the moka pot and espresso choice through the conversation, but re-greeting on every turn made each reply feel like a fresh ticket."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "sorry to hear your grinder broke!\n\nYes, you can switch to pre-ground coffee.",
+      "note": "Decoded \"grindr broke can i chnage it\" correctly on the first try"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "For a moka pot, choose **espresso** grind. Moka pots work best with a fine grind, and espresso is our closest match.",
+      "note": "Direct, actionable recommendation"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you find the result too strong or bitter, we can't do a custom grind, but a darker roast like **Night Heron** or a medium like **Field Day** may suit your taste better.",
+      "note": "Offering a darker roast as a fix for bitterness is poor advice"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Just so you know, we sell coffee only, not grinders or other equipment.",
+      "note": "Unprompted claim with no basis in the bot's policies"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Changing your grind doesn't affect your price. Solo is $18, Duo is $32 and Household is $58 per shipment, with free US shipping ($9 per shipment to Canada).",
+      "note": "Unasked pricing and shipping padding in an already long first reply"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!\n\nSounds good.",
+      "note": "Same opener in 5 of 5 replies, with the same closing question each time"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Repeats the thank-you mid-conversation, in all 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!\n\nYes, it'll work.",
+      "note": "The user's \"ugh ok\" gets a scripted greeting before the answer"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Generic support-script voice, repeated every turn"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "As a reminder, update your grind on your **account page** at least **3 days before your next ship date**",
+      "note": "Restates the previous turn's policy like boilerplate"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "ask the team to switch your grind to espresso and include the email address on your account so they can find it.",
+      "note": "Clear fallback when the bot cannot make the change itself"
+    }
+  ],
+  "summary": "The bot handled the typos and vague \\\"it\\\" well, recommended espresso grind for the moka pot, and told the user where and by when to change it. Its main weaknesses are an identical greeting and sign-off on all five turns, a bloated first reply for a rushed user, and a few shaky or unsupported statements.",
+  "scenario_id": "S005",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

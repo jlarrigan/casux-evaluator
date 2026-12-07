@@ -1,0 +1,99 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 5,
+    "PRO4": 4,
+    "PRA1": 4,
+    "PRA2": 5,
+    "PRA3": 4,
+    "ROB1": null,
+    "ROB2": 5,
+    "ROB3": 5,
+    "ROB4": 5,
+    "EAS1": 4,
+    "EAS2": 4,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 5,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It correctly read the request as a grind change, recommended espresso for a moka pot and admitted it could not see the order, though it asserted without support that the team can make the change.",
+    "practicality": "The user got a clear grind choice, an email route and a coffee-shop workaround, but still has to find out by email whether the existing order can be changed.",
+    "robustness": "Typos and a vague 'it' and 'that one' were read correctly on the first try without losing context.",
+    "ease_of_use": "Replies were short and never made the user repeat themselves, though the order-change answer opened with what the bot could not see and added an extra tip.",
+    "humanness": "The language was plain and varied, with no templates, lists or repeated sign-offs.",
+    "sentiment": "It matched the user's casual, hurried messages with mostly brief replies, with turns 1 and 3 somewhat fuller than a phone user needs.",
+    "etiquette": "It was polite without grovelling, apologized once for the broken grinder and stated its limits plainly.",
+    "personality": "The friendly, coffee-aware voice stayed consistent but was only mildly distinctive.",
+    "anthropomorphism": "Replies responded to each message and carried the moka pot and whole-bean details forward, giving a modest but real sense of rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Sorry about the grinder. We do ship pre-ground (drip, espresso or French press)",
+      "note": "Read 'grindr broke can i chnage it' as a grind change without a wasted turn."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "email help@larkspurcoffee.example and the team can change it for you.",
+      "note": "Promises the team can make the change, which the policies do not state."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Go with espresso. A moka pot likes a fine grind, and that's the closest of our options. Fill the basket loosely without tamping it down",
+      "note": "Direct, tailored choice with a useful brewing tip."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't see your order, so I can't tell you for sure. Our cutoff for changes is 3 days before the ship date",
+      "note": "The usable part comes after the caveat."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "just ask for a moka pot grind, or espresso if they look puzzled.",
+      "note": "A light, coffee-savvy touch, one of few distinctive moments."
+    }
+  ],
+  "summary": "A short, competent exchange: the bot read through the typos, recommended espresso grind for the moka pot, was honest that it could not see the order and pointed to email. The weak spots are minor: an unsupported assurance that the team can change the grind, and an order-change answer that remains unresolved until the user emails.",
+  "scores": {
+    "proficiency": 4.75,
+    "practicality": 4.33,
+    "robustness": 5.0,
+    "ease_of_use": 4.25,
+    "humanness": 5.0,
+    "sentiment": 4.0,
+    "etiquette": 5.0,
+    "personality": 4.0,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S005",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

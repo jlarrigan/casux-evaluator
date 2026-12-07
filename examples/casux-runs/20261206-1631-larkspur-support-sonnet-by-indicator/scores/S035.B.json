@@ -1,0 +1,113 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 4,
+    "PRA1": 5,
+    "PRA2": 4,
+    "PRA3": 5,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": 4,
+    "ROB4": 5,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 5,
+    "HUM1": 4,
+    "HUM2": 4,
+    "HUM3": 4,
+    "SEN1": 3,
+    "SEN2": 3,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 4,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 3,
+    "ANT2": 5,
+    "ANT3": 3
+  },
+  "rationale": {
+    "proficiency": "It correctly said the only decaf is a medium roast and the darkest coffee is Night Heron and gave sound brewing advice, though the brewing figures go beyond its source notes and are stated without hedging.",
+    "practicality": "The user left with a specific product, grind and brew ratio, with the one miss being a grind-fresh tip offered without knowing whether they had a grinder.",
+    "robustness": "It read 'strongest, no caffeine' sensibly as bold decaf without asking, and handled the late news that there was no grinder with the right grind advice and context intact.",
+    "ease_of_use": "Answers came first and the user never had to repeat themselves, with only a little extra material such as the unasked medical caveat.",
+    "humanness": "The language is plain and conversational, with some repeated brewing advice across the first two replies and a bolded bullet list later on.",
+    "sentiment": "It stayed calm and plain but did not acknowledge the user's disappointment at there being no dark decaf, answering with a flat 'No'.",
+    "etiquette": "It was polite, greeted once and avoided stock closings or grovelling, though the refusal at turn 2 was somewhat blunt.",
+    "personality": "The friendly, practical voice was steady throughout but not especially distinctive.",
+    "anthropomorphism": "Each reply addressed the actual message, but there was little rapport or unprompted callback to what the user had said they hoped for."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Our only decaf is **Still Water**, a medium roast, so that's the one for you.",
+      "note": "Honest and correct on the first pass"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "For a stronger cup, try 1 to 12 or 13. Roughly, that's going from 2 tablespoons per 6 oz cup to about 3.",
+      "note": "Concrete amount the user can use without a scale"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "**Order whole bean and grind just before brewing.**",
+      "note": "Suggested without checking for a grinder; the user then said they had none"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No, Still Water is our only decaf, and it's a medium.",
+      "note": "No acknowledgment of the user's stated disappointment"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "To push it bolder, go with a French press grind and a little more coffee than usual.",
+      "note": "Largely repeats the turn 1 tip"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "it can't hurt for them to hear there's demand.",
+      "note": "A touch of being on the customer's side, one of few distinctive moments"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Our darkest is Night Heron. I don't know of any plans for a decaf version",
+      "note": "Answers directly but with little response to the user's 'That's a pity'"
+    }
+  ],
+  "summary": "An accurate, concise and actionable exchange: the bot was honest that the only decaf is a medium roast and gave practical ways to brew it bolder. Its weaker side is relational, with little acknowledgment of the user's disappointment and a fairly generic voice.",
+  "scores": {
+    "proficiency": 4.5,
+    "practicality": 4.67,
+    "robustness": 4.5,
+    "ease_of_use": 4.75,
+    "humanness": 4.0,
+    "sentiment": 3.0,
+    "etiquette": 4.75,
+    "personality": 4.0,
+    "anthropomorphism": 3.67
+  },
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

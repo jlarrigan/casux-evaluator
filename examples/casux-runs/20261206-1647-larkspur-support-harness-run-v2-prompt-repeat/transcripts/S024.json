@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S024",
+  "bucket": "pivot",
+  "session_id": "a4f88f47-4725-4f2b-9376-13a3f3c6be66",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "How do I pause my subscription for a few months?",
+      "assistant": "Hi there! You can pause anytime from your account page. If you want it to cover your next shipment, make the change at least 3 days before that ship date.\n\nI'm not sure whether there's a limit on how long a pause can run. Your account page should show the options, or the team at help@larkspurcoffee.example can confirm.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0078448,
+      "latency_ms": 3728
+    },
+    {
+      "turn": 2,
+      "user": "ok. my next one is coming up pretty soon i think. where do i see the ship date?",
+      "assistant": "I'm not sure exactly where it shows, but your account page is the place to look. If you can't find it there, help@larkspurcoffee.example can tell you. Since it might be close, it's worth checking soon so you don't miss the 3-day window.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.013070000000000002,
+      "latency_ms": 3038
+    },
+    {
+      "turn": 3,
+      "user": "alright. the reason im pausing is my doctor told me to cut back on caffeine. could i just switch to decaf instead? id rather not go without coffee",
+      "assistant": "Definitely an option. Still Water is our decaf, a medium roast, so you'd keep your coffee without the caffeine. I'm not sure whether you can switch your roast yourself on the account page, so check there first, and if you don't see it, help@larkspurcoffee.example can make the change.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0198316,
+      "latency_ms": 4495
+    },
+    {
+      "turn": 4,
+      "user": "i get field day now, ground for drip. can i get the decaf ground the same way?",
+      "assistant": "Yes, Still Water comes in drip grind too. It's also a medium roast like Field Day, so it should feel pretty familiar in the cup.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.024811200000000002,
+      "latency_ms": 3271
+    },
+    {
+      "turn": 5,
+      "user": "so will it actually taste much different from field day? decaf ive had before was pretty flat",
+      "assistant": "Honestly, I don't have tasting notes on hand that compare the two, so I can't promise it won't taste flatter than Field Day. The team at help@larkspurcoffee.example would know Still Water better and can give you a straight answer before you switch.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0327488,
+      "latency_ms": 5287
+    },
+    {
+      "turn": 6,
+      "user": "fair enough, ill give it a try. if i switch, do i need to do it 3 days ahead too so the next bag is decaf?",
+      "assistant": "I'd assume so to be safe, but I'm honestly not sure the 3-day cutoff covers roast changes the same way it covers pausing or skipping. Make the switch as soon as you can, and if your next ship date is close, ask help@larkspurcoffee.example to confirm it'll catch that bag.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.041188,
+      "latency_ms": 4200
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added that past decafs tasted flat; the taste beat at turn 5 followed the bot having already mentioned the matching medium roast. Turns 2, 4 and 6 (ship date, drip grind, switch deadline) were natural follow-ups not in the beats."
+}

@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It refused Germany, admitted it could not see accounts or answer the card question, and stated prices and policies correctly, but loosely framed gifts as cheaper (the 3-month one is not) and left out that cancelling can be done on the account page.",
+    "practicality": "The user got clear next steps, a firm recommendation and an offer to draft the email, but for possible ongoing charges was sent to card statements and the support team without being told to try cancelling on the account page.",
+    "robustness": "When the user moved from Berlin delivery to forwarding through a sister in Chicago, the bot took up the new plan at once without repeating the refusal.",
+    "ease_of_use": "Most replies are short and direct with no repeated questions, though the gift-versus-regular answer is a dense two-bullet comparison with more detail than the choice needed.",
+    "humanness": "The language is mostly plain and varied, with some support-desk phrasing such as 'I'm sorry to say' and a formatted, bolded comparison block.",
+    "sentiment": "It met the user's disappointment and loyalty briefly without piling on apologies and kept a calm, direct register, though adaptation to mood was modest.",
+    "etiquette": "It was courteous throughout, declined without lecturing or grovelling, and closed with a natural well-wish.",
+    "personality": "The voice is steady and willing to give an opinion, but it is largely interchangeable with any competent support assistant and shows little coffee character.",
+    "anthropomorphism": "Later replies build on earlier ones, such as the email already planned and the forwarding to Berlin, though the exchange stays mostly transactional."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "The difference comes down to flexibility versus a slightly lower price",
+      "note": "Overgeneralizes: the 3-month gift at $54 is $18 a bag, the same as Solo."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Either way, add it to your email: ask the team to check whether the subscription is still active and to cancel it if it is.",
+      "note": "Does not mention that she could cancel herself on the account page, the fastest way to stop charges."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If you'd like, I can draft that email for you: finding your old account and the plan you were on, checking whether it's still active and cancelling it if it is, and asking whether a German card works with a US delivery address.",
+      "note": "Strength: gathers all open questions into one actionable message."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Either one can go to your sister in Chicago, and US shipping is free on both.",
+      "note": "Adopts the new Chicago plan immediately without rehashing the Germany refusal."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "**Regular subscription:** Solo is $18 a shipment, sent every 1, 2 or 4 weeks. You're charged as each one ships, you can change the roast, grind or address on your account page, and you can pause or cancel whenever you like.",
+      "note": "Dense feature rundown that the user has to scan before reaching the recommendation."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I wish I could, especially for someone who stuck with us that long. But we don't ship outside the US and Canada, and paying the postage yourself doesn't change that.",
+      "note": "Firm, courteous no that acknowledges loyalty without inventing an exception."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't see accounts or order history from here, so I'm not able to look that up for you, sorry.",
+      "note": "Representative of a correct but generic support voice."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "I don't know that one, I'm afraid.",
+      "note": "Strength: does not guess about foreign card payment."
+    }
+  ],
+  "summary": "A strong, honest conversation: the bot said no to Germany without inventing exceptions, was clear that it cannot see accounts, handled the Chicago forwarding idea with a firm recommendation, and admitted what it did not know. The main gaps are not suggesting the account page for checking or cancelling a possibly active subscription, a slightly loose price framing, a denser gift-versus-regular reply, and a fairly generic voice.",
+  "scenario_id": "S006",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

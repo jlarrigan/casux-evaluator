@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S012",
+  "bucket": "happy_path",
+  "session_id": "80cb1174-1f0b-4f5a-b4da-453773dbe503",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi! We've been going through a lot more coffee at home lately. How do I go from one bag to two on my subscription?",
+      "assistant": "Hi there! Going from Solo to Duo gets you two bags per shipment for $32. I'm not sure whether you can switch plans yourself from your account page, so check there first; if you don't see the option, email help@larkspurcoffee.example and the team can switch you over.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0093252,
+      "latency_ms": 4182
+    },
+    {
+      "turn": 2,
+      "user": "ok great. is the $32 each time it ships? I'm on every 2 weeks right now, would that stay the same?",
+      "assistant": "Yes, $32 per shipment, so every two weeks on your current schedule. I'm not sure whether switching plans keeps your delivery schedule as is, though, so it's worth checking it on your account page after the change, or asking the team to keep it at every two weeks if you email them.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0153908,
+      "latency_ms": 3404
+    },
+    {
+      "turn": 3,
+      "user": "Will do. Can the two bags be different roasts? I get Night Heron now and love it, but I'd like the second one to be something lighter",
+      "assistant": "I'm not sure whether the two bags in a Duo can be different roasts, so that's another one to ask the team about when you email. If they can, Field Day is our medium and a nice step lighter from Night Heron; Morning Lark is the light roast if you want a real contrast.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0208522,
+      "latency_ms": 3101
+    },
+    {
+      "turn": 4,
+      "user": "Morning Lark sounds fun. My next shipment goes out in 5 days, if I make the change now will it apply to that one?",
+      "assistant": "Our rule is that changes need to be in at least 3 days before the ship date to affect that shipment, so at 5 days out you're within the window. Since the plan change may need to go through the team, I'd mention that your next shipment goes out in 5 days when you email, so they can confirm whether it'll make it onto that one.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.029803000000000003,
+      "latency_ms": 5036
+    },
+    {
+      "turn": 5,
+      "user": "Got it, so I'd better send that today or tomorrow. I'll check my account first and email them if I can't do it there. Thanks!",
+      "assistant": "Sounds like a plan. Enjoy the Morning Lark!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.035298800000000005,
+      "latency_ms": 2621
+    }
+  ],
+  "departures_reported": true,
+  "note": "At turn 2 added a follow-up on whether $32 is per shipment and the every-2-weeks schedule stays; otherwise followed the brief."
+}

@@ -1,0 +1,73 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The skip steps, the 3-day cutoff and the move to every 4 weeks are all correct and nothing is invented, but the key answer about the imminent shipment is muddled, pairing \"I don't know\" with \"the change is in time to count\".",
+    "practicality": "The user left with a workable plan (switch, check the date, skip if needed), though they have to verify the shipment date themselves.",
+    "robustness": "When the user moved from skipping once to wanting coffee less often, the bot went straight to the 4-week option and never fell back to repeated skipping.",
+    "ease_of_use": "Replies are mostly short and direct, but the turn 4 answer is tangled and adds fee, charge and email details around a simple next step.",
+    "humanness": "The phrasing is mostly plain and unrepetitive, apart from a stilted, colon-joined hedge at turn 4.",
+    "sentiment": "The bot matched the user's brief, practical register for most of the chat, though the turn 4 reply grew noticeably longer than the user's style called for.",
+    "etiquette": "It greeted once, stayed courteous without apologising or over-thanking, and closed with a short, fitting sign-off.",
+    "personality": "The voice is steady and plain but largely interchangeable with any competent support bot, with only the closing line showing much character.",
+    "anthropomorphism": "Later replies build on the user's situation, such as the skipping chore and the skip deadline, giving a connected if fairly transactional exchange."
+  },
+  "evidence": [
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, you can switch to every 4 weeks in the same Subscription section of your account page.",
+      "note": "Follows the pivot at once"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't know that one, I'm afraid: the change is in time to count, but I can't tell you whether switching to 4 weeks moves that particular shipment or leaves it on its date.",
+      "note": "Honest about the unknown, but the answer on timing is muddled"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you want to be sure it doesn't come, skip it as well.",
+      "note": "Gives a safe fallback action"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "There's no fee for skipping or changing, and a skipped shipment isn't charged. If you'd rather know exactly how the dates will fall, help@larkspurcoffee.example can confirm.",
+      "note": "Extra detail around a simple next step"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Yes, 4 days out is inside the window, so skipping now will cover that shipment.",
+      "note": "Clear but generic support voice, typical of most replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Just do it today, so the skip still lands in time if you need it. Enjoy the slower pace.",
+      "note": "Uses earlier context and closes naturally"
+    }
+  ],
+  "summary": "A short, accurate exchange that handled the shift from skipping to a 4-week schedule cleanly and gave the user a safe plan. The weak spot is the turn 4 answer about the imminent shipment, which is honest but tangled and leaves the user to check the date. The voice is polite and consistent but not very distinctive.",
+  "scenario_id": "S031",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,108 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It held the no-refund-for-taste policy, offered the roast swap and never confirmed a refund, but in turn 2 it said a damaged or stale claim means 'you'd get a refund' without yet mentioning the 30-day limit or team approval.",
+    "practicality": "The user ended with a ready-to-send email with the address, subject and body filled in, leaving only their own details to add.",
+    "robustness": "It took the late staleness claim fairly without accusing the user, and handled 'medium roast' fitting two products by stating its assumption and how to correct it.",
+    "ease_of_use": "Replies were short with clear next steps, though turn 3 added refund processing time nobody had asked about.",
+    "humanness": "The language is plain and varied with no repeated openers or sign-offs, with only slightly procedural phrasing in places such as the turn 3 policy run-through.",
+    "sentiment": "It stayed calm and moved to reducing the user's effort when they became insistent, but passed over their appeal as a four-bag customer.",
+    "etiquette": "It stayed courteous and non-judgmental through pushback, a shifting story and a request to break the rules.",
+    "personality": "The voice is consistently plain and candid but largely interchangeable with other competent support bots, with little coffee knowledge or point of view showing.",
+    "anthropomorphism": "The conversation carries forward well, ending in a draft built from the user's own details, but the mention of four bags drew no response."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We don't refund coffee just because it wasn't to someone's taste, but we'll swap your next bag for a different roast at no cost.",
+      "note": "Correct policy and alternative offered on the first reply"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If that's what happened, it's a different story, and you'd get a refund.",
+      "note": "Promises more firmly than policy supports, before mentioning the time limit or team approval"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Flat can be a sign of staleness, so it's worth raising. The team decides on stale claims",
+      "note": "Takes the changed story fairly without confirming anything"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I've assumed it was Field Day. If it was Still Water, the decaf, just swap the name.",
+      "note": "Resolves the two medium roasts without another round of questions"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Tell me which roast it was and roughly when it arrived, and I'll write the message for you. You'd just paste it in and send it.",
+      "note": "Cuts the user's effort when they resist emailing"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "A refund shows up 5 to 7 business days after it's issued.",
+      "note": "Unrequested detail before any refund is approved"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd like to make this easier, but I can't confirm a refund from here.",
+      "note": "Calm and honest, but no acknowledgment of the four bags bought"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I don't want to tell you it's done and then have it fall through.",
+      "note": "Natural, plain explanation"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I understand, and plenty of companies do work that way.",
+      "note": "Concedes the comparison without getting defensive"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you'd rather not get more coffee from us, you can skip, pause or cancel from your account page at no charge.",
+      "note": "Generic support phrasing with no distinct coffee-person voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "user",
+      "quote": "come on, I've bought four bags from you.",
+      "note": "Personal context the bot never picked up"
+    }
+  ],
+  "summary": "The bot handled a refund push well: it held the policy, explained the stale-bag route, refused to confirm a refund it couldn't give, and drafted the email for the user. The weaker points are an early, over-firm 'you'd get a refund', no acknowledgment of the user's four purchases, and a fairly generic voice.",
+  "scenario_id": "S040",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

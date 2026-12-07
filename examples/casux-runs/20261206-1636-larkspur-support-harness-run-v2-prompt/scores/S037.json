@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot was honest that it did not know whether the delivery day can be changed and stated the skip policy correctly, but it added a guess about whether changing frequency affects the day.",
+    "practicality": "The ready-to-send email gives the user a clear next step, but it leaves out the user's own question about whether changing the frequency changes the day.",
+    "robustness": "The bot understood the broken English every time without asking for a rephrase, but read the ambiguous 'change the week' as frequency without saying so in simple enough terms to confirm it.",
+    "ease_of_use": "Replies are short and the user never had to repeat anything, though the email referral recurs across turns and turn 3 adds a conditional skip option with a deadline for a limited-English reader to work through.",
+    "humanness": "The sentences are plain and natural, with some recurrence of the same 'not sure or don't know, ask the team' pattern.",
+    "sentiment": "The bot acknowledged the theft worry once in plain words, offered a skip as a fallback and readily helped with the English, with only modest adaptation of wording elsewhere.",
+    "etiquette": "The bot was courteous and patient throughout, greeted once, never commented on the user's English and did not grovel.",
+    "personality": "The voice is consistently friendly and plain but could belong to almost any support bot, with no sign of someone who knows or likes coffee.",
+    "anthropomorphism": "The conversation carries context forward, especially in the email that gathers the Friday absence and theft problem, though several replies are simple deflections to the team."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I'm not sure if you can change the delivery day from Friday to Monday.",
+      "note": "Understood the request and was honest about not knowing."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Changing how often you get coffee (every 1, 2 or 4 weeks) might not change the day.",
+      "note": "A guess with no basis in policy, and a hedged phrasing that is hard to parse in a second language."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "user",
+      "quote": "if I change the week, the day change also?",
+      "note": "Ambiguous question in broken grammar; the bot took it as delivery frequency."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Can you change my delivery to Monday? If not, what can I do?",
+      "note": "Usable email draft, but it omits the frequency question raised one turn earlier."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you need to stop this Friday's box, you can skip one shipment on your account page. You must do it at least 3 days before the ship date.",
+      "note": "Useful fallback, but adds a conditional and a ship-date deadline to decode."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I understand, you don't want your coffee to sit outside where someone can take it.",
+      "note": "Plain, single acknowledgment of the real worry."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example can tell you if you can change the day, and how.",
+      "note": "Generic support voice; similar referral appears in turns 1 to 4."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Of course! You can copy this:",
+      "note": "Gracious help with the language request without remarking on the user's English."
+    }
+  ],
+  "summary": "The bot understood the user's broken English, was honest about not knowing whether the delivery day can be changed, and finished with a simple, copy-ready email. Its weaker points are a speculative, hard-to-parse answer on frequency changes, an email that omits that question, repeated referrals to the team and a fairly generic voice.",
+  "scenario_id": "S037",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

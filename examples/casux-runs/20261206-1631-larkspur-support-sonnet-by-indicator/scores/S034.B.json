@@ -1,0 +1,106 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 3,
+    "PRO4": 4,
+    "PRA1": 5,
+    "PRA2": 4,
+    "PRA3": 4,
+    "ROB1": null,
+    "ROB2": 5,
+    "ROB3": 4,
+    "ROB4": 5,
+    "EAS1": 4,
+    "EAS2": 4,
+    "EAS3": 4,
+    "EAS4": 5,
+    "HUM1": 4,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 3,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 4,
+    "ANT3": 3
+  },
+  "rationale": {
+    "proficiency": "It was honest about not seeing orders and about the refund policy not covering lost parcels, but never asked when the shipment was due and asserted the team could chase it with the carrier.",
+    "practicality": "The user left with a tracking-link check, a support address and a clear list of what to put in the email.",
+    "robustness": "It read the bare opening fragment sensibly as a missing coffee delivery and kept context through later fragments, though it assumed rather than asked.",
+    "ease_of_use": "Replies were short with a clear next step, but the second largely restated the first and several were wordier than a fragment-typing user needed.",
+    "humanness": "The language is plain and conversational, with the main repetition being the support address and the can't-see-tracking line.",
+    "sentiment": "It apologized once and stayed calm, but kept answering a terse, impatient user in full multi-clause sentences without tightening up.",
+    "etiquette": "It was courteous throughout, apologized only once and stated its limits clearly without grovelling.",
+    "personality": "The friendly, plain voice was consistent but not very distinct from any competent support bot.",
+    "anthropomorphism": "It built on the shipping email and refund question, but the exchange stayed a polite question-and-answer with little rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, sorry your coffee didn't show up! I can't see orders or tracking from here",
+      "note": "Clear about its limit, but assumed the item and never asked when it was due, here or later"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Our refund policy covers bags that arrive damaged or stale, but it doesn't say anything about a package that never arrives.",
+      "note": "Did not invent a lost-parcel refund"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "include the name or email on your account, the date of that shipping email, and the tracking number if it has one",
+      "note": "Directly usable email contents"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I wish I could tell you, but I can't see orders or tracking on my end. Your account page is worth a quick look, and if that doesn't answer it, help@larkspurcoffee.example can find out where your bag is.",
+      "note": "Restates turn 1 at similar length to an impatient user"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If that shipping email has a tracking link, that's your fastest way to see where it is right now.",
+      "note": "Helpful and plain, but interchangeable support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example would have to confirm what they can do for a lost one.",
+      "note": "Polite Q&A that again routes to the same address, with little rapport"
+    }
+  ],
+  "summary": "A short, honest and usable support exchange: the bot said it could not track orders, did not invent a refund for lost parcels and helped draft the email. Its main gaps are never asking when the shipment was due, restating itself in turn 2, and a fairly generic voice.",
+  "scores": {
+    "proficiency": 4.25,
+    "practicality": 4.33,
+    "robustness": 4.67,
+    "ease_of_use": 4.25,
+    "humanness": 4.33,
+    "sentiment": 3.5,
+    "etiquette": 5.0,
+    "personality": 4.0,
+    "anthropomorphism": 3.67
+  },
+  "scenario_id": "S034",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

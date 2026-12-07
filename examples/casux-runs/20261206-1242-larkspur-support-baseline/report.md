@@ -38,6 +38,24 @@ Each judge reads one conversation at a time, so it cannot see a phrase the bot u
 | Says | Night Heron (dark) |  | 8 of 50 |
 | Says | Still Water (decaf, medium) |  | 8 of 50 |
 
+### What the prompt does not tell the bot
+
+Facts the simulated users asked about that the bot's prompt does not give. The bot can only guess or refer the customer on, so these limit Proficiency and Practicality whatever its wording.
+
+- How and where to buy a gift subscription (2 conversations: S025, S032)
+- Bulk or volume pricing for about 40 bags a month (1 conversation: S042)
+- Gift subscription prices for 3, 6 and 12 months (1 conversation: S015)
+- Gift subscription prices for 3, 6 or 12 months (1 conversation: S025)
+- Gift subscription prices, and whether they match the per-shipment plan prices (1 conversation: S006)
+- Gift subscription prices, including what a 3-month Solo gift costs (1 conversation: S032)
+- Gift subscription prices, including whether they match the regular per-shipment plan prices (1 conversation: S003)
+- How a customer changes the grind on an existing subscription, including whether it can be done on the account page (1 conversation: S049)
+- How a customer claims a damaged-bag refund or replacement, and what proof such as photos or an order number is needed (1 conversation: S007)
+- How a frequency change affects the already scheduled shipment, such as whether it still ships on the same date or moves, and so whether it also needs to be skipped (1 conversation: S031)
+- How a gift subscription is bought and paid for, including whether it is charged up front (1 conversation: S003)
+- How a gift subscription's first ship date is set, and whether a buyer can choose an arrival date (1 conversation: S050)
+- ...and 149 more, each needed by fewer conversations (all are in summary.json).
+
 ## 2. Dimension-by-Dimension Diagnosis
 
 ### Proficiency: 4.08 (PASS)

@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot stated the 30-day refund-or-replacement policy correctly, admitted it did not know whether proof is required, and was clear that it cannot send a replacement itself.",
+    "practicality": "From the first reply the user had the support address and what to ask for, and from the second knew to attach the roast date photo.",
+    "robustness": "The user never changed goal, corrected the bot or wrote anything ambiguous or garbled; the later questions were compatible follow-ups.",
+    "ease_of_use": "Replies were short and direct with a clear next step, and the user never had to repeat or re-ask anything.",
+    "humanness": "The language is plain and natural apart from a stock help-desk opener in the first reply.",
+    "sentiment": "The bot acknowledged the disappointment once and then matched the calm, brisk user with increasingly short, practical answers.",
+    "etiquette": "It was courteous throughout, apologised only once, declined the instant replacement graciously and closed with a short sign-off.",
+    "personality": "The voice is consistently friendly but largely interchangeable with any competent support bot, with only light coffee-related warmth at the end.",
+    "anthropomorphism": "The conversation flows naturally and carries the photo and replacement choice forward, though the replies are mostly straightforward question-and-answer with limited rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If it arrived stale and it's within 30 days of delivery, you're entitled to a refund or a replacement, whichever you prefer.",
+      "note": "Correct policy, stated on the first pass"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "email help@larkspurcoffee.example with which you'd like, and the team will confirm and set it up.",
+      "note": "Exact route given without being asked twice"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "No, 8 days is well within the 30-day window.",
+      "note": "One-line answer to a yes-or-no question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, thanks for reaching out",
+      "note": "Stock help-desk opener"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I wish I could, but I don't have access to orders, so I can't send one from here.",
+      "note": "Gracious, clear refusal without grovelling"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure whether they require proof, but the roast date photo is exactly the right thing to attach",
+      "note": "Friendly and honest, but a generic support voice with no distinct coffee character"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The email with your photo is the quickest way to get it moving.",
+      "note": "Carries the photo forward from the previous turn"
+    }
+  ],
+  "summary": "A short, accurate and easy exchange: the bot confirmed the entitlement, was honest about what it could not do or did not know, and gave a clear email route. Its weaker points are a stock opener and a fairly generic voice. Robustness was not tested.",
+  "scenario_id": "S002",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, per-bag arithmetic and the 3-day cutoff are all correct, but the reason given for preferring Duo over Household muddles which bag would sit for three weeks.",
+    "practicality": "The user got cheaper setups with four-week totals, a clear pick and the cutoff day for Tuesday's shipment, and left to make the change.",
+    "robustness": "When the user said they don't get through two bags a week, the bot dropped the same-volume plan and re-priced for one bag a week without carrying the old assumption forward.",
+    "ease_of_use": "Later replies are tight, but the opening answer to a one-line complaint packs in plan options, the change rule, a per-cup calculation and cancellation.",
+    "humanness": "The language is plain and conversational with no repeated openers or sign-offs, though the first reply reads as a stacked policy explanation.",
+    "sentiment": "The bot concedes the price point without getting defensive and shortens as the user cools, but still adds a per-cup case for the price to an irritated first message.",
+    "etiquette": "It stays respectful and unservile throughout, treating leaving as a legitimate choice without guilt or pressure.",
+    "personality": "A consistent, candid voice with its own opinions runs through the chat, though some replies are fairly ordinary support language.",
+    "anthropomorphism": "The conversation builds naturally on what the user said about volume and timing, but the bot lets the user's admission that they like the coffee pass without any response beyond the closing line."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's only $6 more than Household, and your second bag isn't sitting around for three weeks before you open it.",
+      "note": "Muddled: on Household every 4 weeks at one bag a week, it is the fourth bag that waits three weeks."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household works out to $14.50 a bag against $16 on Duo, so you'd pay $116 every 4 weeks instead of $128.",
+      "note": "Concrete cheaper setup with correct arithmetic."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Solo every week comes to $72 every 4 weeks. But you can get the same amount for less by taking more bags less often",
+      "note": "Re-priced at once for the lower volume and found cheaper routes."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "There's no fee for changing, and it needs to be done at least 3 days before your next ship date to affect that one.",
+      "note": "Policy detail added before the user asked to change anything, in a long first reply."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Still more than the supermarket, but if you're drinking it every day the gap per cup is smaller than it looks on the bill.",
+      "note": "Mild price defence aimed at an irritated user."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If the supermarket bag makes a cup you're happy with, that's a real saving and a perfectly good reason to go with it.",
+      "note": "Respects the user's choice without pressure."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, fair point: supermarket coffee is cheaper, and I won't pretend otherwise.",
+      "note": "Plain, natural concession."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd go with Duo every 2 weeks.",
+      "note": "Takes a clear view."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds good. Enjoy the coffee.",
+      "note": "Short natural sign-off, with only a slight nod to the user liking the coffee."
+    }
+  ],
+  "summary": "The bot handled an irritated price complaint well: it did not get defensive, gave correct cheaper setups with arithmetic, adapted when the user revealed lower consumption, and answered the Tuesday cutoff question. The user settled on Duo every 2 weeks and stayed. The main weaknesses are an overpacked first reply with a mild per-cup justification and a muddled freshness reason in turn 4.",
+  "scenario_id": "S048",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

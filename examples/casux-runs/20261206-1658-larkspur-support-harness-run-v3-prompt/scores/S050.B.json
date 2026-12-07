@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It invented no compensation and stated the follow-up route correctly, but it offered a 'one-off order' as an option although the company's listed products are only subscriptions and gift subscriptions.",
+    "practicality": "The user left with a ready-to-send draft, an address, a specific thing to ask for and a fallback if nobody replies.",
+    "robustness": "The user never changed a requirement, corrected the bot, wrote anything ambiguous or garbled, or added information that undid an earlier answer.",
+    "ease_of_use": "Replies were mostly short with clear next steps, but the first carried an irrelevant damaged-or-stale policy, and the draft needed a line swapped a turn later.",
+    "humanness": "The language is plain and natural, with small tells such as 'Fair question' and 'Fair enough' as openers and a form-like bulleted intake in turn 2.",
+    "sentiment": "It read the sarcasm as real annoyance, apologised once, reassured the user about ordering early and lightly returned the joke once a route was in place.",
+    "etiquette": "It stayed courteous and unservile under repeated jabs, without lecturing, defending the company or apologising again.",
+    "personality": "A consistent, dry, customer-side voice runs throughout, though it shows distinctly only in a few lines and the middle turns read like capable generic support.",
+    "anthropomorphism": "It carried the two-week lead, the four-day delay, 'her' and the time-machine joke forward, though the intake list and draft stretch feel more transactional."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "whether it was a gift subscription or a one-off order",
+      "note": "Presents a one-off order as a product, which the bot's source does not list."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I can't promise they'll say yes. I don't know of a set rule for an order that arrived but arrived late.",
+      "note": "Honest; no invented compensation."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ask for a full refund. It was bought for one day and missed it",
+      "note": "Picks one concrete ask with a reason."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you haven't heard back within 2 business days, use the \"Contact us\" form on your account page. It goes to the same team and gets priority.",
+      "note": "Correct fallback route."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If the bag also arrived damaged or stale, you're entitled to a refund or a replacement, whichever you prefer.",
+      "note": "Policy the complaint did not raise."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Fair question.",
+      "note": "Echoed by 'Fair enough.' as the opener in turn 5."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "a birthday present showing up after the birthday is a rotten result, and the joke doesn't make it any less annoying.",
+      "note": "Sees the annoyance behind the sarcasm and acknowledges it once."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Two weeks ahead is plenty. You didn't do anything wrong.",
+      "note": "Answers 'silly me' gracefully."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Time machines are still on backorder.",
+      "note": "Dry humour matched to the user."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I hope she enjoys the coffee, even if it's late.",
+      "note": "Calls back to the recipient and situation."
+    }
+  ],
+  "summary": "The bot handled a sarcastic late-gift complaint well: one apology, no invented compensation, a ready-to-send message, a clear recommendation to ask for a refund and a correct follow-up route. The weaker points are an unsupported 'one-off order' option, an irrelevant damaged-or-stale policy in the first reply and slightly generic phrasing in places. Robustness was not tested.",
+  "scenario_id": "S050",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

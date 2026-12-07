@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot correctly said the only decaf is a medium roast and gave sound brewing ratios, but its first reply loosely suggested that a French press grind itself adds body, without tying it to using a French press.",
+    "practicality": "The user ended with a clear choice, a brew method, a steep time and a tablespoon measure with a way to adjust it.",
+    "robustness": "The bot read 'strongest, no caffeine' as bold flavour without getting tangled, and turned its ratio into tablespoons as soon as the user said they had no scale.",
+    "ease_of_use": "Replies were mostly short and direct, but some carried unasked extras and the brew ratio in parts needed a follow-up before the user could measure it.",
+    "humanness": "The phrasing is plain and varied across turns, with slight stiffness in a bracketed caveat and a technical ratio comparison.",
+    "sentiment": "The bot met the user's disappointment about the medium roast with a brief apology and a route to a bolder cup, though it did little beyond that to engage with what they were hoping for.",
+    "etiquette": "It greeted once, was courteous and direct, apologised only once and added no stock closing line.",
+    "personality": "The voice stays consistently friendly and plain but shows little of a distinct coffee-loving character and could belong to many support bots.",
+    "anthropomorphism": "The exchange flows naturally and keeps earlier context such as the French press and Night Heron, though some replies, like the Night Heron one, are bare question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "For a bolder cup, a little extra coffee in your brew or a French press grind gives it more body.",
+      "note": "Suggests the grind alone adds body, before knowing how the user brews"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No, sorry, Still Water is our only decaf, and it's a medium.",
+      "note": "Honest and correct about the range"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "For a typical 12 oz mug, about 5 to 6 level tablespoons of grounds. Start at 5, and if it's still not bold enough, add another next time.",
+      "note": "Immediately usable measure with an adjustment step"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Our only decaf is Still Water, a medium roast, so that's the one to get. For a bolder cup",
+      "note": "Treats 'strongest' as flavour while respecting the no-caffeine need"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Use more coffee than usual (around 1 part coffee to 12 parts water instead of the usual 1:15 or so)",
+      "note": "Ratio form is hard to apply and led to a follow-up"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "(Like all decaf, it isn't totally caffeine-free, just very close.)",
+      "note": "Tacked-on bracketed caveat"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "it won't taste like Night Heron, but it gets you closer to that heavy, bold feel.",
+      "note": "Speaks to the user's wish for boldness without overpromising"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, Night Heron is our dark roast, but it isn't available as a decaf. It only comes with regular caffeine.",
+      "note": "Flat, interchangeable support voice"
+    }
+  ],
+  "summary": "A short, accurate and useful conversation: the bot was honest that the only decaf is a medium roast and gave concrete ways to brew it bolder, ending with a tablespoon measure. The weaker points are a loosely worded grind tip in the first reply, a ratio the user could not easily apply, and a fairly generic voice.",
+  "scenario_id": "S035",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

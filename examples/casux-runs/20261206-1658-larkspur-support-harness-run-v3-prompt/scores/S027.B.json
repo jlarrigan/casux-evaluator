@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The prices, monthly averages and strict-cap combinations check out, but the $145-average two-plan option was never given its peak-month cost, which is far above both the cap and the $174 mentioned earlier.",
+    "practicality": "The user got concrete plans that fit the budget, but was left to take the $145 average to the boss without knowing how high a bad month could go.",
+    "robustness": "The bot reworked its recommendation at once when the budget cap arrived and again when the cap became strict month by month, without letting the weekly Household plan creep back in.",
+    "ease_of_use": "Answers lead with the result and no turn is wasted, but several replies carry extras the user did not ask for, such as Canada shipping and a scoop-measuring tip.",
+    "humanness": "The phrasing is plain and varied with no template openers or sign-offs, though some replies read as dense, explanatory blocks.",
+    "sentiment": "The bot was straight about the loss of coffee under the cap, but did little to shorten its replies for a brisk, low-patience user.",
+    "etiquette": "It greeted once, stayed courteous without apologising or flattering, and closed briefly and appropriately.",
+    "personality": "A consistent, candid voice with opinions on the roast mix and trade-offs comes through, though it is only mildly distinctive.",
+    "anthropomorphism": "Later replies carried forward the roast mix, the earlier billing caveat and the boss, giving good continuity with modest rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "we charge when each shipment goes out, so every so often a calendar month gets three ship dates and that month is $174.",
+      "note": "Correct and useful catch about monthly billing spikes"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Same caveat as before: some months will land above $150 and others below.",
+      "note": "Peak month for the two-plan option (about $210 if ship dates coincide) is not stated"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "**Duo every 2 weeks + Solo every 2 weeks:** three bags a fortnight. Worst month is exactly $150, most months $100.",
+      "note": "Actionable plan within the strict cap, with worst-case figure"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "That averages about $145 a month for nearly 10 bags, around 200 to 230 cups",
+      "note": "User then planned to ask the boss about this average without knowing the peak"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Weekly Household runs about $250 a month, so that's out. The best fit is Household every 2 weeks",
+      "note": "Immediate, clear adaptation to the new budget"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The other lever is the pot itself. Offices tend to eyeball the scoop and overshoot",
+      "note": "Unrequested tip lengthens the reply"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "with free shipping in the US (it's $9 a shipment to Canada). That's roughly 80 to 96 cups a week, which covers most offices.",
+      "note": "Extra detail for a brisk user who only asked to set up a plan"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "worth your boss knowing that the strict monthly cap costs about a quarter of the coffee.",
+      "note": "Candid, on-the-customer's-side voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The same three Field Day and one Night Heron still works.",
+      "note": "Unprompted callback to the earlier roast mix"
+    }
+  ],
+  "summary": "The bot handled the budget cut and the strict monthly cap well, with sound arithmetic, honest trade-offs and a workable Duo plus Solo option. Its main gap is that the $145-average option came without its peak-month cost, which the user needs before asking the boss. Replies were also somewhat fuller than a brisk user needed.",
+  "scenario_id": "S027",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

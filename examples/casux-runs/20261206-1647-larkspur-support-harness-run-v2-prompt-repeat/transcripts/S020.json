@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S020",
+  "bucket": "happy_path",
+  "session_id": "a2b47a79-5457-43d0-b4c7-abcffe806c50",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hey! so I finally bought a grinder 🎉 how do I switch my subscription to whole bean?",
+      "assistant": "Hey, congrats on the grinder! 🎉 Whole bean is one of our grind options, but I'm not sure whether you can switch it yourself from your account page, so check there first. If you don't see it, email help@larkspurcoffee.example and the team can switch it for you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.007388600000000001,
+      "latency_ms": 3471
+    },
+    {
+      "turn": 2,
+      "user": "ok cool I'll have a look. my next bag ships in 8 days, is that enough time for it to come as whole bean?",
+      "assistant": "I'm not sure. Our 3-day cutoff covers pausing, skipping and cancelling, but I don't have anything on how long a grind change takes to kick in. Eight days out is a good time to make the change, and if you want to be certain that bag ships whole bean, ask the team at help@larkspurcoffee.example to confirm.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0139816,
+      "latency_ms": 3651
+    },
+    {
+      "turn": 3,
+      "user": "gotcha, will do. also now that I'm doing whole beans, what's the best way to store them? I've been keeping my coffee in the fridge",
+      "assistant": "I'd take them out of the fridge. Beans pick up moisture and smells in there, and condensation forms every time you take them out. An airtight, opaque container in a cool, dark cupboard is the way to go, and grind right before you brew. That's the best part of having a grinder anyway.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0212646,
+      "latency_ms": 4246
+    },
+    {
+      "turn": 4,
+      "user": "oh oops, didn't know that about the fridge lol. what about the freezer? sometimes I end up with an extra bag piling up",
+      "assistant": "The freezer works well for a bag you won't open for a while. Keep it sealed and airtight, and once you take it out, let it come to room temperature before opening so moisture doesn't condense on the beans. Then store it in the cupboard like the rest.\n\nIf bags keep piling up, you can also skip a shipment or switch to a longer schedule from your account page.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.029071600000000003,
+      "latency_ms": 4307
+    },
+    {
+      "turn": 5,
+      "user": "nice, that's handy. I'll stick the spare in the freezer and go check my account for the whole bean option. thanks!",
+      "assistant": "Enjoy that first whole-bean brew! ☕",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0323634,
+      "latency_ms": 1722
+    }
+  ],
+  "departures_reported": true,
+  "note": "Asked about the 8-day shipment at turn 2, and added that spare bags sometimes pile up to ask about freezing at turn 4."
+}

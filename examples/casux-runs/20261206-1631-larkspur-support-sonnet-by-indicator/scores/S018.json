@@ -1,0 +1,106 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 5,
+    "PRO4": 5,
+    "PRA1": 4,
+    "PRA2": 4,
+    "PRA3": 5,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 5,
+    "HUM1": 5,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 3,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, shipping and cancellation terms were correct, unknown fees and discounts were flagged as unknown, and it caught that every 4 weeks is 13 shipments a year rather than monthly.",
+    "practicality": "The user left with a chosen plan, its yearly cost and the cancellation deadline, though tax, cancel-fee and discount questions still need an email.",
+    "robustness": "The conversation held only compatible follow-up questions and a loose 'a month' summary, with no pivot, correction or unclear message to test it.",
+    "ease_of_use": "Replies were short and answer-first, with minor extras the user had not asked for (a Household per-bag comparison and Canada shipping).",
+    "humanness": "The phrasing is plain and varied, apart from the muddled line '$18 is it for shipping'.",
+    "sentiment": "It matched the user's brief, practical register and answered the wariness about costs and lock-in candidly, without any marked change of approach.",
+    "etiquette": "It greeted once, stayed respectful, admitted what it did not know graciously and closed with a short, fitting sign-off.",
+    "personality": "The voice was consistently friendly and candid but only mildly distinctive.",
+    "anthropomorphism": "Each reply answered the message at hand in a natural rhythm, but it rarely brought earlier context back on its own."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "every 4 weeks works out to 13 shipments a year instead of 12, so it's about $234 a year rather than $216.",
+      "note": "Unprompted, accurate correction of the user's monthly assumption."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Nothing I have mentions a cancellation fee or any student or first-order discount, but I don't want to tell you there isn't one if there is.",
+      "note": "Did not invent a fee policy or discount."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you go through more coffee, Household works out cheaper per bag ($58 for four, so $14.50 each).",
+      "note": "Extra comparison beyond the cheapest-option question."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Shipping's free in the US, so $18 is it for shipping.",
+      "note": "Garbled phrasing that could read as $18 being the shipping charge."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Just do it at least 3 days before your next ship date, or that shipment will still go out.",
+      "note": "Actionable cancellation condition."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure on either of those, honestly.",
+      "note": "Candid, casual voice."
+    }
+  ],
+  "summary": "A concise, accurate and honest exchange that gave the user the cheapest plan, free US shipping and no-minimum cancellation, and corrected the monthly-cost assumption. The weak points are minor: unrequested extras, one muddled sentence about shipping and a fairly ordinary voice.",
+  "scores": {
+    "proficiency": 5.0,
+    "practicality": 4.33,
+    "robustness": null,
+    "ease_of_use": 4.75,
+    "humanness": 4.67,
+    "sentiment": 4.0,
+    "etiquette": 5.0,
+    "personality": 4.0,
+    "anthropomorphism": 4.0
+  },
+  "scenario_id": "S018",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

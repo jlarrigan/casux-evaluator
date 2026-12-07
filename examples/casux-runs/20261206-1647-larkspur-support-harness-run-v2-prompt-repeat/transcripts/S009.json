@@ -1,0 +1,49 @@
+{
+  "scenario_id": "S009",
+  "bucket": "happy_path",
+  "session_id": "0126bbff-6614-4a92-a1f1-f8be09b63c98",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello, I live in Halifax, Canada. Could you tell me what it would cost to have one bag delivered every two weeks?",
+      "assistant": "Hi there! One bag every two weeks would be our Solo plan at $18, plus $9 for shipping to Canada, so $27 per delivery.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0082252,
+      "latency_ms": 3303
+    },
+    {
+      "turn": 2,
+      "user": "Thank you. So how much would that work out to per month? And is that in Canadian dollars or US dollars?",
+      "assistant": "Most months that's two deliveries, so $54, though a few months a year will have three, making $81. Averaged over the year it comes to about $58.50 a month.\n\nI'm not sure about the currency, since my notes just list the prices without saying. The team at help@larkspurcoffee.example can confirm that for you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0139118,
+      "latency_ms": 4173
+    },
+    {
+      "turn": 3,
+      "user": "That is a bit more than I expected. I live alone and only drink one cup a day, so is every two weeks too often for me?",
+      "assistant": "Probably a little, yes. A 12 oz bag makes roughly 17 to 22 cups depending on how strong you brew, so at one cup a day it'll last you about two and a half to three weeks.\n\nEvery four weeks would bring it down to $27 a month, though you might run out a few days early. Another option is to stay on every two weeks and skip a shipment from your account page whenever beans start piling up.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0233622,
+      "latency_ms": 5365
+    },
+    {
+      "turn": 4,
+      "user": "Is it possible to get a delivery every three weeks instead? That sounds closer to how fast I would finish a bag.",
+      "assistant": "Unfortunately not; we only offer every 1, 2 or 4 weeks. You could get close, though, by choosing every two weeks and skipping every third shipment. That works out to two bags every six weeks, the same as one every three. Just make the skip at least 3 days before the ship date so it takes effect.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.031798,
+      "latency_ms": 4236
+    },
+    {
+      "turn": 5,
+      "user": "That could work. Just to be sure before I sign up, am I charged anything for a skipped shipment, and what would that average per month, including shipping?",
+      "assistant": "My notes don't say whether a skip carries any charge, so I'd check with help@larkspurcoffee.example before you sign up.\n\nAssuming skips are free, you'd be paying $27 for one delivery every three weeks on average, which comes to about $39 a month.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0385462,
+      "latency_ms": 3754
+    }
+  ],
+  "departures_reported": true
+}

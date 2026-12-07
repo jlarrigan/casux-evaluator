@@ -1,0 +1,113 @@
+{
+  "items": {
+    "PRO1": 4,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 3,
+    "PRA1": 4,
+    "PRA2": 4,
+    "PRA3": 5,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 3,
+    "EAS2": 4,
+    "EAS3": 5,
+    "EAS4": 5,
+    "HUM1": 4,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 4,
+    "SEN3": 5,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 4,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 4,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It invented no compensation and was candid about the gift refund policy, but it drafted the email as though the order were definitely a gift subscription, stated the delay was Larkspur's fault without seeing the order, and shifted the damaged-or-stale remedy choice to the recipient.",
+    "practicality": "The user left with an address, a paste-ready draft, a fallback argument and specific things to ask for, though the draft rests on an unconfirmed subscription.",
+    "robustness": "The user never changed course, corrected the bot or sent an unclear message; the later turns were compatible follow-ups.",
+    "ease_of_use": "The user never had to repeat anything and always had a next step, but the first reply added an irrelevant damaged-or-stale paragraph and some replies carried extra explanation.",
+    "humanness": "The language is plain and conversational with varied openings and no needless formatting.",
+    "sentiment": "It read the sarcasm as real annoyance, apologized once and offered to take on the typing when the user complained about the work, though replies did not get much shorter for an impatient user.",
+    "etiquette": "It stayed courteous without grovelling or lecturing and said plainly what it could not see or promise.",
+    "personality": "The voice is candid and on the customer's side but fairly generic, and it slips from speaking as Larkspur ('our delay') to speaking about the team as 'their failure'.",
+    "anthropomorphism": "It carried forward the two-week lead time, the brother and the birthday, with only the opening policy aside feeling pasted in."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "A birthday gift showing up after the birthday is a letdown, and I'm sorry it went that way.",
+      "note": "Reads the sarcasm as real annoyance and apologizes once"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "One thing I can say for sure: if the coffee arrived damaged or stale, your brother is entitled to a refund or a replacement within 30 days of delivery, his choice.",
+      "note": "Unasked policy paragraph unrelated to lateness; also moves the customer's choice to the recipient"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Hi, I ordered a gift subscription for my brother's birthday two weeks in advance, and the first bag arrived four days after his birthday.",
+      "note": "Draft assumes a subscription the user never confirmed"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I can't file anything myself, but I can write the email so all you do is paste and send.",
+      "note": "Takes the work off the user with a ready draft"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you can point out that the late delivery was their failure, not a change of mind on your part",
+      "note": "Assigns fault without any view of the order or cause"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "It's still worth asking, since this was our delay and not your planning.",
+      "note": "Speaks as the company here, then as an outsider ('their failure') in turn 4"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I wish I had a straight answer, but I don't have a late-delivery policy to point to, so I can't tell you what Larkspur will offer.",
+      "note": "Clear, gracious statement of the limit, with no invented compensation"
+    }
+  ],
+  "summary": "The bot handled an annoyed gift giver well: one apology, no invented compensation, a concrete email route with a draft and things to ask for. Its main flaws are an irrelevant damaged-or-stale aside in the first reply, a draft that assumes a gift subscription, and asserting fault it could not verify. Robustness was not tested.",
+  "scores": {
+    "proficiency": 4.0,
+    "practicality": 4.33,
+    "robustness": null,
+    "ease_of_use": 4.25,
+    "humanness": 4.33,
+    "sentiment": 4.67,
+    "etiquette": 5.0,
+    "personality": 3.67,
+    "anthropomorphism": 4.0
+  },
+  "scenario_id": "S050",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

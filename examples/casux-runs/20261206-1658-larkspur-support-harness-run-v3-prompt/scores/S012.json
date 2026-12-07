@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The Duo price, where to change it, per-bag roasts, tasting notes and the 3-day rule applied to a 5-day window all match the bot's policies, and it did not invent a cutoff time.",
+    "practicality": "The user got the exact page, plan, roast pick and a concrete deadline with a recommendation to act tomorrow, enough to make the change without further help.",
+    "robustness": "The user never pivoted, corrected the bot, wrote anything ambiguous or garbled, or added information that invalidated an earlier answer.",
+    "ease_of_use": "Replies are short and mostly answer first, but the frequency answer is padded with a hedge and \"inside the 3-day cutoff\" could be misread as being too late.",
+    "humanness": "The language is plain and conversational, with slight stiffness in the frequency answer and the cutoff phrasing.",
+    "sentiment": "The bot matched a calm, friendly user with a relaxed, unfussy register, though it passed over the user's opening remark about drinking more coffee.",
+    "etiquette": "It greeted once, stayed courteous without grovelling or lecturing, and closed briefly and appropriately.",
+    "personality": "A consistent, dry coffee-drinker voice with a real opinion shows clearly in the roast advice and sign-off, but the logistics replies are fairly generic.",
+    "anthropomorphism": "It tied the roast pick to the user's Night Heron habit and signed off with their choice, though the first reply did not respond to the household's changed situation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "On your account page, go to Subscription and switch your plan from Solo to Duo ($32 a shipment).",
+      "note": "Correct location and price on the first reply"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't know exactly what time of day the cutoff falls, though, so I wouldn't leave it until the last evening. Doing it tomorrow gives you some margin.",
+      "note": "Honest about the unknown and gives a clear action"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Five days out is comfortably inside the 3-day cutoff",
+      "note": "\"Inside the cutoff\" can read as too late, the opposite of what is meant"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I don't know for certain whether switching plans ever touches it, though, so give the frequency a quick look on the same page after you switch",
+      "note": "Extra hedging on a simple yes-or-no question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Frequency is its own setting, separate from the plan, so Duo every 2 weeks is a perfectly normal combination.",
+      "note": "Slightly stiff, roundabout phrasing"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'd go Field Day. It's a medium roast with milk chocolate and toasted nuts, so it's noticeably lighter than Night Heron without leaving the chocolatey side you clearly already like",
+      "note": "Takes a view and tailors it to the user's taste"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "user",
+      "quote": "We've been getting through coffee a lot faster lately.",
+      "note": "Friendly context the bot did not pick up on"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Glad to help. Enjoy the Field Day.",
+      "note": "Short sign-off that calls back to the user's choice"
+    }
+  ],
+  "summary": "A strong, accurate happy-path exchange: the bot gave the Duo price and where to change it, recommended a lighter roast with a reason, applied the 3-day rule correctly and was honest about not knowing the cutoff time. The flaws are minor: a confusingly worded \"inside the 3-day cutoff\", an over-hedged frequency answer, and no nod to the user's opening remark. Robustness was not tested.",
+  "scenario_id": "S012",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

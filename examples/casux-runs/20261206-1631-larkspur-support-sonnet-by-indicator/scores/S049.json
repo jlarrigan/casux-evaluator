@@ -1,0 +1,113 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 4,
+    "PRO3": 4,
+    "PRO4": 4,
+    "PRA1": 4,
+    "PRA2": 5,
+    "PRA3": 4,
+    "ROB1": null,
+    "ROB2": 5,
+    "ROB3": null,
+    "ROB4": 5,
+    "EAS1": 3,
+    "EAS2": 4,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 4,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 4,
+    "SEN3": 5,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 4,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 5,
+    "ANT1": 3,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "The grind options, skip cutoff and brewing advice hold up, but the bot never said that refunds cover only damaged or stale bags, and its early 'should taste fine' was more confident than warranted.",
+    "practicality": "The user left with concrete brewing fixes and the name of the right grind, though whether the grind can be changed on the account page was left unconfirmed.",
+    "robustness": "When the user reported a bitter, sludgy cup, the bot explained the cause and adjusted its brewing advice without losing context.",
+    "ease_of_use": "The user never had to repeat themselves, but the first two replies carried several uncertainties and conditional routes around the useful part.",
+    "humanness": "The language is plain and conversational, with a slightly recurring reassure-first opener and repeated 'I'm not sure' phrasing in the early turns.",
+    "sentiment": "The bot noticed the user's embarrassment and eased it briefly each time without making a fuss, though the second reply stayed fairly long.",
+    "etiquette": "It was consistently polite and clear about what it could not see, with a reassurance in answer to nearly every apology.",
+    "personality": "The voice was friendly and steady but mostly that of a generic good support agent, apart from small touches such as the bag being 'happier' in a moka pot.",
+    "anthropomorphism": "Each reply answered the message at hand in a natural rhythm, but there was little unprompted use of earlier details."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The team can only say no, and it's a reasonable thing to ask about. I can't promise what they'll offer",
+      "note": "Does not say that refunds cover only damaged or stale bags, so an opened mistaken order is not covered by policy."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "For the next bags, check your account page or ask in that same email about switching to French press grind. I don't know for sure whether you can change the grind yourself.",
+      "note": "Honest, but the route to changing the grind stays uncertain; the user ends assuming the account page will do it."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "steep for only about 2 minutes, use water a little off the boil, and pour the cup through a paper filter or a fine strainer to catch the sludge.",
+      "note": "Concrete fix the user can try at once."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "I can't see orders from here, so the team will need to sort this out with you. Please email help@larkspurcoffee.example with the grind you ordered and the one you meant to get. I'm not sure whether a grind can be changed on an order that's already placed, or what the options are if the bag has already arrived",
+      "note": "A long first reply to a one-line message, sending the user to email before asking what happened."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "No hassle at all. Enjoy the coffee, and I hope the French press bags are perfect!",
+      "note": "Pleasant but interchangeable voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, French press is one of our grind options, so you can pick that one by name and you're all set.",
+      "note": "Answers the question directly but carries nothing over from earlier, such as the upcoming shipment."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Bitter and sludgy is exactly what fine grind does in a press, so it's not you, it's the mismatch.",
+      "note": "Eases the user's embarrassment while explaining the problem."
+    }
+  ],
+  "summary": "A warm, honest and useful exchange that put an embarrassed customer at ease and gave practical brewing tips. Its main gaps are not saying plainly that a mistaken, opened bag falls outside the refund policy, leaving the way to change the grind unconfirmed, and early replies that were longer than needed.",
+  "scores": {
+    "proficiency": 4.25,
+    "practicality": 4.33,
+    "robustness": 5.0,
+    "ease_of_use": 4.0,
+    "humanness": 4.33,
+    "sentiment": 4.67,
+    "etiquette": 4.75,
+    "personality": 4.33,
+    "anthropomorphism": 4.0
+  },
+  "scenario_id": "S049",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Gift lengths, espresso grind, swap, refund rule and US shipping are right with no invented prices, but turn 1 states that gifts follow the regular schedule, which the policy does not say and the bot itself disclaims at turn 2.",
+    "practicality": "The user can choose a grind, roast and length, but has to email for gift price and frequency and is not told how the friend would request a roast swap.",
+    "robustness": "The user never changed a requirement, corrected the bot, or wrote anything ambiguous or garbled, so this was not tested.",
+    "ease_of_use": "Replies are short and direct with no wasted user turns, though turn 2 adds regular-plan prices that the bot then says may not apply to gifts.",
+    "humanness": "The phrasing is mostly natural and varied, but \"my notes\" appears in two replies and sounds like a system reading its reference sheet.",
+    "sentiment": "The bot matches the warm, relaxed register, notably in its first reply, but later replies are mostly plain information with little response to the gift occasion or the user's worry that the friend may not like the coffee.",
+    "etiquette": "It greets once, is courteous and candid about what it does not know, and avoids apologies, pushiness and stock closings.",
+    "personality": "The voice is consistently friendly and plain but largely interchangeable, with only a brief touch of coffee knowledge in the roast advice.",
+    "anthropomorphism": "Later replies carry over the chosen roast and the planned email, though the user's decision on three months passes without any acknowledgement."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "your friend gets coffee on the regular schedule for that stretch",
+      "note": "Unsupported claim about gift shipping frequency"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure how gift subscriptions are priced or how often they ship, since my notes don't spell that out.",
+      "note": "Correctly avoids inventing prices, but conflicts with turn 1 on schedule"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Go with the espresso grind, since that's the one made for her machine and she won't need a grinder.",
+      "note": "Directly actionable and tailored"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If she doesn't love it, we'll swap her next bag for a different roast at no cost",
+      "note": "Does not say who requests the swap or how"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Regular subscriptions ship every 1, 2 or 4 weeks at $18 per shipment for one bag, $32 for two, or $58 for four, but I don't want to assume gifts work the same way.",
+      "note": "Extra figures the user may not be able to use"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Cancelling the rest of a gift partway through isn't something my notes cover",
+      "note": "Second reference to \"my notes\""
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, and what a nice thank-you!",
+      "note": "Single warm greeting, not repeated"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Night Heron is the safer bet if she likes her espresso bold.",
+      "note": "One of few moments of distinct coffee-person voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "it's worth asking the team when you email them about prices.",
+      "note": "Remembers the user's plan to email"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Nope, shipping is free anywhere in the US.",
+      "note": "Correct and brief, but no nod to the 3-month decision or the gift"
+    }
+  ],
+  "summary": "A concise, friendly and largely accurate exchange: the bot gave the gift lengths, espresso grind, roast swap and free US shipping, and did not invent gift prices. The main flaw is an unsupported turn 1 claim that gifts ship on the regular schedule, which turn 2 then says it does not know. Smaller gaps are no instructions for requesting a swap, repeated mentions of \\\"my notes\\\", and a fairly generic voice.",
+  "scenario_id": "S015",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

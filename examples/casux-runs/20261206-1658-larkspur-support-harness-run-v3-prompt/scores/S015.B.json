@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, grind, refund rule and shipping all match policy, but the bot wrongly called a roughly three-week bag a good fit for a four-week delivery cycle.",
+    "practicality": "The user left able to order, knowing the length, price, espresso grind, a recommended roast and what happens if the friend dislikes it.",
+    "robustness": "Nothing tested it: the user only asked compatible follow-ups and added details, with no reversal, correction, ambiguity or garbled message.",
+    "ease_of_use": "Replies were short and led with the answer, though the first added an unrequested Canada fee and roast pitch, and the roast-switching route was explained more than once.",
+    "humanness": "The sentences are plain, varied and conversational, with no repeated openers or stock sign-offs.",
+    "sentiment": "The bot matched the user's warm, relaxed register and acknowledged the thank-you occasion, in a calm exchange that asked for little further adaptation.",
+    "etiquette": "It greeted once, was candid about the no-refund rule without lecturing, and closed briefly and graciously.",
+    "personality": "A consistent, lightly opinionated coffee-person voice gives clear picks, though it is fairly restrained and less distinctive in the later replies.",
+    "anthropomorphism": "The bot carried the thank-you purpose and the missing grinder into its advice, but the last two turns are mostly straightforward question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "for someone who drinks one a day it lasts roughly three weeks. With a bag arriving every 4 weeks, that's a good fit for a one-cup-a-day person, and a bit tight for a two-cup one.",
+      "note": "A one-cup drinker would run out about a week early, and a two-cup drinker far sooner than 'a bit tight' suggests."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Not once the first bag has shipped, no.",
+      "note": "States the gift refund rule correctly and plainly."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Go with the espresso grind, since she can't grind it herself.",
+      "note": "Direct, tailored choice."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "For a thank-you I'd lean 3, unless this is a big one.",
+      "note": "Takes a side on the user's dilemma."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "US shipping is included (Canada adds $9 a shipment).",
+      "note": "Unrequested detail in the longest reply."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "she can email us and we'll switch her to a different roast for the rest of the gift",
+      "note": "Largely repeats the switching route already given in turns 1 and 3."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Milk chocolate and toasted nuts makes a lovely, rounded shot and holds up in a latte too.",
+      "note": "Natural, everyday coffee talk."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That's right, $54 for the 3 months, with US shipping included. I hope she enjoys it.",
+      "note": "Confirms and signs off briefly without a stock line."
+    }
+  ],
+  "summary": "A short, friendly and effective gift consultation: the user got correct prices, the espresso grind, a roast pick and the refund rule, and was ready to order. The main flaw is in turn 2, where the bot's own figures show a bag running out before the next arrives, yet it called that a good fit. Minor points are some extra detail in the first reply and the roast-switching route being repeated. Robustness was not tested.",
+  "scenario_id": "S015",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

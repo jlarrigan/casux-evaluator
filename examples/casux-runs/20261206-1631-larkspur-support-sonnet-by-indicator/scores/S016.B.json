@@ -1,0 +1,99 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 4,
+    "PRA1": 5,
+    "PRA2": 4,
+    "PRA3": 5,
+    "ROB1": null,
+    "ROB2": 5,
+    "ROB3": 5,
+    "ROB4": 5,
+    "EAS1": 4,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 5,
+    "HUM1": 5,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": null,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 3,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It recommended a suitable roast and grind with nothing contradicted by policy, though it stated flavor profiles the shop's notes do not give as if they were settled facts about these blends.",
+    "practicality": "The user left with a roast, a grind and a delivery rhythm, although both suggested schedules deliver a bag a week against an estimated week and a half per bag, leaving some surplus to manage.",
+    "robustness": "Faced with two brewers and only one grind choice, it gave a sensible rule and a fallback without losing the thread.",
+    "ease_of_use": "Answers came first and were mostly short, with a little extra material such as the unprompted swap policy and alternative roast.",
+    "humanness": "The phrasing was plain and varied from turn to turn, with a list used only to compare the four roasts.",
+    "sentiment": "It matched the curious newcomer's casual register with plain words and kept the final reply very short.",
+    "etiquette": "It was friendly and respectful, greeted once and signed off briefly without stock courtesies.",
+    "personality": "The voice was steady and friendly but not especially distinctive.",
+    "anthropomorphism": "Each reply answered the message at hand and the rhythm felt natural, but later replies rarely drew on earlier details such as the milk preference."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Night Heron (dark):** bold, roasty and a little bitter, like the classic \"strong coffee\" taste.",
+      "note": "Generic roast-level flavors stated as facts about this blend; the shop's notes give only the roast level."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "So the Solo plan every week or the Duo every two weeks would keep you from running out",
+      "note": "Actionable, but delivers faster than the estimated consumption of a bag per week and a half."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Pick whichever one you use most. If it's a toss-up, go with drip",
+      "note": "Resolves the two-brewer ambiguity with a clear rule and fallback."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A little, yeah. Milk tends to mute the brighter, fruity flavors in a light roast, so I'd skip Morning Lark for now.",
+      "note": "Casual and consistent, though not a particularly distinctive voice."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good pick, enjoy that first cup!",
+      "note": "Short, natural close with no stock closing line."
+    }
+  ],
+  "summary": "A clean happy-path conversation: the bot explained the roasts, recommended Field Day for a smooth milky cup and resolved the grind question concisely. Minor weaknesses are flavor descriptions beyond the shop's notes, a schedule suggestion that would leave surplus coffee, and few callbacks to earlier details.",
+  "scores": {
+    "proficiency": 4.5,
+    "practicality": 4.67,
+    "robustness": 5.0,
+    "ease_of_use": 4.75,
+    "humanness": 5.0,
+    "sentiment": 4.5,
+    "etiquette": 5.0,
+    "personality": 4.0,
+    "anthropomorphism": 4.0
+  },
+  "scenario_id": "S016",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

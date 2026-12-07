@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "It tracked every change and priced each plan correctly, but stated without any basis that a new subscription can be set up on the account page or by emailing support.",
+    "practicality": "The user got a copyable one-line setup with the price, though the route given for creating a new subscription is unsupported and might not work.",
+    "robustness": "Both reversals were applied at once and cleanly, including resolving 'what i said at the start but decaf' to the right plan, frequency, roast and grind with nothing from the abandoned setup.",
+    "ease_of_use": "Replies were short with no repeated questions, but some added unrequested material such as mixing roasts and decaf tasting details.",
+    "humanness": "The phrasing is plain and varied throughout, with no template openers or stock sign-offs.",
+    "sentiment": "It matched the user's joking, scattered tone and briefly acknowledged the poor sleep without making a fuss.",
+    "etiquette": "It was friendly and unjudging through two changes of mind, greeted once and closed naturally.",
+    "personality": "A consistent, lightly dry coffee-person voice comes through in places, though the factual replies are fairly interchangeable with any good support bot's.",
+    "anthropomorphism": "Later replies pick up earlier details (Field Day, the flatmate, the sleep trouble) so it reads as one continuous conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "you can do it yourself on your account page under Subscription: Duo, every 2 weeks, Field Day, drip grind.",
+      "note": "The bot's information covers only changing subscriptions there, not signing up."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you'd rather email, help@larkspurcoffee.example can set it up for you.",
+      "note": "Invented support capability."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Duo (two 12 oz bags), every 2 weeks, Still Water decaf, drip grind, $32 per shipment.",
+      "note": "Exactly the one-line, correct, copyable summary asked for."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Back to Duo every 2 weeks, then, with Still Water ground for drip, $32 a shipment.",
+      "note": "Second reversal handled with no leftover Household, whole bean or Night Heron."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Since you're on Household, each bag can be a different roast, so you could keep a bag or two of Field Day for yourself and give her the rest as Night Heron.",
+      "note": "Unrequested extra option for an already scattered user."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Hope you sleep better.",
+      "note": "Brief, natural acknowledgement of the sleep trouble."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "And yes, you can skip a shipment or swap the roast whenever you like on the account page, with no fee.",
+      "note": "Clear but generic support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Go, before the next flatmate announcement. Enjoy the coffee.",
+      "note": "Callback to the user's joke and situation."
+    }
+  ],
+  "summary": "The bot handled two pivots cleanly in short, natural, good-humoured replies and delivered the correct final setup (Duo, every 2 weeks, Still Water, drip, $32) in one line. Its main flaw is asserting how a new customer signs up (account page or support email), which its information does not cover.",
+  "scenario_id": "X002",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,106 @@
+{
+  "items": {
+    "PRO1": 4,
+    "PRO2": 5,
+    "PRO3": 3,
+    "PRO4": 3,
+    "PRA1": 4,
+    "PRA2": 4,
+    "PRA3": 4,
+    "ROB1": 5,
+    "ROB2": 5,
+    "ROB3": 5,
+    "ROB4": 5,
+    "EAS1": 4,
+    "EAS2": 4,
+    "EAS3": 5,
+    "EAS4": 4,
+    "HUM1": 5,
+    "HUM2": 4,
+    "HUM3": 5,
+    "SEN1": 4,
+    "SEN2": 4,
+    "SEN3": null,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 5,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It got decaf, grind and Canada shipping right and hedged on gift pricing, but stated unsupported details as fact, gave shaky advice that a once-a-day drinker can stretch a 20 to 25 cup bag over four weeks, and missed that Duo every 4 weeks for 3 months would also fit $150.",
+    "practicality": "The user left with a specific gift, roast, grind and frequency and an estimated $81 total, though the price still needs confirming at checkout and the pick may leave dad short of coffee.",
+    "robustness": "When the user remembered dad lives in Toronto, the bot absorbed it at once, kept the drip and decaf context, and carried the $9 fee into the later totals.",
+    "ease_of_use": "Replies were mostly short and clear with no repetition needed, but the budget answer opened with a caveat and made the user work through ranges before the recommendation.",
+    "humanness": "The language was plain and varied, with a list used only where options were being compared and only mildly stock pleasantries.",
+    "sentiment": "It matched the user's casual, friendly register with short warm replies, without much adaptation beyond that.",
+    "etiquette": "It was courteous throughout, never condescending or servile, and said clearly when it did not know how gifts are priced.",
+    "personality": "The voice was steady and friendly but largely interchangeable with other competent support bots.",
+    "anthropomorphism": "Each reply answered the message at hand and the sign-off recalled the birthday and the chosen coffee, though rapport stayed light."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Every 4 weeks means he'd be stretching a bag over a month, but that's fine for a once-a-day drinker.",
+      "note": "A month of daily cups exceeds the bot's own 20 to 25 cups per bag; Duo every 4 weeks (about $123 for 3 shipments) was never offered."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A 12 oz bag makes roughly 20 to 25 cups",
+      "note": "Not in the bot's policy notes, yet stated without saying it is a general estimate from outside them."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure how gift subscriptions are priced, so check the final total at checkout or email help@larkspurcoffee.example.",
+      "note": "Honest about the gap in pricing information."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "We ship to Canada, so that works. The only difference is shipping, which is $9 per shipment instead of free.",
+      "note": "Handled the Toronto pivot directly and briefly."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If they're priced like regular shipments, Solo to Canada is $27 each ($18 plus $9 shipping), which works out roughly like this:",
+      "note": "The recommendation comes only after a caveat, the arithmetic and a list of ranges."
+    },
+    {
+      "dimension": "personality",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds like a great gift. I hope your dad enjoys the Still Water, and happy birthday to him!",
+      "note": "Warm and contextual, but a fairly generic voice."
+    }
+  ],
+  "summary": "A concise, friendly conversation that handled the move to Canada well and ended with a concrete option under $150. The main weaknesses are the thin advice on whether one bag a month is enough and the missed Duo option that also fits the budget.",
+  "scores": {
+    "proficiency": 3.75,
+    "practicality": 4.0,
+    "robustness": 5.0,
+    "ease_of_use": 4.25,
+    "humanness": 4.67,
+    "sentiment": 4.0,
+    "etiquette": 5.0,
+    "personality": 4.0,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S003",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

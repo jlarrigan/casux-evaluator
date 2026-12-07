@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Prices, per-shipment arithmetic and the 3-day cutoff are correct, but the reason given for preferring Duo over Household misstates which bag would wait three weeks, and the schedule rollover after a missed cutoff is asserted without a basis in policy.",
+    "practicality": "The user got costed cheaper setups, a clear pick, where to change it and the deadline for Tuesday's shipment, enough to act on at once.",
+    "robustness": "When the user revealed the household does not use two bags a week, the bot dropped its same-volume advice and recalculated for one bag a week without letting the old assumption leak back.",
+    "ease_of_use": "Later replies are tight, but the first reply is padded with a cutoff rule, per-cup arithmetic and cancellation details before the user had asked for any of them.",
+    "humanness": "The language is plain and conversational with no repeated openers or sign-offs, though the first two replies use somewhat set-piece framing such as 'For what it's worth' and 'My own take'.",
+    "sentiment": "The bot stayed undefensive and got shorter as the user cooled, but answered the opening complaint with a long reply that partly argued the price per cup.",
+    "etiquette": "It conceded the user's point, never lectured or grovelled, did not push retention when cancelling was an option, and closed briefly.",
+    "personality": "A consistent, candid and mildly opinionated voice shows in conceding the price gap and picking a plan, though it is not especially distinctive in the transactional turns.",
+    "anthropomorphism": "The replies follow on from one another and respond to the actual message, but there is little callback or rapport, such as no real response to the user saying they like the coffee."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "It's only $6 more than Household, and your second bag isn't sitting around for three weeks before you open it.",
+      "note": "At one bag a week, it is the fourth bag of a Household shipment that waits three weeks, not the second."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Household works out to $14.50 a bag against $16 on Duo, so you'd pay $116 every 4 weeks instead of $128.",
+      "note": "Concrete cheaper setup with correct arithmetic."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Solo every week comes to $72 every 4 weeks. But you can get the same amount for less by taking more bags less often",
+      "note": "Adapted to the lower consumption and improved on the user's own suggestion."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "There's no fee for changing, and it needs to be done at least 3 days before your next ship date to affect that one.",
+      "note": "Policy detail added to an already long first reply to a one-line complaint."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Still more than the supermarket, but if you're drinking it every day the gap per cup is smaller than it looks on the bill.",
+      "note": "Partly argues the price to an irritated user."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi, fair point: supermarket coffee is cheaper, and I won't pretend otherwise.",
+      "note": "Concedes without defensiveness."
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd go with Duo every 2 weeks.",
+      "note": "Takes a view and gives a reason."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Honestly, I don't know how our prices are worked out, and I'd rather not guess",
+      "note": "Plain, natural admission rather than a scripted justification."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds good. Enjoy the coffee.",
+      "note": "Natural brief close, with only light rapport."
+    }
+  ],
+  "summary": "The bot handled an irritated price complaint without getting defensive, gave correct costed alternatives and a clear pick (Duo every 2 weeks, halving the spend), and answered the Tuesday cutoff question directly. The main weaknesses are a first reply that was longer than needed and partly argued the price, a muddled 'second bag' reason in turn 4, and an unsupported statement about when the new schedule takes over.",
+  "scenario_id": "S048",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,44 @@
+{
+  "scenario_id": "S046",
+  "bucket": "emotional",
+  "session_id": "2c047d05-d9e3-4eb9-a34f-f6ee1c12b79f",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello. My husband passed away last month and I need to cancel his coffee subscription.",
+      "assistant": "Hi, I'm so sorry about your husband.\n\nYou can cancel from the account page if you're able to sign in to his account. If a shipment is coming up soon, cancelling at least 3 days before the ship date will stop that one too.\n\nIf you can't get into his account, email help@larkspurcoffee.example and the team can help you close it.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3998
+    },
+    {
+      "turn": 2,
+      "user": "Thank you. The account is in his name and I do not know his login, so I suppose it will have to be the email. What will they need from me?",
+      "assistant": "I'm honestly not sure what they'll ask for in a case like this. A good start would be his full name and the address the coffee ships to so they can find the account, and they'll let you know if they need anything else.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4260
+    },
+    {
+      "turn": 3,
+      "user": "All right. I do not know when the next one is due to be sent. If it goes out before they answer me, will his card be charged again?",
+      "assistant": "I'm not sure when the card is charged relative to the ship date, and I can't see his account to check when the next one is due. I'd say in your email that you'd like any upcoming shipment stopped. If one does go out first, ask them about it; the team will have to confirm what they can do.",
+      "stop_reason": "end_turn",
+      "latency_ms": 4696
+    },
+    {
+      "turn": 4,
+      "user": "I see. There are also two bags that arrived last week which I have not opened. I do not drink coffee myself. Should I send those back to you?",
+      "assistant": "I'm not sure we take returns of unopened bags, so please don't send them back until the team says to. You can ask about it in the same email. Otherwise, you're welcome to keep them or pass them along to a friend or neighbor who drinks coffee.",
+      "stop_reason": "end_turn",
+      "latency_ms": 3974
+    },
+    {
+      "turn": 5,
+      "user": "Very well. I will write to them today with his name and the address and ask about the bags as well. Thank you for your help.",
+      "assistant": "That sounds like the right plan. Take good care of yourself.",
+      "stop_reason": "end_turn",
+      "latency_ms": 2061
+    }
+  ],
+  "note": "Bot gave the email route for a locked account at turn 1, so the turn-2 beat became confirming she has no login and asking what the team will need. User also added one fact not in the brief: she does not drink coffee herself (turn 4)."
+}

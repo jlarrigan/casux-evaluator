@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 5,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The roast, bag size and grind answers meet the user's needs, but both suggested schedules deliver about half again as much coffee as the bot's own week-and-a-half-per-bag estimate calls for, and it does not say so plainly.",
+    "practicality": "The user got a single roast recommendation suited to smooth coffee with milk and a clear rule for choosing the grind, and settled both by the last turn.",
+    "robustness": "Faced with two brewers and only one grind choice, the bot gave a usage-based rule plus a drip fallback with its trade-off, which resolved the question in one reply without a redundant clarification.",
+    "ease_of_use": "Replies were short and led with the answer, the one list was used to compare four roasts, and the user never had to repeat or re-ask anything.",
+    "humanness": "The phrasing is plain and conversational, with varied openings and no template sign-offs.",
+    "sentiment": "The bot matched the user's casual register and gave an unsure beginner an easy starting point, though it did little beyond that to respond to their uncertainty.",
+    "etiquette": "It greeted once, stayed polite without gushing or lecturing, and closed briefly when the user was done.",
+    "personality": "The voice is friendly and consistent but largely interchangeable with any competent support bot, with little sense of someone who enjoys coffee.",
+    "anthropomorphism": "The exchange flows naturally and builds on earlier answers, but later replies rarely call back to the user's milk preference or newcomer situation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "At two cups a day it'll last you roughly a week and a half... So the Solo plan every week or the Duo every two weeks would keep you from running out",
+      "note": "Both schedules supply a bag a week against use of about a bag per 10 days, so coffee would pile up."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Field Day is probably your best bet since it's smooth and still tastes like coffee through the milk.",
+      "note": "One clear recommendation tied to the stated preferences."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Pick whichever one you use most. If it's a toss-up, go with drip",
+      "note": "Resolves the two-brewer question with a rule and a fallback."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good pick, enjoy that first cup!",
+      "note": "Short close with no stock add-ons."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A little, yeah. Milk tends to mute the brighter, fruity flavors in a light roast, so I'd skip Morning Lark for now.",
+      "note": "Natural spoken phrasing that answers directly."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "If you're used to grocery store or diner coffee, Field Day is an easy place to start.",
+      "note": "Gives a newcomer a low-pressure starting point."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "you can always adjust the schedule later if you're drowning in coffee or running short.",
+      "note": "A rare touch of colour in an otherwise generic support voice."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good pick, enjoy that first cup!",
+      "note": "Warm but could close almost any order; no callback to milk or the drip machine."
+    }
+  ],
+  "summary": "A short, successful conversation: the bot explained the roasts, recommended Field Day for a smooth milky cup and settled the grind question clearly. The main weaknesses are a schedule suggestion that would leave the user with surplus coffee without saying so plainly, and a pleasant but fairly generic voice.",
+  "scenario_id": "S016",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

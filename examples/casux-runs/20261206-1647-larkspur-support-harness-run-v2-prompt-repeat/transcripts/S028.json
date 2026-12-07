@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S028",
+  "bucket": "pivot",
+  "session_id": "b1124e75-4b18-447e-85a8-5143fc8a6d1c",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "the coffee ive been getting is weak. tastes watery",
+      "assistant": "Hi, sorry your coffee's been coming out thin. \"Watery\" usually means the grind doesn't match how you're brewing (French press grind in a drip machine, say) or there's not quite enough coffee in the dose. Which roast and grind are you getting, and how do you brew it? Then I can point you to the fix.\n\nIf you'd rather just try something bolder, we can swap your next bag to a different roast for free. Night Heron, our dark roast, is the fullest-bodied.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0122412,
+      "latency_ms": 5329
+    },
+    {
+      "turn": 2,
+      "user": "morning lark. french press",
+      "assistant": "That's probably most of it. Morning Lark is a light roast, so it's naturally lighter-bodied, and in a French press it can come across thin if the water's not hot enough or the dose is low. Try water just off the boil, a bit more coffee (around 2 tablespoons per 6 oz of water), and a full 4-minute steep. Also make sure your bags are French press grind, since anything finer tends to over-extract and turn muddy rather than full.\n\nIf you want more body without fussing, Field Day (medium) is a good middle step, and Night Heron goes all the way.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0238552,
+      "latency_ms": 6132
+    },
+    {
+      "turn": 3,
+      "user": "nah forget it. i just want to cancel. how do i do that",
+      "assistant": "You can cancel anytime from your account page. If your next ship date is less than 3 days out, that shipment will still go out, so it's worth doing it soon.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0294778,
+      "latency_ms": 3194
+    },
+    {
+      "turn": 4,
+      "user": "where on the account page? and how do i know when the next one ships",
+      "assistant": "I don't actually know the exact layout of the account page, so I don't want to send you hunting for a button that's named something else. Your account page is the place to start, and if the cancel option or ship date isn't obvious there, email help@larkspurcoffee.example and the team can cancel it for you and tell you when the next one ships.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0337268,
+      "latency_ms": 3640
+    },
+    {
+      "turn": 5,
+      "user": "ok. you said something about grind before, mine's been coming as drip. if i changed that or got the darker one instead does it cost extra?",
+      "assistant": "Good news there. Switching your next bag to a different roast is free, since Morning Lark didn't work for you. I'm not sure whether changing the grind or keeping the new roast on later shipments costs anything, so check your account page or ask the team at help@larkspurcoffee.example before you commit.\n\nDrip grind in a French press is a real mismatch, too. It's finer than a press wants, so the cup comes out muddy rather than full. French press grind plus Field Day or Night Heron would be a pretty different cup from what you've been drinking.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0477652,
+      "latency_ms": 7594
+    },
+    {
+      "turn": 6,
+      "user": "fine ill try one bag of night heron, french press grind. can you just change it? if its still bad im cancelling",
+      "assistant": "I can't make changes from here, unfortunately, since I don't have access to accounts. You can switch the roast and grind on your account page, or email help@larkspurcoffee.example and ask for Night Heron, French press grind, as your free roast swap.\n\nHope it's the one. If it's still not right, cancelling is all yours.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0564932,
+      "latency_ms": 3188
+    }
+  ],
+  "departures_reported": true,
+  "note": "At turn 4 added a follow-up about where to cancel and the next ship date. The drip grind detail came out at turn 5 along with the free-change question."
+}

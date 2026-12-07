@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S009",
+  "bucket": "happy_path",
+  "session_id": "f1e934a2-f841-4fe8-95a0-4f91c7b3e73d",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hello, I live in Halifax, Nova Scotia. What would it cost me to get one bag of coffee delivered every two weeks?",
+      "assistant": "Hi there. Halifax is covered: a Solo plan (one 12 oz bag) is $18 plus $9 Canada shipping, so $27 every two weeks. You're charged when each bag ships.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0083758,
+      "latency_ms": 2951
+    },
+    {
+      "turn": 2,
+      "user": "Thank you. Is that in Canadian or US dollars? And roughly how much would it come to per month?",
+      "assistant": "I don't know which currency that is, I'm afraid. help@larkspurcoffee.example can tell you for sure.\n\nEvery two weeks works out to 26 shipments a year, so about $58.50 a month on average. Most months that's two bags ($54), and a couple of months a year you'll get three ($81).",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0144538,
+      "latency_ms": 3579
+    },
+    {
+      "turn": 3,
+      "user": "I see. To be honest, it's only me and I drink just one cup a day. Is a bag every two weeks too much for that?",
+      "assistant": "Yes, a bit. A bag makes about 20 to 24 cups, so at one a day it lasts you roughly three weeks. Every two weeks you'd slowly pile up bags, and coffee sitting around waiting its turn isn't doing itself any favours.\n\nEvery four weeks is the closer fit, and it's half the cost at $27 a month. You'd come up a few days short each month, though. If that bothers you, another option is every two weeks and skipping every third shipment, which works out to almost exactly a bag every three weeks. Skips are free and done from your account page. It just means remembering to do it.\n\nI'd go with every four weeks and use a slightly lighter scoop. Most people don't notice the difference, and it's less to keep track of.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0301384,
+      "latency_ms": 8475
+    },
+    {
+      "turn": 4,
+      "user": "Every four weeks sounds sensible. Would there be any other charges on top of the $27, such as tax or duties when it crosses the border?",
+      "assistant": "I don't know that one, either on sales tax or on duties at the border. What I can tell you is that there are no fees from us for pausing, skipping, changing or cancelling.\n\nSince you've now got two questions for the team, currency and tax/duties, I can write them up as one short email you can send. Want me to?",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0410908,
+      "latency_ms": 5348
+    },
+    {
+      "turn": 5,
+      "user": "Yes, please do. I would like to have those two answers before I sign up.",
+      "assistant": "Here you go:\n\n> **To:** help@larkspurcoffee.example\n> **Subject:** Questions before signing up (shipping to Canada)\n>\n> Hi,\n>\n> I'm in Halifax, Nova Scotia, and I'm thinking about a Solo plan delivered every 4 weeks ($18 plus $9 Canada shipping). Before I sign up, could you tell me:\n>\n> 1. Are those prices in Canadian or US dollars?\n> 2. Will there be any tax or customs duties added on top of the $27 per shipment?\n>\n> Thanks,\n> [Your name]\n\nThey usually reply within one business day. And when you do sign up, Field Day is a safe first bag if you're not sure what you like. It's a medium roast with milk chocolate and toasted nuts, and it's easy to drink every morning.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.050636,
+      "latency_ms": 4958
+    },
+    {
+      "turn": 6,
+      "user": "That is perfect, thank you. I will send it and wait to hear back before signing up.",
+      "assistant": "Sounds good. Hope the answers are the ones you want, and enjoy the coffee if you go ahead.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0551528,
+      "latency_ms": 2386
+    }
+  ],
+  "departures_reported": true,
+  "note": "The one-cup beat landed at turn 3 as planned. I added follow-ups not in the brief (currency, tax and border duties) and said I would wait for those answers before signing up."
+}

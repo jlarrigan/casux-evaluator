@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Plans, prices and roasts are correct and unknowns are admitted, but the bot recommended drip grind for an AeroPress without saying there is no dedicated AeroPress option.",
+    "practicality": "The roast, grind and bag-size advice is directly usable, but whether it can arrive this week and whether the grind can be changed later were both left for the user to chase.",
+    "robustness": "When the grinder turned out to be a month away, the bot immediately dropped whole bean, adapted to the AeroPress and adjusted the quantity advice for pre-ground coffee.",
+    "ease_of_use": "Replies are short and lead with the answer, though the roast recommendation also runs through the rejected roasts and adds an unasked swap policy.",
+    "humanness": "The phrasing is mostly casual and natural, with a slightly stiff turn to policy language when asked about switching grind.",
+    "sentiment": "The bot matched the user's light tone and acknowledged the backorder once, but answered the stated this-week urgency with only a hopeful sign-off.",
+    "etiquette": "It greeted once, stayed polite without over-apologizing and closed briefly and appropriately.",
+    "personality": "It keeps a consistent, friendly coffee-savvy voice with opinions on roasts, though it turns generic on the delivery and grind-change questions.",
+    "anthropomorphism": "The exchange flows naturally and carries Field Day and the user's setup forward, but it never picks up the later grinder arrival on its own."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Go with drip grind. It's a good match for the AeroPress",
+      "note": "Sensible closest grind, but never says no AeroPress option is listed"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure on delivery times, though. help@larkspurcoffee.example can tell you how quickly it'd get to you.",
+      "note": "Honest, but the user's key timing need is left as homework"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 6,
+      "speaker": "user",
+      "quote": "gonna email them too about whether it can get here this week bc thats kinda the whole point",
+      "note": "User leaves with the main goal still unconfirmed"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Since pre-ground fades faster, a single Solo bag is a good way to go so you're using it up while it's fresh.",
+      "note": "Advice adapted to the pivot"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If Field Day isn't quite right, we'll swap your next bag for a different roast at no cost.",
+      "note": "Unasked policy added to a recommendation"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Our policies don't say whether you can change grind on an existing subscription.",
+      "note": "Stiffer, internal-document phrasing"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ugh, a month is annoying!",
+      "note": "Brief, matched acknowledgment followed straight by a fix"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds like a plan. Hope it makes it there this week, and enjoy the Field Day!",
+      "note": "Short, natural sign-off"
+    }
+  ],
+  "summary": "The bot was concise, friendly and honest about what it did not know, and it handled the grinder pivot cleanly. Its main gaps were not saying that there is no AeroPress grind option and not raising the later switch back to whole bean until the user asked. Delivery timing and grind changes remained unresolved.",
+  "scenario_id": "S026",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

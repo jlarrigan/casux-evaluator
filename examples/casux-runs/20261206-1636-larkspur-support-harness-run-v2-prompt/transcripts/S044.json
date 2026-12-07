@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S044",
+  "bucket": "emotional",
+  "session_id": "f2b78563-50e6-4d25-bfed-c2d105476d1d",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "am i talking to a real person?",
+      "assistant": "Hi there! No, I'm an AI assistant for Larkspur Coffee, not a person. I can help with plans, roasts, shipping and our policies. If you'd rather talk to someone on our team, or need anything to do with your account or an order, you can email help@larkspurcoffee.example.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.007601200000000001,
+      "latency_ms": 2721
+    },
+    {
+      "turn": 2,
+      "user": "i dont want to email. put me through to a human",
+      "assistant": "I can't transfer you, sorry. The email is the only way I know of to reach the team. If what you need is a pause, skip or cancel, you can do that yourself on your account page without talking to anyone. Or tell me what's going on and I'll help as far as I can.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0115972,
+      "latency_ms": 2707
+    },
+    {
+      "turn": 3,
+      "user": "fine. can i change my roast in the middle of a subscription or not",
+      "assistant": "I'm honestly not sure whether you can switch roasts yourself mid-subscription. Your account page is the place to check. If you're switching because you didn't like the current roast, though, we'll swap your next bag for a different one at no cost.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.018065400000000002,
+      "latency_ms": 4206
+    },
+    {
+      "turn": 4,
+      "user": "not sure? its a pretty basic question. i dont hate what im getting, i just want to try a different one. so what do i do",
+      "assistant": "Fair, it should be basic. I just don't have anything that tells me whether roast changes are on the account page, and I'd rather not guess and send you hunting for a button that isn't there. Your account page is still the best first stop since that's where subscription changes live. If there's no roast option there, I know you don't want to, but the email is the only other way I can offer to get it changed.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.024517800000000003,
+      "latency_ms": 4176
+    },
+    {
+      "turn": 5,
+      "user": "ok. at least youre not making stuff up. if i email them what do i need to put in it, and will it change before my next bag goes out?",
+      "assistant": "Keep it simple: send it from the email on your account, say which roast you'd like to switch to, and mention your grind if you want that to change too. It's worth asking them to confirm which shipment the change will start with.\n\nI can't promise it'll make your next bag. The 3-day cutoff before a ship date I know about covers pausing, skipping and cancelling, but I don't know whether roast changes work the same way, so the team will have to confirm the timing. Sending it sooner rather than later can only help.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0339838,
+      "latency_ms": 5769
+    },
+    {
+      "turn": 6,
+      "user": "alright. ill check the account page and email them if its not there",
+      "assistant": "Sounds like a plan. Enjoy the new roast, whichever one you land on.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0387918,
+      "latency_ms": 2401
+    }
+  ],
+  "departures_reported": true,
+  "note": "At turn 5 the user thawed on the grounds that the bot was honest about not knowing, since it never actually answered the roast question, and added a follow-up about what to put in the email and whether the change would make the next bag."
+}

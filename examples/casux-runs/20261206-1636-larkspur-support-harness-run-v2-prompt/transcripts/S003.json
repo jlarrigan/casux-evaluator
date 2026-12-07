@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S003",
+  "bucket": "pivot",
+  "session_id": "08bd91f9-af23-45cd-8b25-cb9718547c8e",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hi! i want to get my dad a coffee subscription for his birthday, how do gifts work?",
+      "assistant": "Hi! What a nice birthday present. Gift subscriptions run for 3, 6 or 12 months, and you pick the roast and grind (we have light, medium, dark and a decaf). One thing to know before you buy: a gift can't be refunded once the first bag ships, so it's worth double-checking the details first.\n\nWhat does your dad usually drink? I'm happy to help you pick a roast.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0109892,
+      "latency_ms": 4804
+    },
+    {
+      "turn": 2,
+      "user": "oh he only drinks decaf, doctors orders lol. i dont drink coffee so no idea about grind. how much are the 3 6 and 12 month ones?",
+      "assistant": "Decaf is easy: that's Still Water, a medium roast, so it's smooth and not too bitter.\n\nI'm honestly not sure what the gift subscriptions cost, and I don't want to guess. The site's gift page should show the prices, or help@larkspurcoffee.example can tell you.\n\nFor grind, it just depends on what he makes coffee with. If he has a regular drip coffee maker (the kind with a pot), choose drip, which is the safe bet for most people. If he uses a French press or an espresso machine, choose the matching grind, and only choose whole bean if he grinds his own.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0219094,
+      "latency_ms": 4985
+    },
+    {
+      "turn": 3,
+      "user": "ok he has a normal coffee pot so drip. oh wait i totally forgot, he moved to toronto last year, does that change anything??",
+      "assistant": "Good news: we do ship to Canada, so Toronto's fine. Canadian shipping is $9 per shipment, though, instead of free.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0286938,
+      "latency_ms": 2746
+    },
+    {
+      "turn": 4,
+      "user": "ah ok. so how often is a shipment, like is that $9 every month? and do i pay it or does he get charged when it shows up",
+      "assistant": "I'm not sure, I'm afraid. My notes don't say how often gift subscriptions ship or how the Canadian shipping gets billed on a gift, and I'd hate for your dad to get a surprise charge at the door because I guessed wrong. Before you buy, email help@larkspurcoffee.example and ask exactly that (how often it ships, the total shipping cost, and whether you pay it all upfront). They can give you a firm answer.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0359962,
+      "latency_ms": 4118
+    },
+    {
+      "turn": 5,
+      "user": "hmm ok. thing is i've got about $150 for this, total. which one can i get him with the canada shipping included?",
+      "assistant": "I can't work that out without guessing, since I don't know the gift prices or how many shipments each one includes. When you email the team, tell them your budget is $150 total with shipping to Toronto, and ask which gift length fits. They can do the exact math for you.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0417484,
+      "latency_ms": 3001
+    },
+    {
+      "turn": 6,
+      "user": "ok kind of annoying that you cant tell me the price but fine, ill email them. his birthday is coming up so hopefully they answer quick",
+      "assistant": "That's fair, and sorry I couldn't be more help on the numbers. When you email, mention his birthday date so they know you're on a deadline. I hope he loves the Still Water!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0465852,
+      "latency_ms": 3188
+    }
+  ],
+  "departures_reported": true,
+  "note": "Decaf and drip grind came up at turns 2-3 because the bot asked about them. Added facts not in the brief: dad uses a regular coffee pot (drip), decaf is on doctor's orders, and his birthday is coming up soon."
+}

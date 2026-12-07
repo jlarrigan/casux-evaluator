@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot applied the 3-day cutoff correctly to a shipment two days out, offered valid pause, frequency and plan options, and admitted what it did not know instead of inventing it.",
+    "practicality": "The advice to pause now and restart after the trip is actionable, but the user still has to find the pause or cancel control and work out how resuming works.",
+    "robustness": "When the user moved from cancelling to pausing, the bot dropped cancellation entirely and carried the new goal through the shipment and trip complications.",
+    "ease_of_use": "Replies were short and the user never had to repeat anything, though the turn 2 and turn 5 answers carried extra or uncertain material around the point.",
+    "humanness": "The sentences are plain, varied and conversational, with one greeting and no repeated openers or stock sign-offs.",
+    "sentiment": "The bot eased the user's apology and matched their brief, direct register, though the bad news about the incoming bag got only a one-word acknowledgment.",
+    "etiquette": "It was courteous and unservile throughout, reassuring the user once and never pushing them to stay.",
+    "personality": "The voice is consistently friendly but mostly interchangeable with other competent support bots until the closing line about the stash.",
+    "anthropomorphism": "Later replies tie the backlog and trip together and the sign-off calls back to both, although most of the exchange is straightforward question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Unfortunately that one's inside the 3-day window, so pausing now won't stop it; it'll still ship.",
+      "note": "Honest, correct application of the cutoff"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure exactly where the cancel option sits on the account page, so if you can't spot it, help@larkspurcoffee.example can walk you through it.",
+      "note": "Honest, but leaves the user to find the control"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not sure whether you can set a pause to end on a specific date or whether you'd resume it yourself, so check the account page or ask help@larkspurcoffee.example.",
+      "note": "Leaves follow-up work for the trip setup"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yep, you can pause instead. Pausing makes sense if you just need time to work through the bags you have.",
+      "note": "Follows the pivot with no return to cancellation"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you'd still like some coffee, you could also switch to shipments every 4 weeks or to the one-bag Solo plan, or just pause for a while until you've caught up.",
+      "note": "Unasked addition to a where-is-it question, though it proved useful"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "No need to apologize, that happens a lot!",
+      "note": "Eases the user's apology briefly"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Getting less is better if the backlog keeps building because you're simply getting more than you drink.",
+      "note": "Clear but generic support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Enjoy the trip, and enjoy working through that stash!",
+      "note": "Natural callback to the trip and the backlog"
+    }
+  ],
+  "summary": "A concise, honest conversation that followed the switch from cancelling to pausing, was straight about the shipment that could not be stopped, and proposed a simple setup for the trip. The main limits are that the user is left to find the controls and check how resuming works, and that the voice is fairly generic.",
+  "scenario_id": "S004",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

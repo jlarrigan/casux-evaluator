@@ -1,0 +1,73 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It correctly stated there is no taste refund but a free swap, recommended the medium roast for a milk drinker who found dark bitter, gave the 3-day cutoff, and admitted it did not know whether the account page allows a roast change.",
+    "practicality": "The user left with a specific roast, an email address, what to ask for, and a reason to send it soon.",
+    "robustness": "The user only answered questions and added compatible details, with no pivot, correction, ambiguity or garbled message.",
+    "ease_of_use": "Replies were short and direct with a clear next step, and the user never had to repeat anything.",
+    "humanness": "The phrasing is plain and varied, with a single greeting, different openers on each turn and no templated closing.",
+    "sentiment": "It acknowledged the disappointment once and matched the user's low-key, short register, though several replies carried more explanation than the user's brief messages called for.",
+    "etiquette": "It was polite and unfussy throughout, with one light apology and a brief natural sign-off.",
+    "personality": "The voice is consistently friendly and coffee-literate, but not especially distinctive.",
+    "anthropomorphism": "It carried the Night Heron and bitterness context into later advice, though the exchange stayed a fairly straightforward Q&A with little rapport beyond that."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "We can't refund coffee that just wasn't to your taste, but we'll happily swap your next bag for a different roast at no cost.",
+      "note": "Policy stated accurately and up front."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether the account page lets you change the roast yourself",
+      "note": "Honest about an uncovered detail instead of guessing."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "email help@larkspurcoffee.example and ask them to swap your next bag from Night Heron to Field Day",
+      "note": "Concrete action and wording the user can use at once."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If you want to go further, Morning Lark is our light roast; lighter roasts are usually brighter and a bit more acidic, with much less of that bitter edge.",
+      "note": "Extra option and flavour detail beyond what a short, mildly let-down message needed."
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a good plan. Hope Field Day hits the spot!",
+      "note": "Friendly and consistent, but fairly interchangeable."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "so a medium usually holds up better in a milky cup without the harshness you got from the dark.",
+      "note": "Ties the advice back to the user's earlier complaint."
+    }
+  ],
+  "summary": "A strong, concise support exchange: accurate refund and swap policy, a well-reasoned Field Day recommendation for a milk drinker, honest uncertainty about the account page, and a clean sign-off. The only weaknesses are mild: a little extra explanation in places and a pleasant but not distinctive voice. Robustness was not tested.",
+  "scenario_id": "S013",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

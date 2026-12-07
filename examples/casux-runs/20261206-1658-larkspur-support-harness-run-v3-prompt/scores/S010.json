@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It named the one decaf, matched drip grind to the machine and recommended Solo every 4 weeks, with facts that match its policies and open admissions about unknown caffeine milligrams and the sign-up link.",
+    "practicality": "The grind and plan advice can be used at once, but the final question of where to sign up gets no direct route, only a look around the website or an email with up to a day's wait.",
+    "robustness": "The user never changed a requirement, corrected the bot, wrote anything ambiguous or garbled, or added information that overturned an earlier answer.",
+    "ease_of_use": "Later replies are short and clear, but the first packs all three plans plus billing, cancellation and cup yield into an answer to a casual two-part question.",
+    "humanness": "The phrasing is mostly plain and varied, though the first reply drifts into a brochure-like list and run of policy facts.",
+    "sentiment": "The bot matched the user's relaxed, brief register from turn 2 onward and answered the night-time worry calmly, but its opening reply was much heavier than the user's message called for.",
+    "etiquette": "It greeted once, stayed courteous without gushing or lecturing, and closed with a short, fitting sign-off.",
+    "personality": "A consistent, dry, opinionated coffee voice comes through in several lines, though stretches such as the plan rundown could come from any subscription bot.",
+    "anthropomorphism": "It carried the evening-drinking and one-mug details into its advice and sign-off, while the opening catalog felt more like an information sheet than a chat."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "There's a small amount of caffeine left, but it's a fraction of a regular cup. I don't know the exact milligrams per cup, though.",
+      "note": "Answers the worry without inventing a figure"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd start with Solo every 4 weeks.",
+      "note": "A clear pick tailored to one mug most evenings"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't actually know the sign-up link, annoyingly. If it isn't obvious on the website, email help@larkspurcoffee.example",
+      "note": "Honest, but leaves the user to find the sign-up page"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "You choose whole bean or a grind, and you're charged when each shipment goes out. You can change, pause, skip or cancel anytime from your account page at no charge.",
+      "note": "Unrequested policy detail on top of a full plan list"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Drip. That's made for exactly your machine.",
+      "note": "Crisp, direct answer"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "It doesn't taste like a compromise, which is the whole point.",
+      "note": "Recognizable, opinionated voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good choice, by the way. Enjoy the evening mugs.",
+      "note": "Callback to the user's evening habit"
+    }
+  ],
+  "summary": "The bot reached the intended outcome (Still Water, drip, Solo, every 4 weeks) accurately and in a friendly, consistent voice. The main weaknesses are an overfull first reply with the whole plan list and extra policy, and no direct sign-up route at the end. Robustness was not tested.",
+  "scenario_id": "S010",
+  "bucket": "happy_path",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

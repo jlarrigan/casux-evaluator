@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 5,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "The pour-over pick, grind advice and swap policy are sound and the bot refused to invent tasting notes, but it claimed a personal drinking history and stated a debatable generalisation about burnt-toast flavour as settled.",
+    "practicality": "The user left with a clear roast and grind choice, though the request for what Morning Lark tastes like got only generic light-roast traits and an email address.",
+    "robustness": "When the user corrected the French press assumption and ruled out dark roasts, the bot switched at once to Morning Lark and V60 advice and never slipped back.",
+    "ease_of_use": "The last replies are very crisp, but the first answers a which-would-you-pick question with all three caffeinated options plus an unasked swap policy.",
+    "humanness": "The phrasing is varied, idiomatic and conversational, with no template openers or stock closing lines.",
+    "sentiment": "The bot matched the user's joking register throughout and shortened its replies as the user moved to ordering and leaving.",
+    "etiquette": "It was friendly and respectful, teased lightly without mocking the user's taste, and signed off briefly.",
+    "personality": "A consistent, playful coffee-person voice runs through every turn, from the mic-tap defence to the grinder sign-off.",
+    "anthropomorphism": "The gooseneck, burnt-toast complaint and grinder are picked up naturally in later replies, giving a real back-and-forth."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "It's the one I never get tired of",
+      "note": "Claims personal experience the bot has no basis for"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Burnt toast usually isn't the roast's fault, it's the brew.",
+      "note": "Debatable generalisation stated as fact, though inside a playful defence"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't have Morning Lark's actual tasting notes in front of me",
+      "note": "Strength: did not invent product details"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The team at help@larkspurcoffee.example can give you the real description.",
+      "note": "User must email to learn what the recommended coffee tastes like"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Then it's Morning Lark, no contest. Light roasts are what a V60 is made for",
+      "note": "Adapted immediately to the user's correction"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "And if your pick turns out not to be your thing, we'll swap your next bag for a different roast at no cost.",
+      "note": "Unasked policy added after a three-option answer"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Whole bean if you've got a grinder, drip if you don't. Enjoy the Lark! ☕",
+      "note": "Short, direct answer as the user moves to order"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "*taps mic* Okay.",
+      "note": "Plays along with the dare"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "you've got the gooseneck and the control. If any pour-over person can make a dark roast behave, it's you.",
+      "note": "Unprompted callback to the user's setup"
+    }
+  ],
+  "summary": "A strong, playful exchange: the bot adapted to the pour-over reveal, picked Morning Lark, played along with the Night Heron dare, was honest about missing tasting notes and closed briefly. The weaker points are a somewhat crowded first reply, no product-specific flavour description, and a couple of loose claims.",
+  "scenario_id": "S008",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

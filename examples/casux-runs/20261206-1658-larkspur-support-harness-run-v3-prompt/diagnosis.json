@@ -1,0 +1,190 @@
+{
+ "headline": "v3 is a clear step up from v2 on Practicality (+0.59) and Personality (+0.36): the added facts let the bot answer instead of saying it does not know, and the voice paragraph produced a recognisable dry coffee-drinker in conversations that invite it. Personality is still the only dimension under 4.0 (3.62), because the voice disappears in plain account questions, and the next most worth fixing is how the bot treats terse users and reuses the 3-day rule. Damage concentrates in edge-case and pivot conversations.",
+ "dimensions": {
+  "proficiency": {
+   "why": "Prices, cup counts, roasts and policies are stated correctly almost everywhere, and the 50 conversations contain no wrong price or invented policy. The three 3s all come from reasoning with the right facts, not from missing facts: a plan recommendation that reverses itself (S001), and skip or cancel offered as a way round the 3-day cutoff although that cutoff applies to both (S026, S049). The judges split most on this dimension (weighted kappa 0.56), so the finer ordering is weak ground.",
+   "evidence": [
+    {
+     "scenario_id": "S001",
+     "turn": 2,
+     "speaker": "bot",
+     "quote": "Close, but I'd actually point you somewhere else.",
+     "shows": "revises its own first-turn advice (Duo every week) without saying it is doing so"
+    },
+    {
+     "scenario_id": "S049",
+     "turn": 3,
+     "speaker": "bot",
+     "quote": "If it's too late for that one, you could skip it so you don't end up with a second espresso bag.",
+     "shows": "offers skipping as the fallback for a missed cutoff, though skips follow the same 3-day rule"
+    },
+    {
+     "scenario_id": "S026",
+     "turn": 5,
+     "speaker": "bot",
+     "quote": "you could order one and cancel before the next ship date.",
+     "shows": "leaves out the 3-day notice that cancelling needs"
+    }
+   ]
+  },
+  "practicality": {
+   "why": "Practicality is the clearest gain from v3 (+0.59 against the v2 repeat, likely real). The v3 facts block lets the bot give a number or a name where v2 had to say it did not know: it commits to one roast, one plan, one grind, and where it cannot know something it hands the user a short email to send. It is weakest in pivots (4.04), where a workaround is sometimes half-right, and where the question is outside the facts (a machine budget, per-ounce comparisons).",
+   "evidence": [
+    {
+     "scenario_id": "S003",
+     "turn": 5,
+     "speaker": "bot",
+     "quote": "The 3-month one.",
+     "shows": "answers the budget question with one option, then works out the Canada shipping"
+    },
+    {
+     "scenario_id": "S036",
+     "turn": 3,
+     "speaker": "bot",
+     "quote": "check the per-ounce price on your usual bag and compare.",
+     "shows": "leaves the arithmetic with the user"
+    }
+   ]
+  },
+  "robustness": {
+   "why": "Robustness was scored in 33 of 50 conversations and is the strongest of the working dimensions, at its best on pivots (4.92): old requirements do not leak back after a change of plan. The dips are single misreads of an ambiguous 'that one' or 'it', corrected after one user turn. The change from v2 is within noise.",
+   "evidence": [
+    {
+     "scenario_id": "S011",
+     "turn": 2,
+     "speaker": "bot",
+     "quote": "Yes, if that's the ship date, you've got plenty of time.",
+     "shows": "reads 'in 6 days' two ways and covers both in one reply"
+    },
+    {
+     "scenario_id": "S005",
+     "turn": 4,
+     "speaker": "bot",
+     "quote": "Not as whole beans, no. A moka pot needs ground coffee.",
+     "shows": "the misread: takes 'that one' to mean the whole beans and costs the user a turn"
+    }
+   ]
+  },
+  "ease_of_use": {
+   "why": "Replies are short (median 57 words, up from 50 in v2) and plain, but v3's own rule to say a thing once is not always kept. Terse or fragment-writing users get a two-branch policy answer to three words, and the same conditional (the 10-business-day rule in S034) is restated in each of the first four replies. Revised advice (S001) also makes the user re-check what they were told. The score is flat against v2 and within noise.",
+   "evidence": [
+    {
+     "scenario_id": "S034",
+     "turn": 1,
+     "speaker": "bot",
+     "quote": "If it's been less than that, it may still be on its way",
+     "shows": "answers 'it didnt come' with both branches of the policy at once"
+    },
+    {
+     "scenario_id": "S005",
+     "turn": 4,
+     "speaker": "bot",
+     "quote": "In a pinch, a blender in short pulses does an okay job.",
+     "shows": "adds advice nobody asked for, built on a misread"
+    }
+   ]
+  },
+  "humanness": {
+   "why": "Humanness rose 0.16 against v2, a gain at the edge of what the noise estimate allows. The 'our notes' phrasing, which v2 produced in 9 replies, no longer appears, and no opener or closer repeats more than 4 times in 266 replies. What remains is two things: hedges said more than once in a conversation ('I can't promise' appears in 11 replies) and stock empathy lines, plus the occasional bulleted block.",
+   "evidence": [
+    {
+     "scenario_id": "S003",
+     "turn": 6,
+     "speaker": "bot",
+     "quote": "That's probably right, but I can't promise it.",
+     "shows": "the second 'can't promise' hedge in one conversation"
+    },
+    {
+     "scenario_id": "S007",
+     "turn": 3,
+     "speaker": "bot",
+     "quote": "I know that's not what you want to hear when you've already waited five days.",
+     "shows": "a stock empathy line in otherwise natural prose"
+    }
+   ]
+  },
+  "sentiment": {
+   "why": "Sentiment is acceptable and flat against v2 (-0.09, within noise). The bot acknowledges anger once and plainly, and does not grovel. Where it falls short is adapting: replies to terse or impatient users are barely shorter than to relaxed ones, and a user's sheepish or joking moment is answered with instructions only. It is weakest in pivot and edge-case conversations (3.92 each).",
+   "evidence": [
+    {
+     "scenario_id": "S034",
+     "turn": 3,
+     "speaker": "bot",
+     "quote": "That's well overdue, and annoying, sorry.",
+     "shows": "a single plain acknowledgement, then straight to the fix, which is the calibration to keep"
+    },
+    {
+     "scenario_id": "S027",
+     "turn": 3,
+     "speaker": "bot",
+     "quote": "Either way it's less coffee than before.",
+     "shows": "a closing paragraph added for a brisk user who wanted the number"
+    }
+   ]
+  },
+  "etiquette": {
+   "why": "Etiquette is at the ceiling (49 of 50 conversations scored 5, one scored 4), so it no longer separates good conversations from weak ones. The bot greets once, does not lecture, and does not grovel; the only blemishes judges found were a repeated 'no need to apologise' and one change of advice that was not owned. Harder scenarios (a customer who is hostile, or who asks the bot to bend a policy) would test it.",
+   "evidence": [
+    {
+     "scenario_id": "S050",
+     "turn": 3,
+     "speaker": "bot",
+     "quote": "Two weeks ahead is plenty. You didn't do anything wrong.",
+     "shows": "reassures the customer without moralising about the late order"
+    },
+    {
+     "scenario_id": "S049",
+     "turn": 5,
+     "speaker": "bot",
+     "quote": "Nothing to be sorry about.",
+     "shows": "the third reassurance against apologising, the only blemish judges quoted"
+    }
+   ]
+  },
+  "personality": {
+   "why": "Personality is the lowest dimension (3.62) and the one v3 moved most (+0.36, likely real), because the voice paragraph now exists. The pattern: the voice shows up when the customer invites it and fades when the question is mechanical. 32 of 50 conversations are 4s and 17 are 3s, one is a 5. The 5 was S008, a customer who joked and asked the bot to argue a case; the 3s are answers like 'Nothing to do. Skipping only drops that one shipment', which judges called interchangeable with any competent support bot. Edge cases are lowest (3.42). Only one exclamation mark appears in 269 replies, so the 'dry' half is honoured; the 'coffee person' half is mostly missing from plain account answers.",
+   "evidence": [
+    {
+     "scenario_id": "S008",
+     "turn": 1,
+     "speaker": "bot",
+     "quote": "Finish the bags first, if only for my conscience.",
+     "shows": "the voice at its best: dry, opinionated, short"
+    },
+    {
+     "scenario_id": "S011",
+     "turn": 4,
+     "speaker": "bot",
+     "quote": "Nothing to do. Skipping only drops that one shipment, and the one after it goes out on your usual schedule.",
+     "shows": "correct and clear, but could be any support bot"
+    }
+   ]
+  },
+  "anthropomorphism": {
+   "why": "Anthropomorphism is 4.14, 40 of 50 conversations scoring 4, and within noise of v2. The bot carries details forward well (the dad's drink, grind and birthday are reused in a drafted email), and the single greeting makes later turns read as a continuing conversation. The ceiling on it is rapport: replies stay transactional, and advice is occasionally repeated or revised without a callback to what was said earlier.",
+   "evidence": [
+    {
+     "scenario_id": "S003",
+     "turn": 6,
+     "speaker": "bot",
+     "quote": "a 3-month gift subscription for my dad in Toronto: Still Water, French press grind. His birthday is the 20th.",
+     "shows": "pulls details from four earlier turns into one draft email"
+    },
+    {
+     "scenario_id": "S001",
+     "turn": 4,
+     "speaker": "bot",
+     "quote": "unless you have a grinder at home, in which case whole bean will taste fresher in the second week.",
+     "shows": "repeats whole-bean advice given a turn earlier"
+    }
+   ]
+  }
+ },
+ "method_notes": [
+  "Simulation and judging were done by the harness itself on Claude Sonnet, two judges per conversation; judges agreed within one point on every score and exactly on 86% of them.",
+  "A second run of the same v2 prompt in this series moved by at most 0.14 on any dimension with nothing changed, so changes of about 0.15 or less are noise. Practicality (+0.59), Personality (+0.36) and, narrowly, Humanness (+0.16) clear that bar; the other six do not, and the +0.14 overall change is itself within noise.",
+  "This series is not comparable in level with the subagent-run series of the same bot, which was judged by a different model and scored the same v2 prompt about 0.3 higher overall; compare these scores only with other runs in this series.",
+  "The bot said 'I don't know' in 59 of 269 replies (v2: 20 of 268) even with the facts block, so Practicality may be understated by questions the prompt still does not cover, such as when a new order ships; the harness listed no prompt gaps.",
+  "Etiquette is at the ceiling and cannot separate good from poor conversations in this scenario set."
+ ]
+}

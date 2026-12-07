@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S001",
+  "bucket": "happy_path",
+  "session_id": "df44758d-d31f-4045-8b79-83ecf7a7d2b7",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi! My partner and I want to start a coffee subscription. Which plan would make sense for two people?",
+      "assistant": "Hi, and welcome! For two people, Duo (two 12 oz bags for $32) is usually the sweet spot, and you can set it to ship every 1, 2 or 4 weeks to match how much you drink. If you each have a cup or two a day, two bags every two weeks is a good starting point, and you can adjust the schedule from your account page if you find you're running low or stockpiling.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0096604,
+      "latency_ms": 4897
+    },
+    {
+      "turn": 2,
+      "user": "We each have about two cups a day. Is two bags every two weeks still right for that, or would we run out?",
+      "assistant": "You'd probably run short. A 12 oz bag makes roughly 20–25 cups depending on how strong you brew, so two bags would last about 10–12 days at four cups a day.\n\nHousehold every two weeks (four bags, $58) would cover you with some to spare, and it works out cheaper than Duo every week, which would also be four bags every two weeks but cost $64. If that ends up being more than you get through, you can always skip a shipment now and then.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.024189,
+      "latency_ms": 7318
+    },
+    {
+      "turn": 3,
+      "user": "Hmm, four cups a day is about 56 in two weeks, and four bags sounds like 80 to 100. Won't it pile up? Is there something in between?",
+      "assistant": "You're right, it would. There's no three-bag plan, so the closest fit is Household every two weeks and skipping about every third shipment, which averages out to roughly what you'd drink. Just make the skip at least 3 days before the ship date so it applies to that shipment.\n\nThe other option is Duo every two weeks and accepting you'll be out for a few days each cycle, which is cheaper but probably not what you want at four cups a day.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.038572999999999996,
+      "latency_ms": 6293
+    },
+    {
+      "turn": 4,
+      "user": "OK, Household with the odd skip works. Which coffee should we start with? We use a French press and my partner doesn't like really dark roasts.",
+      "assistant": "Field Day, our medium roast, is a good place to start. It has enough body to hold up nicely in a French press without the heavy, roasty edge of Night Heron. If you both lean toward brighter, lighter coffee, Morning Lark is worth a try too. Either way, choose the French press grind, or whole bean if you have a grinder.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.048036999999999996,
+      "latency_ms": 4175
+    },
+    {
+      "turn": 5,
+      "user": "Great, we'll go with Field Day in French press grind. Can we switch to Morning Lark on a later shipment if we want to try it?",
+      "assistant": "I'm not sure how changing roasts between shipments works, so it's best to check your account page once you're set up or email help@larkspurcoffee.example. If it turns out Field Day isn't for you, though, we'll swap your next bag for a different roast at no cost.\n\nEnjoy the first batch!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.056108399999999996,
+      "latency_ms": 3887
+    }
+  ],
+  "departures_reported": true,
+  "note": "At turn 3, which had no beat, the user questioned whether four bags would pile up, based on the bot's own cups-per-bag figure. Otherwise the beats landed as written."
+}

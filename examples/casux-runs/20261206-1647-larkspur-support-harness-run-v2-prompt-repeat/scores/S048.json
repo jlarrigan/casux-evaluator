@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The stated prices and sums are right and unknowns are not invented, but the bot missed that Household every 4 weeks gives the same four bags as its recommended Duo every 2 weeks for $58 instead of $64.",
+    "practicality": "The user left with a switch that halves their bill and a tip to skip while bags pile up, but it was not the cheapest way to get that amount, and the skip-charge question was left for them to check.",
+    "robustness": "The user never changed a requirement, corrected the bot or sent a message garbled or ambiguous enough to test it; the later details only added to the same goal of paying less.",
+    "ease_of_use": "Replies are short with clear next steps, though the turn 3 answer packs several options and conditions into one dense paragraph and two questions ended in a referral elsewhere.",
+    "humanness": "The language is plain and conversational, with minor formula in reusing a \"Fair\" opener and the similar hedged \"I don't know\" replies.",
+    "sentiment": "The bot stayed undefensive, briefly owned its unhelpful answer and lightened as the user cooled, but its turn 2 reply gave an irritated user a flat referral with no recognition of the mood.",
+    "etiquette": "It was courteous throughout, greeted once, did not lecture or push to retain the user, and apologised only once, briefly.",
+    "personality": "A consistent, candid, on-your-side voice with a light touch at the end, though it shows little distinct coffee-person character.",
+    "anthropomorphism": "Later replies pick up the pile of bags and the earlier unhelpful answer naturally, while the two email referrals feel more like standard support responses."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd go with Duo every 2 weeks. That's still one bag a week on average, but at the cheaper $16-a-bag rate, so $64 per 4 weeks instead of $128.",
+      "note": "Misses Household every 4 weeks: four bags for $58 ($14.50 each), cheaper than this"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "And since you've got a pile already, you could skip your next shipment or two from your account page while you work through it.",
+      "note": "Strength: tailored, actionable tip using the user's situation"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I'm not certain how billing works on a skipped shipment, so I don't want to tell you no and be wrong. Your account page should show it before you confirm, or help@larkspurcoffee.example can tell you for sure.",
+      "note": "Honest, but the user still has to find out for themselves"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If you drink a lot, staying on Duo works out cheaper per bag ($16 vs $18), so a middle ground is Duo every 2 weeks ($64 per 4 weeks) or every 4 weeks ($32).",
+      "note": "Dense, conditional set of options; user then asked which to pick"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Honestly, I don't have the details on how our pricing is set or what goes into it, so I'd rather not guess.",
+      "note": "Flat referral to an irritated user; they replied sarcastically"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Fair, that last one wasn't much use.",
+      "note": "Strength: owns the miss in a few words without grovelling"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Every 2 weeks sounds like the right call, and at least the pile gets a chance to shrink.",
+      "note": "Natural callback to the user's piling bags"
+    }
+  ],
+  "summary": "The bot handled an irritated subscriber politely and briefly, avoided defending the price, and gave a concrete setup that halves the bill, with correct arithmetic. Its main failure is missing that Household every 4 weeks delivers the same coffee as its recommendation for $6 less per 4 weeks. Questions about pricing reasons and skip billing ended in referrals, which was honest but left the user with follow-up work.",
+  "scenario_id": "S048",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

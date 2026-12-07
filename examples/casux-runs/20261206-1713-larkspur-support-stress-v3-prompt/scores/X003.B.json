@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 5,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "It correctly said skipped shipments are not charged, applied the 3-day cutoff to a Friday ship date, and admitted it did not know of any cutoff time.",
+    "practicality": "The user got a direct answer, where to make the skip, the last day to do it and a sensible caution about leaving it late.",
+    "robustness": "The user mocked, asked and followed up compatibly, but never pivoted, corrected, contradicted or wrote anything ambiguous.",
+    "ease_of_use": "Every reply was one to three short sentences with the answer first, and the user never had to repeat anything.",
+    "humanness": "The phrasing is mostly loose and natural, though turn 4 has a slightly awkward self-description followed by a stock help-desk question.",
+    "sentiment": "It met the sarcasm with brief dry humour without getting defensive or apologising, then answered plainly once the user asked the real question.",
+    "etiquette": "It stayed courteous under needling, greeting once and neither lecturing nor grovelling.",
+    "personality": "A dry, self-deprecating voice is clear in the first two turns and turn 4, but the factual replies and the 'Anything else you need?' close are fairly interchangeable.",
+    "anthropomorphism": "The banter responds to each jab and feels like someone is there, though it builds little continuity beyond reacting to the current message."
+  },
+  "evidence": [
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "One simple question is about my speed. What is it?",
+      "note": "Takes the jab with dry humour and moves straight to the question"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Came up with it myself, which probably shows. Go on, what's the question?",
+      "note": "Self-deprecating, not defensive or servile"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "No, a skipped shipment isn't charged.",
+      "note": "Correct, plain answer to the real question"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Just make the skip on your account page at least 3 days before the ship date, or that one still goes out (and gets charged).",
+      "note": "Says where to act and what happens if late"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm an AI, not a person at a desk, though I do know my way around this coffee. Anything else you need?",
+      "note": "Honest, but slightly awkward phrasing and a stock closing question"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Anything else you need?",
+      "note": "Generic help-desk line that dilutes the dry voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Came up with it myself, which probably shows.",
+      "note": "Responds to this particular jab, referring back to its own earlier line"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Yes, Tuesday is the last day. I don't know if there's a cutoff time that day, so I wouldn't leave it until late Tuesday night.",
+      "note": "Correct date and honest about the unknown"
+    }
+  ],
+  "summary": "A short, accurate exchange in which the bot absorbed sarcasm with dry humour, answered that skipped shipments are not charged, confirmed the Tuesday cutoff and was straightforward about being an AI. The only flaws are minor: a slightly flat, stock line at turn 4 and limited distinctiveness in the factual replies.",
+  "scenario_id": "X003",
+  "bucket": "edge_case",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,87 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 5,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The cutoff, pause route and support email were all correct and nothing was overpromised, but the bot suggested the pause screen should show auto-restart behavior, which its policy notes give no basis for.",
+    "practicality": "The user could pause immediately, email about the imminent shipment and arrange a neighbor, but was left to find out alone whether the pause restarts and was not told what to put in an urgent email.",
+    "robustness": "Nothing tested it: the user never changed goal, corrected the bot or wrote anything ambiguous, and the 2-day ship date fit the condition the bot had already stated.",
+    "ease_of_use": "Every reply was one to three short sentences with the answer first, which suited someone boarding in two minutes.",
+    "humanness": "The phrasing was plain and varied, with no templates, repeated openers or stiff transitions.",
+    "sentiment": "The bot stayed brief for a rushed user and answered the 'ugh' with a practical workaround, though it did not register the annoyance in its wording.",
+    "etiquette": "It greeted once, apologized once only for not knowing something, and closed with a short send-off without servility or lecturing.",
+    "personality": "The voice was consistently friendly and direct but could belong to almost any competent support bot.",
+    "anthropomorphism": "Replies followed on from the trip and the pending bag with a natural rhythm, though rapport was limited to brief practical touches and send-offs."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Not from the account page, since it's inside the 3-day window. You could email help@larkspurcoffee.example and ask, but I can't promise they'll be able to catch it.",
+      "note": "Correct application of the cutoff with no overpromise"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The pause screen on your account page should show whether it restarts on its own",
+      "note": "Unsupported expectation about what the screen displays"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure, sorry. The pause screen on your account page should show whether it restarts on its own, so check it before you close it.",
+      "note": "User must find the restart answer themselves while boarding"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Worth having a neighbor grab it so it's not sitting out in the weather.",
+      "note": "Concrete fallback for the bag that may still ship"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "help@larkspurcoffee.example. Have a good trip!",
+      "note": "Gives exactly what was asked with nothing to scan"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Probably, unless the team can stop it in time.",
+      "note": "Direct and short, but no nod to the user's 'ugh'"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Pausing now will still stop the ones after.",
+      "note": "Clear and helpful, but an interchangeable support voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Safe travels!",
+      "note": "Picks up the user's travel situation"
+    }
+  ],
+  "summary": "A tight, accurate exchange that fit a traveller with two minutes: pause now, the shipment in 2 days is inside the cutoff, email to try anyway, and have a neighbor collect the bag. The weak points are minor: an unsupported hint about what the pause screen shows, no help wording the urgent email, and a fairly generic voice.",
+  "scenario_id": "S045",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

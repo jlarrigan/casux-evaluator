@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Canada availability, the $9 fee and both monthly averages are correct, but the bot promised without a basis that the team can update the address and loosely called two three-shipment months \"a few\".",
+    "practicality": "The user got usable shipping costs and a contact route, but how to change the address and any cutoff for it stayed unresolved and were left for the user to chase.",
+    "robustness": "When the move turned out to be to Canada and the user then floated a four-week schedule, the bot adapted at once and recalculated correctly without losing context.",
+    "ease_of_use": "Replies are short and lead with the answer, though the first two open on uncertainty and the monthly figures come with some extra arithmetic to read through.",
+    "humanness": "The language is mostly plain and conversational, with a long run-on first reply and two consecutive answers built around \"I'm not sure\".",
+    "sentiment": "The bot matched the busy, efficient register with brief replies and offered light reassurance about timing, with little else in the user's mood to respond to.",
+    "etiquette": "It greeted once, stayed courteous without apologising or flattering, and closed with a short, fitting sign-off.",
+    "personality": "The voice is consistently friendly and plain but could belong to almost any competent support bot, with little sign of someone who knows or likes coffee.",
+    "anthropomorphism": "Replies follow on naturally and the closing picks up the move, though the exchange is mostly question and answer with limited rapport."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "email help@larkspurcoffee.example and the team can update it for you.",
+      "note": "States a team capability the bot's policies do not mention."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I can't say whether address changes follow the same rule.",
+      "note": "Honest, but the user still has to find out the cutoff themselves."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Not a problem, we ship to Canada. The one difference is shipping: it's $9 per shipment there, instead of free.",
+      "note": "Absorbs the move to Vancouver directly and names what changes."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "A few months a year get a third shipment, which makes those months $27, so it averages out to roughly $19.50 a month.",
+      "note": "Average is correct; \"a few\" is really two months."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Right, $9 most months. Once a year two shipments land in the same month, so it averages about $9.75.",
+      "note": "Confirms first, then adds the nuance briefly."
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Not a problem, we ship to Canada.",
+      "note": "Clear and friendly but generic support voice."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Good luck with the move!",
+      "note": "Short, natural sign-off tied to the user's situation."
+    }
+  ],
+  "summary": "A brisk, honest and largely accurate exchange: the bot confirmed Canada shipping at $9 and worked out the monthly cost for both schedules. The main weaknesses are the unresolved address-change questions, one unsupported claim that the team can update the address, and a fairly generic voice.",
+  "scenario_id": "S029",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

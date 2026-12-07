@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 3,
+    "sentiment": 2,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Plans, prices and policies are correct and the bot admits it has no delivery times, but it never says that no AeroPress grind is offered when recommending drip.",
+    "practicality": "The user gets a clear plan and grind choice they can act on, though whether coffee can arrive this week is left for them to find out by email.",
+    "robustness": "When the grinder turned out to be a month away, the bot dropped whole bean at once, recommended a ground option for the AeroPress and planned the switch back around the chosen schedule.",
+    "ease_of_use": "Later answers are fairly direct, but the opening yes-or-no question drew a long multi-section reply with unrequested tips and policies, and every turn carries the same filler lines.",
+    "humanness": "The body text reads plainly, but all five replies open and close with identical scripted sentences, and some are formatted as bullet dumps.",
+    "sentiment": "The bot never responds to the user's enthusiasm, wish to have coffee this week or sheepish admission about the grinder, and its tone stays the same throughout.",
+    "etiquette": "The bot is consistently polite, but thanking the user for contacting the company and asking if there is anything else in all five replies is robotic.",
+    "personality": "The voice is stable and professional but interchangeable with any scripted support bot.",
+    "anthropomorphism": "It carries over the Solo two-week choice into the switch-back advice, but repeatedly greeting the user as a new contact breaks the sense of one continuing conversation."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "For an AeroPress, go with **drip grind**.",
+      "note": "Sensible pick, but never says there is no dedicated AeroPress grind"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't have information on processing or delivery times, so I can't promise the first bag will arrive this week.",
+      "note": "Honest about a limit instead of inventing a delivery time"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Once your grinder arrives, you can switch to whole bean on your account page.",
+      "note": "Adapts to the pivot and plans the return to whole bean"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Freshness guarantee:** If a bag ever arrives stale or damaged, we'll refund or replace it, your choice, within 30 days of delivery.",
+      "note": "Unrequested policy in a long reply to a yes-or-no question"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in 5 of 5 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!\n\nFor an AeroPress, go with **drip grind**.",
+      "note": "No acknowledgment of the user's sheepish 'slight problem ... lol'"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Same sign-off in 5 of 5 replies"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The best way to find out is to email **help@larkspurcoffee.example** before you sign up and ask about your location.",
+      "note": "Generic support-desk voice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "With Solo every 2 weeks, that likely means about two ground bags before the switch.",
+      "note": "Useful callback to the user's earlier choice"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Fresh-contact greeting repeated mid-conversation breaks continuity"
+    }
+  ],
+  "summary": "The bot handled the grinder pivot cleanly, gave accurate plan details and was honest about not knowing delivery times. Its main gaps are not saying there is no AeroPress grind, a bloated first reply, scripted openers and sign-offs on every turn, and no response to the user's mood.",
+  "scenario_id": "S026",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

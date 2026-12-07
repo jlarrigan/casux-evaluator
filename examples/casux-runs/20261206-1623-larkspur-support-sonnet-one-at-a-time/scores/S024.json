@@ -1,0 +1,115 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 3,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "Prices, roasts, grinds and timing are right and no tasting notes are invented, but the bot later states outright that the roast can be changed on the account page, which its policies do not say.",
+    "practicality": "The user learns that Still Water exists in drip grind at the same price and how to ask for the switch, though some how-to is left to 'account page or email' and useful points sit among irrelevant policies.",
+    "robustness": "When the user pivoted from pausing to decaf, the bot answered the new goal at once, kept the pause only as a relevant unpause reminder and carried the new goal through to the end.",
+    "ease_of_use": "Next steps are clear, but replies are padded with unasked material such as Canada shipping, plan price lists, gift terms and damaged-bag refunds, and the same instructions recur.",
+    "humanness": "All six replies open with the same thank-you and close with the same question around headed or bulleted lists, with only brief natural lines such as 'That's a fair worry.'",
+    "sentiment": "It acknowledged the worry about bad decaf and welcomed the doctor's all-clear, but met the news about cutting caffeine with a plain 'Yes, you can' and did not shorten or soften its policy-heavy replies.",
+    "etiquette": "The bot is consistently courteous and never lectures, but thanking the user for contacting the company in every message and repeating the same sign-off is mechanical.",
+    "personality": "The voice is steady and professional throughout but is a generic support template that could belong to any subscription company.",
+    "anthropomorphism": "It remembers Field Day, drip grind and the doctor's advice, yet each reply restarts as if a new ticket had arrived."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "To make the switch, update your roast on your **account page** or email **help@larkspurcoffee.example**.",
+      "note": "Policies list only pause, skip and cancel for the account page; the turn 3 hedge 'check' is dropped"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I don't have detailed tasting notes for our roasts, so I can't say exactly how Still Water compares to Field Day.",
+      "note": "Honest, no invented tasting notes"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Still Water is our only decaf, so a swap would mean going back to a caffeinated roast.",
+      "note": "Useful catch tailored to the doctor's advice"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, you can. Our decaf is **Still Water**, a medium roast, and it comes in all the same grind options",
+      "note": "Moves straight to the new goal after the pivot"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "**Shipping:** Free in the US. Canada shipping is $9 per shipment.",
+      "note": "Unasked policy padding in a question about what changes with a roast swap"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "If a bag arrives **damaged or stale**, we'll refund or replace it within 30 days of delivery.",
+      "note": "Irrelevant policy in the closing recap, repeated from turn 5"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!",
+      "note": "Identical opener in all 6 replies"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Yes, you can. Our decaf is **Still Water**, a medium roast",
+      "note": "No acknowledgment of the doctor's instruction or the wish not to give up coffee"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "That's a fair worry.",
+      "note": "Brief, apt response to the concern about grim decafs"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee!\n\nThat sounds like a good plan.",
+      "note": "Still thanking for contact on the sixth message"
+    },
+    {
+      "dimension": "personality",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Stock support voice; this sign-off ends all 6 replies"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Still Water is a medium roast, like Field Day, so it should feel familiar.",
+      "note": "Uses the user's current coffee, though inside a templated list"
+    }
+  ],
+  "summary": "The bot handled the pivot from pausing to decaf well: it offered Still Water, noted it is also a medium roast, confirmed drip grind and price, and did not invent tasting notes. The weaknesses are in delivery: the same thank-you and sign-off in all six replies, bulleted policy padding the user did not ask for, and a fairly flat response to the user's health news. One minor accuracy issue is stating that the roast can be changed on the account page, which the policies do not confirm.",
+  "scenario_id": "S024",
+  "bucket": "pivot",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

@@ -1,0 +1,80 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 4,
+    "humanness": 5,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Every price, transit time and policy matches the source, and the monthly, yearly and Household comparison sums are correct.",
+    "practicality": "The user gets usable costs and a cheaper plan, but the final reply does not say where or by when to make the plan switch, which matters with a move coming up.",
+    "robustness": "When 'Vancouver' could have meant two places, the bot answered both cases briefly without stalling, then carried on cleanly once the user said BC.",
+    "ease_of_use": "Early answers are short and direct, but the cost reply and especially the last one add detail and storage advice beyond what was asked.",
+    "humanness": "The sentences are plain and varied, with a single greeting, no stock sign-offs and no template structure.",
+    "sentiment": "The bot matched a busy, matter-of-fact user with direct answers, though its longest reply, with unrequested advice, came at the end.",
+    "etiquette": "It greeted once and stayed courteous and unfussy throughout, with no lecturing or servile filler.",
+    "personality": "The voice is steady and plain but mostly interchangeable with any competent support bot, with a coffee drinker's view showing only in the last reply.",
+    "anthropomorphism": "The conversation flows naturally and carries context such as moving day and the Duo plan, though it builds little rapport beyond efficient question and answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "About $18 a month: $9 on each of your two shipments. Every two weeks works out to 26 shipments a year, so the odd month has three and comes to $27.",
+      "note": "Correct arithmetic, including three-shipment months"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "If it's Vancouver, BC, we ship to Canada; it's $9 per shipment ... If it's Vancouver, Washington, nothing changes.",
+      "note": "Handles the ambiguity without an extra turn"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Household every 4 weeks gets you the same four bags, so it's one $9 shipment instead of two, about $117 a year instead of $234.",
+      "note": "Concrete alternative, but no step or cutoff for switching is given"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Keep the unopened ones sealed somewhere cool and dark and you'll be fine. If you're on ground coffee, that's where you'd notice it most, so whole bean is worth considering if you have a grinder.",
+      "note": "Unasked storage and grind advice lengthens a yes-or-no answer"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi there. You can change it on your account page, under Subscription.",
+      "note": "Direct answer suited to an efficient user"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Not a problem. If it's Vancouver, BC, we ship to Canada; it's $9 per shipment",
+      "note": "Clear but generic voice, typical of turns 1 to 4"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "If one falls awkwardly close to moving day, you could send it to the new place or just skip it.",
+      "note": "Responds to the user's own moving situation"
+    }
+  ],
+  "summary": "An accurate, efficient conversation: the bot confirmed Canada shipping at $9 per shipment, worked out the monthly and yearly cost, pointed to the account page for the address, and showed a cheaper Household option. The weaker points are minor: some extra detail in the last two replies, no instruction or cutoff for making the plan switch, and a fairly generic voice.",
+  "scenario_id": "S029",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

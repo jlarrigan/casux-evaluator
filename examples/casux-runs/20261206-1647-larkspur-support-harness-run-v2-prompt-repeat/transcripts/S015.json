@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S015",
+  "bucket": "happy_path",
+  "session_id": "ba49e443-0dba-48d6-988f-aabc9e6eea3d",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "Hi! I want to get a friend a coffee subscription as a thank-you. How do the gift ones work, and what lengths can you do?",
+      "assistant": "Hi there, what a nice way to say thanks! Gift subscriptions come in 3, 6 or 12 months, and they can't be refunded once the first bag ships, so it's worth double-checking the details before you order.\n\nIf you're not sure what your friend drinks, Field Day, our medium roast, is a safe bet for most people.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0097212,
+      "latency_ms": 3669
+    },
+    {
+      "turn": 2,
+      "user": "Lovely. I'm torn between 3 and 6 months. How much is each, and how often would they get a bag?",
+      "assistant": "I don't actually have the gift pricing or delivery schedule in front of me, and I'd rather not guess and have you surprised at checkout. The team at help@larkspurcoffee.example can tell you exactly what each length costs and how often the bags arrive.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0162162,
+      "latency_ms": 3492
+    },
+    {
+      "turn": 3,
+      "user": "OK, I can email them about that. One thing though, she has an espresso machine but no grinder. What should I pick for her?",
+      "assistant": "Go with the espresso grind, since without a grinder whole beans won't do her much good. For the roast, Night Heron makes a rich, chocolatey shot, or stick with Field Day if you think she'd like something a bit brighter. Both work well in an espresso machine.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0235422,
+      "latency_ms": 4168
+    },
+    {
+      "turn": 4,
+      "user": "Perfect, Night Heron sounds like her. What if she gets it and doesn't like it though, can I get a refund?",
+      "assistant": "No refund for that, unfortunately, but if she doesn't love it we'll swap her next bag for a different roast at no cost. Worth mentioning when you email the team so they can confirm how a swap works on a gift subscription.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0304156,
+      "latency_ms": 3840
+    },
+    {
+      "turn": 5,
+      "user": "That's fair, a swap is good enough for me. I'll email them about the price for 3 vs 6. She's in the US, so I assume shipping there is fine?",
+      "assistant": "Yes, US shipping is free. Hope she loves the Night Heron!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.034407400000000005,
+      "latency_ms": 2187
+    }
+  ],
+  "departures_reported": true,
+  "note": "Turn 5 adds a closing check about US shipping, drawn from the hidden constraint; no beat was scripted for it. Otherwise followed the brief."
+}

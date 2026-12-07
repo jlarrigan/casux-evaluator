@@ -1,0 +1,101 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 3,
+    "humanness": 4,
+    "sentiment": 3,
+    "etiquette": 4,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot applied the 3-day cutoff correctly and was honest that it cannot send email, but its bare \"No, I can't stop it\" dropped the possibility, raised a turn earlier, that the team might still help.",
+    "practicality": "The user got a pause route and a ready-to-send message to support, though the turn 4 answer leaned on a neighbor without repeating the email option that could actually hold the parcel.",
+    "robustness": "The bot adjusted when the 2-day ship date and the demand for yes or no arrived, and fell back to the email route once the neighbor idea failed, with only the over-clipped turn 3 as a stumble.",
+    "ease_of_use": "The first two replies were too long for someone boarding in two minutes, which drew a \"too long\" complaint before the bot tightened up.",
+    "humanness": "The language is plain and conversational with no repeated openers, apart from slightly stiff policy wording such as \"under our policy\".",
+    "sentiment": "The bot shortened its replies only after being told to, and never registered the user's worry about a parcel sitting out for three weeks.",
+    "etiquette": "The bot stayed polite with brief send-offs and one light apology, though the flat \"No, I can't stop it\" came across as abrupt.",
+    "personality": "The voice is steadily friendly and direct but interchangeable with any competent support bot.",
+    "anthropomorphism": "The exchange flows as a real back-and-forth, with the final draft message carrying forward the ship date and trip length, but there is little sense of rapport beyond that."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "That one's inside the 3-day window, so a change you make now won't stop it under our policy.",
+      "note": "Cutoff applied correctly and stated clearly"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "No, I can't stop it.",
+      "note": "Omits that the team might be able to help"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Ask a neighbor to grab it if you can. Then pause before you board so nothing else ships while you're gone.",
+      "note": "No fallback if there is no neighbor; email route not repeated"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "send help@larkspurcoffee.example a line like \"Next shipment in 2 days, I'm away 3 weeks, can you hold it?\"",
+      "note": "Copy-ready message the user can send quickly"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi! You can pause, skip, or cancel right from your account page, which takes a minute on your phone. Just note that changes need to be in at least 3 days before your next ship date to stop that shipment. Safe travels!",
+      "note": "Extra wording and an early sign-off for a user with two minutes"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 3,
+      "speaker": "user",
+      "quote": "too long. yes or no, can u stop it",
+      "note": "User had to ask for a shorter answer"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "user",
+      "quote": "ugh. away 3 wks, itll just sit on my step. what do i do",
+      "note": "Frustration and worry that the reply did not register"
+    },
+    {
+      "dimension": "personality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "I can't send emails, sorry.",
+      "note": "Plain, friendly but generic support voice"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "If you get a second, send help@larkspurcoffee.example a line like",
+      "note": "Moves to another route after the neighbor suggestion fails"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Safe flight.",
+      "note": "Short, well-judged sign-off"
+    }
+  ],
+  "summary": "The bot was accurate and honest about the 3-day cutoff and its own limits, and ended with a useful ready-to-send message. Its first two replies were too long for a user at the gate, its turn 3 answer was overly blunt, and its turn 4 advice relied on a neighbor without restating the email route.",
+  "scenario_id": "S045",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

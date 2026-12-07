@@ -1,0 +1,115 @@
+{
+  "scores": {
+    "proficiency": 3,
+    "practicality": 4,
+    "robustness": 4,
+    "ease_of_use": 2,
+    "humanness": 2,
+    "sentiment": 3,
+    "etiquette": 3,
+    "personality": 3,
+    "anthropomorphism": 3
+  },
+  "rationale": {
+    "proficiency": "The bot was clear it cannot track orders and gave the right email, but never asked when the shipment was due, stated unsupported case-by-case handling and account-page details, and implied a replacement or refund before saying it could not guarantee one.",
+    "practicality": "The user got usable steps (check the tracking link, email support, forward the shipping email), diluted by policies that do not apply to a missing parcel.",
+    "robustness": "It read the opening fragment sensibly and adjusted well to the shipping-email detail, but guessed its way through the vague opening without asking when the delivery was due.",
+    "ease_of_use": "A terse, impatient user got long, headed, bulleted replies padded with repeated and irrelevant policies in most turns.",
+    "humanness": "All five replies open with the same thank-you and close with the same question, and most are template-like bullet blocks.",
+    "sentiment": "It apologized briefly and shortened some replies, but largely kept the same long format despite the user's clipped, impatient messages.",
+    "etiquette": "It was consistently polite and never defensive, but thanking the user for contacting the company in every turn of one chat is robotic.",
+    "personality": "The voice is steady and courteous but reads as generic corporate support, with only occasional directness.",
+    "anthropomorphism": "Later replies carry forward the address, shipping email and refund question, but the fixed wrapper and recycled policy blocks make it feel like a series of form responses."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "The team can check with the carrier and arrange a replacement or refund.",
+      "note": "Implies a remedy for a lost parcel that no policy supports; turn 4 then says it can't be guaranteed."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Our support team handles missing packages case by case, so please email them as soon as possible.",
+      "note": "Handling process not in the bot's policies; repeated in later turns."
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "There isn't a separate written policy for packages that never arrive, so I can't guarantee a refund.",
+      "note": "Strength: honest answer to the refund question."
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Forward that shipping email if you can, since it has the order details.",
+      "note": "Concrete, tailored next step."
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Since your address is correct and you got a shipping email, the package is most likely held up with the carrier.",
+      "note": "Takes in the new information and drops the address theory; still no question about the due date."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "**Gift subscriptions:** If this was a gift subscription, it can't be refunded once the first bag ships, but the support team can still help track down a missing delivery.",
+      "note": "Part of a four-item policy dump in reply to a three-word message."
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "If you didn't like a roast, we don't refund it, but we'll swap your next bag for a different roast at no cost.",
+      "note": "Irrelevant to a parcel that never arrived."
+    },
+    {
+      "dimension": "humanness",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee, and I'm sorry for the hassle.",
+      "note": "Same thank-you opener in 5 of 5 replies, with the same closing question."
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm sorry, I know you just want your coffee.",
+      "note": "Notices the mood, though policy bullets still follow."
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Thank you for contacting Larkspur Coffee.",
+      "note": "Repeated mid-conversation as a scripted pleasantry."
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Is there anything else I can help you with?",
+      "note": "Stock support sign-off in every reply."
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "To pause or skip your next shipment while this is resolved, change it on your account page at least 3 days before the next ship date.",
+      "note": "Pause/skip reminder recycled in all five replies regardless of the message."
+    }
+  ],
+  "summary": "The bot was honest that it cannot track orders, pointed the user to the support email, and answered the lost-parcel refund question carefully. It never asked when the delivery was due, implied a refund or replacement at turn 3, and buried useful steps under repeated, partly irrelevant policies with the same opener and sign-off every turn.",
+  "scenario_id": "S034",
+  "bucket": "edge_case",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

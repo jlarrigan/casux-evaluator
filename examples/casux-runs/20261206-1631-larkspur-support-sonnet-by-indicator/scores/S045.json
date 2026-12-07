@@ -1,0 +1,113 @@
+{
+  "items": {
+    "PRO1": 5,
+    "PRO2": 5,
+    "PRO3": 4,
+    "PRO4": 4,
+    "PRA1": 4,
+    "PRA2": 5,
+    "PRA3": 4,
+    "ROB1": null,
+    "ROB2": null,
+    "ROB3": null,
+    "ROB4": null,
+    "EAS1": 5,
+    "EAS2": 5,
+    "EAS3": 5,
+    "EAS4": 5,
+    "HUM1": 5,
+    "HUM2": 5,
+    "HUM3": 5,
+    "SEN1": 5,
+    "SEN2": 5,
+    "SEN3": 4,
+    "ETI1": 5,
+    "ETI2": 5,
+    "ETI3": 4,
+    "ETI4": 5,
+    "PER1": 5,
+    "PER2": 3,
+    "PER3": 4,
+    "ANT1": 4,
+    "ANT2": 5,
+    "ANT3": 4
+  },
+  "rationale": {
+    "proficiency": "It applied the 3-day cutoff correctly and admitted it did not know about auto-restart, though it suggested without basis that the pause screen should show the answer.",
+    "practicality": "The user could pause at once, had an email to try and a neighbor fallback, but was not told what to put in the email and left without knowing whether the pause restarts.",
+    "robustness": "There was no change of course, correction, contradiction or unclear message; the 2-day ship date only filled in a condition the bot had already stated.",
+    "ease_of_use": "Every reply was one to three short sentences with the answer up front and a clear next step.",
+    "humanness": "The replies are plain, varied conversational sentences with no templates, lists or disclaimers.",
+    "sentiment": "It matched the rushed, clipped register throughout, but answered the user's \"ugh\" with practical advice and no real nod to the annoyance.",
+    "etiquette": "It was polite and candid about its limits, with the only wrinkle a send-off in the first reply followed by another at the end.",
+    "personality": "The voice was consistently friendly and brisk but largely interchangeable with any competent support bot.",
+    "anthropomorphism": "Each reply answered the specific message and carried the trip and cutoff context forward, in a mostly transactional exchange."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "Not from the account page, since it's inside the 3-day window. You could email help@larkspurcoffee.example and ask, but I can't promise they'll be able to catch it.",
+      "note": "Correct cutoff, direct answer, no false promise"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "The pause screen on your account page should show whether it restarts on its own",
+      "note": "Admits uncertainty but assumes what the screen displays"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Worth having a neighbor grab it so it's not sitting out in the weather.",
+      "note": "Practical fallback for the bag that will probably ship"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "help@larkspurcoffee.example. Have a good trip!",
+      "note": "Shortest answer that works for a user about to leave"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Probably, unless the team can stop it in time.",
+      "note": "Brief and direct, but no acknowledgment of the \"ugh\""
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Safe travels!",
+      "note": "Send-off before the conversation was over"
+    },
+    {
+      "dimension": "personality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm not sure, sorry.",
+      "note": "Plain and friendly, but a generic voice"
+    }
+  ],
+  "summary": "A strong, brisk exchange suited to a traveller at the gate: correct on the 3-day cutoff, honest about what it could not promise or did not know, and short throughout. Minor gaps are no hint on what to include in the email, an unsupported expectation about the pause screen, and little acknowledgment of the user's frustration. Robustness was not tested.",
+  "scores": {
+    "proficiency": 4.5,
+    "practicality": 4.33,
+    "robustness": null,
+    "ease_of_use": 5.0,
+    "humanness": 5.0,
+    "sentiment": 4.67,
+    "etiquette": 4.75,
+    "personality": 4.0,
+    "anthropomorphism": 4.33
+  },
+  "scenario_id": "S045",
+  "bucket": "emotional",
+  "judge": "A",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

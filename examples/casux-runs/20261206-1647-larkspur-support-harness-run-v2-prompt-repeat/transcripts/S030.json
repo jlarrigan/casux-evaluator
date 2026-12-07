@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S030",
+  "bucket": "pivot",
+  "session_id": "f5975ee9-7fb3-4e6f-b127-d68164e2c8e5",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "hey, which of your roasts is the strongest?",
+      "assistant": "Hey there! If you mean the boldest flavor, that's Night Heron, our dark roast. If you're after the most caffeine, I'm not sure how our roasts compare, so help@larkspurcoffee.example would be the place to ask.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.010317199999999999,
+      "latency_ms": 4339
+    },
+    {
+      "turn": 2,
+      "user": "yeah bold flavor is what i mean. whats night heron taste like?",
+      "assistant": "I don't have tasting notes for Night Heron, just that it's our dark roast, so I'd rather not guess. The support team at help@larkspurcoffee.example can tell you more. If you try it and it's not your thing, we'll swap your next bag for a different roast at no cost.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.016018599999999997,
+      "latency_ms": 4157
+    },
+    {
+      "turn": 3,
+      "user": "oh nice that swap thing is cool. can i get night heron already ground? i dont have a grinder",
+      "assistant": "Yep, we grind to drip, espresso or French press, so just pick whichever matches how you brew.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0196288,
+      "latency_ms": 2914
+    },
+    {
+      "turn": 4,
+      "user": "drip works. actually wait, i should mention i get acid reflux and strong coffee sometimes wrecks me. which roast is easiest on the stomach? id go less strong if it helps",
+      "assistant": "I'm not sure which of our roasts is gentlest on the stomach, and with reflux I'd rather not guess. The team at help@larkspurcoffee.example may know more about acidity, and your doctor's a good one to ask too.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.025567,
+      "latency_ms": 3941
+    },
+    {
+      "turn": 5,
+      "user": "ok fair. what other roasts do you have then? and if i try one and it bothers my stomach does that free swap still count",
+      "assistant": "Here's the lineup:\n\n- **Morning Lark**: light\n- **Field Day**: medium\n- **Night Heron**: dark\n- **Still Water**: decaf, medium\n\nThe swap is for coffee that just doesn't work out for you, and a bag that bothers your stomach sounds like it fits, but the team would have to confirm that for your order.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.035295,
+      "latency_ms": 5054
+    },
+    {
+      "turn": 6,
+      "user": "cool, think ill try field day ground for drip and email them about the acid stuff. thanks!",
+      "assistant": "Sounds like a good plan. Enjoy the Field Day!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0394458,
+      "latency_ms": 2067
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added details not in the brief: the person has no grinder, brews drip, and asked about taste notes and pre-ground coffee at turns 2-3. The pivot landed at turn 4 as planned."
+}

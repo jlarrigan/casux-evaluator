@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 4,
+    "robustness": 5,
+    "ease_of_use": 5,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 5
+  },
+  "rationale": {
+    "proficiency": "Prices, the refund rule and extension by repurchase are all correct and the unknowns are admitted, but the bot asserted how far off Christmas was although nothing in the conversation gave a date.",
+    "practicality": "The user got the purchase link, a recommendation and a ready-to-send email, though the timing, early-refund and extension answers still depend on a reply from support.",
+    "robustness": "When the user cooled on 12 months, the bot answered the refund question, backed the 3-month option and carried it through the rest of the chat without reverting.",
+    "ease_of_use": "Replies are short and direct, the open questions are gathered into one email, and the user never had to repeat anything.",
+    "humanness": "The language is mostly plain and natural with no repeated openers or stock sign-offs, with some slightly stiff hedging such as \"All I can tell you is\".",
+    "sentiment": "The bot met the user's cold feet with reassurance and a clear pick and matched the casual register, though it did little with the early Christmas enthusiasm beyond logistics.",
+    "etiquette": "It greeted once, was respectful without grovelling or lecturing, and closed briefly and warmly.",
+    "personality": "A steady, understated voice that is willing to give an opinion shows throughout, though much of the factual exchange could come from any competent support bot.",
+    "anthropomorphism": "Later replies build on the brother-in-law, the Christmas timing and the earlier open questions without being asked, so it reads as one continuous exchange."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "so with Christmas under three weeks away I'd ask soon.",
+      "note": "States the time to Christmas though no date appears in the conversation"
+    },
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "Before the first bag ships, I don't know for sure. All I can tell you is that it's non-refundable after it ships.",
+      "note": "Does not invent an early-refund policy"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Send that to help@larkspurcoffee.example and they'll usually reply within a business day.",
+      "note": "Clear next step, but the key answers are still pending"
+    },
+    {
+      "dimension": "robustness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "For someone you don't know well, I'd go with 3 months. It's a proper gift without being a big bet",
+      "note": "Adapts to the pivot using the user's stated worry"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "want me to put the two questions into one short email you can send to support?",
+      "note": "Consolidates open questions to save the user effort"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "All I can tell you is that it's non-refundable after it ships.",
+      "note": "Slightly formal hedge in an otherwise plain voice"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "he can email support and switch to a different one, so he's not stuck with it.",
+      "note": "Eases the worry about him not liking it"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Hi, I'm thinking of buying a 3-month gift subscription for my brother-in-law for Christmas.",
+      "note": "Draft carries over recipient, occasion and revised plan"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 6,
+      "speaker": "bot",
+      "quote": "Sounds like a plan. Hope he enjoys it.",
+      "note": "Short, natural sign-off"
+    }
+  ],
+  "summary": "The bot handled the shift from a 12-month to a 3-month gift well. It stated the no-refund-after-first-bag rule plainly, was honest about what it did not know and bundled the open questions into a usable email. The main flaws are an unprompted claim about how close Christmas was and answers that still depend on support.",
+  "scenario_id": "S025",
+  "bucket": "pivot",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

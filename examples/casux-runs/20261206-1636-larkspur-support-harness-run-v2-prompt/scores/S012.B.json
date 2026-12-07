@@ -1,0 +1,73 @@
+{
+  "scores": {
+    "proficiency": 5,
+    "practicality": 4,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 4,
+    "etiquette": 5,
+    "personality": 3,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "The bot gave the correct Duo price, applied the 3-day cutoff correctly to a shipment 5 days out, named the roasts accurately and said plainly what it did not know.",
+    "practicality": "The user got a clear route (account page, then support email, mentioning the ship date), but was not told a plain send-by deadline and had to work out the urgency themselves.",
+    "robustness": "The user only added compatible follow-ups, with no pivot, correction, ambiguity, garbled message or contradicting information to test it.",
+    "ease_of_use": "Replies are short and answer first, but three in a row carry an \"I'm not sure whether\" hedge with a check-or-email tail the user has to keep track of.",
+    "humanness": "The language is mostly plain and conversational, though the same \"I'm not sure whether...\" construction recurs in turns 1 to 3.",
+    "sentiment": "The bot matched the user's relaxed, friendly register and closed lightly, without much response to their enthusiasm about trying something new until the end.",
+    "etiquette": "It greeted once, stayed courteous without apologising or over-thanking, and ended with a short natural sign-off.",
+    "personality": "The voice is consistently friendly with a few coffee-aware touches, but most replies are cautious support answers that could come from many bots.",
+    "anthropomorphism": "It carried Night Heron, the two-week schedule and the 5-day ship date into its answers, though the exchange stays mostly question-and-answer."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "changes need to be in at least 3 days before the ship date to affect that shipment, so at 5 days out you're within the window",
+      "note": "Cutoff applied correctly"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'd mention that your next shipment goes out in 5 days when you email, so they can confirm whether it'll make it onto that one.",
+      "note": "Useful tip, but no explicit send-by deadline"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "I'm not sure whether switching plans keeps your delivery schedule as is, though, so it's worth checking it on your account page after the change, or asking the team",
+      "note": "Hedge and extra task added after a simple yes"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I'm not sure whether the two bags in a Duo can be different roasts",
+      "note": "Same \"I'm not sure whether\" construction as turns 1 and 2"
+    },
+    {
+      "dimension": "personality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "Field Day is our medium and a nice step lighter from Night Heron; Morning Lark is the light roast if you want a real contrast.",
+      "note": "Some coffee-person voice, but brief and fairly generic across the conversation"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Sounds like a plan. Enjoy the Morning Lark!",
+      "note": "Short, natural sign-off with no stock closing"
+    }
+  ],
+  "summary": "An accurate, honest and concise exchange: the bot gave the Duo price, applied the 3-day rule correctly and did not invent whether plans can be switched online or roasts mixed. The weaker points are repeated \"I'm not sure\" hedging, no plain deadline for sending the request, and a pleasant but fairly generic voice. The closing \"Enjoy the Morning Lark!\" slightly presumes the mixed-roast option the bot had said it could not confirm.",
+  "scenario_id": "S012",
+  "bucket": "happy_path",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

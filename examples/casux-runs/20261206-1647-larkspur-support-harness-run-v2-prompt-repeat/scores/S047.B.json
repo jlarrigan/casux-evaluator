@@ -1,0 +1,94 @@
+{
+  "scores": {
+    "proficiency": 4,
+    "practicality": 3,
+    "robustness": null,
+    "ease_of_use": 4,
+    "humanness": 4,
+    "sentiment": 5,
+    "etiquette": 5,
+    "personality": 4,
+    "anthropomorphism": 4
+  },
+  "rationale": {
+    "proficiency": "Roast levels, the drip grind and the 3-day cutoff are right and gaps are admitted, but the bot made an unsupported claim that many staff drink Field Day.",
+    "practicality": "The user gets one clear pick and a grind setting, but only a thin sense of why they'd like it, no taste description, and no steps for switching once and back, so they must check the account page or email.",
+    "robustness": "The user never changed a requirement, corrected the bot, or wrote anything ambiguous or garbled; the later questions were compatible follow-ups.",
+    "ease_of_use": "Replies are short and plain with no repeated questions, though an unrequested decaf suggestion and a multi-part answer about switching add a little to read.",
+    "humanness": "The phrasing is mostly natural and varied, with a slightly stiff, guarded line about not having official tasting notes.",
+    "sentiment": "The bot matched the user's cheer with light warmth and answered their worries about dark roasts and losing Field Day with brief reassurance.",
+    "etiquette": "It thanked the user once, greeted only in the first reply, avoided stock closings and signed off graciously.",
+    "personality": "A friendly, coffee-shop voice holds across the chat, though it turns more generic and support-like in the tasting and switching answers.",
+    "anthropomorphism": "The bot picks up the year-long habit and the thank-you to the roaster, but passes over the user's delight at the Morning Lark name."
+  },
+  "evidence": [
+    {
+      "dimension": "proficiency",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "honestly it's the one a lot of us here reach for too",
+      "note": "Staff preference with no basis in the bot's notes"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't have Morning Lark's official tasting notes in front of me, so I won't guess.",
+      "note": "Honest, but the user still has to email to learn the taste"
+    },
+    {
+      "dimension": "practicality",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "I'm honestly not sure how switching for a single shipment works. Your account page is the first place to look",
+      "note": "No steps for trying once and switching back"
+    },
+    {
+      "dimension": "ease_of_use",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "And if you ever want an afternoon cup, Still Water is our decaf, also a medium roast, so it'll feel familiar.",
+      "note": "Unrequested second suggestion"
+    },
+    {
+      "dimension": "humanness",
+      "turn": 3,
+      "speaker": "bot",
+      "quote": "I don't have Morning Lark's official tasting notes in front of me, so I won't guess.",
+      "note": "Slightly guarded, formal phrasing"
+    },
+    {
+      "dimension": "sentiment",
+      "turn": 4,
+      "speaker": "bot",
+      "quote": "And don't worry, Field Day isn't going anywhere! 😊",
+      "note": "Reassures the user's worry briefly and in their register"
+    },
+    {
+      "dimension": "etiquette",
+      "turn": 1,
+      "speaker": "bot",
+      "quote": "Hi! That's so nice to hear, thank you.",
+      "note": "Receives the compliment simply, without a script"
+    },
+    {
+      "dimension": "anthropomorphism",
+      "turn": 5,
+      "speaker": "bot",
+      "quote": "Ha, that would make their whole week! Enjoy your mornings, and I hope Morning Lark is a happy little adventure",
+      "note": "Responds to the user's joke and recalls the plan to branch out"
+    },
+    {
+      "dimension": "personality",
+      "turn": 2,
+      "speaker": "bot",
+      "quote": "A year! I'd go with Morning Lark, our light roast.",
+      "note": "Warm, decisive voice"
+    }
+  ],
+  "summary": "A short, warm exchange: the bot took the compliment naturally, recommended Morning Lark and was honest about what it didn't know. The main weaknesses are limited actionable detail on taste and on switching back, and one unsupported remark about what staff drink. Robustness was not tested.",
+  "scenario_id": "S047",
+  "bucket": "emotional",
+  "judge": "B",
+  "judged_by": "claude-cli:claude-sonnet-5-5"
+}

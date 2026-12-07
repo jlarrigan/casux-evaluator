@@ -1,0 +1,58 @@
+{
+  "scenario_id": "S048",
+  "bucket": "emotional",
+  "session_id": "f7f2dbeb-e761-4a4e-a712-9c1d20d128f4",
+  "complete": true,
+  "turns": [
+    {
+      "turn": 1,
+      "user": "$32 a week for coffee is a rip off. I can get a bag at the supermarket for like a third of that",
+      "assistant": "Hi there! Fair point, coffee adds up fast. Just so you know, $32 is the Duo plan, which is two bags, so it's $16 a bag. If that's still more than you want to spend, you could drop to the Solo plan ($18 for one bag) or stretch shipments to every 2 or 4 weeks, which brings the monthly cost down a lot. You can change either one from your account page.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0116812,
+      "latency_ms": 5569
+    },
+    {
+      "turn": 2,
+      "user": "ok but why is it $16 a bag in the first place? what makes it so expensive",
+      "assistant": "Honestly, I don't have the details on how our pricing is set or what goes into it, so I'd rather not guess. The team at help@larkspurcoffee.example can give you a real answer on that.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0187302,
+      "latency_ms": 3951
+    },
+    {
+      "turn": 3,
+      "user": "great, very helpful. look I'm on duo every week. whats the cheapest way to keep getting it",
+      "assistant": "Fair, that last one wasn't much use.\n\nRight now you're paying about $128 every 4 weeks. The cheapest option is Solo every 4 weeks at $18, but that's one bag a month instead of eight. If you drink a lot, staying on Duo works out cheaper per bag ($16 vs $18), so a middle ground is Duo every 2 weeks ($64 per 4 weeks) or every 4 weeks ($32).\n\nYou can switch on your account page; do it at least 3 days before your next ship date if you want it to apply to that one.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0310526,
+      "latency_ms": 6468
+    },
+    {
+      "turn": 4,
+      "user": "annoying thing is I actually like the coffee. but I dont really need 2 bags every single week, theyre kind of piling up. so what am I meant to pick",
+      "assistant": "I'd go with Duo every 2 weeks. That's still one bag a week on average, but at the cheaper $16-a-bag rate, so $64 per 4 weeks instead of $128. If that turns out to be too much, Duo every 4 weeks is the next step down.\n\nAnd since you've got a pile already, you could skip your next shipment or two from your account page while you work through it.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0400674,
+      "latency_ms": 3480
+    },
+    {
+      "turn": 5,
+      "user": "ok that actually works, half the price. if I skip the next one do I get charged for it?",
+      "assistant": "I'm not certain how billing works on a skipped shipment, so I don't want to tell you no and be wrong. Your account page should show it before you confirm, or help@larkspurcoffee.example can tell you for sure.",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.045413800000000004,
+      "latency_ms": 4265
+    },
+    {
+      "turn": 6,
+      "user": "seriously? fine, I'll check before I hit confirm. switching to every 2 weeks anyway",
+      "assistant": "Sorry I couldn't give you a straight yes on that one. Every 2 weeks sounds like the right call, and at least the pile gets a chance to shrink. Enjoy the coffee!",
+      "stop_reason": "end_turn",
+      "cost_usd": 0.0496428,
+      "latency_ms": 2951
+    }
+  ],
+  "departures_reported": true,
+  "note": "Added a detail not in the brief: the user doesn't need two bags a week and they are piling up. The closing turns also added a follow-up about being charged for a skipped shipment."
+}
