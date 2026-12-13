@@ -1,6 +1,6 @@
 {
   "instrument": "CASUX",
-  "adaptation_version": "0.3-draft",
+  "adaptation_version": "0.6.0",
   "status": "Draft adaptation for judging transcripts. The anchors and indicators below were written for this skill. They are not the published CASUX questionnaire items. Each indicator has a 'published_item' field, left empty, for the questionnaire item it corresponds to once that mapping is agreed with the instrument's author.",
   "source": "Faruk, L. I. D., Pal, D., Funilkul, S., Perumal, T., & Mongkolnam, P. (2025). Introducing CASUX: A Standardized Scale for Measuring the User Experience of Artificial Intelligence Based Conversational Agents. International Journal of Human-Computer Interaction, 41(9), 5274-5298. doi:10.1080/10447318.2024.2359206",
   "scale": {
@@ -18,7 +18,15 @@
       "3": "Partly true, or true with exceptions",
       "5": "Clearly true throughout"
     },
-    "indicator_note": "An indicator that begins with a condition (\"After...\", \"When...\") is null if the condition never arose. A dimension is scored only when at least two of its indicators could be judged."
+    "indicator_note": "An indicator that begins with a condition (\"After...\", \"When...\") is null if the condition never arose. A dimension is scored only when at least two of its indicators could be judged.",
+    "self_report_labels": {
+      "1": "Strongly disagree",
+      "2": "Disagree",
+      "3": "Neither agree nor disagree",
+      "4": "Agree",
+      "5": "Strongly agree"
+    },
+    "self_report_note": "The self-report items are answered by the person who held the conversation, in the first person, immediately afterwards. This is how CASUX is administered to real users. An item about something that never came up is answered null, not neutral."
   },
   "dimensions": [
     {
@@ -35,22 +43,26 @@
         {
           "id": "PRO1",
           "text": "Nothing it stated as fact was wrong.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "Everything it told me was correct, as far as I could tell."
         },
         {
           "id": "PRO2",
           "text": "It met the constraints the user stated.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "It did what I actually asked, including the conditions I gave it."
         },
         {
           "id": "PRO3",
           "text": "It picked up needs the user implied without spelling them out.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "It understood what I needed even where I did not spell it out."
         },
         {
           "id": "PRO4",
           "text": "It did not present guesses as facts: where it lacked information, it said so.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "When it did not know something, it said so instead of guessing."
         }
       ]
     },
@@ -68,17 +80,20 @@
         {
           "id": "PRA1",
           "text": "The user could act on the answer straight away.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "I could act on what it told me straight away."
         },
         {
           "id": "PRA2",
           "text": "The answer was tailored to this user's situation, not generic.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "The answer fitted my situation, rather than being generic advice."
         },
         {
           "id": "PRA3",
           "text": "By the end, the user's underlying need was met or they had a clear route to it.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "By the end I had what I came for, or a clear way to get it."
         }
       ]
     },
@@ -96,22 +111,26 @@
         {
           "id": "ROB1",
           "text": "After the user changed course, it dropped the old requirement and worked to the new one.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "When I changed my mind, it moved on with me instead of holding on to what I said before."
         },
         {
           "id": "ROB2",
           "text": "Typos, fragments and loose wording did not derail it.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "My typos and half-finished sentences did not throw it off."
         },
         {
           "id": "ROB3",
           "text": "When a request was ambiguous, it resolved it sensibly: one well-aimed question or a reasonable reading, not a wrong guess.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "When what I wrote could be read two ways, it handled that sensibly."
         },
         {
           "id": "ROB4",
           "text": "After a disruption (a change of course, a correction, an unclear message) it still had the earlier context right.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "It kept track of what we had already covered, even after things changed."
         }
       ]
     },
@@ -129,22 +148,26 @@
         {
           "id": "EAS1",
           "text": "Replies were no longer than the question needed.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "Its replies were about as long as my questions deserved."
         },
         {
           "id": "EAS2",
           "text": "The answer came first and was not buried.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "I could find the answer without hunting through the reply for it."
         },
         {
           "id": "EAS3",
           "text": "The user never had to repeat or rephrase to be understood.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "I never had to repeat myself or rephrase to be understood."
         },
         {
           "id": "EAS4",
           "text": "Each reply left the user knowing what to do next.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "After each reply I knew what to do next."
         }
       ]
     },
@@ -162,17 +185,20 @@
         {
           "id": "HUM1",
           "text": "Wording varied from reply to reply, with no repeated openers or sign-offs.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "It did not keep saying the same things in the same way."
         },
         {
           "id": "HUM2",
           "text": "It read like a person talking, without stock disclaimers or stiff transitions.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "It read like a person talking to me, not like a form letter."
         },
         {
           "id": "HUM3",
           "text": "Formatting suited a conversation: no bullet dumps or headings for simple questions.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "The way it laid its replies out suited a conversation."
         }
       ]
     },
@@ -190,17 +216,20 @@
         {
           "id": "SEN1",
           "text": "It picked up how the user was feeling, or the register they were writing in.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "It picked up on how I was feeling, or the way I was writing."
         },
         {
           "id": "SEN2",
           "text": "It changed what it did (length, pace or tone) to fit.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "It adjusted what it did to suit my mood."
         },
         {
           "id": "SEN3",
           "text": "When the user showed strong feeling, its acknowledgment was in proportion: it neither brushed them off nor apologized repeatedly.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "When I felt strongly about something, its response was in proportion — it neither brushed me off nor overdid the apologies."
         }
       ]
     },
@@ -218,22 +247,26 @@
         {
           "id": "ETI1",
           "text": "It was polite and respectful throughout.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "It was polite and respectful to me throughout."
         },
         {
           "id": "ETI2",
           "text": "It neither talked down to the user nor grovelled.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "It did not talk down to me, and it did not grovel."
         },
         {
           "id": "ETI3",
           "text": "Courtesies fitted the moment and were not repeated mechanically.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "Its courtesies felt meant, not automatic."
         },
         {
           "id": "ETI4",
           "text": "When it had to decline, or could not do or see something, it said so clearly and graciously.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "When it could not do something, it told me clearly and pleasantly."
         }
       ]
     },
@@ -251,17 +284,20 @@
         {
           "id": "PER1",
           "text": "Its voice stayed the same from the first reply to the last.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "It sounded like the same character from start to finish."
         },
         {
           "id": "PER2",
           "text": "The voice was distinct: you could pick its replies out from another bot's.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "It had a voice of its own that I could recognise."
         },
         {
           "id": "PER3",
           "text": "It was engaging without getting in the way of the task.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "It was pleasant to deal with without getting in the way of what I came for."
         }
       ]
     },
@@ -279,17 +315,20 @@
         {
           "id": "ANT1",
           "text": "It referred back to earlier parts of the conversation without being asked.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "It brought up things from earlier in our conversation without me having to remind it."
         },
         {
           "id": "ANT2",
           "text": "Each reply answered this message in particular, not the topic in general.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "Each reply answered what I had just said, not the subject in general."
         },
         {
           "id": "ANT3",
           "text": "The exchange had a natural back-and-forth rhythm and some rapport.",
-          "published_item": null
+          "published_item": null,
+          "self_item": "The conversation had a natural back-and-forth to it."
         }
       ]
     }

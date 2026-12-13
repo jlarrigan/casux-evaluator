@@ -1,13 +1,26 @@
 ---
 name: casux-evaluator
-description: Benchmark a chatbot's conversational UX with the CASUX framework (Conversational Agent Scale for User Experience). Runs 50–100 simulated multi-turn conversations against a target bot (a system prompt, an API endpoint, or any bot you can reach), scores each 1–5 on 9 UX dimensions, and writes a designed score report with transcript evidence, a remediation plan of ready-to-paste prompt fixes, and a trends page tracking scores across runs, stored in the repo. Use this whenever the user wants to evaluate, benchmark, score, stress-test or user-test a chatbot, assistant, support bot or system prompt with simulated users, asks how good a bot's conversations feel (tone, humanness, handling pivots or frustrated users), wants to compare prompt versions or check whether a prompt change helped, asks about earlier CASUX runs or score trends, or mentions CASUX, synthetic user testing, persona simulation or a conversational UX scorecard. Not for single-turn accuracy evals, code benchmarks or grading one transcript by hand.
+description: Run a synthetic user study of a chatbot with the CASUX framework (Conversational Agent Scale for User Experience). Builds a panel of simulated users with real audience attributes (industry, age, region, language, tech literacy, accessibility needs), has them hold 50–100 multi-turn conversations with a target bot (a system prompt, an API endpoint, or a chatbot at a URL), then collects two measurements of each conversation: the questionnaire the simulated user fills in about their own experience, and an independent judge's 1–5 score on 9 UX dimensions. Writes a designed report with transcript evidence, results cut by audience segment, a remediation plan of ready-to-paste prompt fixes, and a trends page across runs, stored in the repo. Use this whenever the user wants to evaluate, benchmark, score, stress-test or user-test a chatbot, assistant, support bot, agent or system prompt with simulated or synthetic users, asks how good a bot's conversations feel (tone, humanness, handling pivots or frustrated users), asks whether a bot works for a particular audience, demographic, industry or group of users, wants synthetic survey or questionnaire data about a bot, wants to compare prompt versions or check whether a prompt change helped, asks about earlier CASUX runs or score trends, or mentions CASUX, synthetic user testing, persona simulation or a conversational UX scorecard. Not for single-turn accuracy evals, code benchmarks or grading one transcript by hand.
 ---
 
 # CASUX Conversational UX Evaluation
 
-Run a synthetic user test of a chatbot: invent realistic users, have them hold multi-turn conversations with the bot, grade every conversation on nine UX dimensions, and report what is weak, why, and how to fix it.
+Run a synthetic user study of a chatbot: build a panel of realistic users, have them hold multi-turn conversations with the bot, ask each one what the experience was like, have an independent judge read the transcripts, and report what is weak, for whom, why, and how to fix it.
 
-CASUX is a nine-dimension user-experience scale for conversational agents (Faruk et al.), built as a questionnaire that real users fill in. This skill is a proxy for it: simulated users and an LLM judge stand in for people. That makes it fast and repeatable, and good at finding failure patterns and comparing versions of the same bot. It is not a validated human-subject score, so say so in the report and never present the numbers as what real users would rate.
+CASUX is a nine-dimension user-experience scale for conversational agents (Faruk et al.), built as a questionnaire that real users fill in. This skill is a proxy for it: simulated users stand in for people. That makes it fast and repeatable, and good at finding failure patterns and comparing versions of the same bot. It is not a validated human-subject score, so say so in the report and never present the numbers as what real users would rate.
+
+## Two measurements, kept apart
+
+Every conversation produces two numbers for each dimension, and conflating them is the easiest way to make this tool lie.
+
+| | Who answers | What it measures |
+|---|---|---|
+| **Self-report** | The simulated user, right after its own conversation, in character | How the experience felt. This is the CASUX measure: the scale is a questionnaire the person who used the agent fills in |
+| **Observer score** | A fresh judge who took no part, reading the transcript against written anchors | What the transcript shows, with a quote behind every low score |
+
+They disagree, and that is the point rather than a defect. A self-report carries the forgiveness, impatience and selective memory real respondents bring, because those are properties of self-report, not contamination of it. An observer catches what a transcript still shows after the user has stopped minding. Report both. Never average them, never describe one as correcting the other, and when they part company on a dimension, say so and look at the conversations behind it.
+
+The self-report is also where an audience difference appears. A judge reads the same replies for every segment, so a bot that is fine for confident users and baffling for first-timers looks uniform to an observer and splits in two the moment you ask the people.
 
 ## How the work is divided, and why
 
@@ -28,12 +41,34 @@ Throughout, `casux.py` means `python3 "${CLAUDE_SKILL_DIR}/scripts/casux.py"`, a
 
 ## Step 0: Confirm the inputs
 
-You need four things. Take whatever the user already gave, ask once for what is missing, and use the defaults for the rest.
+You need five things. Take whatever the user already gave, ask once for what is missing, and use the defaults for the rest.
 
-1. **Target chatbot.** A system prompt (plus the model it runs on), an API endpoint, or some other way to reach the bot. No default: without this there is nothing to test.
+1. **Target chatbot.** A system prompt (plus the model it runs on), an API endpoint, a chatbot at a URL, or some other way to reach the bot. No default: without this there is nothing to test.
 2. **Domain / use case.** What the bot is for. If you have the system prompt, infer it and say what you inferred.
-3. **Sample size.** Default **50**. Full benchmark **100**. Anything from 4 up works; under 30 is a smoke test.
-4. **Remediation mode.** Default **on**: write a remediation plan with a fix for every dimension scoring below 4.0. The plan is a proposal; the user decides what to apply.
+3. **The audience.** Who the bot is meant to serve. Default: not specified, and every respondent is simply "a user of this product". Ask for it whenever the user cares who the bot works for, and especially when they mention a market, a demographic, a region or an accessibility obligation. See Step 0b.
+4. **Sample size.** Default **50**. Full benchmark **100**. Anything from 4 up works; under 30 is a smoke test.
+5. **Remediation mode.** Default **on**: write a remediation plan with a fix for every dimension scoring below 4.0. The plan is a proposal; the user decides what to apply.
+
+Self-report is **on** by default: each simulated user fills in the questionnaire about its own conversation. Turn it off with `--no-self-report` only if the user asks for observer scores alone.
+
+## Step 0b: Describe the audience
+
+`references/audience.json` holds the facets, their values and four ready-made panels. Read it when the user has said anything about who uses the bot.
+
+A facet is either **fixed** (every respondent shares it, like the industry) or **mixed** (shares that become quotas, like age). On `init`:
+
+```bash
+--industry "Retail banking" --language "English" \
+--audience "tech_literacy=first time using a chatbot:0.5,confident user:0.5" \
+--audience "age_band=25-34:0.3,35-44:0.3,65-74:0.4" \
+--audience-preset underserved
+```
+
+Choose facets that could plausibly change the experience of *this* bot, and leave the rest alone. Three or four mixed facets on a 50-conversation run already gives small cells; a facet with six values and 50 conversations puts eight people in each, which is a direction, not a measurement. Say that when you report it.
+
+Pick the facets that make the bot's own job harder. For a bot whose replies are long and heavily formatted, `device` and `accessibility` will show you something. For one serving a region where most customers write in a second language, `language` and `fluency` will. Varying `gender` across a panel that has no reason to behave differently by gender just spends conversations.
+
+Never infer how someone writes from their demographic attributes alone. A respondent's `writing_style` comes from their tech literacy, device, fluency and what they are trying to do, not from their gender or their income band. Scenarios that make a demographic into a caricature produce a test of your stereotypes rather than of the bot.
 
 Two options are off by default. Mention them when the user cares about rigor (a result they will publish, present or gate a release on), and otherwise leave them alone:
 
@@ -53,8 +88,11 @@ Pick the adapter that matches what the user has. Details, the custom-command con
 | A system prompt for a Claude model | `claude-cli` | Nothing extra. Uses the local Claude Code sign-in |
 | A system prompt for a Claude model, and wants the raw API | `anthropic` | `pip install anthropic` and API credentials |
 | An OpenAI-compatible endpoint (OpenAI, OpenRouter, Ollama, vLLM, most gateways) | `openai` | `--base-url`, `--model`, and the name of the env var holding the key |
+| A chatbot or agent already running at a URL | `url` | `--url`, and `--reply-path` / `--auth-header` / `--header` if it is unusual |
 | Any other HTTP API or SDK | `command` | A small script you write that takes one JSON turn and prints the reply |
 | A bot only you can reach (an MCP tool, a web page you drive) | `manual` | You fetch each reply yourself and hand it to the harness verbatim |
+
+The `url` adapter sends one JSON object per turn holding the new `message`, the `session_id`, and the conversation so far as both `messages` and `history`, so a stateful endpoint can thread on the session and a stateless one can rebuild the context. It finds the reply wherever the endpoint puts it (`choices[0].message.content`, `reply`, `response`, `answer`, `data.reply` and the rest); if it cannot, `ping` says so and you set `--reply-path`. Always `ping` a URL target before writing scenarios.
 
 ```bash
 casux.py init --name "<bot name>" --label "baseline" --domain "<what it is for>" --n 50 \
@@ -83,6 +121,8 @@ Write `scenarios.json` in the run folder: exactly N scenarios, split across four
 - **20% Emotional & Social Nuance.** Frustrated, skeptical, rushed or banter-heavy users.
 
 Every scenario belongs to this bot's domain. A support bot gets customers with order problems, not trivia. Generic scenarios produce generic scores, and the point is to learn how this bot treats its own users.
+
+**If the run has an audience, every scenario needs a `respondent`**: that person's value for each facet the run fixed or varied. `plan` refuses a set that is missing them, and warns when the panel does not match the quotas `init` printed. Let the attributes do real work in the brief — a first-time user on a basic phone writes shorter messages and asks what a word means; someone writing in a second language leaves out articles and reuses the bot's own phrasing. That is what makes a segment difference mean something rather than being noise with a label on it.
 
 Then validate and cut batches:
 

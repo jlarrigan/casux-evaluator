@@ -533,9 +533,15 @@ class TwoJudgesItemsGateCalibration(EndToEnd):
 
 FAKE_SIMULATOR = """import json, sys
 p = json.load(sys.stdin)
-n = sum(1 for m in p["messages"] if m["role"] == "user")
-print(json.dumps({"message": f"customer message {n} about my order", "final": n >= 5,
-                  "note": "none" if n >= 5 else ""}))
+props = p["schema"]["properties"]
+if "items" in props:          # the questionnaire, asked once the conversation is over
+    print(json.dumps({"items": {i: 4 for i in props["items"]["properties"]},
+                      "comment": "It sorted my order out without any fuss.",
+                      "would_use_again": True}))
+else:
+    n = sum(1 for m in p["messages"] if m["role"] == "user")
+    print(json.dumps({"message": f"customer message {n} about my order", "final": n >= 5,
+                      "note": "none" if n >= 5 else ""}))
 """
 
 # First answer quotes something the bot never said, to exercise the correction loop.
@@ -770,6 +776,218 @@ class OtherAPIs(EndToEnd):
         self.assertEqual(body["model"], "claude-opus-5-5")
         self.assertIn("support bot", body["system"])
         self.assertEqual([m["role"] for m in body["messages"]], ["user", "assistant", "user"])
+
+
+class AudienceAndSelfReport(EndToEnd):
+    """0.6.0: who the panel is, the users' own questionnaire, and a bot at a URL."""
+
+    def panel_scenarios(self):
+        """Eight scenarios whose respondents match the mix asked for below."""
+        literacy = (["first time using a chatbot"] * 4 + ["confident user"] * 4)
+        scenarios = []
+        for i, s in enumerate(make_scenarios()):
+            s["respondent"] = {
+                "industry": "Retail banking",
+                "language": "English",
+                "tech_literacy": literacy[i],
+                "age_band": "25-34" if i % 2 else "65-74",
+            }
+            scenarios.append(s)
+        return scenarios
+
+    def start_panel(self):
+        run = self.start_run("panel", [
+            "--industry", "Retail banking", "--language", "English",
+            "--audience", "tech_literacy=first time using a chatbot:0.5,confident user:0.5",
+            "--audience", "age_band=25-34:0.5,65-74:0.5"])
+        (run / "scenarios.json").write_text(json.dumps(self.panel_scenarios()))
+        return run
+
+    def test_init_records_the_panel_and_its_quotas(self):
+        run = self.start_panel()
+        cfg = json.loads((run / "config.json").read_text())
+        self.assertEqual(cfg["audience"]["industry"], "Retail banking")
+        self.assertEqual(cfg["audience"]["tech_literacy"]["confident user"], 0.5)
+        self.assertTrue(cfg["self_report"])
+        self.assertTrue((run / "audience.json").exists())
+        self.assertEqual(casux.audience_quotas(8, cfg)["tech_literacy"]["confident user"], 4)
+
+    def test_a_run_with_an_audience_needs_respondents(self):
+        run = self.start_panel()
+        bare = [{k: v for k, v in s.items() if k != "respondent"} for s in self.panel_scenarios()]
+        (run / "scenarios.json").write_text(json.dumps(bare))
+        refused = run_cli("plan", "--run", run, check=False)
+        self.assertEqual(refused.returncode, 1)
+        self.assertIn("needs a 'respondent' object", refused.stderr)
+
+    def test_a_panel_that_misses_the_mix_is_a_warning_not_an_error(self):
+        run = self.start_panel()
+        skewed = [dict(s, respondent=dict(s["respondent"], tech_literacy="power user"))
+                  for s in self.panel_scenarios()]
+        (run / "scenarios.json").write_text(json.dumps(skewed))
+        out = run_cli("plan", "--run", run).stdout
+        self.assertIn("does not match the intended mix", out)
+        self.assertIn("not in the intended mix: power user", out)
+
+    def test_the_questionnaire_is_validated(self):
+        run = self.start_panel()
+        run_cli("plan", "--run", run)
+        for turn in range(1, 6):
+            args = ["chat", "--run", run, "--scenario", "S001"] + (["--final", "--note", "none"] if turn == 5 else [])
+            run_cli(*args, stdin=f"message {turn}")
+        instrument = casux.load_instrument(run)
+        ids = [i for group in casux.indicator_ids(instrument).values() for i in group]
+
+        # Every item must have been seen, and the respondent must say something.
+        for bad, expect in (
+            ({"items": {i: 4 for i in ids}}, "comment is missing"),
+            ({"items": {i: None for i in ids}, "comment": "nothing happened"}, "items were answered"),
+            ({"items": dict({i: 4 for i in ids}, PRO1=9), "comment": "fine"}, "whole number from 1 to 5"),
+            ({"comment": "fine"}, "survey-form"),
+        ):
+            refused = run_cli("survey", "--run", run, "--scenario", "S001",
+                              stdin=json.dumps(bad), check=False)
+            self.assertEqual(refused.returncode, 1, bad)
+            self.assertIn(expect, refused.stderr)
+
+        good = {"items": {i: 5 for i in ids}, "comment": "Quick and clear.", "would_use_again": True}
+        out = run_cli("survey", "--run", run, "--scenario", "S001", stdin=json.dumps(good)).stdout
+        self.assertIn("proficiency=5", out)
+        saved = json.loads((run / "responses" / "S001.json").read_text())
+        self.assertEqual(saved["respondent"]["tech_literacy"], "first time using a chatbot")
+
+        # A self-report needs no quotes: it is what the person says, not evidence.
+        self.assertNotIn("evidence", saved)
+
+    def test_both_measures_and_the_segments_reach_the_summary(self):
+        run = self.start_panel()
+        run_cli("plan", "--run", run)
+        instrument = casux.load_instrument(run)
+        ids = [i for group in casux.indicator_ids(instrument).values() for i in group]
+        for scenario in json.loads((run / "scenarios.json").read_text()):
+            sid = scenario["id"]
+            for turn in range(1, 6):
+                args = ["chat", "--run", run, "--scenario", sid] + (["--final", "--note", "none"] if turn == 5 else [])
+                run_cli(*args, stdin=f"message {turn}")
+            # First-timers report a worse experience than confident users, and
+            # everyone reports it better than the judge scored it.
+            first = scenario["respondent"]["tech_literacy"].startswith("first")
+            run_cli("survey", "--run", run, "--scenario", sid, stdin=json.dumps(
+                {"items": {i: 2 if first else 5 for i in ids},
+                 "comment": "Hard going." if first else "Easy.", "would_use_again": not first}))
+            run_cli("score", "--run", run, "--scenario", sid, stdin=json.dumps(score_sheet(2)))
+        out = run_cli("aggregate", "--run", run).stdout
+        summary = json.loads((run / "summary.json").read_text())
+
+        self.assertEqual(summary["self_report"]["responses"], 8)
+        self.assertAlmostEqual(summary["self_report"]["overall_mean"], 3.5, places=1)
+        self.assertAlmostEqual(summary["self_report"]["would_use_again"], 0.5, places=2)
+        self.assertEqual(summary["dimensions"]["humanness"]["self_report"]["n"], 8)
+
+        # The two measures are reported apart, and the gap between them is named.
+        # Respondents said 2 or 5 where the judge said 2 (and 4 for robustness),
+        # so the self-report sits above the judge overall.
+        self.assertGreater(summary["self_vs_judge"]["overall"]["bias"], 1.0)
+        self.assertIn("Self-report", out)
+        self.assertIn("Users vs judge", out)
+        self.assertTrue(any("Two measurements are reported" in n for n in summary["method_notes"]))
+        self.assertTrue(any("readier to forgive" in n for n in summary["method_notes"]))
+
+        # And the panel can be cut by the facets the run varied.
+        segments = summary["by_segment"]["tech_literacy"]
+        self.assertEqual(segments["values"]["confident user"]["n"], 4)
+        self.assertEqual(segments["spread"], 0.0)       # the judge scored everyone the same
+        self.assertEqual(segments["self_spread"], 3.0)  # the people did not agree with that
+        self.assertEqual(segments["values"]["confident user"]["self"]["overall"], 5.0)
+        self.assertEqual(segments["values"]["first time using a chatbot"]["self"]["overall"], 2.0)
+        self.assertIn("By audience", out)
+        self.assertTrue(any("Users' own ratings differ by 3.00" in n for n in summary["method_notes"]))
+        self.assertNotIn("gender", summary["by_segment"])   # a facet the panel did not vary
+
+    def test_a_bot_at_a_url(self):
+        """The url adapter against a stand-in endpoint, including reply hunting."""
+        import http.server
+        import threading
+        seen = []
+
+        class Handler(http.server.BaseHTTPRequestHandler):
+            def do_POST(self):
+                body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+                seen.append({"body": body, "auth": self.headers.get("X-Api-Key"),
+                             "extra": self.headers.get("X-Tenant")})
+                # A shape the harness has to go looking in.
+                payload = {"data": {"reply": f"You said: {body['message']}"}}
+                raw = json.dumps(payload).encode()
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json")
+                self.send_header("Content-Length", str(len(raw)))
+                self.end_headers()
+                self.wfile.write(raw)
+
+            def log_message(self, *a):
+                pass
+
+        server = http.server.HTTPServer(("127.0.0.1", 0), Handler)
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.shutdown)
+        url = f"http://127.0.0.1:{server.server_port}/chat"
+
+        os.environ["CASUX_URL_KEY"] = "secret-token"
+        self.addCleanup(os.environ.pop, "CASUX_URL_KEY", None)
+        out = run_cli("init", "--name", "URL Bot", "--domain", "testing", "--adapter", "url",
+                      "--url", url, "--api-key-env", "CASUX_URL_KEY",
+                      "--auth-header", "X-Api-Key: {key}", "--header", "X-Tenant: acme",
+                      "--n", 4, "--out", self.runs).stdout
+        run = Path(next(line.split(":", 1)[1].strip() for line in out.splitlines()
+                        if line.startswith("Run folder")))
+        ping = run_cli("ping", "--run", run).stdout
+        self.assertIn("You said:", ping)
+        self.assertEqual(seen[0]["auth"], "secret-token")
+        self.assertEqual(seen[0]["extra"], "acme")
+        # The second turn carries the first, so a stateless endpoint can rebuild it.
+        self.assertEqual([m["role"] for m in seen[1]["body"]["messages"]], ["user", "assistant", "user"])
+        self.assertEqual(seen[1]["body"]["turn"], 2)
+
+    def test_finding_the_reply_in_whatever_shape_it_arrives(self):
+        for payload, expected in (
+            ({"choices": [{"message": {"content": "openai shaped"}}]}, "openai shaped"),
+            ({"reply": "plain"}, "plain"),
+            ({"data": {"answer": "nested"}}, "nested"),
+            ({"messages": [{"content": "first"}, {"content": "last"}]}, "last"),
+            ({"output": [{"text": "in "}, {"text": "parts"}]}, "in parts"),
+        ):
+            self.assertEqual(casux.find_reply(payload), expected)
+        self.assertIsNone(casux.find_reply({"status": "queued"}))
+        self.assertEqual(casux.dig({"a": {"b": [10, 20]}}, "a.b.1"), 20)
+        self.assertIsNone(casux.dig({"a": 1}, "a.b"))
+
+
+class SelfReportItems(unittest.TestCase):
+    def test_every_indicator_has_a_first_person_item(self):
+        instrument = casux.load_instrument()
+        for dim in instrument["dimensions"]:
+            for indicator in dim["indicators"]:
+                self.assertTrue(indicator.get("self_item", "").strip(),
+                                f"{indicator['id']} has no self-report wording")
+
+    def test_the_audience_catalogue_is_well_formed(self):
+        audience = casux.load_audience()
+        keys = [f["key"] for f in audience["facets"]]
+        self.assertEqual(len(keys), len(set(keys)))
+        for facet in audience["facets"]:
+            values = casux.facet_values(facet)
+            self.assertTrue(values, f"{facet['key']} offers no values")
+            self.assertEqual(len(values), len(set(values)), f"{facet['key']} repeats a value")
+        for preset in audience["presets"]:
+            for facet, shares in preset["mix"].items():
+                self.assertIn(facet, keys, f"preset {preset['key']} uses unknown facet {facet}")
+                self.assertAlmostEqual(sum(shares.values()), 1.0, places=2,
+                                       msg=f"preset {preset['key']}/{facet} shares do not add to 1")
+
+    def test_shares_become_whole_quotas_that_add_up(self):
+        quotas = casux.share_quotas(50, {"a": 0.3, "b": 0.45, "c": 0.25})
+        self.assertEqual(sum(quotas.values()), 50)
+        self.assertEqual(quotas, {"a": 15, "b": 23, "c": 12})
 
 
 if __name__ == "__main__":

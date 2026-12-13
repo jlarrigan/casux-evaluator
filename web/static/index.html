@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CASUX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Inter carries the Lumora theme: a neutral grotesque that holds its shape
+     at the small label sizes this interface leans on. If it never arrives the
+     stack in lumora.css falls back to the system UI face, and because the
+     sizes are set here rather than in the font, the hierarchy still holds. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/static/css/app.css">
+<!-- The theme layer. Exactly one of these three goes here; app.css under it
+     is a complete working theme on its own, so a layer only has to restate
+     what it changes.
+       lumora.css  light, near-achromatic, soft shadows   (live)
+       m3.css      Material 3; needs m3-theme.css above it, which is
+                   generated, never hand-edited:
+                     python3 ~/.claude/skills/material-3/scripts/m3_theme.py \
+                       --seed "#006876" --custom success=#2e7d32 \
+                       --custom warning=#ed6c02 > m3-theme.css
+       paper.css   the handwritten-on-paper theme; wants Caveat and
+                   Patrick Hand from the font service above. -->
+<link rel="stylesheet" href="/static/css/lumora.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='13'>&#128202;</text></svg>">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/intro">CASUX</a>
+  <nav id="nav">
+    <a href="#/intro" data-match="intro">Overview</a>
+    <a href="#/runs" data-match="runs">Runs</a>
+    <a href="#/jobs" data-match="jobs">Jobs <span class="badge" id="jobbadge" hidden></span></a>
+  </nav>
+  <div class="spacer"></div>
+  <span class="root" id="rootpath" title="The runs folder this server is reading"></span>
+  <!-- Which copy of the files this page was actually built from. It is here
+       because "the change did not work" and "the browser kept the old file"
+       look identical in a screenshot, and this tells them apart. -->
+  <span class="build" title="The build this page was served from">{{BUILD}}</span>
+  <button id="theme" class="ghost" title="Switch between light and dark">◐</button>
+</header>
+
+<main id="view"><div class="loading">Loading…</div></main>
+
+<div id="toast" class="toast" hidden></div>
+
+<script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

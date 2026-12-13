@@ -22,6 +22,7 @@ By [Lawal Ibrahim Dutsinma Faruk](https://www.linkedin.com/in/faruk-lawal/) and 
 - [Review guide for Omar](#review-guide-for-omar)
 - [Limits](#limits)
 - [The harness](#the-harness)
+- [The web app](#the-web-app)
 - [Development](#development)
 - [Citing](#citing)
 - [Authors](#authors)
@@ -38,21 +39,37 @@ Each run leaves three things in your repository:
 ## How it works
 
 ```
- scenarios ──► simulated users ──► transcripts ──► judges ──► scorecard ──► report + plan
- (you review)   (subagents)        (recorded by    (fresh      (computed     (written by Claude,
-                                    the harness)    subagents)  by script)    rendered by script)
+                                        ┌──► the users' own questionnaires ──┐
+ audience ──► scenarios ──► simulated ──┤          (the CASUX measure)       ├──► report + plan
+ (who it     (you review)   users ──────┴──► transcripts ──► judges ─────────┘
+  is for)                   (subagents)      (recorded by    (fresh subagents,
+                                              the harness)    observer scores)
 ```
 
-1. **Scenarios.** Claude writes N user scenarios for your bot's own domain, split across four kinds of conversation: 30% happy path, 25% mid-conversation pivot, 25% edge case and ambiguity, 20% emotional and social nuance.
-2. **Simulation.** Subagents play the users, one message at a time, for 5 to 8 turns. They stay in character and reveal complications as the conversation goes, the way people do.
-3. **Judging.** Different subagents, which never saw the conversations happen, score each transcript 1 to 5 on the nine dimensions against written anchors.
-4. **Report.** A script computes the scorecard. Claude writes the diagnosis and the fixes. A script renders them.
+1. **The panel.** You say who the bot is for — industry, age, region, language, tech literacy, device, accessibility needs — and the run draws its respondents from it. Optional: skip it and the panel is simply "users of this product".
+2. **Scenarios.** Claude writes N user scenarios for your bot's own domain, split across four kinds of conversation: 30% happy path, 25% mid-conversation pivot, 25% edge case and ambiguity, 20% emotional and social nuance. Each one carries the attributes of the person in it.
+3. **Simulation.** Subagents play the users, one message at a time, for 5 to 8 turns. They stay in character and reveal complications as the conversation goes, the way people do.
+4. **The questionnaire.** Each simulated user then fills in CASUX about its own conversation, in character. This is the measure the scale was built for: the person who used the agent is the one who rates it.
+5. **Judging.** Different subagents, which never saw the conversations happen, score each transcript 1 to 5 on the nine dimensions against written anchors. Two measurements of the same conversation, reported side by side and never merged.
+6. **Report.** A script computes the scorecard, the comparison between the two measures, and the breakdown by audience segment. Claude writes the diagnosis and the fixes. A script renders them.
 
-Three rules make the output worth trusting:
+Four rules make the output worth trusting:
 
 - **Only the harness writes transcripts.** The simulator sends a message through a script and reads the bot's real reply. No reply is ever typed from imagination.
-- **A judge never grades a conversation it took part in.**
+- **A judge never grades a conversation it took part in.** The user's own view is collected separately, as a self-report, where it belongs.
+- **The two measures are never merged.** A self-report says how the experience felt; an observer's score says what the transcript shows. Averaging them would destroy both.
 - **Every quote is checked.** A score sheet or a report that quotes words the bot did not say is rejected by the harness.
+
+### Who it works for
+
+Describing the audience is what turns a score into a finding. A judge reads the same replies for everybody, so a bot that is fine for confident users and baffling for first-timers looks uniform from the outside — and splits in two the moment you ask the people:
+
+| Tech literacy | What users said | What the judge scored |
+|---|---|---|
+| Confident user | 4.01 | 2.89 |
+| First time using a chatbot | 1.88 | 2.89 |
+
+Results can be cut by any facet the run varied: industry, age, gender, education, occupation, income, region, locality, language, fluency, tech literacy, device, accessibility needs, and how long they have been a customer.
 
 ## The nine dimensions
 
@@ -110,6 +127,7 @@ The second run reuses the same simulated users, so the comparison is like for li
 | A system prompt for a Claude model | Through your Claude Code sign-in. No API key. Close to the prompt alone, not identical: see the note below |
 | A system prompt, via the Claude API | `pip install anthropic` and API credentials |
 | An OpenAI-compatible endpoint | Base URL, model, and the name of the env var holding the key |
+| **A chatbot or agent at a URL** | Just the address. The harness sends the message, the session and the history, and finds the reply wherever the endpoint puts it |
 | Any other API | A small adapter script (Claude writes it) |
 | A bot only reachable by hand, such as a web chat | Replies are passed to the harness one turn at a time |
 
@@ -258,12 +276,15 @@ CASUX was developed by Lawal Ibrahim Dutsinma Faruk in doctoral work at the Scho
 
 | | CASUX as published | This skill |
 |---|---|---|
-| Who answers | A person who has just used the agent | A language model reading a transcript |
+| Who answers | A person who has just used the agent | The simulated user who has just used the agent, in character (plus an independent judge reading the transcript, reported separately) |
 | Who uses the agent | Real participants | Simulated users following a written scenario |
-| What is rated | 34 questionnaire items | One score per dimension against written anchors, or 31 draft indicators |
+| Who is sampled | Recruited participants | A panel described by industry, demographics, region, language, literacy, device and accessibility needs |
+| What is rated | 34 questionnaire items | 31 draft items, worded in the first person for the self-report and as observable behaviour for the judge |
 | Agents studied | Includes voice agents built with the Alexa kit (per the dissertation abstract) | Text chatbots |
 | Validation | Factor analysis, reliability and validity testing | None yet |
-| Purpose | Measuring user experience | Finding failure patterns, comparing versions of a bot, and proposing fixes |
+| Purpose | Measuring user experience | Finding failure patterns, learning who a bot fails, comparing versions, and proposing fixes |
+
+The self-report path was added in 0.6.0 to follow the published instrument more closely: CASUX is a questionnaire answered by the person who used the agent, so the simulated user answers it. The judge was kept because an agent rating its own experience carries the same forgiveness and selective memory a real respondent does — which is a property of self-report, not a flaw in it, and worth measuring against an observer rather than correcting away.
 
 The dimension names and the idea of what each one covers come from the published work. Everything else in the right-hand column is this project's adaptation and is open to revision.
 
@@ -370,7 +391,24 @@ In the order we think matters most:
 | `gate` | Passes or fails a stored run, for CI |
 | `pool` | Mixes two runs' conversations under anonymous ids for blind re-judging |
 | `rejudge` | Copies a run's conversations to score them another way |
+| `survey-form` | Prints the CASUX questionnaire the simulated user fills in |
+| `survey` | Validates and saves one respondent's questionnaire |
 | `calibrate` | Exports a rating form, imports ratings, compares judge and humans |
+
+## The web app
+
+A local browser UI over a `casux-runs` folder, for the parts that are awkward in a terminal or a stored HTML file: reading a conversation next to the scores it was given, watching a long step run, and walking a run's 50 transcripts.
+
+```bash
+pip install -r web/requirements.txt
+python3 web/server.py --runs examples/casux-runs
+```
+
+It is a view and a driver, not a second implementation: every number comes from `summary.json`, every validation from `casux.py`, and every long step is the CLI running as a subprocess with its output streamed to the page. The skill and the web app cannot disagree about what a run means, because only one of them computes anything. The CLI stays dependency-free; FastAPI is needed only by `web/`.
+
+The transcript view is the part the exported report cannot give you: the conversation on one side, both judges' scores on the other, every quoted turn marked in the text, and a click from a dimension to the turn behind its score.
+
+It has no authentication and binds to localhost, and it can start steps that cost money. Do not put it on a network. [`web/README.md`](web/README.md) has the details, including what a hosted version would have to solve first.
 
 ## Development
 
@@ -381,6 +419,14 @@ claude plugin validate . --strict
 
 The tests drive the whole pipeline with a scripted stand-in for the bot. They make no model calls.
 
+The web app has two checks of its own, which need a server running against a folder of runs:
+
+```bash
+python3 web/server.py --runs examples/casux-runs --port 8777 &
+node web/check_highlighter.mjs examples/casux-runs   # the viewer finds every stored quote
+node web/check_views.mjs http://127.0.0.1:8777       # every view renders on real data
+```
+
 ```
 .claude-plugin/            plugin and marketplace manifests
 skills/casux-evaluator/    the skill
@@ -388,6 +434,11 @@ skills/casux-evaluator/    the skill
 ├── agents/                instructions for the simulator and judge subagents
 ├── references/            rubric, instrument, scenario design, target connections, reporting
 └── scripts/               casux.py (harness), render.py (reports), calibrate.py, stats.py
+web/                       the local web app (optional; the only part with dependencies)
+├── server.py              FastAPI routes and the entry point
+├── harness.py             run-folder readers and the checked CLI wrapper
+├── jobs.py                background subprocesses and SSE
+└── static/                the app itself: no build step, no node_modules
 examples/                  a sample prompt and two stored runs
 tests/                     harness tests
 docs/                      screenshots and a CI workflow to copy
