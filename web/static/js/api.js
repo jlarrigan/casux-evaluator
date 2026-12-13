@@ -27,6 +27,10 @@ export const api = {
   instrument: () => request("/api/instrument"),
   audience: () => request("/api/audience"),
 
+  // The built-in guide behind the chat panel. No job, no model: a lookup.
+  askStart: () => request("/api/ask"),
+  ask: (question) => post("/api/ask", { question }),
+
   runs: (refresh = false) => request(`/api/runs${refresh ? "?refresh=true" : ""}`),
   run: (id) => request(`/api/runs/${encodeURIComponent(id)}`),
   createRun: (body) => post("/api/runs", body),

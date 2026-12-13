@@ -68,8 +68,11 @@ function markNav(key) {
 // --------------------------------------------------------------- chrome
 
 function setupTheme() {
+  // Light is the app's own default rather than whatever the machine is set
+  // to: the scheme was designed light first, and a reader who wants dark can
+  // say so with the button, after which their choice is what is remembered.
   const saved = localStorage.getItem("casux-theme");
-  if (saved) document.documentElement.dataset.theme = saved;
+  document.documentElement.dataset.theme = saved === "dark" ? "dark" : "light";
   document.getElementById("theme").addEventListener("click", () => {
     const root = document.documentElement;
     const dark = root.dataset.theme

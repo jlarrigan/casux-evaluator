@@ -1,0 +1,534 @@
+/* Material Design 3 for the CASUX app.
+ *
+ * Loaded after app.css (layout) and after m3-theme.css (the generated scheme),
+ * this layer does three things and nothing else:
+ *
+ *   1. points app.css's own variables at M3 colour roles, so the layout file
+ *      keeps working untouched;
+ *   2. replaces every hand-set size, radius, duration and easing with its
+ *      token value;
+ *   3. brings the components onto their published specs.
+ *
+ * Rule followed throughout: no literal that the system has a token for. The
+ * only raw numbers here are the token values themselves, which is what makes
+ * re-seeding the whole app a one-command change.
+ *
+ * Scheme: scripts/m3_theme.py --seed "#006876"
+ *           --custom success=#2e7d32 --custom warning=#ed6c02
+ * Spec:   ~/.claude/skills/material-3
+ */
+
+/* --------------------------------------------------------------- tokens */
+
+:root {
+  /* Type scale (sys-typescale v0.192) */
+  --m3-display-large: 400 3.5625rem/4rem var(--m3-font);
+  --m3-headline-large: 400 2rem/2.5rem var(--m3-font);
+  --m3-headline-medium: 400 1.75rem/2.25rem var(--m3-font);
+  --m3-headline-small: 400 1.5rem/2rem var(--m3-font);
+  --m3-title-large: 400 1.375rem/1.75rem var(--m3-font);
+  --m3-title-medium: 500 1rem/1.5rem var(--m3-font);
+  --m3-title-small: 500 0.875rem/1.25rem var(--m3-font);
+  --m3-body-large: 400 1rem/1.5rem var(--m3-font);
+  --m3-body-medium: 400 0.875rem/1.25rem var(--m3-font);
+  --m3-body-small: 400 0.75rem/1rem var(--m3-font);
+  --m3-label-large: 500 0.875rem/1.25rem var(--m3-font);
+  --m3-label-medium: 500 0.75rem/1rem var(--m3-font);
+  --m3-label-small: 500 0.6875rem/1rem var(--m3-font);
+  --m3-font: Roboto, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Shape */
+  --m3-corner-none: 0;
+  --m3-corner-xs: 4px;
+  --m3-corner-s: 8px;
+  --m3-corner-m: 12px;
+  --m3-corner-l: 16px;
+  --m3-corner-xl: 28px;
+  --m3-corner-full: 9999px;
+
+  /* Motion */
+  --m3-ease: cubic-bezier(0.2, 0, 0, 1);
+  --m3-ease-in: cubic-bezier(0.3, 0, 0.8, 0.15);
+  --m3-ease-out: cubic-bezier(0.05, 0.7, 0.1, 1);
+  --m3-short2: 100ms;
+  --m3-short4: 200ms;
+  --m3-medium2: 300ms;
+  --m3-medium4: 400ms;
+
+  /* State layers */
+  --m3-hover: 0.08;
+  --m3-focus: 0.12;
+  --m3-pressed: 0.12;
+  --m3-dragged: 0.16;
+  --m3-disabled-content: 0.38;
+  --m3-disabled-container: 0.12;
+
+  /* Elevation. The dp figure is the token; the shadow only expresses it. */
+  --m3-level0: none;
+  --m3-level1: 0 1px 2px rgb(0 0 0 / 0.30), 0 1px 3px 1px rgb(0 0 0 / 0.15);
+  --m3-level2: 0 1px 2px rgb(0 0 0 / 0.30), 0 2px 6px 2px rgb(0 0 0 / 0.15);
+  --m3-level3: 0 4px 8px 3px rgb(0 0 0 / 0.15), 0 1px 3px rgb(0 0 0 / 0.30);
+  --m3-level4: 0 6px 10px 4px rgb(0 0 0 / 0.15), 0 2px 3px rgb(0 0 0 / 0.30);
+  --m3-level5: 0 8px 12px 6px rgb(0 0 0 / 0.15), 0 4px 4px rgb(0 0 0 / 0.30);
+}
+
+/* app.css's variables, repointed at roles. Depth comes from the surface
+   container ramp, not from shadows: --page is the page, --surface is a card
+   resting on it. */
+:root,
+:root[data-theme="dark"],
+:root[data-theme="light"] {
+  --page: var(--md-sys-color-surface);
+  --surface: var(--md-sys-color-surface-container-low);
+  --sheet-2: var(--md-sys-color-surface-container);
+  --ink: var(--md-sys-color-on-surface);
+  --ink2: var(--md-sys-color-on-surface-variant);
+  --grid: var(--md-sys-color-outline-variant);
+  --axis: var(--md-sys-color-outline);
+  --border: var(--md-sys-color-outline-variant);
+  --accent: var(--md-sys-color-primary);
+  --track: var(--md-sys-color-secondary-container);
+  --good: var(--md-sys-color-success);
+  --warn: var(--md-sys-color-warning);
+  --crit: var(--md-sys-color-error);
+  --up: var(--md-sys-color-success);
+  --down: var(--md-sys-color-error);
+  --code: var(--md-sys-color-surface-container-highest);
+  --add: var(--md-sys-color-success-container);
+  --del: var(--md-sys-color-error-container);
+  --shadow: var(--md-sys-color-shadow);
+  --on-accent: var(--md-sys-color-on-primary);
+  --on-warn: var(--md-sys-color-on-warning);
+  --mark-bg: var(--md-sys-color-tertiary-container);
+  /* The console is a dark panel inside a light app: that is what the inverse
+     roles exist for, and the container tones read correctly on top of it. */
+  --console-bg: var(--md-sys-color-inverse-surface);
+  --console-ink: var(--md-sys-color-inverse-on-surface);
+  --console-warn: var(--md-sys-color-warning-container);
+  --console-bad: var(--md-sys-color-error-container);
+  --console-ok: var(--md-sys-color-inverse-primary);
+  --console-dim: var(--md-sys-color-outline);
+  --ease: var(--m3-ease);
+  --ease-out: var(--m3-ease-out);
+  --ease-in: var(--m3-ease-in);
+  --lift: var(--m3-level1);
+  --lift-2: var(--m3-level3);
+  --crease: transparent;
+  --crumple: none;
+  --grain: none;
+  --crumple-opacity: 0;
+  --grain-opacity: 0;
+}
+
+/* --------------------------------------------------------------- page */
+
+body {
+  font: var(--m3-body-large);
+  letter-spacing: 0.03125rem;
+  background: var(--md-sys-color-surface);
+  background-image: none;
+  color: var(--md-sys-color-on-surface);
+}
+body::before { content: none; }
+
+h1 { font: var(--m3-headline-large); letter-spacing: 0; margin: 0 0 8px; }
+h2 { font: var(--m3-headline-small); letter-spacing: 0; margin: 40px 0 16px; }
+h3, .b-h { font: var(--m3-title-large); letter-spacing: 0; }
+p { margin: 0 0 12px; }
+td { font: var(--m3-body-medium); letter-spacing: 0.015625rem; }
+th { font: var(--m3-label-medium); letter-spacing: 0.03125rem; text-transform: none;
+  color: var(--md-sys-color-on-surface-variant); }
+
+/* M3 is sentence case. The all-caps eyebrows came from the previous theme;
+   as labels they take label-medium and keep their own capitalisation. */
+.eyebrow, .b-label, .strip-label, .grid-label, .dim-group, .deck-count {
+  font: var(--m3-label-medium); letter-spacing: 0.03125rem; text-transform: none;
+  color: var(--md-sys-color-on-surface-variant);
+}
+.small, .muted.small, p.small, .run-row .rl small, .split-row small, .dcard-note {
+  font: var(--m3-body-small); letter-spacing: 0.025rem;
+}
+.measure .k, .tile span, .mini span, .opt span { font: var(--m3-label-medium); }
+
+/* --------------------------------------------------------------- buttons */
+
+/* One filled button per screen: .primary. Everything else is outlined, and
+   .ghost is a text button. Height 40, corner-full, label-large, 24px sides. */
+button, .btn {
+  position: relative; overflow: hidden;
+  height: 40px; min-height: 40px; padding: 0 24px;
+  border-radius: var(--m3-corner-full);
+  border: 1px solid var(--md-sys-color-outline);
+  background: transparent;
+  color: var(--md-sys-color-primary);
+  font: var(--m3-label-large); letter-spacing: 0.00625rem;
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  box-shadow: var(--m3-level0);
+  transition: box-shadow var(--m3-short4) var(--m3-ease),
+              background-color var(--m3-short2) var(--m3-ease);
+}
+button::before, .btn::before {
+  content: ""; position: absolute; inset: 0; background: currentColor;
+  opacity: 0; transition: opacity var(--m3-short2) var(--m3-ease); pointer-events: none;
+}
+button:hover::before, .btn:hover::before { opacity: var(--m3-hover); }
+button:focus-visible::before, .btn:focus-visible::before { opacity: var(--m3-focus); }
+button:active::before, .btn:active::before { opacity: var(--m3-pressed); }
+button:hover, .btn:hover { transform: none; box-shadow: var(--m3-level0); }
+
+button.primary, .btn.primary {
+  background: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary);
+  border-color: transparent;
+}
+button.primary:hover, .btn.primary:hover { box-shadow: var(--m3-level1); }
+
+button.ghost { border-color: transparent; padding: 0 12px; }
+button.tiny, .chip.tiny, .act-links .btn {
+  height: 32px; min-height: 32px; padding: 0 16px; font: var(--m3-label-large);
+}
+button:disabled {
+  background: color-mix(in srgb, var(--md-sys-color-on-surface) 12%, transparent);
+  color: var(--md-sys-color-on-surface); opacity: 1; border-color: transparent;
+}
+button:disabled { color: color-mix(in srgb, var(--md-sys-color-on-surface) 38%, transparent); }
+button:disabled::before { opacity: 0; }
+
+/* Focus is a ring as well as a layer: a layer alone is too quiet for keyboards. */
+button:focus-visible, .btn:focus-visible, .chip:focus-visible, .tile:focus-visible,
+.opt:focus-visible, .flip:focus-visible, .run-row:focus-visible, a:focus-visible {
+  outline: 3px solid var(--md-sys-color-secondary);
+  outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------- chips */
+
+.chip {
+  height: 32px; padding: 0 16px; border-radius: var(--m3-corner-s);
+  border: 1px solid var(--md-sys-color-outline);
+  background: transparent; color: var(--md-sys-color-on-surface-variant);
+  font: var(--m3-label-large); letter-spacing: 0.00625rem;
+  box-shadow: var(--m3-level0);
+}
+.chip:hover { transform: none; }
+/* A selected filter chip loses its outline — that is part of the signal. */
+.chip.on {
+  background: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
+  border-color: transparent;
+}
+.step-chip i { background: var(--md-sys-color-surface-container-highest);
+  color: var(--md-sys-color-on-surface-variant); border-radius: var(--m3-corner-full); }
+.step-chip.on i { background: var(--md-sys-color-primary); color: var(--md-sys-color-on-primary); }
+.tag { font: var(--m3-label-small); border-radius: var(--m3-corner-full);
+  border: 1px solid var(--md-sys-color-outline-variant);
+  color: var(--md-sys-color-on-surface-variant); padding: 2px 8px; }
+
+/* --------------------------------------------------------------- surfaces */
+
+/* Cards: corner-medium, surface-container-low, level0 at rest. */
+.card, .b, .measure, .strip, .dcard, .prog-card, .spark, .step-body {
+  border-radius: var(--m3-corner-m);
+  background: var(--md-sys-color-surface-container-low);
+  background-image: none;
+  border: 1px solid transparent;
+  box-shadow: var(--m3-level0);
+}
+.card::after, .b::after, .strip::after, .dcard::after, .measure::after,
+.face::after, .prog-card::after, .bubble::after { content: none; }
+.b::before, .strip::before { content: none; }
+
+.b[data-run]:hover, .prog-card:hover { box-shadow: var(--m3-level1); transform: none;
+  border-color: transparent; }
+.b[data-run]:not(.tilt):hover, .prog-card:not(.tilt):hover { transform: none; }
+
+.measure { background: var(--md-sys-color-surface-container); }
+.measure.self { background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container); border-color: transparent; }
+.measure.self .k, .measure.self .d { color: var(--md-sys-color-on-primary-container); }
+
+.mini, .opt, .tile {
+  border-radius: var(--m3-corner-m);
+  border: 1px solid var(--md-sys-color-outline-variant);
+  background: var(--md-sys-color-surface);
+  box-shadow: var(--m3-level0);
+}
+.tile:hover, .opt:hover, .mini:hover { transform: none; box-shadow: var(--m3-level0);
+  border-color: var(--md-sys-color-outline); }
+.tile.on, .opt.on {
+  background: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
+  border-color: transparent; transform: none; box-shadow: var(--m3-level0);
+}
+.tile.on span { color: var(--md-sys-color-on-secondary-container); }
+.tile .pick { background: var(--md-sys-color-primary); color: var(--md-sys-color-on-primary); }
+
+/* Menus and dialogs float, so they keep a shadow. */
+.toast { border-radius: var(--m3-corner-xs);
+  background: var(--md-sys-color-inverse-surface);
+  color: var(--md-sys-color-inverse-on-surface);
+  border-color: transparent; box-shadow: var(--m3-level3); font: var(--m3-body-medium); }
+.toast.bad { border-color: transparent; }
+.toast.good { border-color: transparent; }
+
+/* The top app bar: surface at rest, surface-container + level2 once scrolled. */
+.topbar {
+  height: 64px; background: var(--md-sys-color-surface);
+  border-bottom: 1px solid var(--md-sys-color-outline-variant);
+  box-shadow: var(--m3-level0);
+}
+.topbar nav a { font: var(--m3-label-large); letter-spacing: 0.00625rem;
+  border-radius: var(--m3-corner-full); padding: 8px 16px; min-height: 40px;
+  display: inline-flex; align-items: center; color: var(--md-sys-color-on-surface-variant); }
+.topbar nav a.on {
+  background: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container); box-shadow: none;
+}
+.brand { font: var(--m3-title-large); letter-spacing: 0; color: var(--md-sys-color-on-surface); }
+.badge { background: var(--md-sys-color-error); color: var(--md-sys-color-on-error);
+  border-radius: var(--m3-corner-full); font: var(--m3-label-small); }
+
+/* --------------------------------------------------------------- bits */
+
+.pill { font: var(--m3-label-large); letter-spacing: 0.00625rem; }
+.pill i { border-radius: var(--m3-corner-full); }
+.pill.good i { background: var(--md-sys-color-success); color: var(--md-sys-color-on-success); }
+.pill.warn i { background: var(--md-sys-color-warning); color: var(--md-sys-color-on-warning); }
+.pill.crit i { background: var(--md-sys-color-error); color: var(--md-sys-color-on-error); }
+.pill.none i { border: 1px solid var(--md-sys-color-outline); color: var(--md-sys-color-on-surface-variant); }
+
+.meter, .dbar, .twobar span, .cell {
+  border-radius: var(--m3-corner-full);
+}
+.meter { background: var(--md-sys-color-surface-container-highest); }
+.meter .fill { background: var(--md-sys-color-primary); border-radius: var(--m3-corner-full); }
+.dbar { background: var(--md-sys-color-surface-container-highest); }
+.dbar .fill { background: var(--md-sys-color-primary); }
+.dbar .fill.good { background: var(--md-sys-color-success); }
+.dbar .fill.warn { background: var(--md-sys-color-warning); }
+.dbar .fill.crit { background: var(--md-sys-color-error); }
+
+blockquote, .quote {
+  border-left: 4px solid var(--md-sys-color-primary);
+  border-radius: var(--m3-corner-none) var(--m3-corner-xs) var(--m3-corner-xs) var(--m3-corner-none);
+  background: var(--md-sys-color-surface-container);
+  font: var(--m3-body-medium);
+}
+pre.code { border-radius: var(--m3-corner-xs); background: var(--md-sys-color-surface-container-highest);
+  border: 1px solid var(--md-sys-color-outline-variant); box-shadow: none;
+  color: var(--md-sys-color-on-surface); }
+.err { border-radius: var(--m3-corner-xs); background: var(--md-sys-color-error-container);
+  color: var(--md-sys-color-on-error-container); border: 1px solid transparent; }
+
+/* Colours come from the console-* variables above; only shape and type here. */
+.console { border-radius: var(--m3-corner-xs); border: 1px solid transparent;
+  box-shadow: none; font-size: 0.875rem; line-height: 1.25rem; }
+
+/* Inputs: outlined text field — corner-extra-small, 1px outline, 2px on focus. */
+input, select, textarea {
+  border-radius: var(--m3-corner-xs);
+  border: 1px solid var(--md-sys-color-outline);
+  background: var(--md-sys-color-surface);
+  color: var(--md-sys-color-on-surface);
+  font: var(--m3-body-large); letter-spacing: 0.03125rem;
+  min-height: 48px; padding: 8px 16px;
+}
+textarea { min-height: 96px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.875rem; line-height: 1.25rem; }
+input:focus, select:focus, textarea:focus {
+  outline: none; border-color: var(--md-sys-color-primary); border-width: 2px; padding: 7px 15px;
+}
+label { font: var(--m3-body-small); letter-spacing: 0.025rem;
+  color: var(--md-sys-color-on-surface-variant); }
+
+/* --------------------------------------------------------------- deck + flip */
+
+.dcard { border: 1px solid var(--md-sys-color-outline-variant); }
+.dcard.summary::before { content: none; }
+.ficon, .vicon, .dicon { color: var(--md-sys-color-primary); }
+.ficon, .dicon:not(.xs) { background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container); border-radius: var(--m3-corner-s); }
+.face { border-radius: var(--m3-corner-m); background: var(--md-sys-color-surface-container-low);
+  background-image: none; border: 1px solid var(--md-sys-color-outline-variant);
+  box-shadow: var(--m3-level0); }
+.face.back { background: var(--md-sys-color-surface-container);
+  border-color: var(--md-sys-color-primary); }
+.face .nm { font: var(--m3-title-medium); }
+.face .asks { font: var(--m3-body-medium); }
+.face .anchor { font: var(--m3-body-small); }
+.face .anchor i { background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container); border-radius: var(--m3-corner-xs); }
+.dots i.on, .dots i.done { background: var(--md-sys-color-primary); }
+.tick { background: color-mix(in srgb, var(--md-sys-color-success) 14%, var(--md-sys-color-surface));
+  color: var(--md-sys-color-success); border-radius: var(--m3-corner-m); }
+
+/* The assistant panel. Depth is the container ramp: the card sits one step up
+   from the page, its header one step above the card, and the log is recessed
+   back to the page tone so the messages read as the content. No shadow — it
+   does not float over anything. */
+.chat {
+  border: 1px solid transparent;
+  border-radius: var(--m3-corner-l);
+  background: var(--md-sys-color-surface-container-low);
+  box-shadow: var(--m3-level0);
+}
+.chat-top {
+  background: var(--md-sys-color-surface-container);
+  border-bottom-color: var(--md-sys-color-outline-variant);
+}
+.chat-name { font: var(--m3-title-small); }
+.chat-kind {
+  font: var(--m3-label-small);
+  letter-spacing: 0.03125rem;
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+  border-radius: var(--m3-corner-full);
+}
+.chat-state { font: var(--m3-body-small); color: var(--md-sys-color-on-surface-variant); }
+.chat-state .live { background: var(--md-sys-color-success); }
+.chat-av .av-disc { fill: var(--md-sys-color-primary-container); }
+.chat-av .av-ink { fill: var(--md-sys-color-on-primary-container); }
+
+.chat-log { background: var(--md-sys-color-surface); }
+.msg-body {
+  border-radius: var(--m3-corner-l);
+  border-color: transparent;
+  background: var(--md-sys-color-surface-container-high);
+  color: var(--md-sys-color-on-surface);
+  animation-duration: var(--m3-short4);
+  animation-timing-function: var(--m3-ease-out);
+}
+.from-bot .msg-body { border-bottom-left-radius: var(--m3-corner-xs); }
+.from-me .msg-body {
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+  border-bottom-right-radius: var(--m3-corner-xs);
+}
+.msg-title { font: var(--m3-label-small); letter-spacing: 0.03125rem;
+  color: var(--md-sys-color-on-surface-variant); }
+.msg-body .b-p, .msg-body .b-list, .msg-body .b-dl { font: var(--m3-body-medium); }
+.msg-body .b-dl dt { font: var(--m3-title-small); }
+.msg-body .b-dl dd { color: var(--md-sys-color-on-surface-variant); }
+.from-me .msg-body .b-dl dd { color: inherit; }
+.msg-body .b-note {
+  font: var(--m3-body-small);
+  border-radius: var(--m3-corner-s);
+  background: var(--md-sys-color-surface-container-lowest);
+  border-left-color: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-surface-variant);
+}
+.from-me .msg-body .b-note { background: var(--md-sys-color-surface-container-lowest); }
+.msg-body .b-note b { font: var(--m3-label-small); color: var(--md-sys-color-primary); }
+.msg-time { font: var(--m3-label-small); color: var(--md-sys-color-on-surface-variant); }
+/* Not a faded on-colour: the container pair has no variant role, and dropping
+   opacity on text is the one thing M3 is explicit about not doing. */
+.from-me .msg-time { color: inherit; }
+.caret { background: var(--md-sys-color-primary); }
+.is-thinking .msg-body { background: var(--md-sys-color-surface-container); }
+.typing i { background: var(--md-sys-color-on-surface-variant);
+  animation-timing-function: var(--m3-ease); }
+
+/* Suggested questions are assist chips: 32dp, corner-small, outlined, label-large. */
+.qchip {
+  min-height: 32px;
+  border-radius: var(--m3-corner-s);
+  border: 1px solid var(--md-sys-color-outline-variant);
+  background: var(--md-sys-color-surface);
+  color: var(--md-sys-color-on-surface);
+  font: var(--m3-label-large);
+  transition: background var(--m3-short2) var(--m3-ease),
+              border-color var(--m3-short2) var(--m3-ease);
+}
+.qchip:hover {
+  background: color-mix(in srgb, var(--md-sys-color-on-surface) 8%,
+    var(--md-sys-color-surface));
+  border-color: var(--md-sys-color-outline);
+  color: var(--md-sys-color-on-surface);
+}
+.qchip:active { background: color-mix(in srgb, var(--md-sys-color-on-surface) 12%,
+  var(--md-sys-color-surface)); }
+.qchip:focus-visible { outline: 3px solid var(--md-sys-color-secondary);
+  outline-offset: 2px; }
+
+/* The composer is an outlined text field with a filled icon button beside it. */
+.chat-field {
+  border-radius: var(--m3-corner-full);
+  border: 1px solid var(--md-sys-color-outline);
+  background: var(--md-sys-color-surface);
+  color: var(--md-sys-color-on-surface);
+  font: var(--m3-body-large);
+}
+.chat-field::placeholder { color: var(--md-sys-color-on-surface-variant); }
+.chat-field:focus {
+  border-color: var(--md-sys-color-primary);
+  box-shadow: 0 0 0 1px var(--md-sys-color-primary);
+}
+.chat-send {
+  border-radius: var(--m3-corner-full);
+  background: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary);
+  border: 0;
+  box-shadow: var(--m3-level0);
+}
+.chat-send:hover { box-shadow: var(--m3-level1); }
+.chat-reset { color: var(--md-sys-color-on-surface-variant);
+  border-radius: var(--m3-corner-full); }
+.chat-foot { font: var(--m3-label-small); color: var(--md-sys-color-on-surface-variant); }
+
+/* --------------------------------------------------------------- transcripts */
+
+.bubble.user { background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container); border-color: transparent;
+  border-radius: var(--m3-corner-l); }
+.bubble.bot { background: var(--md-sys-color-surface-container-high);
+  color: var(--md-sys-color-on-surface); border-color: transparent;
+  border-radius: var(--m3-corner-l); }
+.turn.cited .bubble.bot { box-shadow: 0 0 0 2px var(--md-sys-color-primary); border-color: transparent; }
+.turn mark { background: var(--md-sys-color-tertiary-container);
+  color: var(--md-sys-color-on-tertiary-container); border-radius: var(--m3-corner-xs); }
+.scorerow .v { border-radius: var(--m3-corner-xs);
+  background: var(--md-sys-color-surface-container-highest); }
+.scorerow .v.gap { outline: 2px solid var(--md-sys-color-error); }
+.run-row { border-radius: var(--m3-corner-full); min-height: 56px; }
+.run-row:hover { background: color-mix(in srgb, var(--md-sys-color-on-surface) 8%, transparent); }
+
+/* --------------------------------------------------------------- motion */
+
+/* Entering decelerates, leaving accelerates, and leaving is quicker. */
+.b[data-run], .tile, .opt, .mini, .prog-card, .chip, .flip, .face, .dcard, .run-row {
+  transition: box-shadow var(--m3-short4) var(--m3-ease),
+              background-color var(--m3-short2) var(--m3-ease),
+              border-color var(--m3-short2) var(--m3-ease);
+}
+.flip-in { transition: transform var(--m3-medium4) var(--m3-ease); }
+.dcard { transition: transform var(--m3-medium4) var(--m3-ease),
+                     opacity var(--m3-medium2) var(--m3-ease-in); }
+@keyframes sheet-in {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+.bento > .b, .dimgrid > .flip, .prog > .prog-card, .measures > .measure {
+  animation: sheet-in var(--m3-medium4) both var(--m3-ease-out);
+}
+
+/* The tilt belonged to the paper theme; M3 surfaces do not tip toward a cursor. */
+.tilt:hover { transform: none; box-shadow: var(--m3-level1); }
+.tilt > * { transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 1ms !important; animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+}
+
+/* --------------------------------------------------------------- targets */
+
+/* 48dp minimum, even where the control is drawn smaller. */
+.chip, .tile, .opt, .step-chip, .topbar nav a, .run-row, button.tiny {
+  position: relative;
+}
+.chip::after, .step-chip::after, button.tiny::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 50%;
+  height: 48px; transform: translateY(-50%); pointer-events: none;
+}

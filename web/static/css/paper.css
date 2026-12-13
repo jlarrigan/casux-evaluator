@@ -51,6 +51,11 @@
   --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
   --lift:0 1px 1px rgba(60,46,28,.10), 0 3px 6px rgba(60,46,28,.09), 0 10px 22px rgba(60,46,28,.08);
   --lift-2:0 2px 3px rgba(60,46,28,.12), 0 10px 20px rgba(60,46,28,.14), 0 26px 50px rgba(60,46,28,.12);
+  --on-accent:#fff; --on-warn:#2b2318; --mark-bg:rgba(251,179,21,.34);
+  --console-bg:#1b1814; --console-ink:#e8dcc4; --console-warn:#dfae57;
+  --console-bad:#eb6f5f; --console-ok:#8cc47c; --console-dim:#8a7f6e;
+  --ease:cubic-bezier(0.2,0,0,1); --ease-out:cubic-bezier(0.05,0.7,0.1,1);
+  --ease-in:cubic-bezier(0.3,0,0.8,0.15);
   --crumple-blend:multiply;
   --crumple-opacity:1;
   --grain-blend:multiply;
@@ -116,9 +121,9 @@ button,.btn,.chip,.step-chip,.opt b,.mini span,
 
 /* A hand runs small and tight for its point size; give it room. */
 body{font-size:16.5px;line-height:1.62}
-p,td,li,.small,.muted,.bubble .said,.bubble,.dcard-note,.face .anchor,.face .asks,
+p,td,li,.small,.muted,.msg-body .b-p,.bubble,.dcard-note,.face .anchor,.face .asks,
 .opt span,.tile span,.weak-row,.dim-row,.run-row,blockquote q{letter-spacing:.004em}
-.bubble .said{font-size:16.5px;line-height:1.75}
+.msg-body .b-p,.msg-body .b-list,.msg-body .b-dl{font-size:15.5px;line-height:1.7}
 td{font-size:15.5px}
 .small,.muted.small,p.small{font-size:14px}
 .face .asks{font-size:14px}
@@ -163,7 +168,7 @@ code,kbd,pre,pre.code,.console,.root{font-family:ui-monospace,SFMono-Regular,Men
 
 /* Each sheet is crumpled too, from a different corner of the same tile, so no
    two cards show the same folds. */
-.card,.b,.tile,.mini,.strip,.bubble,.dcard,.measure,.spark,.opt,.step-body,
+.card,.b,.tile,.mini,.strip,.chat,.msg-body,.bubble,.dcard,.measure,.spark,.opt,.step-body,
 .face,.prog-card,.err,.toast{
   background-color:var(--surface);
   background-image:
@@ -187,8 +192,8 @@ code,kbd,pre,pre.code,.console,.root{font-family:ui-monospace,SFMono-Regular,Men
  * them absolutely and animates them itself (the deck's swipe, the card flip).
  * Forcing position:relative here drops them into normal flow and the whole
  * stack unrolls down the page; overriding their transition kills the swipe. */
-.card,.b,.strip,.bubble,.measure,.prog-card{position:relative}
-.card,.b,.strip,.bubble,.measure,.prog-card{
+.card,.b,.strip,.chat,.bubble,.measure,.prog-card{position:relative}
+.card,.b,.strip,.chat,.bubble,.measure,.prog-card{
   box-shadow:var(--lift);
   transition:transform .3s cubic-bezier(.2,.7,.3,1),box-shadow .3s ease;
 }
@@ -196,7 +201,7 @@ code,kbd,pre,pre.code,.console,.root{font-family:ui-monospace,SFMono-Regular,Men
 /* .bubble is left out: app.css builds its speech tail from :before and :after,
    and a grain overlay here would overwrite the tail's inner triangle. The
    bubble gets its paper from the ruled lines instead. */
-.card:after,.b:after,.strip:after,.dcard:after,.measure:after,
+.card:after,.b:after,.strip:after,.chat:after,.dcard:after,.measure:after,
 .face:after,.prog-card:after{
   content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
   background-image:var(--grain);background-size:150px;
@@ -319,3 +324,20 @@ pre.code{border:1px solid var(--border);box-shadow:inset 0 1px 4px rgba(60,46,28
   .card,.b,.strip,.bubble,.dcard,.measure,.face,.prog-card,.tilt,button,.btn,.chip,.tile,.opt{
     transition:none}
 }
+
+/* --------------------------------------------------------------- assistant */
+/* The chat is a pad of notes: the header written by hand, each message its own
+   small torn sheet. .msg-body is left out of the grain overlay on purpose —
+   app.css animates it in, and an inset pseudo-element on an animated element
+   is the one thing that reliably jumps. */
+.chat-name,.chat-kind,.qchip,.msg-title,.msg-body .b-dl dt{font-family:var(--hand)}
+.chat-name{font-size:18px}
+.chat-kind{font-size:13px;letter-spacing:.02em}
+.chat-log{background:transparent}
+.msg-body{box-shadow:var(--lift)}
+.from-bot .msg-body{transform:rotate(-.22deg)}
+.from-me .msg-body{transform:rotate(.22deg);background-color:var(--sheet-2)}
+.qchip{font-size:15px;background-color:var(--surface);box-shadow:var(--lift)}
+.chat-field{background-color:var(--surface);font-family:var(--hand);font-size:16px}
+.chat-foot{font-size:13px}
+.caret{background:var(--accent)}

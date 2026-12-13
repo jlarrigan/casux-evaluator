@@ -22,6 +22,7 @@ from fastapi import Body, FastAPI, HTTPException, Query
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, PlainTextResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 
+import assistant as assistant_module
 import jobs as jobs_module
 from harness import CASUX, HarnessError, Workspace, audience_catalogue, instrument_catalogue
 
@@ -74,6 +75,32 @@ def get_instrument():
 def get_audience():
     """The panel catalogue the study form is built from."""
     return guard(audience_catalogue)
+
+
+# ------------------------------------------------------------------ assistant
+
+NO_CACHE = {"Cache-Control": "no-cache"}
+MAX_QUESTION = 400
+
+
+@app.get("/api/ask")
+def get_ask():
+    """What the assistant opens with, and the questions it offers first."""
+    guide = guard(assistant_module.assistant)
+    return {"greeting": assistant_module.greeting(), "suggestions": guide.starters()}
+
+
+@app.post("/api/ask")
+def post_ask(body: dict = Body(...)):
+    """One question to the built-in guide. It reads the instrument and this
+    app's own documentation; it starts no job and calls no model."""
+    question = body.get("question")
+    if not isinstance(question, str):
+        raise HTTPException(400, "A question must be text.")
+    if len(question) > MAX_QUESTION:
+        raise HTTPException(400, f"Questions are limited to {MAX_QUESTION} characters.")
+    guide = guard(assistant_module.assistant)
+    return guard(guide.ask, question)
 
 
 @app.get("/api/runs")
@@ -171,10 +198,28 @@ async def stream_job(job_id: str):
 
 @app.get("/")
 def index():
-    return FileResponse(STATIC / "index.html")
+    return FileResponse(STATIC / "index.html", headers=NO_CACHE)
 
 
-app.mount("/static", StaticFiles(directory=str(STATIC)), name="static")
+class FreshStatic(StaticFiles):
+    """Static files that the browser always revalidates.
+
+    This app is edited while it is running, and the files it serves are ES
+    modules and stylesheets — exactly the two things a browser is most
+    willing to keep. Without this a change to a view can sit on disk, be
+    served correctly by curl, and still not reach the page, which reads as
+    the change not having worked. `no-cache` does not mean "do not store":
+    the browser keeps the file and asks whether it is still current, so the
+    answer is a 304 and a few bytes whenever nothing has moved.
+    """
+
+    def file_response(self, *args, **kwargs):
+        response = super().file_response(*args, **kwargs)
+        response.headers["Cache-Control"] = NO_CACHE["Cache-Control"]
+        return response
+
+
+app.mount("/static", FreshStatic(directory=str(STATIC)), name="static")
 
 
 def main():

@@ -33,14 +33,26 @@ python web/server.py --runs examples/casux-runs --port 8777
 ## What it does
 
 - **Overview.** The landing page, in two columns. The left column is two rows:
-  the agent introducing what the tool does, and under it the card you start a
-  study from. The right column is the nine CASUX dimensions as cards you turn
+  the assistant, and under it the card you start a study from. The right column is the nine CASUX dimensions as cards you turn
   over — the front carries the dimension's own mark and the question it asks,
   the back gives the 5/3/1 anchors and how that question is put to a user. They
   are built from `references/instrument.json`, so they say exactly what the
   judges and the questionnaire use. Each mark then follows its dimension
   everywhere it is named: the scorecard, the bento, both score panels beside a
   transcript. A check fails if a dimension has no mark, or if two share one.
+- **The assistant** is a chat panel, and it answers. Ask it what a dimension
+  measures, how a study runs, how to point the harness at your own bot, what a
+  run costs, or where the scale comes from. It is a **retrieval answerer over a
+  written knowledge base, not a language model** — it needs no key, costs
+  nothing, works offline, and cannot invent a tenth dimension or a flag that
+  does not exist. The nine dimension answers are generated from
+  `references/instrument.json` and the panel answers from
+  `references/audience.json`, so they cannot drift from the files the harness
+  reads. Ask it something it does not cover and it says so rather than
+  answering with the nearest thing. The panel tells the user all of this.
+  Answers come back from `/api/ask` as blocks of plain text — never HTML — and
+  the browser builds them with the DOM API, so nothing the server sends is ever
+  parsed as markup.
 - **Starting a study** happens in that card, not on a page of its own. Three
   steps — **1 the bot, 2 the audience, 3 the study** — picked the same way a
   panel value is, with only the chosen one on screen so the whole setup stays
@@ -106,8 +118,77 @@ folder, and the file route serves an explicit list of names.
 
 ## The theme
 
-`static/css/paper.css` is a layer over `app.css`: crumpled kraft, ink instead of
-pixels.
+`app.css` carries the layout and a complete, plain light theme. Over it sits
+exactly one **theme layer**, named by a single `<link>` in `index.html`. Because
+app.css already works on its own, a layer only has to restate what it changes,
+and swapping one for another is a one-line edit. Three are on disk:
+
+| layer | what it is |
+| --- | --- |
+| `lumora.css` | **live.** Light, near-achromatic, soft shadows. |
+| `m3.css` | Material 3. Needs the generated `m3-theme.css` above it. |
+| `paper.css` | Crumpled kraft, ink instead of pixels, two handwriting faces. |
+
+They are alternatives, not a stack — `lumora.css` and `m3.css` disagree at the
+root about what a primary action looks like, so loading both would just let the
+later one win at random.
+
+### lumora.css
+
+Panes of frosted glass over a coloured silhouette. Generous corner radii, Inter,
+and a palette that is almost achromatic apart from the colour behind the glass.
+
+**The silhouette** is five large soft lobes — violet, peach, rose, blue, amber —
+fixed to the viewport in a `body::before`, so they stay put while the page
+scrolls past them. That is what sells the panes as glass: the shapes behind a
+pane must not travel with it. It is a pseudo-element rather than a background on
+the body so it can take its own filter without making the body a stacking
+context, which would put the sticky top bar behind it.
+
+**A pane** is three things at once, and needs all three or it reads as a pale
+rectangle: a translucent fill, a `backdrop-filter` blur of what is behind it,
+and a lit edge where the light catches the bevel — a near-white hairline plus an
+inset highlight along the top. The blur carries `saturate(1.8)`, because
+blurring alone drains the colour out of the shapes underneath and a grey smear
+looks like fog, not glass. Anything nested inside a pane is a plain tint rather
+than a second pane: nesting glass in glass doubles the cost and muddies both.
+
+**The rest of the interface stays achromatic.** Colour appears in the
+silhouette, in the small pastel icon tiles, and in data — never as the fill of a
+button. The primary action is near-black, which is how it reads as deliberate
+without a brand colour shouting over the content. The nine dimension cards walk
+a five-colour pastel cycle so they do not read as one block of lavender, and
+each keeps its colour on both faces.
+
+**Contrast is the constraint that shaped the palette.** Text through a pane is
+easy — 14.5:1 for headings, 6.8:1 for secondary text over the brightest lobe.
+The hard case is small grey text sitting on bare page where a lobe comes up
+behind it: the backdrop darkens, the gap narrows, and an ordinary secondary grey
+falls under 3:1. So `--ink2` is darker than it looks like it needs to be
+(7.6:1 on flat page), and the violet lobe is held below the others, because it
+is the one hue here low enough in luminance to pull that text under 4.5:1. As
+set, every lobe clears 4.5:1 at its brightest point.
+
+`prefers-reduced-transparency` turns the panes solid and removes the silhouette
+entirely — same layout, same shape scale, same shadows, with the glass taken
+out. That is also the cheap path on a machine that struggles with a page full of
+backdrop filters.
+
+`m3_audit.py` applies to `m3.css` only and will reject this file by design: it
+is not Material 3 and is not trying to be.
+
+### m3.css
+
+Material 3 against the published token values, generated from seed `#006876`.
+`m3-theme.css` holds the 49 colour roles for light and dark and is generated,
+never hand-edited:
+
+```bash
+python3 ~/.claude/skills/material-3/scripts/m3_theme.py --seed "#006876" \
+  --custom success=#2e7d32 --custom warning=#ed6c02 > m3-theme.css
+```
+
+### paper.css
 
 The crumple is an SVG filter, not a photograph — low-frequency `feTurbulence`
 run through `feDiffuseLighting` with a distant light at 238°, which is how a
@@ -130,10 +211,10 @@ face Windows and macOS already ship, so the theme survives being offline. The
 one thing a hand never touches is machine output — a command, a log line, a hash
 — which stays monospaced and literal.
 
-It is a separate file on purpose. Dropping the one `<link>` in `index.html`
-returns the app to the plain theme, which is still the one `render.py` exports
-the stored `report.html` with. Every movement is behind
-`prefers-reduced-motion`, and the tilt also switches itself off on touch.
+Dropping the theme `<link>` altogether returns the app to the plain theme in
+`app.css`, which is still the one `render.py` exports the stored `report.html`
+with. In every layer, movement sits behind `prefers-reduced-motion`; the paper
+tilt also switches itself off on touch.
 
 ## Layout
 
@@ -142,14 +223,19 @@ web/
 ├── server.py              FastAPI routes, and the entry point
 ├── harness.py             run-folder readers and the checked CLI wrapper
 ├── jobs.py                background subprocesses, SSE, the allowed commands
+├── assistant.py           the knowledge base behind the chat panel
 ├── check_highlighter.mjs  the viewer's quote matcher vs. every stored quote
 ├── check_views.mjs        renders every view against a live server
 ├── check_builder.mjs      drives the three study steps and creates a real run
-├── check_theme.mjs        paper.css must not fight app.css for layout
+├── check_assistant.mjs    every question reaches the answer written for it
+├── check_theme.mjs        no theme layer may fight app.css for layout
+├── check_contrast.mjs     every text pairing clears AA, under every lobe
 └── static/                the app: no build step, no node_modules
-    ├── css/app.css        layout and components
-    ├── css/paper.css      the paper theme over the top
-    └── js/tilt.js         pointer-reactive lift
+    ├── css/app.css        layout, components, and a plain light theme
+    ├── css/lumora.css     the live theme layer
+    ├── css/m3.css         Material 3, over the generated m3-theme.css
+    ├── css/paper.css      the paper theme
+    └── js/tilt.js         pointer-reactive lift (paper only)
 ```
 
 ## Checks
@@ -159,6 +245,7 @@ With a server running on 8777 against the examples:
 ```bash
 node web/check_highlighter.mjs examples/casux-runs   # 8209 quotes, 0 missed
 node web/check_views.mjs http://127.0.0.1:8777       # every view renders
+node web/check_assistant.mjs http://127.0.0.1:8777   # the assistant answers
 ```
 
 And, against a server pointed at a **scratch** folder, since it creates a run:
@@ -170,11 +257,23 @@ node web/check_builder.mjs http://127.0.0.1:8781     # the three study steps
 The theme check needs no server at all:
 
 ```bash
-node web/check_theme.mjs                             # paper.css vs app.css
+node web/check_theme.mjs                             # every layer vs app.css
+node web/check_contrast.mjs                          # every text pairing vs AA
 ```
 
-It exists because `paper.css` is loaded last and may redefine anything, which is
-right for colour and wrong for layout. It fails if the theme sets `position` on
+`check_contrast.mjs` exists because the live theme puts text over two things
+that make a hand-checked ratio worthless. The silhouette means the backdrop
+under a label is not one colour but a range, so the worst case is wherever the
+darkest lobe comes up; and glass means the colour behind the text has to be
+composited before it can be measured at all. It reads the tokens out of the
+stylesheet rather than keeping a copy, composites the way the browser does, and
+measures every pairing at its worst point — both schemes, every lobe. A ratio
+written in a comment is a claim; this is the check.
+
+It exists because a theme layer is loaded last and may redefine anything, which
+is right for colour and wrong for layout. It checks all three layers, not only
+the live one — a layer you cannot swap back to without it breaking is not really
+still there. It fails if a layer sets `position` on
 anything `app.css` took out of normal flow — which is what broke the deck and
 the flip cards once: both are `position:absolute`, a stray `position:relative`
 dropped all fifteen deck cards into normal flow, and the page unrolled down the

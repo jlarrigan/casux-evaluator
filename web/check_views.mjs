@@ -11,7 +11,9 @@ const base = process.argv[2] || "http://127.0.0.1:8777";
 const noNode = {
   addEventListener() {}, removeEventListener() {}, scrollIntoView() {},
   querySelectorAll: () => [], querySelector: () => noNode,
-  appendChild() {}, classList: { toggle() {}, add() {}, remove() {} },
+  appendChild() {}, insertAdjacentHTML() {}, remove() {}, focus() {},
+  setAttribute() {}, closest: () => null,
+  classList: { toggle() {}, add() {}, remove() {} },
   dataset: {}, style: {}, set innerHTML(v) {}, get innerHTML() { return ""; },
   set textContent(v) {}, get textContent() { return ""; },
   hidden: false, disabled: false, value: "", scrollTop: 0, scrollHeight: 0, clientHeight: 0,
@@ -80,7 +82,8 @@ const scenarioId = transcripts.transcripts.find((t) => t.complete).id;
 console.log(`Rendering against ${base}, run ${scored.run_id}, scenario ${scenarioId}\n`);
 
 await checkView("intro + builder", await import("./static/js/views/intro.js"), {},
-  ["intro-left", "dimgrid", "class=\"flip\"", "bubble", "steps-pick",
+  ["intro-left", "dimgrid", "class=\"flip\"", "class=\"chat\"", "id=\"chatlog\"",
+    "id=\"chatask\"", "id=\"chatquick\"", "steps-pick",
     "data-step=\"bot\"", "data-step=\"audience\"", "data-step=\"study\"", "id=\"create\"",
     "class=\"dicon\""]);
 check("every dimension card carries its own mark",

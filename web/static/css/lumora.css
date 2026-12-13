@@ -1,0 +1,749 @@
+/* Lumora — a light theme layer for the CASUX app.
+   -----------------------------------------------------------------------
+   Built from a reference design: a warm off-white canvas under a faint
+   pastel wash, white cards with no borders and very soft shadows, generous
+   corner radii, and type that carries the hierarchy by weight rather than
+   by colour.
+
+   Two things about it are deliberate and are what make it read as this
+   design rather than a generic light theme:
+
+     1. The interface is almost achromatic. Colour appears only in small
+        pastel icon tiles and in data — never as the fill of a button. The
+        primary action is near-black, which is why it reads as "official"
+        without a brand colour shouting over the content.
+
+     2. Depth comes from a tone step plus a wide, low-opacity shadow, not
+        from a border. Hairlines are used only to separate rows inside a
+        surface, never to draw its edge.
+
+   This layer is NOT Material 3, and it is not meant to be: M3 derives a
+   saturated primary from a seed and fills its main action with it. The two
+   systems disagree at the root, so m3.css and this file are alternatives.
+   Both stay on disk; index.html picks one. The m3_audit.py script applies
+   to m3.css only and will reject this file by design.
+
+   It sits on app.css, which already carries a complete working light theme,
+   so anything not restated here falls back to a sane default rather than to
+   nothing. */
+
+/* --------------------------------------------------------------- tokens */
+
+:root {
+  /* Surfaces, warm rather than neutral grey. */
+  --page:    #f6f4f3;   /* the canvas behind everything */
+  --surface: #ffffff;   /* a card */
+  --sunken:  #f7f5f8;   /* a panel or field recessed into a card */
+  --soft:    #f3f2f8;   /* a filled tile; faintly violet */
+
+  /* Ink. Black, flat out — asked for, and the most legible thing available
+     over a backdrop that is never quite the same colour twice. Secondary
+     text is a true role, not a faded heading, so it keeps its contrast. */
+  --ink:  #000000;
+  /* Secondary text, not a faded heading. It is darker than it looks like it
+     needs to be on the plain page (5.9:1 there) because it does not only sit
+     on the plain page: where a lobe of the silhouette comes up behind it the
+     backdrop darkens, the gap narrows, and a lighter grey drops under 3:1.
+     An earlier #817f8c managed only 3.6:1 even on the flat page; this
+     clears 4.5:1 on the brightest point of every lobe, which is the real
+     constraint. At this value it reaches 10.6:1 on the flat page and still
+     6.3:1 over the brightest lobe, so it reads as text rather than as a
+     hint, which is the whole point of a secondary role. */
+  --ink2: #3a3845;
+
+  /* Edges. --border draws nothing structural; --line separates rows. */
+  --border: rgba(23, 22, 38, .07);
+  --line:   rgba(23, 22, 38, .055);
+
+  /* The one chromatic colour, taken from the glyphs in the reference. It
+     carries links, data and selection. It never fills a button. */
+  --accent:    #6f5bd4;
+  --on-accent: #ffffff;
+  --track:     #ece7fb;
+
+  /* The action colour. Near-black, not pure black: pure black on a warm
+     page reads as a hole. */
+  --action:    #141317;
+  --on-action: #ffffff;
+
+  /* Pastel tiles. Each is a fill and a glyph colour that clears 4.5:1
+     against it, so an icon drawn in the glyph colour stays legible. */
+  --tile-violet-bg: #efeafd;  --tile-violet: #5b46c4;
+  --tile-peach-bg:  #ffe9df;  --tile-peach:  #9c4815;
+  --tile-rose-bg:   #ffe4ec;  --tile-rose:   #b63c69;
+  --tile-amber-bg:  #fff1d6;  --tile-amber:  #92650a;
+  --tile-mint-bg:   #ddf4e9;  --tile-mint:   #1f7355;
+
+  /* Status. Softened so they sit in a quiet interface without flaring. */
+  --good: #1f7355;  --warn: #92650a;  --crit: #c0392f;
+  --up:   #1f7355;  --down: #c0392f;
+  --on-warn: #ffffff;
+  --add: #e4f4ec;  --del: #fce8e6;
+  --mark-bg: rgba(111, 91, 212, .18);
+
+  /* Data. */
+  --grid: rgba(23, 22, 38, .07);
+  --axis: rgba(23, 22, 38, .18);
+  --code: #f3f2f8;
+
+  /* Shape. Everything is rounder than a default UI; buttons are pills. */
+  --r-xs:   8px;
+  --r-s:   12px;
+  --r-m:   16px;
+  --r-l:   20px;
+  --r-xl:  26px;
+  --r-pill: 9999px;
+
+  /* Elevation. Wide, soft and low-opacity, tinted toward the ink rather
+     than pure black so it stays warm. */
+  --lift-1: 0 1px 2px rgba(20, 18, 38, .05), 0 1px 3px rgba(20, 18, 38, .04);
+  --lift-2: 0 1px 2px rgba(20, 18, 38, .04), 0 10px 28px -10px rgba(20, 18, 38, .16);
+  --lift-3: 0 2px 4px rgba(20, 18, 38, .05), 0 24px 48px -16px rgba(20, 18, 38, .20);
+  --shadow: var(--lift-2);
+
+  /* Glass. A pane is three things at once and needs all three to read as
+     glass rather than as a pale box: a translucent fill, a blur of what is
+     behind it, and a lit top edge where the light catches the bevel.
+     `saturate` is in the filter because blurring alone washes the colour
+     out of the shapes underneath, and a grey smear does not look like
+     glass over colour — it looks like fog. */
+  /* Denser than glass usually is. Contrast ratios were never the problem
+     here — type over a backdrop that shifts colour under it reads as soft
+     even at 14:1, because the eye is tracking an edge that moves. Holding
+     the pane at .70 keeps the lobe visible through it while giving the
+     letterforms something steady to sit on. */
+  --glass:        rgba(255, 255, 255, .70);
+  --glass-strong: rgba(255, 255, 255, .84);
+  --glass-edge:   rgba(255, 255, 255, .72);
+  --glass-lit:    inset 0 1px 0 rgba(255, 255, 255, .62);
+  --glass-blur:   saturate(1.8) blur(18px);
+  /* A tint for things nested inside a pane. Nesting glass in glass just
+     doubles the blur cost and muddies both, so these are a plain wash of
+     the ink colour that lets the shapes show through. */
+  --wash:   rgba(96, 88, 140, .085);
+  --wash-2: rgba(96, 88, 140, .14);
+
+  /* The travelling light. Coloured rather than white on purpose: the edge
+     of a pane is already near-white, so a white comet would be invisible
+     for the whole of its journey. */
+  --ambient-1: rgba(124,  92, 245, .75);
+  --ambient-2: rgba(168, 104, 255, .95);
+  --ambient-3: rgba(255, 128, 176, .70);
+
+  /* Motion. Entering decelerates; leaving is quicker. */
+  --ease:     cubic-bezier(.2, 0, 0, 1);
+  --ease-out: cubic-bezier(.05, .7, .1, 1);
+  --ease-in:  cubic-bezier(.3, 0, .8, .15);
+}
+
+/* --------------------------------------------------------------- page */
+
+/* The wash. Three very pale pools — peach at the top right, violet at the
+   top left, rose along the bottom — fixed so they do not travel with the
+   scroll. They are faint enough that body text keeps its full contrast
+   against them. */
+body {
+  font-family: Inter, "Inter var", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 14.5px;
+  line-height: 1.6;
+  letter-spacing: -.004em;
+  background: var(--page);
+}
+
+/* The silhouette. Five large soft lobes of colour, fixed to the viewport so
+   they stay put while the page scrolls past them — which is what sells the
+   panes as glass: the shapes behind a pane must not travel with it.
+
+   It is a pseudo-element rather than a background on the body so it can be
+   given its own filter without turning the body into a stacking context,
+   which would put the sticky top bar behind it. For the same reason nothing
+   here may gain a transform or an opacity. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: -6vmax;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    /* The violet is held below the others on purpose: it is the one hue
+       here with a low enough luminance to pull small grey text under 4.5:1
+       where it shows through bare page rather than through a pane. */
+    radial-gradient(40vmax 34vmax at 14%  6%,  rgba(150, 122, 255, .50), transparent 62%),
+    radial-gradient(44vmax 36vmax at 88%  2%,  rgba(255, 160, 110, .56), transparent 60%),
+    radial-gradient(38vmax 34vmax at 80% 74%,  rgba(255, 128, 176, .50), transparent 62%),
+    radial-gradient(36vmax 32vmax at 18% 86%,  rgba(104, 190, 255, .46), transparent 62%),
+    radial-gradient(30vmax 28vmax at 52% 44%,  rgba(255, 210, 120, .34), transparent 64%);
+}
+
+h1 { font-size: 31px; line-height: 1.15; font-weight: 700; letter-spacing: -.025em;
+     margin: 0 0 8px; }
+h2 { font-size: 19px;  line-height: 1.3;  font-weight: 650; letter-spacing: -.018em;
+     margin: 42px 0 16px; }
+h3, .b-h, .face .nm { font-size: 15px; font-weight: 650; letter-spacing: -.012em; }
+
+.eyebrow, .b-label, .strip-label, .grid-label, .dim-group, .deck-count {
+  font-size: 11.5px; font-weight: 600; letter-spacing: .055em;
+  text-transform: uppercase; color: var(--ink2);
+}
+.small, p.small, .dcard-note, .run-row .rl small, .split-row small {
+  font-size: 12.5px; line-height: 1.5;
+}
+a { color: var(--accent); font-weight: 500; }
+
+/* --------------------------------------------------------------- topbar */
+
+/* The bar is the tinted surface and the active item is a white pill lifted
+   off it — the reverse of the usual arrangement, and the thing that makes
+   the navigation read as a rail rather than as a strip of links. */
+.topbar {
+  height: 58px;
+  padding: 0 20px;
+  background: var(--glass);
+  border-bottom: 1px solid var(--glass-edge);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+}
+.brand {
+  font-size: 15px; font-weight: 700; letter-spacing: -.02em;
+  text-transform: none; color: var(--ink);
+}
+.brand:hover { color: var(--ink); text-decoration: none; }
+.topbar nav { gap: 2px; }
+.topbar nav a {
+  font-size: 13.5px; font-weight: 550; letter-spacing: -.008em;
+  padding: 7px 14px; border-radius: var(--r-pill); color: var(--ink2);
+  transition: background-color .18s var(--ease), color .18s var(--ease),
+              box-shadow .18s var(--ease);
+}
+.topbar nav a:hover { background: rgba(23, 22, 38, .045); color: var(--ink); }
+.topbar nav a.on {
+  background: var(--surface); color: var(--ink);
+  box-shadow: var(--lift-1); font-weight: 600;
+}
+.badge {
+  background: var(--action); color: var(--on-action);
+  font-size: 10.5px; font-weight: 650; min-width: 18px; height: 18px;
+}
+.root { font-size: 11.5px; color: var(--ink2); }
+
+main { padding: 34px 24px 90px; }
+
+/* --------------------------------------------------------------- buttons */
+
+/* A plain button is a white pill with a hairline and the faintest lift —
+   the "Attach / Search web / Tools" row in the reference. */
+button, .btn {
+  font-family: inherit;
+  font-size: 13.5px; font-weight: 600; letter-spacing: -.006em;
+  height: 38px; padding: 0 16px;
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--border);
+  box-shadow: var(--lift-1);
+  transition: box-shadow .18s var(--ease), background-color .18s var(--ease),
+              transform .18s var(--ease), border-color .18s var(--ease);
+}
+button:hover, .btn:hover {
+  background: var(--surface);
+  border-color: rgba(23, 22, 38, .12);
+  box-shadow: var(--lift-2);
+  transform: none;
+}
+button:active, .btn:active { box-shadow: var(--lift-1); }
+
+/* One near-black action per view. This is the whole emphasis system: there
+   is no second filled style, because a second one would make neither read
+   as the thing to press. */
+button.primary, .btn.primary {
+  background: var(--action); color: var(--on-action);
+  border-color: transparent; box-shadow: var(--lift-1);
+}
+button.primary:hover, .btn.primary:hover {
+  background: #26242c; border-color: transparent; box-shadow: var(--lift-2);
+}
+button.ghost {
+  background: transparent; border-color: transparent; box-shadow: none;
+  color: var(--ink2); padding: 0 10px;
+}
+button.ghost:hover { background: rgba(23, 22, 38, .05); color: var(--ink);
+  box-shadow: none; }
+button.tiny, .chip.tiny, .act-links .btn {
+  height: 30px; padding: 0 12px; font-size: 12.5px;
+}
+button:disabled { opacity: 1; color: rgba(23, 22, 38, .34);
+  background: var(--soft); border-color: transparent; box-shadow: none; }
+
+:focus-visible, .opt:focus-visible, .flip:focus-visible, .run-row:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--accent); outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------- chips */
+
+.chip {
+  font-size: 12.5px; font-weight: 550;
+  height: 32px; padding: 0 13px;
+  border-radius: var(--r-pill);
+  background: var(--surface); color: var(--ink2);
+  border: 1px solid var(--border); box-shadow: none;
+}
+.chip:hover { color: var(--ink); border-color: rgba(23, 22, 38, .13);
+  transform: none; }
+.chip.on {
+  background: var(--track); color: var(--tile-violet);
+  border-color: transparent; font-weight: 600;
+}
+.tag {
+  font-size: 11px; font-weight: 600; letter-spacing: .01em;
+  border-radius: var(--r-pill); padding: 2px 9px;
+  background: var(--soft); color: var(--ink2); border: 0;
+}
+.step-chip i { background: var(--soft); color: var(--ink2);
+  border-radius: var(--r-pill); }
+.step-chip.on i { background: var(--action); color: var(--on-action); }
+
+/* --------------------------------------------------------------- surfaces */
+
+/* Every large surface is a pane of glass over the silhouette. The hairline
+   here is not a dividing line — it is the lit edge of the pane, which is
+   why it is near-white rather than a tone of the ink, and why it is paired
+   with an inset highlight along the top. Take either away and the pane goes
+   back to reading as a pale rectangle. */
+.card, .b, .strip, .dcard, .prog-card, .spark, .step-body, .chat, .face {
+  background: var(--glass);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-m);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  box-shadow: var(--lift-2), var(--glass-lit);
+}
+.card { padding: 22px 24px; }
+.b::before, .strip::before { content: none; }
+.b[data-run]:hover, .prog-card:hover { box-shadow: var(--lift-3); transform: none; }
+
+/* Anything nested inside a pane is a wash, not a second pane: a plain tint
+   that lets the colour behind keep coming through, with no blur of its own
+   and no shadow. */
+.measure, .mini, .opt, .tile, .step-body {
+  background: var(--wash);
+  border: 1px solid transparent;
+  border-radius: var(--r-s);
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.measure.self { background: var(--track); }
+.measure.self .k, .measure.self .d { color: var(--tile-violet); }
+.tile:hover, .opt:hover, .mini:hover {
+  background: var(--wash-2); transform: none; box-shadow: none;
+}
+.tile.on, .opt.on {
+  background: var(--track); border-color: var(--accent); color: var(--ink);
+}
+.tile .pick { background: var(--action); color: var(--on-action); }
+
+.toast {
+  border-radius: var(--r-pill); background: var(--action);
+  color: var(--on-action); border: 0; box-shadow: var(--lift-3);
+  font-size: 13px; font-weight: 550;
+}
+.toast.bad { background: var(--crit); }
+.toast.good { background: var(--good); }
+
+/* --------------------------------------------------------------- ambient */
+
+/* A light that travels around the edge of every pane.
+
+   It is one conic gradient per card, turned by animating a registered
+   custom property. The registration is the whole trick: an angle inside a
+   gradient is not an interpolable value unless @property has told the
+   browser its type, so without this block the light would jump between
+   frames instead of travelling. Where @property is unsupported the gradient
+   still paints, so the fallback is a fixed highlight on one edge rather
+   than nothing at all.
+
+   It is drawn as a border, not a glow: a filled pseudo-element the size of
+   the card with its middle masked out, leaving a one-pixel band that
+   follows the corner radius for free. `mask-composite: exclude` cuts the
+   hole; `padding` sets how wide the band is.
+
+   Every card starts its light somewhere different. `--n` is the stagger
+   index app.css already writes inline for the entry animation, and the
+   delay is negative so it offsets the phase rather than postponing the
+   start — nothing sits dark waiting for its turn. */
+
+@property --ambient {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+/* None of these is positioned by app.css, so giving them a containing block
+   takes nothing out of flow. The deck cards and the flip faces are already
+   absolute and are left exactly as they are. */
+.card, .b, .strip, .prog-card, .chat { position: relative; }
+
+.card::after, .b::after, .strip::after, .prog-card::after,
+.chat::after, .face::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+  padding: 1.5px;          /* the band's width; this is the dial to turn */
+  background: conic-gradient(from var(--ambient),
+    transparent        0deg,
+    transparent       30deg,
+    var(--ambient-1)  62deg,
+    var(--ambient-2)  76deg,
+    var(--ambient-3)  96deg,
+    transparent      150deg,
+    transparent      360deg);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+          mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  pointer-events: none;
+  animation: ambient 7s linear infinite;
+  animation-delay: calc(var(--n, 0) * -0.8s);
+}
+@keyframes ambient { to { --ambient: 360deg; } }
+
+/* --------------------------------------------------------------- icon tiles */
+
+/* The signature element of the reference: a small rounded square in a pale
+   pastel with the glyph in a deeper tone of the same hue.
+
+   Two icon classes reach here. `.ficon` is the facet icon in the audience
+   builder; `.dicon` is the dimension icon, and it is what the cards use —
+   `dimensionIcon()` defaults to it. Styling only one of them is how the
+   nine cards first came out all the same colour. */
+.ficon, .dicon:not(.xs), .vicon {
+  border-radius: var(--r-s);
+  background: var(--tile-violet-bg);
+  color: var(--tile-violet);
+}
+.dicon.xs { color: var(--tile-violet); background: transparent; }
+
+/* The grid walks a five-colour cycle so nine cards do not read as one block
+   of lavender, and so a card keeps its colour on both faces. */
+.dimgrid > .flip:nth-child(5n+2) .ficon,
+.dimgrid > .flip:nth-child(5n+2) .dicon:not(.xs) {
+  background: var(--tile-peach-bg); color: var(--tile-peach);
+}
+.dimgrid > .flip:nth-child(5n+3) .ficon,
+.dimgrid > .flip:nth-child(5n+3) .dicon:not(.xs) {
+  background: var(--tile-rose-bg); color: var(--tile-rose);
+}
+.dimgrid > .flip:nth-child(5n+4) .ficon,
+.dimgrid > .flip:nth-child(5n+4) .dicon:not(.xs) {
+  background: var(--tile-amber-bg); color: var(--tile-amber);
+}
+.dimgrid > .flip:nth-child(5n+5) .ficon,
+.dimgrid > .flip:nth-child(5n+5) .dicon:not(.xs) {
+  background: var(--tile-mint-bg); color: var(--tile-mint);
+}
+
+/* The two dimension groups are the one place a tag carries meaning rather
+   than decoration, so they get tones rather than the default grey. */
+.tag.functional { background: var(--tile-violet-bg); color: var(--tile-violet); }
+.tag.social     { background: var(--tile-peach-bg);  color: var(--tile-peach); }
+
+/* --------------------------------------------------------------- deck + flip */
+
+.dcard { border: 1px solid transparent; border-radius: var(--r-l); }
+.dcard.summary::before { content: none; }
+.face { border-radius: var(--r-l); }
+/* The back of a card is the same pane seen from behind: a little denser, so
+   the anchor text it carries stays readable over a bright lobe. */
+.face.back {
+  background: var(--glass-strong);
+  box-shadow: var(--lift-1), var(--glass-lit);
+}
+.face .asks { font-size: 13.5px; color: var(--ink2); }
+.face .anchor { font-size: 12.5px; }
+.face .anchor i { background: var(--track); color: var(--tile-violet);
+  border-radius: var(--r-xs); }
+.dots i.on, .dots i.done { background: var(--action); }
+.tick { background: var(--add); color: var(--good); }
+
+/* --------------------------------------------------------------- fields */
+
+input, select, textarea {
+  font-family: inherit; font-size: 14px;
+  background: var(--wash); color: var(--ink);
+  border: 1px solid transparent; border-radius: var(--r-s);
+  box-shadow: none;
+}
+input::placeholder, textarea::placeholder { color: var(--ink2); }
+input:focus, select:focus, textarea:focus {
+  background: var(--glass-strong); border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(111, 91, 212, .16); outline: none;
+}
+textarea { min-height: 96px; border-radius: var(--r-m);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; }
+label { font-size: 12.5px; font-weight: 550; color: var(--ink2); }
+
+/* --------------------------------------------------------------- bits */
+
+.pill { font-size: 12.5px; font-weight: 550; }
+.pill i { border-radius: var(--r-pill); }
+.pill.good i { background: var(--tile-mint-bg);  color: var(--tile-mint); }
+.pill.warn i { background: var(--tile-amber-bg); color: var(--tile-amber); }
+.pill.crit i { background: var(--tile-rose-bg);  color: var(--tile-rose); }
+.pill.none i { background: var(--soft); color: var(--ink2); border: 0; }
+
+.meter, .dbar, .twobar span, .cell { border-radius: var(--r-pill); }
+.meter, .dbar { background: var(--wash-2); }
+.meter .fill, .dbar .fill { background: var(--accent); border-radius: var(--r-pill); }
+.dbar .fill.good { background: var(--good); }
+.dbar .fill.warn { background: var(--warn); }
+.dbar .fill.crit { background: var(--crit); }
+
+blockquote, .quote {
+  background: var(--wash); border: 0; border-left: 3px solid var(--track);
+  border-radius: var(--r-s); color: var(--ink);
+}
+pre.code { border-radius: var(--r-s); background: var(--wash-2); border: 0;
+  font-size: 12.5px; }
+.err { border-radius: var(--r-s); background: var(--del); color: var(--crit);
+  border: 0; }
+.console { border-radius: var(--r-s); border: 0; }
+mark, .mark { background: var(--mark-bg); border-radius: 3px; }
+
+.run-row { border-radius: var(--r-m); }
+.run-row:hover { background: rgba(23, 22, 38, .035); }
+.scorerow .v { border-radius: var(--r-xs); background: var(--wash-2); }
+.scorerow .v.gap { outline: 2px solid var(--crit); outline-offset: -2px; }
+
+/* --------------------------------------------------------------- chat */
+
+/* The assistant is the one panel that is allowed more lift than a card: in
+   the reference the conversation surface is the centre of the screen. */
+/* The assistant is the thickest pane on the page: it holds the most reading,
+   so it is the one surface allowed to obscure the colour behind it almost
+   entirely. */
+.chat {
+  border-radius: var(--r-xl);
+  background: var(--glass-strong);
+  box-shadow: var(--lift-3), var(--glass-lit);
+  overflow: hidden;
+}
+.chat-top { background: var(--wash); border-bottom: 1px solid var(--glass-edge); }
+.chat-name { font-size: 14px; font-weight: 650; letter-spacing: -.012em; }
+.chat-kind {
+  font-size: 10px; font-weight: 650; letter-spacing: .06em;
+  background: var(--track); color: var(--tile-violet);
+  border-radius: var(--r-pill); border: 0;
+}
+.chat-state { font-size: 12px; color: var(--ink2); }
+.chat-state .live { background: var(--good); }
+.chat-av .av-disc { fill: var(--tile-violet-bg); }
+.chat-av .av-ink  { fill: var(--tile-violet); }
+.chat-log { background: transparent; }
+
+.msg-body {
+  background: var(--wash); color: var(--ink);
+  border: 0; border-radius: var(--r-m);
+}
+.from-bot .msg-body { border-bottom-left-radius: var(--r-xs); }
+.from-me .msg-body {
+  background: var(--track); color: var(--ink);
+  border-bottom-right-radius: var(--r-xs);
+}
+.msg-title { font-size: 10.5px; font-weight: 650; letter-spacing: .05em;
+  color: var(--ink2); }
+.msg-body .b-p, .msg-body .b-list, .msg-body .b-dl { font-size: 13.5px;
+  line-height: 1.6; }
+.msg-body .b-dl dt { font-weight: 650; }
+.msg-body .b-dl dd { color: var(--ink2); }
+.from-me .msg-body .b-dl dd { color: inherit; }
+.msg-body .b-note { background: rgba(255, 255, 255, .55); border: 0;
+  border-radius: var(--r-s); }
+.msg-body .b-note b { font-size: 10.5px; font-weight: 650; letter-spacing: .05em;
+  color: var(--tile-violet); }
+.msg-time { font-size: 11px; color: var(--ink2); }
+.caret { background: var(--accent); }
+.is-thinking .msg-body { background: var(--wash-2); }
+.typing i { background: var(--ink2); }
+
+/* The starter questions are the "Attach / Search web / Tools" pills. */
+.qchip {
+  font-size: 12.5px; font-weight: 550;
+  border-radius: var(--r-pill);
+  background: var(--surface); color: var(--ink);
+  border: 1px solid var(--border); box-shadow: none;
+}
+.qchip:hover { background: var(--surface); border-color: rgba(23, 22, 38, .14);
+  box-shadow: var(--lift-1); color: var(--ink); }
+.qchip:active { background: var(--wash-2); box-shadow: none; }
+.qchip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* The composer: a soft-filled rounded field with a near-black circular
+   send button, as in the reference. */
+.chat-field {
+  border-radius: var(--r-pill); border: 1px solid transparent;
+  background: var(--wash); color: var(--ink); font-size: 14px;
+}
+.chat-field::placeholder { color: var(--ink2); }
+.chat-field:focus {
+  background: var(--glass-strong); border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(111, 91, 212, .16);
+}
+.chat-send {
+  border-radius: var(--r-pill); background: var(--action);
+  color: var(--on-action); border: 0; box-shadow: var(--lift-1);
+}
+.chat-send:hover { background: #26242c; box-shadow: var(--lift-2); }
+.chat-reset { color: var(--ink2); border-radius: var(--r-pill); }
+.chat-foot { font-size: 11px; color: var(--ink2); }
+
+/* --------------------------------------------------------------- transcripts */
+
+.bubble.user { background: var(--track); color: var(--ink);
+  border-color: transparent; border-radius: var(--r-m); }
+.bubble.bot  { background: var(--wash);  color: var(--ink);
+  border-color: transparent; border-radius: var(--r-m); }
+.turn.cited .bubble.bot { box-shadow: 0 0 0 2px var(--accent);
+  border-color: transparent; }
+.turn mark { background: var(--mark-bg); border-radius: 3px; }
+
+/* --------------------------------------------------------------- motion */
+
+.b[data-run], .tile, .opt, .mini, .prog-card, .chip, .flip, .face, .dcard,
+.run-row, .qchip {
+  transition: box-shadow .2s var(--ease), background-color .15s var(--ease),
+              border-color .15s var(--ease);
+}
+.flip-in { transition: transform .4s var(--ease); }
+@keyframes sheet-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: none; }
+}
+.bento > .b, .dimgrid > .flip, .prog > .prog-card, .measures > .measure {
+  animation: sheet-in .42s both var(--ease-out);
+}
+/* Surfaces in this design sit flat and lift on hover; they do not tip. */
+.tilt:hover { transform: none; box-shadow: var(--lift-3); }
+.tilt > * { transform: none; }
+
+/* --------------------------------------------------------------- targets */
+
+/* The pills are drawn small; the thing you can hit is not. */
+.chip, .step-chip, button.tiny, .qchip { position: relative; }
+.chip::after, .step-chip::after, button.tiny::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 50%;
+  height: 44px; transform: translateY(-50%); pointer-events: none;
+}
+
+/* --------------------------------------------------------------- dark */
+
+/* The design is a light one, and this is not a second design: it is the
+   same arrangement with the tones inverted, so the button that switches
+   themes does not land you somewhere unfinished. The wash is dropped
+   rather than darkened — a dim gradient over a dark page reads as dirt. */
+[data-theme="dark"] {
+  --page:    #141317;
+  --surface: #1c1b21;
+  --sunken:  #232128;
+  --soft:    #26242d;
+  --ink:     #f0eef4;
+  /* Lighter than the light scheme's secondary is dark, and not by symmetry:
+     on this scheme the lobes raise the backdrop toward the text instead of
+     away from it, so the gap closes from the other side. check_contrast.mjs
+     found #9b98a6 at 4.18:1 over the worst lobe. */
+  --ink2:    #b4b1c0;
+  --border:  rgba(255, 255, 255, .08);
+  --line:    rgba(255, 255, 255, .06);
+  --accent:    #a894f5;
+  --track:     #332c53;
+  --action:    #f0eef4;
+  --on-action: #17161c;
+  --tile-violet-bg: #312a4e;  --tile-violet: #bcabff;
+  --tile-peach-bg:  #40281c;  --tile-peach:  #ffb48c;
+  --tile-rose-bg:   #40202e;  --tile-rose:   #ff9dbe;
+  --tile-amber-bg:  #3a2d12;  --tile-amber:  #e8c069;
+  --tile-mint-bg:   #17342a;  --tile-mint:   #7ddbb1;
+  --good: #7ddbb1;  --warn: #e8c069;  --crit: #ff8a80;
+  --up:   #7ddbb1;  --down: #ff8a80;
+  --on-warn: #17161c;
+  --add: #17342a;  --del: #3a1d1c;
+  --code: #26242d;
+  --grid: rgba(255, 255, 255, .08);
+  --axis: rgba(255, 255, 255, .22);
+  --mark-bg: rgba(168, 148, 245, .28);
+  --lift-1: 0 1px 2px rgba(0, 0, 0, .40);
+  --lift-2: 0 1px 2px rgba(0, 0, 0, .40), 0 10px 28px -10px rgba(0, 0, 0, .60);
+  --lift-3: 0 2px 4px rgba(0, 0, 0, .40), 0 24px 48px -16px rgba(0, 0, 0, .70);
+  --shadow: var(--lift-2);
+  /* Dark glass is a dark pane, not a dimmed light one: white at low alpha
+     over a dark page reads as haze. The lit edge stays, faintly — it is
+     what still says "pane" when there is almost no light to catch. */
+  --glass:        rgba(28, 27, 33, .62);
+  --glass-strong: rgba(28, 27, 33, .82);
+  --glass-edge:   rgba(255, 255, 255, .09);
+  --glass-lit:    inset 0 1px 0 rgba(255, 255, 255, .06);
+  --wash:   rgba(255, 255, 255, .055);
+  --wash-2: rgba(255, 255, 255, .10);
+  /* Brighter here, and allowed a near-white core: on a dark edge it is the
+     light itself that shows rather than its colour. */
+  --ambient-1: rgba(168, 148, 245, .65);
+  --ambient-2: rgba(232, 222, 255, .95);
+  --ambient-3: rgba(255, 150, 190, .60);
+}
+[data-theme="dark"] body { background: var(--page); }
+/* The same five lobes, taken well down. At full strength they would glow
+   through the panes instead of sitting behind them. */
+[data-theme="dark"] body::before { opacity: .40; }
+[data-theme="dark"] .msg-body .b-note { background: rgba(255, 255, 255, .07); }
+[data-theme="dark"] button:hover, [data-theme="dark"] .btn:hover {
+  background: #26242d;
+}
+[data-theme="dark"] button.primary:hover, [data-theme="dark"] .btn.primary:hover,
+[data-theme="dark"] .chat-send:hover { background: #d8d5e0; }
+[data-theme="dark"] .topbar nav a:hover { background: rgba(255, 255, 255, .07); }
+[data-theme="dark"] .tile:hover, [data-theme="dark"] .opt:hover,
+[data-theme="dark"] .mini:hover { background: #2e2b37; }
+[data-theme="dark"] .run-row:hover { background: rgba(255, 255, 255, .05); }
+[data-theme="dark"] button:disabled { color: rgba(240, 238, 244, .34); }
+[data-theme="dark"] input:focus, [data-theme="dark"] select:focus,
+[data-theme="dark"] textarea:focus, [data-theme="dark"] .chat-field:focus {
+  box-shadow: 0 0 0 3px rgba(168, 148, 245, .22);
+}
+
+/* --------------------------------------------------------------- reduced */
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 1ms !important; animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+  .caret { display: none; }
+  .typing i { animation: none; opacity: .6; }
+}
+
+/* --------------------------------------------------------------- opaque */
+
+/* Transparency is an effect, and some people cannot read through one. Asked
+   for less of it, the panes go solid and the silhouette goes away: the
+   layout, the shape scale and the shadows are untouched, so what is left is
+   the same design with the glass taken out — not a broken version of it.
+   The blur is dropped as well, which is also the cheap path on a machine
+   that struggles with a page full of backdrop filters. */
+@media (prefers-reduced-transparency: reduce) {
+  body::before { display: none; }
+  .card, .b, .strip, .dcard, .prog-card, .spark, .step-body, .chat, .face,
+  .topbar {
+    background: var(--surface);
+    border-color: var(--border);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    box-shadow: var(--lift-2);
+  }
+  .chat, .face.back { background: var(--surface); }
+  .chat-log { background: var(--surface); }
+  .chat-top, .msg-body, .chat-field, input, select, textarea { background: var(--sunken); }
+  .measure, .mini, .opt, .tile { background: var(--soft); }
+  .msg-body .b-note { background: var(--surface); }
+}
