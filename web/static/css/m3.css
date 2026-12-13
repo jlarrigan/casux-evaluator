@@ -532,3 +532,24 @@ label { font: var(--m3-body-small); letter-spacing: 0.025rem;
   content: ""; position: absolute; left: 0; right: 0; top: 50%;
   height: 48px; transform: translateY(-50%); pointer-events: none;
 }
+
+/* --------------------------------------------------------------- overlay */
+
+.dim-over { background: color-mix(in srgb, var(--md-sys-color-scrim) 32%, transparent); }
+.dim-sheet {
+  background: var(--md-sys-color-surface-container-high);
+  border-color: transparent;
+  border-radius: var(--m3-corner-xl);
+  box-shadow: var(--m3-level3);
+}
+.dim-sheet-nm { font: var(--m3-headline-small); letter-spacing: 0; }
+.dim-sheet-asks { font: var(--m3-body-large); color: var(--md-sys-color-on-surface-variant); }
+.dim-sheet-label { font: var(--m3-label-medium); letter-spacing: 0.03125rem;
+  color: var(--md-sys-color-on-surface-variant); }
+.dim-sheet .anchor { font: var(--m3-body-medium); }
+.dim-sheet .anchor i { background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container); border-radius: var(--m3-corner-xs); }
+.dim-items { font: var(--m3-body-medium); color: var(--md-sys-color-on-surface-variant); }
+.dim-close { border-radius: var(--m3-corner-full); background: transparent;
+  border-color: transparent; color: var(--md-sys-color-on-surface-variant);
+  box-shadow: var(--m3-level0); }

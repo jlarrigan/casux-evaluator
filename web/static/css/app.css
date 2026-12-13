@@ -515,8 +515,67 @@ font-weight:650;margin-bottom:11px}
   .strip-cards{grid-template-columns:repeat(2,1fr)}}
 
 /* A card that turns over. The outer button keeps it keyboard-reachable. */
-.flip{perspective:900px;background:none;border:0;padding:0;cursor:pointer;height:198px;
-text-align:left;font:inherit;color:inherit;animation:rise .4s both;animation-delay:calc(var(--n) * 45ms)}
+/* Shorter than it was, because the card no longer has to hold both sides of
+   itself. The back went to an overlay, so what is left is the mark, the half
+   it belongs to, the name and the question — and nothing has to be squeezed
+   to make room for anything else. */
+.flip{position:relative;perspective:900px;background:none;border:0;padding:0;cursor:pointer;
+height:150px;text-align:left;font:inherit;color:inherit;animation:rise .4s both;
+animation-delay:calc(var(--n) * 45ms)}
+
+/* The burst. Three things at once, which is what makes it read as one event:
+   the card kicks, a ring leaves its edge, and eight sparks go out past it.
+   The sparks are one pseudo-element with eight radial gradients in it rather
+   than eight elements, so opening a card adds nothing to the DOM. */
+.flip::before,.flip::after{content:"";position:absolute;pointer-events:none;opacity:0;
+border-radius:18px}
+.flip::after{inset:0;border:2px solid var(--accent)}
+.flip::before{inset:-16px;background:
+radial-gradient(circle 3.5px at 50% 1%,var(--accent) 98%,transparent 100%),
+radial-gradient(circle 3.5px at 86% 14%,var(--accent) 98%,transparent 100%),
+radial-gradient(circle 3.5px at 99% 50%,var(--accent) 98%,transparent 100%),
+radial-gradient(circle 3.5px at 86% 86%,var(--accent) 98%,transparent 100%),
+radial-gradient(circle 3.5px at 50% 99%,var(--accent) 98%,transparent 100%),
+radial-gradient(circle 3.5px at 14% 86%,var(--accent) 98%,transparent 100%),
+radial-gradient(circle 3.5px at 1% 50%,var(--accent) 98%,transparent 100%),
+radial-gradient(circle 3.5px at 14% 14%,var(--accent) 98%,transparent 100%)}
+.flip.burst .face.front{animation:burst-pop .4s var(--ease-out)}
+.flip.burst::after{animation:burst-ring .48s var(--ease-out)}
+.flip.burst::before{animation:burst-sparks .52s var(--ease-out)}
+@keyframes burst-pop{0%{transform:scale(1)}34%{transform:scale(1.06)}100%{transform:scale(1)}}
+@keyframes burst-ring{0%{opacity:.6;transform:scale(.99)}100%{opacity:0;transform:scale(1.18)}}
+@keyframes burst-sparks{0%{opacity:.85;transform:scale(.5)}100%{opacity:0;transform:scale(1.18)}}
+@media (prefers-reduced-motion:reduce){
+  .flip.burst .face.front,.flip.burst::after,.flip.burst::before{animation:none}
+}
+
+/* The overlay the card opens into. */
+.dim-over{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:24px;
+background:rgba(14,12,26,.44);animation:over-in .18s var(--ease-out)}
+.dim-over[hidden]{display:none}
+.dim-sheet{position:relative;width:min(580px,100%);max-height:min(84vh,720px);overflow-y:auto;
+background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:26px 28px 28px;
+box-shadow:var(--shadow);animation:sheet-pop .26s var(--ease-out)}
+.dim-sheet:focus{outline:none}
+@keyframes over-in{from{opacity:0}to{opacity:1}}
+@keyframes sheet-pop{from{opacity:0;transform:scale(.93) translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  .dim-over,.dim-sheet{animation:none}
+}
+.dim-close{position:absolute;top:12px;right:12px;width:34px;height:34px;padding:0;
+display:grid;place-items:center;font-size:19px;line-height:1;border-radius:9999px}
+.dim-sheet-top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.dim-sheet-nm{font-size:23px;line-height:1.2;margin:0 0 6px;font-weight:700;letter-spacing:-.02em}
+.dim-sheet-asks{font-size:15px;color:var(--ink2);margin:0 0 20px}
+.dim-sheet-label{font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--ink2);
+font-weight:600;margin:20px 0 9px}
+.dim-sheet-label:first-of-type{margin-top:0}
+.dim-sheet .anchor{display:flex;gap:9px;font-size:13.5px;line-height:1.45;margin-bottom:8px}
+.dim-sheet .anchor i{font-style:normal;flex:none;width:19px;height:19px;border-radius:6px;
+background:var(--track);color:var(--accent);font-size:11px;font-weight:700;
+display:grid;place-items:center;margin-top:2px}
+.dim-items{margin:0;padding-left:19px;font-size:13.5px;line-height:1.5;color:var(--ink2)}
+.dim-items li{margin-bottom:5px}
 .flip:hover{text-decoration:none}
 @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.flip{animation:none}}

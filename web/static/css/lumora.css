@@ -747,3 +747,45 @@ mark, .mark { background: var(--mark-bg); border-radius: 3px; }
   .measure, .mini, .opt, .tile { background: var(--soft); }
   .msg-body .b-note { background: var(--surface); }
 }
+
+/* --------------------------------------------------------------- overlay */
+
+/* The sheet a card opens into. It is the same glass as everything else,
+   taken to its densest: it is the only surface on the page with nothing
+   behind it but a dimmed copy of the page itself, and it holds the longest
+   piece of reading in the app. */
+.dim-over {
+  background: rgba(14, 12, 26, .38);
+  -webkit-backdrop-filter: blur(6px) saturate(1.2);
+  backdrop-filter: blur(6px) saturate(1.2);
+}
+.dim-sheet {
+  background: var(--glass-strong);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--r-xl);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  box-shadow: var(--lift-3), var(--glass-lit);
+}
+.dim-sheet-nm { letter-spacing: -.025em; }
+.dim-sheet-asks, .dim-sheet-label, .dim-items { color: var(--ink2); }
+.dim-sheet-label { letter-spacing: .055em; }
+.dim-sheet .anchor i { background: var(--track); color: var(--tile-violet); }
+.dim-close {
+  background: var(--wash); border-color: transparent; box-shadow: none;
+  color: var(--ink2);
+}
+.dim-close:hover {
+  background: var(--wash-2); color: var(--ink);
+  border-color: transparent; box-shadow: none;
+}
+
+/* The overlay is declared after the reduced-transparency block above, so it
+   needs its own opaque case rather than being covered by that one. */
+@media (prefers-reduced-transparency: reduce) {
+  .dim-over { background: rgba(14, 12, 26, .62);
+    -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .dim-sheet { background: var(--surface); border-color: var(--border);
+    -webkit-backdrop-filter: none; backdrop-filter: none;
+    box-shadow: var(--lift-3); }
+}
