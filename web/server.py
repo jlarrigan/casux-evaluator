@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -196,9 +197,63 @@ async def stream_job(job_id: str):
 
 # --------------------------------------------------------------------- app shell
 
+# A content type for the handful of extensions this app serves. Guessing is
+# not safe enough here: on some Windows installs the registry maps .js to
+# text/plain, and a module served as text/plain is refused by the browser
+# outright, which looks like the app being broken rather than mislabelled.
+MEDIA = {
+    ".js": "text/javascript", ".mjs": "text/javascript", ".css": "text/css",
+    ".html": "text/html; charset=utf-8", ".json": "application/json",
+    ".svg": "image/svg+xml", ".ico": "image/x-icon",
+}
+
+
+def build_token() -> str:
+    """The newest modification time anywhere under static/, in hex.
+
+    Short, changes whenever any served file changes, and needs nothing kept
+    in step by hand.
+    """
+    newest = 0.0
+    for path in STATIC.rglob("*"):
+        if path.is_file():
+            newest = max(newest, path.stat().st_mtime)
+    return format(int(newest), "x")
+
+
+STATIC_REF = re.compile(r'(?<=["\'])/static/(?=[A-Za-z])')
+
+
+@app.get("/static/v/{token}/{path:path}")
+def versioned_static(token: str, path: str):
+    """Static files under a version segment in the path, not a query string.
+
+    The segment is in the path on purpose. A module graph resolves its own
+    imports relative to the URL it was loaded from, so serving app.js from
+    /static/v/<token>/js/app.js makes every module it reaches carry the same
+    token without a single import specifier being rewritten. A `?v=` query
+    would version only the files index.html names and leave everything they
+    import on the old URL — which is most of the app.
+
+    The token is not checked against anything. It does not identify a build
+    to the server; it exists so that a changed file is a changed URL, which
+    is the only thing a browser cache cannot argue with.
+    """
+    target = (STATIC / path).resolve()
+    if not target.is_file() or STATIC.resolve() not in target.parents:
+        raise HTTPException(404, "No such file.")
+    return FileResponse(target, headers=NO_CACHE,
+                        media_type=MEDIA.get(target.suffix.lower()))
+
+
 @app.get("/")
 def index():
-    return FileResponse(STATIC / "index.html", headers=NO_CACHE)
+    """index.html with every static reference moved under the current token,
+    and the token itself put where a screenshot will show it."""
+    token = build_token()
+    html = (STATIC / "index.html").read_text(encoding="utf-8")
+    html = STATIC_REF.sub(f"/static/v/{token}/", html)
+    return HTMLResponse(html.replace("{{BUILD}}", token), headers=NO_CACHE)
 
 
 class FreshStatic(StaticFiles):

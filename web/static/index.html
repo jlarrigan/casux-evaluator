@@ -36,6 +36,10 @@
   </nav>
   <div class="spacer"></div>
   <span class="root" id="rootpath" title="The runs folder this server is reading"></span>
+  <!-- Which copy of the files this page was actually built from. It is here
+       because "the change did not work" and "the browser kept the old file"
+       look identical in a screenshot, and this tells them apart. -->
+  <span class="build" title="The build this page was served from">{{BUILD}}</span>
   <button id="theme" class="ghost" title="Switch between light and dark">◐</button>
 </header>
 
